@@ -10,7 +10,7 @@ import bpy
 from mathutils import Vector
 
 import sets as St
-from actors import Bee, Grandma, Grandpa, Mao, heading_to
+from actors import FX, Bee, Grandma, Grandpa, Mao, heading_to
 from lib3d import look_at
 from sets import COMB_TOP, COMB_X, POST_A, POST_B, RIVER_X, ROOM_X, WATER_Z, YARD_X, beam_z
 
@@ -127,8 +127,17 @@ class Stage:
 
     def cam(self, pos, target, lens=45, fstop=2.4, focus=None):
         c = self.cam_ob
-        c.location = pos
-        look_at(c, target)
+        # v5: máy quay "sống": rung tay rất nhẹ, đẩy cận nhanh khi chữ nhấn bật lên, rung ở câu chốt,
+        # thu nhỏ theo shot (FX lens_k) để nhân vật không bị cắt mép
+        T = FX["t"]
+        dist = (Vector(target) - Vector(pos)).length
+        hx = (math.sin(T * 1.1) * 0.6 + math.sin(T * 2.9 + 1.0) * 0.4) * 0.004 * dist
+        hz = (math.sin(T * 1.6 + 2.0) * 0.6 + math.sin(T * 3.7) * 0.4) * 0.003 * dist
+        sk = FX["shake"] * 0.012 * dist
+        jit = Vector((hx + sk * math.sin(T * 53), 0, hz + sk * math.sin(T * 61 + 1)))
+        c.location = Vector(pos) + jit
+        look_at(c, Vector(target) + jit * 0.5)
+        lens = lens * FX["lens_k"] * (1 + 0.08 * FX["emph"])
         c.data.lens = lens
         c.data.dof.aperture_fstop = fstop * DOF_K     # nhân vật len là đồ chơi nhỏ -> DOF rất nông
         fp = Vector(focus if focus is not None else target)

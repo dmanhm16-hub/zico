@@ -13,6 +13,11 @@ SKIN, WHITE_YARN, INDIGO, MAROON = "#f1c39b", "#f6f3ec", "#3e5c86", "#8c3c4a"
 PANTS, GREEN_SCARF, STRAW = "#2e2a2c", "#2f7d4f", "#e0c07a"
 
 
+# Hiệu ứng chung do render.py đặt mỗi khung: emph = độ nhấn (0..1) ngay lúc chữ nhấn bật lên,
+# shake = rung máy ở câu chốt, lens_k = hệ số tiêu cự theo shot (thu nhỏ để nhân vật không bị cắt mép).
+FX = {"t": 0.0, "emph": 0.0, "shake": 0.0, "lens_k": 1.0}
+
+
 def talk_curve(t, k=0.0):
     """Độ mở miệng khi nói: nhịp âm tiết ~6/s, không đều cho tự nhiên."""
     v = abs(math.sin(t * 9.3 + k)) * 0.65 + abs(math.sin(t * 5.1 + 1.3 + k)) * 0.35
@@ -111,6 +116,28 @@ class Actor(Group):
                                     math.radians(turn))
         return step
 
+    def life(self, t, talk, arm_l, arm_r, head, jump, squash, look, rest):
+        """v5: cử chỉ khi nói (tay vung theo câu, gật đầu theo âm tiết, nghiêng đầu), nảy người ở chữ nhấn,
+        liếc mắt khi im lặng. Tay đang cầm đồ (khác tư thế nghỉ) thì giữ nguyên."""
+        k = self.blink_off
+        tilt, turn, nod = head
+        if talk > 0:
+            e = FX["emph"]
+            nod += talk * (3.5 * math.sin(t * 7.1 + k) + 1.8 * math.sin(t * 3.3 + k)) - 7.0 * e
+            tilt += talk * 4.0 * math.sin(t * 2.1 + k)
+            if tuple(arm_r) == rest:
+                arm_r = (arm_r[0] + talk * (16 + 12 * math.sin(t * 2.6 + k)),
+                         arm_r[1] + talk * (24 + 16 * math.sin(t * 3.4 + k + 0.8)))
+            if tuple(arm_l) == rest:
+                arm_l = (arm_l[0] + talk * (6 + 5 * math.sin(t * 2.2 + k + 2.0)),
+                         arm_l[1] + talk * (10 + 8 * math.sin(t * 3.0 + k + 2.0)))
+            jump += 0.03 * e
+            squash *= 1 + 0.07 * e
+        if tuple(look) == (0, 0):
+            q = math.floor((t + k) * 1.25)          # liếc mắt từng nhịp ~0,8 s
+            look = (0.9 * math.sin(q * 2.7 + k), 0.35 * math.sin(q * 1.9 + 2 * k))
+        return arm_l, arm_r, (tilt, turn, nod), jump, squash, look
+
     def _finish(self):
         self._eye_base = [tuple(e.location) for e in self.eyes]
         self.hip_z = self.body.location.z
@@ -142,7 +169,7 @@ class Mao(Actor):
             scarf = knit(GREEN_SCARF, color2=CREAM, pattern="checker", pscale=22, st=0.012, name="scarf_green")
             torus("mao_scarf", (0, 0, 0.37), 0.155, 0.05, scarf, self.body, rot=(-6, 0, 0))
             sphere("mao_knot", (0.07, -0.15, 0.34), (0.055, 0.035, 0.05), scarf, self.body)
-            sphere("mao_flap", (0.1, -0.16, 0.25), (0.05, 0.022, 0.09), scarf, self.body, rot=(0, -20, 0))
+            self.flap = sphere("mao_flap", (0.1, -0.16, 0.25), (0.05, 0.022, 0.09), scarf, self.body, rot=(0, -20, 0))
             # tay
             self.arm_l = empty("mao_arm_l", (0.17, 0, 0.3), self.body)
             self.arm_r = empty("mao_arm_r", (-0.17, 0, 0.3), self.body)
@@ -157,6 +184,7 @@ class Mao(Actor):
                                (0.05, 0.13, 0.37)], 0.042, fur, self.tail, taper=[1, 1, 1, 0.95, 0.8])
             # đầu
             self.head = empty("mao_head", (0, 0, 0.4), self.body)
+            self.ears = []
             sphere("mao_skull", (0, 0, 0.24), (0.3, 0.26, 0.25), fur, self.head)
             sphere("mao_muzzle", (0, -0.205, 0.165), (0.12, 0.075, 0.085), cream, self.head)
             sphere("mao_nose", (0, -0.272, 0.205), (0.03, 0.02, 0.022), pink, self.head, seg=16)
@@ -168,6 +196,7 @@ class Mao(Actor):
                          plain("#ffffff", rough=0.6), self.head)
             for side in (-1, 1):   # tai
                 ear = empty(f"mao_ear{side}", (side * 0.23, 0.0, 0.36), self.head, rot=(0, side * 58, 0))
+                self.ears.append((ear, side))
                 cone(f"mao_earo{side}", (0, 0, 0.08), 0.1, 0.2, fur, ear)
                 cone(f"mao_eari{side}", (0, -0.04, 0.07), 0.065, 0.14, pink, ear, rot=(-8, 0, 0))
             self._std_face(self.head, 0.12, -0.222, 0.27, 0.046, (0, -0.268, 0.145, 0.04),
@@ -192,11 +221,19 @@ class Mao(Actor):
 
     def pose(self, t, loc=(0, 0, 0), face=0.0, talk=0.0, mood="neutral", arm_l=(10, 0), arm_r=(10, 0),
              walk=0.0, head=(0, 0, 0), jump=0.0, squash=1.0, look=(0, 0), lean=0.0, tail=1.0):
+        arm_l, arm_r, head, jump, squash, look = self.life(t, talk, arm_l, arm_r, head, jump, squash, look, (10, 0))
         self.root.location = loc
         self.root.rotation_euler = (0, 0, math.radians(face))
         self.body_pose(t, walk, head=head, jump=jump, squash=squash, lean=lean)
         self.arms(arm_l, arm_r, swing=25 * math.sin(t * 9 * walk) if walk else 0)
         self.tail.rotation_euler = (0, math.radians(math.sin(t * 2.2) * 12 * tail), math.radians(math.sin(t * 1.4) * 10))
+        # v5: tai giật nhẹ từng lúc (mỗi tai một nhịp), đuôi khăn đung đưa theo người
+        for ear, side in self.ears:
+            p = (t + (0.9 if side > 0 else 0.0)) % 2.6
+            flick = math.sin(math.pi * p / 0.18) * 14 if p < 0.18 else 0.0
+            ear.rotation_euler = (math.radians(flick * 0.4), math.radians(side * (58 + flick)), 0)
+        self.flap.rotation_euler = (math.radians(math.sin(t * 3.1) * 6 + (8 if walk else 0) * math.sin(t * 9 * walk)),
+                                    math.radians(-20 + math.sin(t * 2.3) * 5), 0)
         self.face(t, talk, mood, look)
 
 
@@ -277,6 +314,7 @@ class Elder(Actor):
 
     def pose(self, t, loc=(0, 0, 0), face=0.0, talk=0.0, mood="neutral", arm_l=(8, 0), arm_r=(8, 0),
              walk=0.0, head=(0, 0, 0), jump=0.0, squash=1.0, look=(0, 0), lean=0.0):
+        arm_l, arm_r, head, jump, squash, look = self.life(t, talk, arm_l, arm_r, head, jump, squash, look, (8, 0))
         self.root.location = loc
         self.root.rotation_euler = (0, 0, math.radians(face))
         self.body_pose(t, walk, head=head, jump=jump, squash=squash, lean=lean)

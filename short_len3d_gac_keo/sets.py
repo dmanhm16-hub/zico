@@ -138,6 +138,7 @@ class Forest(Group):
         super().__init__("forest")
         with self:
             self.root = empty("forest_root")
+            self.trees = []
             cyl("forest_ground", (0, 4, -0.05), 26, 0.1, knit("#8dbb5e", st=0.05, name="grass"), seg=48)
             rnd = random.Random(3)
             k = 0
@@ -145,7 +146,7 @@ class Forest(Group):
                 x, y = rnd.uniform(-12, 12), rnd.uniform(-9, 20)
                 if math.hypot(x, y - 0.35) < 3.0 or (abs(x) < 3.0 and y < -1.5):
                     continue
-                tram_tree(f"tram{k}", (x, y, 0), rnd.uniform(5.5, 8.5), k)
+                self.trees.append(tram_tree(f"tram{k}", (x, y, 0), rnd.uniform(5.5, 8.5), k))
                 k += 1
             for i in range(26):
                 x, y = rnd.uniform(-8, 8), rnd.uniform(-6, 12)
@@ -156,6 +157,22 @@ class Forest(Group):
             for i in range(40):
                 x, y = rnd.uniform(-5, 5), rnd.uniform(-4, 6)
                 sphere(f"tuft{i}", (x, y, 0.0), (0.12, 0.12, 0.06), knit("#79a94f", st=0.03, name="tuft"), seg=12)
+            # v5: phấn hoa / bụi nắng lơ lửng quanh kèo (trôi chậm, nhoè theo độ sâu trường ảnh)
+            pol = felt("#fff4c8")
+            self.pollen = []
+            for i in range(36):
+                b = (rnd.uniform(-2.2, 2.2), rnd.uniform(-2.6, 2.0), rnd.uniform(0.35, 2.2))
+                self.pollen.append((sphere(f"pollen{i}", b, rnd.uniform(0.006, 0.011), pol, seg=8), b, rnd.uniform(0, 6.28)))
+
+    def wind(self, T):
+        """v5: cây tràm đung đưa trong gió (mỗi cây một pha), phấn hoa trôi."""
+        for i, tr in enumerate(self.trees):
+            ph = i * 1.7
+            tr.rotation_euler = (math.radians(0.45 * math.sin(T * 0.9 + ph) + 0.2 * math.sin(T * 2.1 + ph)),
+                                 math.radians(0.45 * math.sin(T * 0.7 + ph * 1.3)), 0)
+        for ob, b, ph in self.pollen:
+            ob.location = (b[0] + 0.18 * math.sin(T * 0.23 + ph), b[1] + 0.12 * math.sin(T * 0.19 + 2 * ph),
+                           b[2] + 0.1 * math.sin(T * 0.31 + 3 * ph))
 
 
 class Keo(Group):

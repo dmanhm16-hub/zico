@@ -32,7 +32,7 @@ F0_EXPAND = 1.50   # v4: ngữ điệu rộng như mẫu (p10–p90: mẫu 106�
 FORMANT = 1.08     # v4: hạ formant nhẹ cho hợp cao độ trầm
 GAP = 0.22         # v4: nghỉ giữa câu để tỉ lệ thời gian nói ~70% như mẫu (v3 78%)
 LEAD = 0.25
-MUSIC_DB = 10.0    # nhạc thấp hơn giọng (mẫu: 9–11 dB, đo trên nhạc và giọng tách)
+MUSIC_DB = 6.5     # v5: nhạc to hơn (mẫu 9–11 dB dưới giọng; bạn muốn nhạc to và cuốn hơn), có nhường giọng
 # Nhạc nền mẫu (bạn đã có quyền dùng): tách bằng tach_nhac_mau.py. Có file thì dùng, không thì tự tổng hợp.
 MUSIC_FILE = os.path.join(HERE, "models", "nhac_mau_A.wav")
 # Đoạn nhạc liền mạch trong video mẫu A, giữa các lần nhạc tự tắt (đo bằng RMS, giây)
@@ -411,6 +411,12 @@ def sfx(name):
             bp += f * hp; lp += f * bp
             y[i] = bp
         return (y / (np.abs(y).max() + 1e-6) * np.sin(np.pi * t / t[-1]) ** 2 * 0.6).astype(np.float32)
+    if name == "riser":                      # dồn lên 0,7 s: sin quét 300 -> 1200 Hz + nhiễu dải giữa, to dần
+        t = tt(0.7)
+        f = 300 * 4 ** (t / t[-1])
+        s = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.5
+        s += signal.sosfilt(signal.butter(2, [800, 3000], "bandpass", fs=SR, output="sos"), RNG.normal(0, 1, len(t))) * 0.25
+        return (s * (t / t[-1]) ** 2 * 0.7).astype(np.float32)
     if name == "pop":
         t = tt(0.12)
         f = 700 * np.exp(-t * 18) + 260
@@ -505,13 +511,24 @@ def build_audio(tl, clips, path):
     for t0, a in clips:
         i = int(t0 * SR)
         voice[i:i + len(a)] += a[:n - i]
-    # nén nhẹ giọng (đều âm lượng giữa các câu)
+    # v5: nén giọng chặt hơn (giọng đều, nổi, "sát tai" như video mẫu)
     k = int(0.03 * SR)
     env = np.sqrt(np.convolve(voice ** 2, np.ones(k) / k, mode="same")) + 1e-4
-    gain = np.clip((0.12 / env) ** 0.35, 0.6, 1.8)
+    gain = np.clip((0.12 / env) ** 0.55, 0.5, 2.4)
     gain = np.convolve(gain, np.ones(k) / k, mode="same")
     voice = voice * gain
-    voice = voice / (np.abs(voice).max() + 1e-6) * 0.9
+    # v5: chữ nhấn (*...* trong kịch bản) to hơn 3,5 dB
+    eg = np.ones(n, np.float32)
+    r = int(0.03 * SR)
+    for sh in tl["shots"]:
+        for c in sh["caps"]:
+            if c["emph"]:
+                i0, i1 = int(c["t0"] * SR), int(c["t1"] * SR)
+                eg[i0:i1] = np.maximum(eg[i0:i1], 1.5)
+                eg[max(0, i0 - r):i0] = np.maximum(eg[max(0, i0 - r):i0], np.linspace(1, 1.5, i0 - max(0, i0 - r)))
+                eg[i1:i1 + r] = np.maximum(eg[i1:i1 + r], np.linspace(1.5, 1, len(eg[i1:i1 + r])))
+    voice = voice * eg
+    voice = np.tanh(voice / (np.abs(voice).max() + 1e-6) * 1.6) / np.tanh(1.6) * 0.9   # bão hoà rất nhẹ cho dày tiếng
 
     drops = []
     for sh, ln in zip(tl["shots"], LINES):
@@ -524,7 +541,7 @@ def build_audio(tl, clips, path):
     print("nhạc nền:", "nhạc mẫu A" if use_sample else "tự tổng hợp", flush=True)
     k = int(0.25 * SR)
     venv = np.convolve(np.abs(voice), np.ones(k) / k, mode="same")
-    duck = 1 - (0.15 if use_sample else 0.35) * np.clip(venv * 12, 0, 1)   # mẫu gần như không nén nhạc theo giọng
+    duck = 1 - (0.30 if use_sample else 0.35) * np.clip(venv * 12, 0, 1)   # v5: nhạc to hơn nên nhường giọng khi nói
     mus = mus * duck
     # mức nhạc: thấp hơn giọng ~12 dB (mẫu 10–14 dB), đo trên đoạn có tiếng nói
     vm = venv > 0.02
@@ -535,14 +552,22 @@ def build_audio(tl, clips, path):
     for sh, ln in zip(tl["shots"], LINES):
         d = sh["t1"] - sh["t0"]
         lst = list(ln.get("sfx", []))
-        if sh["i"] > 0 and sh["i"] % 3 == 0 and not any(s[1] == "whoosh" for s in lst):
-            lst.append((0.0, "whoosh", 0.25))       # chuyển cảnh có tiếng gió nhẹ như mẫu
+        if sh["i"] > 0 and not any(s[1] == "whoosh" for s in lst):
+            lst.append((-0.12, "whoosh", 0.32 if sh["i"] % 2 else 0.24))   # v5: mọi lần chuyển cảnh có tiếng vút như mẫu
+        for c in sh["caps"]:
+            if c["emph"]:
+                lst.append((c["t0"] - sh["t0"], "pop", 0.45))             # v5: 'pốp' khi chữ nhấn bật lên
+        if ln.get("drop") or "drop_at" in ln:
+            at = (sh["voice_t0"] - sh["t0"] - 0.05) if ln.get("drop") else (d + ln["drop_at"])
+            lst.append((at - 0.7, "riser", 0.5))                           # v5: dồn lên trước câu chốt
         for at, name, vol in lst:
             s = sfx(name) * vol
             i = int((sh["t0"] + at_time(at, d)) * SR)
             if 0 <= i < n:
                 fx[i:i + len(s)] += s[:n - i]
-    mix = voice + mus + fx * 0.55
+    mix = voice + mus + fx * 0.6
+    # v5: hạ nhẹ dải >6 kHz của cả bản trộn để to mà không chói/rè
+    mix = 0.8 * mix + 0.2 * signal.sosfiltfilt(signal.butter(2, 6000, "lowpass", fs=SR, output="sos"), mix)
     fo = int(1.5 * SR)
     mix[-fo:] *= np.linspace(1, 0, fo)
     mix /= max(1.0, np.abs(mix).max() / 0.95)

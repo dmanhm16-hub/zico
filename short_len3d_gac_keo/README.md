@@ -33,7 +33,8 @@ pip install bpy sherpa-onnx"<2" pyworld soundfile scipy pycairo pillow numpy
 python3 audio.py              # giọng + nhạc + timeline -> out/timeline.json, out/tmp/audio.wav
 python3 render.py --samples 10  # render khung 3D -> out/frames/ (chạy lại để render tiếp phần dở)
 python3 tach_nhac_mau.py <video_mau_A.mp4>   # (tuỳ chọn, cần quyền dùng nhạc mẫu) tách nhạc nền mẫu -> models/nhac_mau_A.wav
-python3 compose.py            # phóng 1080x1920 + phụ đề né mặt + âm thanh -> out/ong_ngoai_gac_keo_len3d_v4.mp4 (bản 4: nhạc nền mẫu + giọng theo nhịp mẫu, xem DANH_GIA.md mục 6)
+python3 kiem_khung.py          # tìm cảnh nhân vật bị cắt mép -> out/framing.json (thu nhỏ khung từng cảnh)
+python3 compose.py            # phóng 1080x1920 + phụ đề né mặt + âm thanh -> out/ong_ngoai_gac_keo_len3d_v5.mp4 (bản 5: Full HD 50 fps, hoạt ảnh chi tiết, âm thanh to và cuốn hơn; xem DANH_GIA_V4.md)
 ```
 
 Xem nhanh bố cục mỗi shot: `python3 render.py --mid --scale 0.5 --samples 6` (ảnh nằm ở `out/preview/`).

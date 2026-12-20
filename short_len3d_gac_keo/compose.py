@@ -18,7 +18,7 @@ from PIL import Image, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
 FR = os.path.join(OUT, "frames")
-FPS = 30
+FPS = 50          # v5
 W, H = 1080, 1920
 CAP_FONT = "Montserrat SemiBold"
 EMPH_FONT = "Playfair Display"
@@ -182,23 +182,23 @@ def vignette():
 
 
 def frame_img(f, draft):
-    p = os.path.join(FR, f"f_{f:05d}.png")
+    p = os.path.join(FR, f"f_{f:05d}.jpg")
     if not os.path.exists(p):
         if not draft:
             raise FileNotFoundError(p)
         k = f
-        while k > 0 and not os.path.exists(os.path.join(FR, f"f_{k:05d}.png")):
+        while k > 0 and not os.path.exists(os.path.join(FR, f"f_{k:05d}.jpg")):
             k -= 1
-        p = os.path.join(FR, f"f_{k:05d}.png")
+        p = os.path.join(FR, f"f_{k:05d}.jpg")
         if not os.path.exists(p):
-            return Image.new("RGB", (576, 1024), (40, 40, 40))
+            return Image.new("RGB", (W, H), (40, 40, 40))
     return Image.open(p).convert("RGB")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--draft", action="store_true")
-    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v4.mp4"))
+    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v5.mp4"))
     a = ap.parse_args()
     tl = json.load(open(os.path.join(OUT, "timeline.json")))
     nfr = int(round(tl["total"] * FPS))
@@ -207,14 +207,19 @@ def main():
     audio = os.path.join(OUT, "tmp", "audio.wav")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-i", audio,
-                          "-c:v", "libx264", "-preset", "slow", "-crf", "21", "-pix_fmt", "yuv420p",
-                          "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+                          "-vf", "hqdn3d=0:0:2.5:2.5",          # v5: khử nhấp nháy/hạt theo thời gian (không làm mờ chi tiết)
+                          "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
+                          "-af", "loudnorm=I=-12:TP=-1:LRA=7",      # v5: to hơn (mẫu -15,7 LUFS) "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
                           "-shortest", "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
     vig = vignette()
     for f in range(nfr):
         T = f / FPS
-        im = frame_img(src_frame(f, tl), a.draft).resize((W, H), Image.LANCZOS)
-        im = im.filter(ImageFilter.UnsharpMask(radius=1.6, percent=45, threshold=2))
+        im = frame_img(src_frame(f, tl), a.draft)
+        if im.size != (W, H):
+            im = im.resize((W, H), Image.LANCZOS)
+            im = im.filter(ImageFilter.UnsharpMask(radius=1.6, percent=45, threshold=2))
+        else:   # v5: render thẳng Full HD -> chỉ làm nét rất nhẹ, ngưỡng cao để không nổi hạt
+            im = im.filter(ImageFilter.UnsharpMask(radius=1.0, percent=28, threshold=4))
         arr = grade(np.asarray(im).astype(np.float32)) * vig
         rgb = np.clip(arr, 0, 255).astype(np.uint8)
         bgra = np.empty((H, W, 4), np.uint8)
