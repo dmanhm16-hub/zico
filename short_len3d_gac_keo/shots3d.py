@@ -394,13 +394,18 @@ def s16(S, t, d, sp):
     S.ong.pose(t, (-0.55, -0.3, 0), face=35, mood="neutral", arm_l=(40 + 25 * wave, 80), arm_r=(10, 0),
                head=(0, 10, -8))
     S.hold(S.P.torch, S.ong.hand_l, (0, -0.03, 0.0), (180, 0, 0))
+    bpy.context.view_layer.update()
+    tip = S.ong.hand_l.matrix_world @ Vector((0, -0.03, -0.45))     # đầu bó un đang cháy
+    goal = (COMB_X + 0.25, 0.3, 2.15)                               # khói cuộn qua tổ rồi bay lên
     for i, g in enumerate(S.P.smoke):
-        ph = (t * 0.55 + i / len(S.P.smoke)) % 1
+        ph = (t * 0.6 + i / len(S.P.smoke)) % 1
         g.show(True)
-        p = (-0.15 + ph * 0.9 + 0.08 * math.sin(t * 2 + i), 0.1 + 0.1 * math.sin(i), 1.35 + ph * 0.9)
-        g.root.location = p
-        s = (0.4 + 1.3 * ph) * (1 - E(seg(ph, 0.8, 1.0)))
-        g.root.scale = (s, s, s)
+        e = ph ** 0.8
+        p = lerp3(tuple(tip), goal, e)
+        g.root.location = (p[0] + 0.07 * math.sin(t * 2.3 + i * 1.7) * e, p[1] + 0.05 * math.cos(i),
+                           p[2] + 0.12 * math.sin(math.pi * e))
+        sc = (0.25 + 1.2 * ph) * (1 - E(seg(ph, 0.8, 1.0)))
+        g.root.scale = (sc, sc, sc)
     S.bees_fly(range(10), t, (COMB_X, 0.2, 1.55), (2.6, 0.6, 2.2), dur=1.4, scale=0.26, stagger=0.12, spread=0.5)
     S.camm(t, d, (0.25, -3.0, 1.45), (0.2, -2.7, 1.48), (-0.05, 0.1, 1.42), lens=40, fstop=2.8,
            focus=(-0.2, -0.2, 1.4))
@@ -450,9 +455,11 @@ def s20(S, t, d, sp):
         S.jars[i].level(max(1e-3, E(seg(t, 0.1 * d + i * 0.18 * d, 0.3 * d + i * 0.18 * d))))
     k = min(3, int(t / (0.22 * d)))
     px = tx - 0.48 + 0.32 * k
-    S.P.pot.root.location = (px + 0.1, 0.2, 0.98)
-    S.P.pot.root.rotation_euler = (0, math.radians(-55), 0)
-    S.ong.pose(t, (px + 0.2, 0.75, 0), face=-10, mood="happy", arm_l=(25, 65), arm_r=(25, 65), head=(0, -8, -12))
+    S.P.pot.root.location = (px + 0.12, 0.16, 0.9)
+    S.P.pot.root.rotation_euler = (0, math.radians(-50 - 8 * math.sin(t * 6)), 0)
+    S.P.pot.root.scale = (0.85, 0.85, 0.85)
+    S.ong.pose(t, (px + 0.5, 0.62, 0), face=-28, mood="happy", arm_r=(-5, 70), arm_l=(15, 55),
+               head=(0, -12, -14), look=(-1, -1))
     S.mao.pose(t, (tx + 0.95, -0.3, 0), face=-35, mood="happy", arm_r=(10, 0),
                arm_l=(100, 30 + 15 * math.sin(t * 9)), head=(0, -10, -5))
     S.camm(t, d, (tx + 0.1, -2.0, 1.22), (tx + 0.1, -1.85, 1.22), (tx + 0.05, 0.2, 0.95), lens=40, fstop=2.8,
@@ -484,8 +491,8 @@ def s22(S, t, d, sp):
     tx = YARD_X
     wipe = seg(t, 0.3 * d, 0.75 * d)
     up = math.sin(math.pi * wipe)
-    S.ong.pose(t, (tx, 0.55, 0), mood="sad", arm_r=(lerp(10, 150, up), lerp(0, 60, up) + 15 * math.sin(t * 12) * up),
-               arm_l=(10, 0), head=(-8, 0, 8 - 4 * up), lean=6 * seg(t, 0.6 * d, d))
+    S.ong.pose(t, (tx, 0.55, 0), mood="sad", arm_r=(lerp(8, 16, up) + 9 * math.sin(t * 13) * up, lerp(0, 168, up)),
+               arm_l=(8, 0), head=(-6 + 6 * up, 0, 6 + 6 * up), lean=6 * seg(t, 0.6 * d, d))
     S.ong.sweat.scale = (back_out(seg(t, 0.1 * d, 0.3 * d)),) * 3
     S.ong.sweat.location = (0.21, -0.2, 0.42 - 0.12 * seg(t, 0.3 * d, d))
     S.yard.table.location = (tx + 3, 0.25, 0)
@@ -608,7 +615,7 @@ def s29(S, t, d, sp):
     tx = YARD_X
     S.yard.table.location = (tx + 3, 0.25, 0)
     stroke = math.sin(t * 4) * 6
-    S.ong.pose(t, (tx + 0.15, 0.7, 0), face=-12, talk=sp(t), mood="neutral", arm_r=(30 + stroke, 105),
+    S.ong.pose(t, (tx + 0.15, 0.7, 0), face=-12, talk=sp(t), mood="neutral", arm_r=(46 + stroke * 0.6, 142 + stroke),
                arm_l=(10, 0), head=(5, -8, -3))
     S.mao.pose(t, (tx - 0.55, 0.05, 0), face=40, mood="neutral", head=(0, 10, -12 + 6 * math.sin(t * 3)),
                look=(1, 1), arm_l=(10, 0), arm_r=(10, 0))
@@ -628,9 +635,9 @@ def s30(S, t, d, sp):
 
 def s31(S, t, d, sp):
     rx = ROOM_X
-    place = E(seg(t, 0.2 * d, 0.55 * d))
-    turn = E(seg(t, 0.6 * d, 0.85 * d))
-    S.mao.pose(t, (rx + 0.15, 0.12, 0), face=lerp(160, 360, turn), mood="happy" if turn > 0.5 else "neutral",
+    place = E(seg(t, 0.1 * d, 0.42 * d))
+    turn = E(seg(t, 0.45 * d, 0.65 * d))
+    S.mao.pose(t, (rx + 0.15, 0.12, 0), face=lerp(140, 360, turn), mood="happy" if turn > 0.5 else "neutral",
                arm_l=(lerp(25, 30, place) + 20 * math.sin(t * 15) * (turn > 0.9), lerp(80, 110, place)),
                arm_r=(lerp(25, 30, place) - 20 * math.sin(t * 15) * (turn > 0.9), lerp(80, 110, place)),
                head=(0, 0, -10 * (1 - turn)))
@@ -638,7 +645,7 @@ def s31(S, t, d, sp):
     m.show(True)
     p0 = (rx + 0.15, -0.18, 0.62)
     p1 = (rx + 0.1, 0.85, 0.65)
-    m.root.location = lerp3(p0, p1, place) if t < 0.6 * d else p1
+    m.root.location = lerp3(p0, p1, place) if t < 0.45 * d else p1
     m.root.location = (m.root.location[0], m.root.location[1], m.root.location[2] + 0.12 * math.sin(math.pi * place))
     S.camm(t, d, (rx + 0.35, -1.75, 1.1), (rx + 0.3, -1.55, 1.1), (rx + 0.2, 0.5, 0.85), lens=40, fstop=2.6,
            focus=(rx + 0.15, 0.2, 0.85))

@@ -76,10 +76,10 @@ class Sky:
             self.sun.rotation_euler = (math.radians(40), math.radians(10), math.radians(-20))
             self.fill_l.energy, self.fill_l.color = 140, (0.85, 0.9, 1.0)
         else:  # night
-            c0, c1, st = "#2a3552", "#141b33", 0.35
+            c0, c1, st = "#2a3552", "#141b33", 0.6
             self.sun_l.energy, self.sun_l.color, self.sun_l.angle = 0.25, (0.6, 0.7, 1.0), math.radians(20)
             self.sun.rotation_euler = (math.radians(55), 0, math.radians(30))
-            self.fill_l.energy, self.fill_l.color = 25, (0.55, 0.65, 1.0)
+            self.fill_l.energy, self.fill_l.color = 55, (0.6, 0.68, 1.0)
         r.elements[0].color = hexc(c0)
         r.elements[1].color = hexc(c1)
         self.bg.inputs["Strength"].default_value = st
@@ -304,7 +304,7 @@ class Room(Group):
             tube("lamp_arm", [(-0.55, 0.15, 0.68), (-0.5, 0.15, 0.95), (-0.35, 0.1, 1.05)], 0.015, lamp, self.desk)
             cone("lamp_shade", (-0.3, 0.08, 1.0), 0.11, 0.15, lamp, self.desk, rot=(0, 140, 0))
             lt = bpy.data.lights.new("lamp_light", "POINT")
-            lt.energy = 45
+            lt.energy = 80
             lt.color = (1.0, 0.78, 0.5)
             lt.shadow_soft_size = 0.15
             self.light = bpy.data.objects.new("lamp_light", lt)
@@ -312,7 +312,7 @@ class Room(Group):
             self.light.parent = self.desk
             self.light.location = (-0.25, 0.0, 0.92)
             rl = bpy.data.lights.new("room_warm", "AREA")
-            rl.energy = 60
+            rl.energy = 130
             rl.size = 2.0
             rl.color = (1.0, 0.85, 0.65)
             ob = bpy.data.objects.new("room_warm", rl)
