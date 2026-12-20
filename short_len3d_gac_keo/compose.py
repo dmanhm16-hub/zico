@@ -103,6 +103,18 @@ def draw_caption(ctx, caps, T):
         ctx.restore()
 
 
+def grade(x):
+    """Chỉnh màu nhẹ cho ấm và tươi như video mẫu: bão hoà +20%, tương phản chữ S nhẹ, ám ấm."""
+    x = x / 255.0
+    lum = (x * np.array([0.2126, 0.7152, 0.0722], np.float32)).sum(-1, keepdims=True)
+    x = lum + (x - lum) * 1.2
+    x = np.clip(x, 0, 1)
+    x = np.clip(x * 1.04, 0, 1)
+    x = x + 0.35 * (x - x * x) * (2 * x - 1)      # S-curve nhẹ (tăng tương phản)
+    x = x * np.array([1.03, 1.0, 0.96], np.float32)
+    return np.clip(x, 0, 1) * 255.0
+
+
 _VIG = None
 
 
@@ -139,7 +151,7 @@ def main():
     audio = os.path.join(OUT, "tmp", "audio.wav")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-i", audio,
-                          "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+                          "-c:v", "libx264", "-preset", "slow", "-crf", "21", "-pix_fmt", "yuv420p",
                           "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
                           "-shortest", "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
     vig = vignette()
@@ -147,7 +159,7 @@ def main():
         T = f / FPS
         im = frame_img(f, a.draft).resize((W, H), Image.LANCZOS)
         im = im.filter(ImageFilter.UnsharpMask(radius=1.6, percent=45, threshold=2))
-        arr = np.asarray(im).astype(np.float32) * vig
+        arr = grade(np.asarray(im).astype(np.float32)) * vig
         rgb = np.clip(arr, 0, 255).astype(np.uint8)
         bgra = np.empty((H, W, 4), np.uint8)
         bgra[..., 0] = rgb[..., 2]

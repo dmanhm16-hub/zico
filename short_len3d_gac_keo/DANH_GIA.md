@@ -82,3 +82,18 @@ Năng lượng tần cao của video cũ gấp khoảng 2,5 lần mẫu A, nên 
     → Phụ đề nằm ở ~60% chiều cao như mẫu; bố cục đặt mặt nhân vật phía trên vùng đó.
 
 **Giữ nguyên:** ngoại hình nhân vật (Mão, ông ngoại, bà ngoại, ong), màu sắc, trang phục, kịch bản, cấu trúc 9 bước.
+
+## 3. Kết quả bản 3D (`out/ong_ngoai_gac_keo_len3d.mp4`)
+
+| Hạng mục | Bản len 2D cũ | Bản 3D mới |
+|---|---|---|
+| Đồ hoạ | Vẽ 2D (cairo), vân len giả | Dựng 3D trong Blender, render Cycles: vân mũi đan nổi khối, xơ len, đổ bóng mềm, hậu cảnh mờ sâu |
+| Shot có Mão / ông / bà | 24/34 | 31/34 (3 shot còn lại: cận ong, cận tổ ong, cận bông tràm, đều có ong chuyển động) |
+| Chuyển động | Chủ yếu há miệng | Đi, vác cây, gác kèo, vung vợt, nhảy, quay đầu, chớp mắt, thở; máy quay đẩy và lia mỗi shot |
+| Giọng đọc | espeak (rè, máy) | Neural VITS `vi_VN-vais1000`, EQ ấm, rõ chữ |
+| Nhạc nền | Karplus-Strong + shaker nhiễu (chói) | Kalimba sin + pad + bass, lọc thông thấp 3,2 kHz |
+| Năng lượng >4 kHz* | cao hơn mẫu ~2,5 lần | 0,0079 (mẫu A: 0,0075) |
+| Độ to | −16 LUFS | −14 LUFS, không clip |
+| Độ dài | 81,4 s | ~69 s (giọng neural đọc liền mạch như mẫu) |
+
+*Đo trên cùng tần số lấy mẫu 16 kHz.

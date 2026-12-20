@@ -252,7 +252,7 @@ def s04(S, t, d, sp):
 
 def s05(S, t, d, sp):
     S.bees[0].pose(t, (0.1 + 0.05 * math.sin(t * 2), -0.95, 1.42 + 0.03 * math.sin(t * 3)),
-                   heading=10 * math.sin(t * 1.5), scale=1.0, bank=8 * math.sin(t * 2))
+                   heading=38 + 10 * math.sin(t * 1.5), scale=1.0, bank=8 * math.sin(t * 2), pitch=-8)
     S.bees_orbit(range(1, 9), t, COMB_C, 0.7, 0.35, 0.25, 1.1, 0.3)
     S.camm(t, d, (0.15, -1.95, 1.47), (0.15, -1.82, 1.46), (0.15, -0.95, 1.36), lens=50, fstop=1.8,
            focus=(0.1, -0.95, 1.42))
@@ -377,7 +377,7 @@ def s14(S, t, d, sp):
         pg.scale = (1, 1, 1) if on else (1e-3,) * 3
     S.P.cal.root.scale = (1 + 0.08 * math.sin(math.pi * seg((t % (0.33 * d)), 0, 0.15)),) * 3
     S.bees_on_comb(range(int(4 + 10 * g)), t, grow=g, scale=0.2)
-    S.mao.pose(t, (0.85, -0.75, 0), face=-30, mood="shock" if t > 0.85 * d else "neutral", head=(0, 0, -14),
+    S.mao.pose(t, (0.62, -0.85, 0), face=-28, mood="shock" if t > 0.85 * d else "neutral", head=(0, 0, -14),
                look=(-1, 1), arm_l=(10, 0), arm_r=(10, 0))
     S.camm(t, d, (0.3, -2.75, 1.3), (0.25, -2.5, 1.32), (0.05, 0.15, 1.3), lens=40, fstop=3.0)
 
@@ -663,26 +663,28 @@ def s33(S, t, d, sp):
     land = d - 1.6
     boing = d - 1.1
     shock = t > boing
-    S.mao.pose(t, (rx + 0.2, 0.15, 0), face=20 if t < arr else lerp(20, 160, E(seg(t, arr, arr + 0.4))),
+    back = E(seg(t, boing, boing + 0.3))            # quay lại nhìn máy quay sau tiếng "boing"
+    look = E(seg(t, arr, arr + 0.45))               # quay sang nhìn con ong bay tới bàn học
+    S.mao.pose(t, (rx + 0.2, 0.15, 0), face=lerp(lerp(20, 105, look), 5, back),
                talk=sp(t), mood="happy" if shock else "neutral",
-               arm_l=(lerp(15, 150, E(seg(t, boing, boing + 0.2))), 10),
-               arm_r=(lerp(15, 150, E(seg(t, boing, boing + 0.2))), 10),
+               arm_l=(lerp(15, 150, back), 10), arm_r=(lerp(15, 150, back), 10),
                jump=0.12 * abs(math.sin((t - boing) * 8)) * shock, head=(8 * math.sin(t * 2), 0, -3))
-    S.ong.pose(t, (rx + 0.95, 0.4, 0), face=-30 if t < arr else lerp(-30, -150, E(seg(t, arr, arr + 0.5))),
-               mood="shock" if boing < t < boing + 0.5 else ("happy" if shock else "neutral"),
-               head=(-12 if t < arr else 0, 0, 0), arm_r=(10, 0), arm_l=(10, 0), lean=4)
+    S.ong.pose(t, (rx + 0.95, 0.4, 0), face=lerp(lerp(-30, -110, look), -18, back),
+               mood="shock" if boing < t < boing + 0.55 else ("happy" if shock else "neutral"),
+               head=(-12 if t < arr else 0, 0, 0), arm_r=(10, 0), arm_l=(lerp(10, 60, back), lerp(0, 90, back)),
+               lean=4)
 
     def f(tt):
         u = E(seg(tt, arr, land))
-        p = lerp3((rx - 0.9, 1.3, 1.6), (rx + 0.0, 0.8, 0.72), u)
+        p = lerp3((rx - 0.9, 1.3, 1.6), (rx - 0.3, 0.7, 0.7), u)
         return (p[0], p[1], p[2] + 0.15 * math.sin(math.pi * u))
     S.bees[0].show(t > arr)
-    S.bee_path(0, t, f, 0.3)
+    S.bee_path(0, t, f, 0.42)
     if t > land:
-        S.bees[0].pose(t, (rx + 0.0, 0.8, 0.72 + 0.04 * math.sin(math.pi * seg(t, boing, boing + 0.3))),
-                       heading=160, scale=0.3, flap=False)
-    S.camm(t, d, (rx + 0.55, -2.05, 1.2), (rx + 0.5, -1.7, 1.18), (rx + 0.5, 0.5, 0.95), lens=38, fstop=2.8,
-           focus=(rx + 0.4, 0.3, 0.95))
+        S.bees[0].pose(t, (rx - 0.3, 0.7, 0.7 + 0.04 * math.sin(math.pi * seg(t, boing, boing + 0.3))),
+                       heading=-25, scale=0.42, flap=t < boing + 0.3)
+    S.camm(t, d, (rx + 0.55, -2.05, 1.2), (rx + 0.45, -1.5, 1.15), (rx + 0.5, 0.5, 0.95), (rx + 0.42, 0.55, 0.92),
+           lens=38, fstop=2.8, focus=(rx + 0.4, 0.3, 0.95))
 
 
 SHOTS3D = [
