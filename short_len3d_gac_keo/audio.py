@@ -7,6 +7,7 @@ Bản len 2D cũ bị "rè" vì: giọng espeak (formant), đàn Karplus-Strong 
 shaker nhiễu và tiếng ong sóng răng cưa. Bản này chỉ dùng sóng sin/ắc-mô-nic thấp,
 lọc thông thấp cho nhạc, EQ nhẹ cho giọng. Mục tiêu tỉ lệ năng lượng >4 kHz ~0,1 như video mẫu.
 """
+import hashlib
 import json
 import os
 import re
@@ -25,10 +26,14 @@ OUT = os.path.join(HERE, "out")
 TMP = os.path.join(OUT, "tmp")
 SR = 44100
 MODEL = os.path.join(HERE, "models", "vits-piper-vi_VN-vais1000-medium")
-SPEED = 1.06       # tốc độ đọc của mô hình
-PITCH = 1.04       # nâng cao độ nhẹ (giọng trẻ hơn) bằng đổi tần số lấy mẫu
-GAP = 0.10         # khoảng nghỉ giữa các câu: mẫu gần như đọc liền
-LEAD = 0.30
+SPEED = 0.85       # tốc độ đọc của mô hình (đo lại bằng speech_rate(): mẫu ~3,9 âm tiết/giây)
+F0_TARGET = 172.0  # cao độ trung vị giọng mẫu: A 177 Hz, B 163 Hz (TTS gốc ~238 Hz)
+F0_EXPAND = 1.22   # giãn biên độ ngữ điệu (mẫu dao động 5,3/4,5 bán cung, TTS 4,0)
+FORMANT = 1.07     # >1 hạ formant nhẹ cho khớp giọng trầm hơn (giữ tự nhiên)
+GAP = 0.08         # khoảng nghỉ giữa các câu: mẫu gần như đọc liền (0,06–0,12 s)
+LEAD = 0.25
+MUSIC_DB = 12.0    # nhạc thấp hơn giọng (dB)
+BPM = 117          # nhịp nhạc nền đo được ở cả hai video mẫu (117,5 / 116,1)
 RNG = np.random.default_rng(7)
 
 
@@ -61,15 +66,40 @@ def trim(x, thr=0.012):
     return x[max(0, idx[0] - int(0.015 * SR)): idx[-1] + int(0.05 * SR)]
 
 
+def restyle(x, sr):
+    """Đổi cao độ + giãn ngữ điệu + hạ formant bằng bộ mã hoá WORLD (không méo như đổi tốc độ phát)."""
+    import pyworld as pw
+    x = x.astype(np.float64)
+    f0, t = pw.harvest(x, sr, f0_floor=70, f0_ceil=520, frame_period=5.0)
+    sp = pw.cheaptrick(x, f0, t, sr)
+    ap = pw.d4c(x, f0, t, sr)
+    v = f0 > 0
+    if v.sum() > 10:
+        med = np.median(f0[v])
+        f0n = np.where(v, F0_TARGET * (f0 / med) ** F0_EXPAND, 0.0)
+        f0n = np.where(v, np.clip(f0n, 80, 420), 0.0)
+    else:
+        f0n = f0
+    nb = sp.shape[1]
+    k = np.arange(nb)
+    src = np.clip(k * FORMANT, 0, nb - 1)
+    sp2 = np.stack([np.interp(src, k, row) for row in sp])
+    ap2 = np.stack([np.interp(src, k, row) for row in ap])
+    y = pw.synthesize(f0n, sp2, ap2, sr, 5.0)
+    return y.astype(np.float32)
+
+
 def tts(text, path):
-    if not os.path.exists(path):
+    raw = path.replace(".wav", "_raw.wav")
+    if not os.path.exists(raw):
         a = _engine().generate(text, sid=0, speed=SPEED)
-        sf.write(path, np.array(a.samples, dtype="float32"), a.sample_rate)
+        sf.write(raw, np.array(a.samples, dtype="float32"), a.sample_rate)
+    if not os.path.exists(path):
+        x, sr = sf.read(raw, dtype="float32")
+        sf.write(path, restyle(x, sr), sr)
     x, sr = sf.read(path, dtype="float32")
-    # đổi cao độ: phát ở sr*PITCH rồi lấy mẫu lại về SR (lọc chống răng cưa của resample_poly)
-    up, down = SR, int(round(sr * PITCH))
-    g = np.gcd(up, down)
-    y = signal.resample_poly(x, up // g, down // g).astype(np.float32)
+    g = np.gcd(SR, sr)
+    y = signal.resample_poly(x, SR // g, sr // g).astype(np.float32)
     # EQ giọng: cắt ù dưới 80 Hz, giảm nhẹ dải xì >6 kHz, nhấn ấm 200 Hz
     sos = signal.butter(2, 80, "highpass", fs=SR, output="sos")
     y = signal.sosfilt(sos, y)
@@ -77,7 +107,7 @@ def tts(text, path):
     y = 0.75 * y + 0.25 * lo
     warm = signal.sosfilt(signal.butter(2, [150, 300], "bandpass", fs=SR, output="sos"), y)
     pres = signal.sosfilt(signal.butter(2, [2000, 3800], "bandpass", fs=SR, output="sos"), y)
-    y = y + 0.12 * warm + 0.35 * pres     # ấm + rõ chữ (dải 2–4 kHz), không đẩy dải xì
+    y = y + 0.10 * warm + 0.35 * pres     # ấm + rõ chữ (dải 2–4 kHz), không đẩy dải xì
     y = trim(y.astype(np.float32))
     fi = int(0.008 * SR)
     y[:fi] *= np.linspace(0, 1, fi)
@@ -119,7 +149,8 @@ def build_timeline():
     for i, ln in enumerate(LINES):
         text = nfc(ln["text"])
         speak = nfc(ln.get("speak") or text.replace("*", ""))
-        a = tts(speak, os.path.join(TMP, f"v_{i:02d}.wav"))
+        key = hashlib.md5(f"{speak}|{SPEED}|{F0_TARGET}|{F0_EXPAND}|{FORMANT}".encode()).hexdigest()[:10]
+        a = tts(speak, os.path.join(TMP, f"v2_{i:02d}_{key}.wav"))
         dv = len(a) / SR
         clips.append((t, a))
         d = dv + GAP + ln.get("tail", 0.0)
@@ -133,7 +164,8 @@ def build_timeline():
             caps.append({"text": c, "emph": emph, "t0": ct, "t1": ct + cd})
             ct += cd
         caps[-1]["t1"] = t + d
-        shots.append({"i": i, "t0": t0, "t1": t + d, "voice_t0": t, "voice_d": dv, "caps": caps})
+        shots.append({"i": i, "t0": t0, "t1": t + d, "voice_t0": t, "voice_d": dv, "caps": caps,
+                      "syl": len(speak.split())})
         t += d
     return {"shots": shots, "total": t}, clips
 
@@ -189,47 +221,77 @@ def soft_tick(amp):
     return (s * amp).astype(np.float32)
 
 
-def music(total):
-    """Nhạc vui nhẹ nhàng kiểu quê: F – C – Dm – Bb, 100 bpm, kalimba + pad + bass."""
+def music_box(f, dur, amp):
+    """Hộp nhạc / chuông nhỏ: sin cơ bản + bội lệch (thanh rung) tắt nhanh, không nhiễu."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    s = np.sin(2 * np.pi * f * t) * np.exp(-t * 2.6)
+    s += 0.30 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 5)
+    s += 0.06 * np.sin(2 * np.pi * 6.27 * f * t) * np.exp(-t * 22)
+    s *= adsr(n, 0.002, 0.06)
+    return (s * amp).astype(np.float32)
+
+
+def marimba(f, dur, amp):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    s = np.sin(2 * np.pi * f * t) * np.exp(-t * 7) + 0.25 * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t * 26)
+    s *= adsr(n, 0.003, 0.04)
+    return (s * amp).astype(np.float32)
+
+
+def music(total, drops=()):
+    """Nhạc nền như mẫu: 117 BPM, Rê trưởng ngũ cung (D–E–F#–A–B), hộp nhạc + marimba móc đơn,
+    bass D2/G2 ngân dài, pad rất nhẹ, không trống. drops = [(t, dài)] tắt nhạc để nhấn câu chốt."""
     n = int((total + 2) * SR)
     out = np.zeros(n, np.float32)
 
     def add(sig, at):
         i = int(at * SR)
-        if i < n:
+        if 0 <= i < n:
             out[i:i + len(sig)] += sig[:n - i]
 
-    bpm = 100
-    beat = 60 / bpm
+    beat = 60 / BPM
+    e8 = beat / 2
     bar = 4 * beat
-    chords = [(53, [65, 69, 72]), (48, [64, 67, 72]), (50, [65, 69, 74]), (46, [65, 70, 74])]
-    penta = [72, 74, 77, 79, 81, 84]
+    # D – G – D – A  |  D – G – Bm – A
+    prog = [(38, [62, 66, 69]), (43, [62, 67, 71]), (38, [62, 66, 69]), (45, [61, 64, 69]),
+            (38, [62, 66, 69]), (43, [62, 67, 71]), (47, [62, 66, 71]), (45, [61, 64, 69])]
+    penta = [74, 76, 78, 81, 83, 86, 88]          # D5 E5 F#5 A5 B5 D6 E6
     motifs = [
-        [(0, 0), (1, 2), (1.5, 3), (2.5, 2), (3, 1)],
-        [(0, 3), (0.5, 4), (1, 3), (2, 1), (3, 2)],
-        [(0, 2), (1, 0), (1.5, 1), (2, 2), (3.5, 4)],
-        [(0, 5), (1, 4), (2, 2), (2.5, 3), (3, 1)],
+        [(0, 0), (0.5, 1), (1, 2), (2, 3), (3, 2), (3.5, 1)],
+        [(0, 3), (1, 4), (1.5, 3), (2, 2), (3, 1)],
+        [(0, 2), (0.5, 3), (1, 5), (2, 4), (2.5, 3), (3, 2)],
+        [(0, 1), (1, 2), (2, 0), (3, 1), (3.5, 2)],
+        [(0, 5), (0.5, 6), (1, 5), (2, 3), (3, 4)],
+        [(0, 4), (1, 3), (1.5, 2), (2, 3), (3, 1)],
+        [(0, 2), (1, 4), (2, 3), (2.5, 2), (3, 0)],
+        [(0, 1), (0.5, 2), (1, 3), (2, 1), (3.5, 0)],
     ]
+    arp = [0, 1, 2, 1, 0, 2, 1, 2]                 # marimba rải móc đơn
     t, k = 0.0, 0
     while t < total + 1:
-        root, ch = chords[k % 4]
-        add(pad([hz(m) for m in ch], bar + 0.8, 0.22), t)
-        add(bass(hz(root - 12 + 12), beat * 1.6, 0.30), t)
-        add(bass(hz(root - 12 + 12), beat * 1.4, 0.22), t + 2 * beat)
-        # rải hợp âm nhẹ
-        for j, m in enumerate(ch + [ch[1] + 12]):
-            add(kalimba(hz(m), 1.2, 0.07), t + beat * (0.5 + j * 0.5) + 2 * beat * (j // 2) * 0)
-        # giai điệu (nghỉ 1 ô mỗi 4 ô cho thoáng)
-        if k % 4 != 3:
-            for off, idx in motifs[(k // 4 + k) % 4]:
-                add(kalimba(hz(penta[idx]), 1.4, 0.16), t + off * beat)
-        for b in range(4):
-            add(soft_tick(0.035), t + b * beat + beat * 0.5)
+        root, ch = prog[k % 8]
+        add(bass(hz(root), bar * 1.05, 0.34), t)                       # bass ngân cả ô nhịp
+        add(pad([hz(m) for m in ch], bar + 0.6, 0.10), t)
+        for j in range(8):
+            m = ch[arp[j]]
+            add(marimba(hz(m + 12 * (j % 2 == 1)), 0.5, 0.06 + 0.02 * (j % 2 == 0)), t + j * e8)
+        if k % 8 != 7:                                                  # hộp nhạc: giai điệu ngũ cung
+            for off, idx in motifs[k % 8]:
+                add(music_box(hz(penta[idx]), 1.3, 0.15), t + off * beat)
         t += bar; k += 1
-    # lọc thông thấp mềm ~3,2 kHz + cắt dưới 45 Hz
-    out = signal.sosfiltfilt(signal.butter(3, 3200, "lowpass", fs=SR, output="sos"), out)
-    out = signal.sosfilt(signal.butter(2, 45, "highpass", fs=SR, output="sos"), out)
-    return out.astype(np.float32)
+    out = signal.sosfiltfilt(signal.butter(3, 5000, "lowpass", fs=SR, output="sos"), out)
+    out = signal.sosfilt(signal.butter(2, 40, "highpass", fs=SR, output="sos"), out)
+    # tắt nhạc ở câu chốt (fade 30 ms vào/ra) như video mẫu
+    g = np.ones(n, np.float32)
+    for at, dl in drops:
+        i0, i1 = int(at * SR), int((at + dl) * SR)
+        r = int(0.03 * SR)
+        g[max(0, i0 - r):i0] = np.minimum(g[max(0, i0 - r):i0], np.linspace(1, 0, i0 - max(0, i0 - r)))
+        g[i0:i1] = 0
+        g[i1:i1 + int(0.25 * SR)] = np.minimum(g[i1:i1 + int(0.25 * SR)], np.linspace(0, 1, int(0.25 * SR))[:len(g[i1:i1 + int(0.25 * SR)])])
+    return (out * g).astype(np.float32)
 
 
 # =================================================================== hiệu ứng
@@ -318,6 +380,15 @@ def sfx(name):
     if name == "splash":
         t = tt(0.7)
         return (lp_noise(len(t), 1500) * np.exp(-t * 7) * 0.4).astype(np.float32)
+    if name == "water":                      # nước kênh vỗ nhẹ: các tiếng 'bủm' sin trầm + nhiễu thấp
+        t = tt(2.4)
+        s = lp_noise(len(t), 500) * 0.05
+        for _ in range(14):
+            i = RNG.integers(0, len(t) - 4000)
+            q = np.arange(3500) / SR
+            f = RNG.uniform(180, 380) * (1 + 1.5 * q)
+            s[i:i + 3500] += np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-q * 30) * 0.12
+        return (s * adsr(len(t), 0.3, 0.6)).astype(np.float32)
     if name == "sigh":                       # 'haizz' nhẹ: nhiễu thở dải thấp
         t = tt(0.8)
         return (lp_noise(len(t), 900) * np.sin(np.pi * t / t[-1]) ** 2 * 0.12).astype(np.float32)
@@ -345,19 +416,28 @@ def build_audio(tl, clips, path):
     voice = voice * gain
     voice = voice / (np.abs(voice).max() + 1e-6) * 0.9
 
-    mus = music(total)[:n]
-    mus = mus / (np.abs(mus).max() + 1e-6)
+    drops = []
+    for sh, ln in zip(tl["shots"], LINES):
+        if ln.get("drop"):
+            drops.append((sh["voice_t0"] - 0.05, sh["voice_d"] + 0.15))
+        if "drop_at" in ln:
+            drops.append((sh["t1"] + ln["drop_at"], 0.75))
+    mus = music(total, drops)[:n]
     k = int(0.25 * SR)
     venv = np.convolve(np.abs(voice), np.ones(k) / k, mode="same")
-    duck = 1 - 0.55 * np.clip(venv * 12, 0, 1)
-    mus = mus * duck * 0.30
+    duck = 1 - 0.35 * np.clip(venv * 12, 0, 1)
+    mus = mus * duck
+    # mức nhạc: thấp hơn giọng ~12 dB (mẫu 10–14 dB), đo trên đoạn có tiếng nói
+    vm = venv > 0.02
+    rv = np.sqrt(np.mean(voice[vm] ** 2)); rm = np.sqrt(np.mean(mus[vm] ** 2)) + 1e-9
+    mus = mus * (rv / rm) * 10 ** (-MUSIC_DB / 20)
 
     fx = np.zeros(n, np.float32)
     for sh, ln in zip(tl["shots"], LINES):
         d = sh["t1"] - sh["t0"]
         lst = list(ln.get("sfx", []))
-        if sh["i"] > 0 and sh["i"] % 4 == 0 and not any(s[1] == "whoosh" for s in lst):
-            lst.append((0.0, "whoosh", 0.22))       # chuyển cảnh có tiếng gió nhẹ như mẫu
+        if sh["i"] > 0 and sh["i"] % 3 == 0 and not any(s[1] == "whoosh" for s in lst):
+            lst.append((0.0, "whoosh", 0.25))       # chuyển cảnh có tiếng gió nhẹ như mẫu
         for at, name, vol in lst:
             s = sfx(name) * vol
             i = int((sh["t0"] + at_time(at, d)) * SR)
@@ -374,7 +454,26 @@ def build_audio(tl, clips, path):
 def metrics(x):
     X = np.abs(np.fft.rfft(x[: SR * 60])) ** 2
     f = np.fft.rfftfreq(min(len(x), SR * 60), 1 / SR)
-    return {"hf_ratio_4k": float(X[f > 4000].sum() / X.sum()), "clip": float(np.mean(np.abs(x) > 0.99))}
+    return {"hf_ratio_4k": round(float(X[f > 4000].sum() / X.sum()), 4),
+            "clip": float(np.mean(np.abs(x) > 0.99)),
+            "rms_db": round(float(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)), 1)}
+
+
+def voice_stats(tl, clips):
+    """Cao độ trung vị + độ dao động (bán cung) + tốc độ âm tiết, để so với mẫu."""
+    import pyworld as pw
+    f0s = []
+    for _, a in clips:
+        y = signal.resample_poly(a, 1, 2).astype(np.float64)
+        f0, _ = pw.harvest(y, SR // 2, f0_floor=70, f0_ceil=520, frame_period=10)
+        f0s.append(f0[f0 > 0])
+    f0 = np.concatenate(f0s)
+    st = 12 * np.log2(f0 / np.median(f0))
+    syl = sum(s["syl"] for s in tl["shots"])
+    vd = sum(s["voice_d"] for s in tl["shots"])
+    return {"f0_med": round(float(np.median(f0)), 1), "f0_p10_p90": [round(float(np.percentile(f0, 10))),
+            round(float(np.percentile(f0, 90)))], "f0_std_st": round(float(st.std()), 2),
+            "syl_per_s_speech": round(syl / vd, 2), "syl_per_s_total": round(syl / tl["total"], 2)}
 
 
 def main():
@@ -384,6 +483,7 @@ def main():
         json.dump(tl, f, ensure_ascii=False, indent=1)
     mix = build_audio(tl, clips, os.path.join(TMP, "audio.wav"))
     print("tổng", round(tl["total"], 2), "s |", metrics(mix))
+    print("giọng", voice_stats(tl, clips))
 
 
 if __name__ == "__main__":
