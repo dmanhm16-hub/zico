@@ -136,3 +136,29 @@ Góp ý của bạn: bản 2 có giọng và nhạc nghe buồn ngủ. Có 3 ngu
 | Độ dài | 90,6 s | 77,8 s |
 
 Hình 3D dùng lại các khung đã render. `compose.py` co giãn từng shot theo timeline mới (`out/timeline_render.json` là timeline lúc render): phần có lời co theo giọng mới, phần đuôi giữ nhịp cũ. Vì vậy cử động trong cảnh có lời nhanh hơn khoảng 12%.
+
+## 6. Bản 4 (`out/ong_ngoai_gac_keo_len3d_v4.mp4`): nhạc nền mẫu, giọng theo nhịp và âm sắc mẫu
+
+Bạn cho biết đã được phép dùng nhạc và giọng của video mẫu.
+
+**Nhạc nền:** dùng đúng nhạc của video mẫu A.
+- `tach_nhac_mau.py` tách giọng khỏi nhạc bằng mô hình UVR MDX-Net Inst HQ3 (onnx). Nhạc tách xong nằm ở `models/nhac_mau_A.wav` và không đưa lên git.
+- Nhạc được căn để lần tắt nhạc 0,8 s của mẫu (giây 69,19) rơi đúng câu chốt đầu tiên của mình, "Hổng có!".
+- Hết đoạn thì nối sang đoạn khác: cuối câu nhạc nối vào đầu câu nhạc, đúng chỗ mẫu cũng tắt nhạc.
+- Nhạc nhỏ hơn giọng 10 dB. Mẫu đo được 9–11 dB.
+
+**Giọng:** vẫn là giọng TTS. Mình không nhân bản giọng người đọc thật của mẫu để nói lời mới, nên chỉ chỉnh nhịp, cao độ và âm sắc cho khớp số đo trên giọng tách từ mẫu.
+
+| | Mẫu A | Mẫu B | Bản 3 | Bản 4 |
+|---|---|---|---|---|
+| Cao độ trung vị | 174 Hz | 156 Hz | 213 Hz | 169 Hz |
+| p10–p90 | 119–294 Hz | 106–265 Hz | 154–341 Hz | 121–279 Hz |
+| Đỉnh âm tiết/s khi nói | 4,96 | 5,47 | 6,09 | 5,7 |
+| Tỉ lệ thời gian nói | 70% | 69% | 78% | 70% |
+| Phổ giọng 1–3,2 kHz so với 300–600 Hz | chuẩn | chuẩn | tối hơn 4–8 dB | EQ khớp phổ (không tăng trên 4 kHz) |
+| Năng lượng >4 kHz (bản trộn) | 0,0075 | | 0,0084 | 0,0084 |
+| Độ dài | 107,9 s | 100,3 s | 77,8 s | 92,3 s |
+
+Hình 3D vẫn dùng lại các khung đã render. Compose co giãn từng shot theo timeline mới.
+
+Muốn đúng giọng người đọc của mẫu thì người đó (hoặc công cụ TTS mà kênh mẫu dùng, nếu đó là giọng TTS có sẵn) đọc `script.py`. Gửi file thu âm, mình sẽ cắt câu và khớp hình tự động.

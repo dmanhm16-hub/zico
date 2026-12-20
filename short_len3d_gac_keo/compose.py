@@ -198,7 +198,7 @@ def frame_img(f, draft):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--draft", action="store_true")
-    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v3.mp4"))
+    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v4.mp4"))
     a = ap.parse_args()
     tl = json.load(open(os.path.join(OUT, "timeline.json")))
     nfr = int(round(tl["total"] * FPS))

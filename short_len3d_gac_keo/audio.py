@@ -26,13 +26,18 @@ OUT = os.path.join(HERE, "out")
 TMP = os.path.join(OUT, "tmp")
 SR = 44100
 MODEL = os.path.join(HERE, "models", "vits-piper-vi_VN-vais1000-medium")
-SPEED = 1.30       # v3: đọc nhanh, gọn (v2 0,85 bị kéo dài chữ, nghe buồn ngủ)
-F0_TARGET = 212.0  # v3: chỉ hạ nhẹ 1,8 nửa cung từ giọng gốc ~236 Hz (v2 hạ 5,4 nửa cung -> uể oải)
-F0_EXPAND = 1.45   # v3: ngữ điệu lên xuống mạnh, tươi
-FORMANT = 1.0      # v3: giữ formant gốc cho giọng sáng, không bị "đục"
-GAP = 0.05         # khoảng nghỉ giữa các câu: đọc liền
+SPEED = 1.00       # v4: theo nhịp mẫu (đo trên giọng tách từ mẫu: ~5,0–5,5 đỉnh âm tiết/giây khi nói)
+F0_TARGET = 168.0  # v4: cao độ trung vị như mẫu (A 174 Hz, B 156 Hz trên giọng tách)
+F0_EXPAND = 1.50   # v4: ngữ điệu rộng như mẫu (p10–p90: mẫu 106–294 Hz, mình 121–279 Hz)
+FORMANT = 1.08     # v4: hạ formant nhẹ cho hợp cao độ trầm
+GAP = 0.22         # v4: nghỉ giữa câu để tỉ lệ thời gian nói ~70% như mẫu (v3 78%)
 LEAD = 0.25
-MUSIC_DB = 10.0    # nhạc thấp hơn giọng (dB)
+MUSIC_DB = 10.0    # nhạc thấp hơn giọng (mẫu: 9–11 dB, đo trên nhạc và giọng tách)
+# Nhạc nền mẫu (bạn đã có quyền dùng): tách bằng tach_nhac_mau.py. Có file thì dùng, không thì tự tổng hợp.
+MUSIC_FILE = os.path.join(HERE, "models", "nhac_mau_A.wav")
+# Đoạn nhạc liền mạch trong video mẫu A, giữa các lần nhạc tự tắt (đo bằng RMS, giây)
+A_DROP_MAIN = 69.19                      # lần tắt nhạc 0,8 s ở câu chốt giữa video mẫu
+A_PHRASES = [(11.4, 27.58), (27.76, 69.19), (69.99, 103.77)]
 BPM = 126          # v3: nhanh hơn mẫu (117) một chút cho vui, nảy
 RNG = np.random.default_rng(7)
 
@@ -89,6 +94,21 @@ def restyle(x, sr):
     return y.astype(np.float32)
 
 
+EQ_MATCH = [(0, 0), (100, 2), (125, 1.5), (160, 0), (200, 0.5), (250, 1.5), (315, 0), (400, 0), (500, 1),
+            (630, 1.5), (800, 2), (1000, 4.5), (1250, 4.5), (1600, 5), (2000, 6.5), (2500, 7), (3150, 5),
+            (4000, 0), (5000, -2), (6300, -1), (8000, -2), (22050, -4)]
+_EQ = None
+
+
+def _match_eq():
+    global _EQ
+    if _EQ is None:
+        f = np.array([a for a, _ in EQ_MATCH]) / (SR / 2)
+        g = 10 ** (np.array([b for _, b in EQ_MATCH]) / 20)
+        _EQ = signal.firwin2(1023, f, g) / 10 ** (1.0 / 20)
+    return _EQ
+
+
 def tts(text, path):
     raw = path.replace(".wav", "_raw.wav")
     if not os.path.exists(raw):
@@ -100,14 +120,11 @@ def tts(text, path):
     x, sr = sf.read(path, dtype="float32")
     g = np.gcd(SR, sr)
     y = signal.resample_poly(x, SR // g, sr // g).astype(np.float32)
-    # EQ giọng: cắt ù dưới 80 Hz, giảm nhẹ dải xì >6 kHz, nhấn ấm 200 Hz
+    # EQ giọng: cắt ù dưới 80 Hz, rồi EQ khớp phổ trung bình giọng mẫu (đo theo 1/3 quãng tám trên giọng
+    # tách từ 2 video mẫu): mẫu sáng hơn hẳn ở 1–3,2 kHz. Trên 4 kHz không tăng để khỏi chói/rè.
     sos = signal.butter(2, 80, "highpass", fs=SR, output="sos")
     y = signal.sosfilt(sos, y)
-    lo = signal.sosfilt(signal.butter(2, 6000, "lowpass", fs=SR, output="sos"), y)
-    y = 0.85 * y + 0.15 * lo
-    warm = signal.sosfilt(signal.butter(2, [150, 300], "bandpass", fs=SR, output="sos"), y)
-    pres = signal.sosfilt(signal.butter(2, [2000, 3800], "bandpass", fs=SR, output="sos"), y)
-    y = y + 0.04 * warm + 0.50 * pres     # v3: bớt ấm, nhấn rõ chữ (2–4 kHz) cho giọng tươi, không đẩy dải xì
+    y = signal.fftconvolve(y, _match_eq(), mode="same")
     y = trim(y.astype(np.float32))
     fi = int(0.008 * SR)
     y[:fi] *= np.linspace(0, 1, fi)
@@ -265,6 +282,47 @@ def shaker(amp):
     t = np.arange(n) / SR
     x = signal.sosfilt(signal.butter(2, [3000, 7000], "bandpass", fs=SR, output="sos"), RNG.normal(0, 1, n))
     return (x * np.exp(-t * 90) * adsr(n, 0.004, 0.01) * amp).astype(np.float32)
+
+
+def apply_drops(out, drops):
+    """Tắt nhạc ở câu chốt (fade 30 ms vào, 250 ms ra) như video mẫu."""
+    n = len(out)
+    g = np.ones(n, np.float32)
+    for at, dl in drops:
+        i0, i1 = int(at * SR), int((at + dl) * SR)
+        r = int(0.03 * SR)
+        g[max(0, i0 - r):i0] = np.minimum(g[max(0, i0 - r):i0], np.linspace(1, 0, i0 - max(0, i0 - r)))
+        g[i0:i1] = 0
+        g[i1:i1 + int(0.25 * SR)] = np.minimum(g[i1:i1 + int(0.25 * SR)], np.linspace(0, 1, int(0.25 * SR))[:len(g[i1:i1 + int(0.25 * SR)])])
+    return (out * g).astype(np.float32)
+
+
+def sample_music(total, drops=()):
+    """Nhạc nền lấy từ video mẫu A (đã tách giọng). Căn để lần tắt nhạc 0,8 s của mẫu (69,19 s) rơi đúng
+    câu chốt đầu tiên của mình; hết đoạn thì nối tiếp các đoạn liền mạch khác (cuối câu nhạc -> đầu câu nhạc,
+    đúng chỗ mẫu cũng tắt nhạc), fade 15 ms ở mối nối."""
+    x, sr = sf.read(MUSIC_FILE, dtype="float32", always_2d=True)
+    x = x.mean(1)
+    if sr != SR:
+        x = signal.resample_poly(x, SR, sr).astype(np.float32)
+    n = int((total + 2) * SR)
+    s0 = A_DROP_MAIN - drops[0][0] if drops else A_PHRASES[1][0]
+    s0 = max(A_PHRASES[1][0], s0)
+    pieces = [x[int(s0 * SR):int(A_PHRASES[2][1] * SR)]]
+    k = 0
+    while sum(len(p) for p in pieces) < n:
+        a, b = A_PHRASES[k % len(A_PHRASES)]
+        pieces.append(x[int(a * SR):int(b * SR)].copy())
+        k += 1
+    f = int(0.015 * SR)
+    for p in pieces:
+        p[:f] *= np.linspace(0, 1, f)
+        p[-f:] *= np.linspace(1, 0, f)
+    out = np.concatenate(pieces)[:n]
+    fi = int(0.3 * SR)
+    out[:fi] *= np.linspace(0, 1, fi)
+    out = signal.sosfilt(signal.butter(2, 40, "highpass", fs=SR, output="sos"), out)
+    return apply_drops(out.astype(np.float32), drops)
 
 
 def music(total, drops=()):
@@ -461,10 +519,12 @@ def build_audio(tl, clips, path):
             drops.append((sh["voice_t0"] - 0.05, sh["voice_d"] + 0.15))
         if "drop_at" in ln:
             drops.append((sh["t1"] + ln["drop_at"], 0.75))
-    mus = music(total, drops)[:n]
+    use_sample = os.path.exists(MUSIC_FILE)
+    mus = (sample_music if use_sample else music)(total, drops)[:n]
+    print("nhạc nền:", "nhạc mẫu A" if use_sample else "tự tổng hợp", flush=True)
     k = int(0.25 * SR)
     venv = np.convolve(np.abs(voice), np.ones(k) / k, mode="same")
-    duck = 1 - 0.35 * np.clip(venv * 12, 0, 1)
+    duck = 1 - (0.15 if use_sample else 0.35) * np.clip(venv * 12, 0, 1)   # mẫu gần như không nén nhạc theo giọng
     mus = mus * duck
     # mức nhạc: thấp hơn giọng ~12 dB (mẫu 10–14 dB), đo trên đoạn có tiếng nói
     vm = venv > 0.02
