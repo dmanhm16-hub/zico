@@ -97,3 +97,23 @@ Năng lượng tần cao của video cũ gấp khoảng 2,5 lần mẫu A, nên 
 | Độ dài | 81,4 s | ~69 s (giọng neural đọc liền mạch như mẫu) |
 
 *Đo trên cùng tần số lấy mẫu 16 kHz.
+
+## 4. Kết quả bản 2 (`out/ong_ngoai_gac_keo_len3d_v2.mp4`)
+
+Bản 2 chỉnh theo số liệu đo từng giây ở `PHAN_TICH_AM_THANH.md`. Nhân vật giữ nguyên ngoại hình.
+
+| Hạng mục | Mẫu A / B | Bản 3D v1 | Bản 2 |
+|---|---|---|---|
+| Độ dài | 107,9 / 100,3 s | 69 s | 90,6 s |
+| Số câu / shot | ~40 | 34 | 42 |
+| Khung hình | 30 fps | 24 fps | 30 fps, 1080×1920 |
+| Cao độ giọng (trung vị) | 177 / 163 Hz | ~220 Hz | 173 Hz |
+| Biên độ ngữ điệu | ~4,5 nửa cung | hẹp | 4,8 nửa cung (131–263 Hz) |
+| Nhịp đọc | 3,7 / 4,1 âm tiết/s | nhanh, liền | 4,0 âm tiết/s |
+| Nhạc nền | 117 BPM, Rê trưởng ngũ cung, hộp nhạc + bass, không trống | kalimba tự do | 117 BPM, Rê trưởng ngũ cung, hộp nhạc + marimba + bass, không trống |
+| Nhạc dưới giọng | 10–14 dB | ~8 dB | 12 dB, tắt nhạc ở 2 câu chốt |
+| Năng lượng >4 kHz | 0,0075 | 0,0079 | 0,0071 |
+| Độ to | ~−14 LUFS | −14 LUFS | −14,6 LUFS, đỉnh −1,4 dB, không clip |
+| Phụ đề | không che mặt | cố định giữa dưới | tự chọn 1 trong 7 độ cao mỗi shot, né mặt nhân vật |
+
+Bối cảnh mới: con kênh có xuồng, nhà lá và rặng dừa nước. Có 8 shot mới: kênh toàn cảnh, ông chống xuồng, vỗ kèo, ong về ở, ong ngủ gật, vắt mật, Mão cười tham, Mão bị ong chích sưng mặt.
