@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""Hoạt cảnh 34 shot (3D). Mỗi shot: bối cảnh, nhóm hiện, hàm hoạt hình f(S, t, d, sp).
+"""Hoạt cảnh 42 shot (3D), bản 2 ~90 s theo nhịp cắt cảnh 2–3,5 s của video mẫu. Mỗi shot: bối cảnh, nhóm hiện, hàm hoạt hình f(S, t, d, sp).
 
 t  : giây trong shot; d: độ dài shot; sp(t): 1 khi giọng đọc đang nói (để nhép miệng).
-Toạ độ rừng: kèo ở gốc (y = 0.35), tổ ong dưới kèo; sân nhà lá ở x = 40; phòng học ở x = 80.
+Toạ độ rừng: kèo ở gốc (y = 0.35), tổ ong dưới kèo; sân nhà lá ở x = 40; phòng học ở x = 80; kênh ở x = 120.
 """
 import math
 
@@ -12,7 +12,7 @@ from mathutils import Vector
 import sets as St
 from actors import Bee, Grandma, Grandpa, Mao, heading_to
 from lib3d import look_at
-from sets import COMB_TOP, COMB_X, POST_A, POST_B, ROOM_X, YARD_X, beam_z
+from sets import COMB_TOP, COMB_X, POST_A, POST_B, RIVER_X, ROOM_X, WATER_Z, YARD_X, beam_z
 
 NBEES = 18
 DOF_K = 0.24
@@ -57,6 +57,7 @@ class Stage:
         self.comb = St.Comb()
         self.yard = St.Yard()
         self.room = St.Room()
+        self.river = St.River()
         self.minikeo = self.room.mini
         self.P = St.Props()
         self.jars = [St.Jar(i) for i in range(5)]
@@ -73,7 +74,7 @@ class Stage:
         self.cam_ob = bpy.data.objects.new("cam", cam)
         bpy.context.scene.collection.objects.link(self.cam_ob)
         bpy.context.scene.camera = self.cam_ob
-        self.groups = ([self.forest, self.keo, self.comb, self.yard, self.room, self.minikeo, self.mao, self.ong,
+        self.groups = ([self.forest, self.keo, self.comb, self.yard, self.room, self.river, self.minikeo, self.mao, self.ong,
                         self.ba] + self.bees + self.jars + self.P.all_groups())
         self.beam_parts = [o for o in self.keo.coll.objects if o.name == "beam"]
 
@@ -86,7 +87,8 @@ class Stage:
         for name in spec.get("show", []):
             self.named(name).show(True)
         self.sky.preset(spec.get("sky", "day"), {"forest": (0, 0, 0), "yard": (YARD_X, 0, 0),
-                                                  "room": (ROOM_X, 0, 0)}[spec["set"]])
+                                                  "room": (ROOM_X, 0, 0),
+                                                  "river": (RIVER_X, 0, 0)}[spec["set"]])
         self.named(spec["set"]).show(True)
         if spec["set"] == "forest":
             self.keo.show(True)
@@ -96,6 +98,7 @@ class Stage:
             o.hide_render = not spec.get("beam", True)
         self.comb.set(1.0, 1.0)
         self.mao.bump.scale = (1e-3,) * 3
+        self.mao.puff.scale = (1e-3,) * 3
         self.ong.sweat.scale = (1e-3,) * 3
         self.yard.table.location = (YARD_X, 0.25, 0)
         for j in self.jars:
@@ -109,7 +112,8 @@ class Stage:
     def named(self, n):
         P = self.P
         table = {"forest": self.forest, "yard": self.yard, "room": self.room, "keo": self.keo, "comb": self.comb,
-                 "mao": self.mao, "ong": self.ong, "ba": self.ba, "minikeo": self.minikeo}
+                 "mao": self.mao, "ong": self.ong, "ba": self.ba, "minikeo": self.minikeo,
+                 "river": self.river}
         if n in table:
             return table[n]
         if n.startswith("jar"):
@@ -694,39 +698,188 @@ def s33(S, t, d, sp):
            lens=38, fstop=2.8, focus=(rx + 0.4, 0.3, 0.95))
 
 
+# ------------------------------------------------------------------- shot mới của bản 2
+def _ripple(S, i, t, loc, period=1.2, off=0.0, size=1.0):
+    g = S.P.ripples[i]
+    g.show(True)
+    ph = ((t + off) / period) % 1
+    g.root.location = (loc[0], loc[1], WATER_Z + 0.005)
+    sc = (0.3 + 1.6 * ph) * size
+    g.root.scale = (sc, sc, max(1e-3, (1 - ph)))
+
+
+def s_river_wide(S, t, d, sp):
+    """'Nhà tui ở mé rừng tràm, sát bên con kênh.' — toàn cảnh, Mão vẫy tay trên cầu ván."""
+    rx = RIVER_X
+    w = math.sin(t * 9)
+    S.mao.pose(t, (rx + 0.6, 2.05, 0.23), face=-6, mood="happy", arm_r=(150 + 12 * w, 15 + 10 * w), arm_l=(12, 0),
+               head=(6 * math.sin(t * 3), 0, -3), jump=0.03 * abs(math.sin(t * 5)))
+    S.P.xuong.root.location = (rx - 0.9, 1.45, WATER_Z + 0.07 + 0.015 * math.sin(t * 2.1))
+    S.P.xuong.root.rotation_euler = (math.radians(1.5 * math.sin(t * 1.7)), 0, math.radians(8))
+    _ripple(S, 0, t, (rx - 0.9, 1.1), 1.6)
+    _ripple(S, 1, t, (rx - 0.9, 1.1), 1.6, 0.8)
+    S.camm(t, d, (rx + 0.2, -3.6, 1.7), (rx + 0.35, -3.0, 1.3), (rx + 0.45, 3.0, 1.3), (rx + 0.5, 3.0, 1.15),
+           lens=30, fstop=5.0, focus=(rx + 0.6, 2.05, 0.7))
+
+
+def s_river_pole(S, t, d, sp):
+    """'Sáng nào ông cũng chống xuồng vô rừng thăm thợ.' — ông chống sào, máy quay chạy theo."""
+    rx = RIVER_X
+    bx = rx - 1.3 + 0.75 * t
+    by = 0.55
+    bob = 0.012 * math.sin(t * 3.1)
+    S.P.xuong.root.location = (bx, by, WATER_Z + 0.07 + bob)
+    S.P.xuong.root.rotation_euler = (math.radians(1.2 * math.sin(t * 2.3)), 0, 0)
+    per = 1.25
+    u = (t % per) / per
+    push = math.sin(math.pi * min(1.0, u / 0.7))
+    S.ong.pose(t, (bx - 0.45, by, WATER_Z + 0.22 + bob), face=62, mood="happy",
+               arm_r=(lerp(30, 55, push), lerp(55, -10, u)), arm_l=(lerp(60, 80, push), lerp(70, 25, u)),
+               lean=4 + 8 * push, head=(4 * math.sin(t * 2), -25, -4), squash=1 - 0.03 * push)
+    bpy.context.view_layer.update()
+    hand = S.ong.hand_r.matrix_world.translation
+    foot = Vector((bx - 0.75 - 0.9 * u, by + 0.08, WATER_Z - 0.9))
+    dv = hand - foot
+    S.P.pole.root.location = foot
+    S.P.pole.root.rotation_euler = dv.to_track_quat("Z", "Y").to_euler()
+    wx = foot.x + dv.x * (WATER_Z - foot.z) / dv.z
+    _ripple(S, 0, t, (wx, by + 0.05), per, 0.0, 0.6)
+    _ripple(S, 1, t, (bx - 1.1, by), 0.9, 0.0, 1.0)
+    _ripple(S, 2, t, (bx - 1.5, by), 0.9, 0.45, 1.2)
+    S.cam((bx + 0.15, -2.6, 1.15), (bx - 0.05, by, 0.85), lens=36, fstop=3.5, focus=(bx - 0.45, by, 1.0))
+
+
+def s_pat(S, t, d, sp):
+    """'Ông nói gác kèo cũng giống cất nhà cho thuê.' — ông vỗ vỗ khúc kèo, gật gù tự hào."""
+    pat = abs(math.sin(t * 7))
+    up = E(seg(t, 0.0, 0.25 * d))
+    S.ong.pose(t, (-0.72, 0.1, 0), face=18, mood="happy", arm_r=(lerp(10, 158, up) - 10 * pat * up, lerp(0, 25, up)),
+               arm_l=(35, -10), head=(5 * math.sin(t * 2), 8, lerp(0, -10, up) + 6 * math.sin(t * 4)), lean=-3)
+    S.camm(t, d, (-0.15, -2.35, 0.8), (-0.2, -2.1, 0.86), (-0.55, 0.3, 1.45), (-0.6, 0.3, 1.42), lens=34, fstop=3.0,
+           focus=(-0.72, 0.1, 1.3))
+
+
+def s_welcome(S, t, d, sp):
+    """'Nhà đẹp thì khách mới tới.' — ong bay tới, ông dang tay đón khách."""
+    op = E(seg(t, 0.0, 0.3 * d))
+    bow = math.sin(math.pi * seg(t, 0.45 * d, 0.95 * d))
+    S.ong.pose(t, (0.45, -0.25, 0), face=-22, mood="happy", arm_l=(lerp(10, 100, op), lerp(0, 30, op)),
+               arm_r=(lerp(10, 100, op), lerp(0, 30, op)), lean=12 * bow, head=(0, -12, -6 * bow))
+    S.bees_fly(range(7), t, (-2.4, 0.5, 2.5), (COMB_X - 0.2, 0.3, 1.78), dur=1.1, scale=0.28, stagger=0.08,
+               spread=0.4)
+    S.camm(t, d, (0.35, -2.75, 1.35), (0.3, -2.55, 1.38), (0.05, 0.15, 1.45), lens=34, fstop=3.2,
+           focus=(0.45, -0.25, 1.3))
+
+
+def s_drowsy(S, t, d, sp):
+    """'Khói chỉ làm ong lừ đừ, chứ hổng có chết.' — cận ong ngồi trên kèo gật gù trong khói, rồi bật dậy."""
+    bx = -0.45
+    bz = beam_z(bx) + 0.15
+    wake = 0.6 * d
+    up = back_out(seg(t, wake, wake + 0.3))
+    droop = 1 - E(seg(t, wake, wake + 0.2))
+    S.bees[0].pose(t, (bx, 0.33, bz + 0.16 * up), heading=18 + 8 * math.sin(t * 1.1) * droop,
+                   scale=0.85, bank=10 * math.sin(t * 1.4) * droop,
+                   pitch=lerp(-6, 20 + 6 * math.sin(t * 1.9), droop), flap=t > wake)
+    S.bees_on_comb(range(1, 7), t, scale=0.18)
+    for i, g in enumerate(S.P.smoke[:6]):
+        g.show(True)
+        ph = (t * 0.22 + i / 6) % 1
+        g.root.location = (bx - 0.9 + 1.8 * ph, 0.2 + 0.25 * math.sin(i * 2.1), bz - 0.1 + 0.25 * math.sin(i * 1.3 + ph))
+        sc = (0.6 + 0.5 * math.sin(i)) * math.sin(math.pi * ph) * (1 - 0.7 * seg(t, wake, d))
+        g.root.scale = (max(1e-3, sc),) * 3
+    S.camm(t, d, (bx + 0.12, -0.72, bz + 0.12), (bx + 0.1, -0.62, bz + 0.12), (bx, 0.33, bz + 0.02),
+           lens=55, fstop=1.8, focus=(bx, 0.33, bz))
+
+
+def s_squeeze(S, t, d, sp):
+    """'Mật vắt ra vàng óng, thơm mùi bông tràm.' — ông vắt tàng mật, mật chảy thành dòng xuống thau."""
+    tx = YARD_X
+    S.P.squeeze.root.location = (tx, 0.15, 0.69)
+    q = math.sin(t * 5)
+    S.P.chunk.scale = (1 + 0.05 * q, 1 + 0.03 * q, 1 - 0.09 * q)
+    S.P.chunk.rotation_euler = (0, math.radians(4 * math.sin(t * 2.5)), 0)
+    r = 1 + 0.25 * math.sin(t * 13)
+    S.P.stream.scale = (r, r, 1)
+    S.P.sq_honey.scale = (1, 1, max(0.05, lerp(0.15, 1.0, seg(t, 0, d))))
+    S.ong.pose(t, (tx, 0.72, 0), face=0, mood="happy", arm_l=(18 + 4 * q, 74), arm_r=(18 + 4 * q, 74),
+               head=(4 * math.sin(t * 2), 0, -14))
+    S.camm(t, d, (tx + 0.25, -1.05, 1.12), (tx + 0.18, -0.92, 1.1), (tx, 0.2, 0.98), lens=42, fstop=2.2,
+           focus=(tx, 0.15, 0.95))
+
+
+def s_grin(S, t, d, sp):
+    """'Nghe sướng hả?' — Mão cười híp mắt, xu vàng xoay quanh."""
+    tx = YARD_X
+    x = tx + 0.55
+    S.mao.pose(t, (x, -0.25, 0), face=-12, mood="happy", arm_r=(70 + 10 * math.sin(t * 10), 75),
+               arm_l=(12, 0), head=(10 * math.sin(t * 4), -6, -6), jump=0.04 * abs(math.sin(t * 7)))
+    for i, g in enumerate(S.P.coins):
+        g.show(True)
+        a = t * 2.4 + i * 2.09
+        g.root.location = (x + 0.5 * math.cos(a), -0.25 + 0.3 * math.sin(a), 0.98 + 0.06 * math.sin(a * 2))
+        g.root.scale = (pop(t, 0.05 * i, 0.25) * 0.9,) * 3
+        g.root.rotation_euler = (0, 0, t * 6 + i)
+    S.camm(t, d, (x, -2.05, 1.0), (x, -1.9, 1.0), (x, -0.25, 0.8), lens=46, fstop=2.0)
+
+
+def s_swollen(S, t, d, sp):
+    """'Tui bị một lần, ba ngày hổng mở mắt nổi.' — Mão sưng híp mắt, quờ quạng đụng cọc kèo."""
+    hit = 0.3 * d
+    x = lerp(0.05, -0.55, E(seg(t, 0, hit))) + 0.25 * E(seg(t, hit, hit + 0.35))
+    turn = E(seg(t, hit + 0.3, hit + 0.75))
+    grope = math.sin(t * 6) * 12
+    S.mao.pose(t, (x, 0.22, 0), face=lerp(-70, -8, turn), walk=0.6 if t < hit else 0.0, mood="sad",
+               arm_l=(18 + grope, lerp(85, 20, turn)), arm_r=(18 - grope, lerp(85, 20, turn)),
+               jump=0.1 * math.sin(math.pi * seg(t, hit, hit + 0.3)),
+               squash=1 - 0.08 * math.sin(math.pi * seg(t, hit, hit + 0.2)), head=(lerp(0, 8, turn), 0, -4))
+    S.mao.puff.scale = (1, 1, 1)
+    S.mao.bump.scale = (0.9,) * 3
+    S.camm(t, d, (-0.35, -2.05, 1.0), (-0.32, -1.9, 1.0), (-0.45, 0.25, 0.8), lens=42, fstop=2.6,
+           focus=(x, 0.22, 0.8))
+
+
 SHOTS3D = [
-    dict(set="forest", show=["ong", "comb"], bees=10, fn=s00),
-    dict(set="forest", show=["comb"], bees=14, fn=s01),
-    dict(set="forest", show=["mao", "comb"], bees=5, fn=s02),
-    dict(set="yard", show=["ong", "jar0", "jar1", "jar2", "jar3", "jar4"], fn=s03),
-    dict(set="yard", show=["mao"], fn=s04),
-    dict(set="forest", show=["comb"], bees=9, fn=s05),
-    dict(set="forest", show=["ong", "log"], beam=False, fn=s06),
-    dict(set="forest", show=["ong", "mao", "log"], beam=False, fn=s07),
-    dict(set="forest", show=["ong", "log"], beam=False, fn=s08),
-    dict(set="forest", show=["ong", "comb"], bees=12, fn=s09),
-    dict(set="forest", show=["mao", "net"], bees=5, fn=s10),
-    dict(set="forest", show=["ong"], fn=s11),
-    dict(set="forest", show=["ong", "mao", "comb", "bush"], bees=16, fn=s12),
-    dict(set="forest", show=["branch"], bees=5, fn=s13),
-    dict(set="forest", show=["comb", "cal", "mao"], bees=14, fn=s14),
-    dict(set="forest", show=["mao"], fn=s15),
-    dict(set="forest", show=["ong", "comb", "torch"], bees=10, fn=s16),
-    dict(set="forest", show=["ong", "mao", "comb", "knife", "basin"], bees=8, fn=s17),
-    dict(set="forest", show=["ong", "comb"], bees=13, fn=s18),
-    dict(set="forest", show=["ong", "mao", "comb"], bees=16, fn=s19),
-    dict(set="yard", show=["ong", "mao", "pot", "jar0", "jar1", "jar2", "jar3"], fn=s20),
-    dict(set="yard", show=["ong", "mao", "jar4"], fn=s21),
-    dict(set="yard", show=["ong"], fn=s22),
-    dict(set="forest", sky="dusk", show=["ong", "fire", "bucket"], fn=s23),
-    dict(set="forest", sky="rain", show=["mao", "comb", "cloud"], bees=6, fn=s24),
-    dict(set="forest", show=["mao"], bees=1, fn=s25),
-    dict(set="yard", show=["ba", "pot", "jar0", "wax"], fn=s26),
-    dict(set="yard", show=["ba", "mao", "pan"], fn=s27),
-    dict(set="yard", show=["ong", "ba", "mao", "jar0", "wax", "pan"], fn=s28),
-    dict(set="yard", sky="dusk", show=["ong", "mao"], fn=s29),
-    dict(set="yard", sky="dusk", show=["ong"], bees=1, fn=s30),
-    dict(set="room", sky="night", show=["mao"], fn=s31),
-    dict(set="room", sky="night", show=["ong", "mao", "minikeo"], fn=s32),
-    dict(set="room", sky="night", show=["ong", "mao", "minikeo"], bees=1, fn=s33),
+    dict(set="forest", show=["ong", "comb"], bees=10, fn=s00),                      # 0 đám thợ kỳ cục
+    dict(set="forest", show=["comb"], bees=14, fn=s01),                             # 1 làm sáng tới tối
+    dict(set="forest", show=["mao", "comb"], bees=5, fn=s02),                       # 2 đánh sưng mặt
+    dict(set="yard", show=["ong", "jar0", "jar1", "jar2", "jar3", "jar4"], fn=s03),  # 3 mấy lít vàng
+    dict(set="yard", show=["mao"], fn=s04),                                         # 4 Tui là Mão
+    dict(set="forest", show=["comb"], bees=9, fn=s05),                              # 5 ong mật
+    dict(set="river", show=["mao", "xuong"], fn=s_river_wide),                      # 6 mé rừng, con kênh
+    dict(set="river", show=["ong", "xuong", "pole"], fn=s_river_pole),              # 7 chống xuồng
+    dict(set="forest", show=["ong", "log"], beam=False, fn=s06),                    # 8 gác kèo
+    dict(set="forest", show=["ong", "mao", "log"], beam=False, fn=s07),             # 9 khúc tràm thẳng
+    dict(set="forest", show=["ong", "log"], beam=False, fn=s08),                    # 10 gác nghiêng
+    dict(set="forest", show=["ong", "comb"], bees=12, fn=s09),                      # 11 cao vừa tầm đầu
+    dict(set="forest", show=["ong"], fn=s_pat),                                     # 12 cất nhà cho thuê
+    dict(set="forest", show=["ong"], bees=7, fn=s_welcome),                         # 13 khách mới tới
+    dict(set="forest", show=["mao", "net"], bees=5, fn=s10),                        # 14 bắt ong về thả hả?
+    dict(set="forest", show=["ong"], fn=s11),                                       # 15 Hổng có!
+    dict(set="forest", show=["ong", "mao", "comb", "bush"], bees=16, fn=s12),       # 16 tự bu lại làm tổ
+    dict(set="forest", show=["branch"], bees=5, fn=s13),                            # 17 bông tràm
+    dict(set="forest", show=["comb", "cal", "mao"], bees=14, fn=s14),               # 18 hai chục ngày
+    dict(set="forest", show=["mao"], fn=s15),                                       # 19 ăn ong
+    dict(set="forest", show=["ong", "comb", "torch"], bees=10, fn=s16),             # 20 đốt bó un
+    dict(set="forest", show=["comb"], bees=7, fn=s_drowsy),                         # 21 lừ đừ
+    dict(set="forest", show=["ong", "mao", "comb", "knife", "basin"], bees=8, fn=s17),  # 22 cắt ngọn
+    dict(set="forest", show=["ong", "comb"], bees=13, fn=s18),                      # 23 chừa ổ ong con
+    dict(set="forest", show=["ong", "mao", "comb"], bees=16, fn=s19),               # 24 ăn mấy lần
+    dict(set="yard", show=["ong", "squeeze"], fn=s_squeeze),                        # 25 mật vắt ra
+    dict(set="yard", show=["ong", "mao", "pot", "jar0", "jar1", "jar2", "jar3"], fn=s20),  # 26 mấy lít mật
+    dict(set="yard", show=["ong", "mao", "jar4"], fn=s21),                          # 27 mấy trăm ngàn
+    dict(set="yard", show=["mao"], fn=s_grin),                                      # 28 nghe sướng hả?
+    dict(set="yard", show=["ong"], fn=s22),                                         # 29 đâu có sướng
+    dict(set="forest", sky="dusk", show=["ong", "fire", "bucket"], fn=s23),         # 30 cháy rừng
+    dict(set="forest", sky="rain", show=["mao", "comb", "cloud"], bees=6, fn=s24),  # 31 mưa dầm
+    dict(set="forest", show=["mao"], bees=1, fn=s25),                               # 32 bánh bao
+    dict(set="forest", show=["mao"], fn=s_swollen),                                 # 33 hổng mở mắt nổi
+    dict(set="yard", show=["ba", "pot", "jar0", "wax"], fn=s26),                    # 34 sáp ong
+    dict(set="yard", show=["ba", "mao", "pan"], fn=s27),                            # 35 rang nhộng
+    dict(set="yard", show=["ong", "ba", "mao", "jar0", "wax", "pan"], fn=s28),      # 36 không bỏ thứ gì
+    dict(set="yard", sky="dusk", show=["ong", "mao"], fn=s29),                      # 37 mình chỉ mời nó
+    dict(set="yard", sky="dusk", show=["ong"], bees=1, fn=s30),                     # 38 năm sau nó còn về
+    dict(set="room", sky="night", show=["mao"], fn=s31),                            # 39 gác kèo trên bàn
+    dict(set="room", sky="night", show=["ong", "mao", "minikeo"], fn=s32),          # 40 mày gác cái gì
+    dict(set="room", sky="night", show=["ong", "mao", "minikeo"], bees=1, fn=s33),  # 41 làm bài tập giùm
 ]

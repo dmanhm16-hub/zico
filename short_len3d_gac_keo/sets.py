@@ -11,6 +11,8 @@ from lib3d import (Group, HERE, bead, box, plane_img, cone, cyl, emission, empty
 
 YARD_X = 40.0
 ROOM_X = 80.0
+RIVER_X = 120.0
+WATER_Z = -0.03
 POST_A = (-0.95, 0.35, 1.62)     # đầu thấp của kèo
 POST_B = (1.05, 0.35, 2.04)      # đầu cao của kèo
 
@@ -264,6 +266,83 @@ class Yard(Group):
             for sx in (-1, 1):
                 for sy in (-1, 1):
                     cyl(f"table_leg{sx}{sy}", (sx * 0.65, sy * 0.28, 0.33), 0.03, 0.66, tb, self.table, seg=10)
+
+
+# =================================================================== kênh rạch mé rừng tràm
+def nipa(name, loc, s=1.0, seed=0):
+    """Bụi dừa nước: tàu lá dài vươn xiên lên từ mặt nước."""
+    rnd = random.Random(seed)
+    leaf = knit("#5f9a44", color2="#77ad55", pattern="stripes_x", pscale=40, st=0.03, name="nipa_leaf")
+    root = empty(name, loc)
+    for j in range(7):
+        a = j * 51 + rnd.uniform(-12, 12)
+        tilt = rnd.uniform(28, 52)
+        L = s * rnd.uniform(1.6, 2.3)
+        ca, sa = math.cos(math.radians(a)), math.sin(math.radians(a))
+        st_ = math.sin(math.radians(tilt))
+        pts = [(0, 0, 0), (ca * L * 0.25 * st_, sa * L * 0.25 * st_, L * 0.35),
+               (ca * L * 0.6 * st_, sa * L * 0.6 * st_, L * 0.65), (ca * L * st_ * 1.05, sa * L * st_ * 1.05, L * 0.72)]
+        tube(f"{name}_f{j}", pts, 0.05 * s, leaf, root, taper=[1.0, 1.4, 1.0, 0.25])
+    return root
+
+
+class River(Group):
+    """Con kênh: bờ gần (máy quay), mặt nước len xanh, bờ xa có nhà lá, cầu ván, dừa nước, rừng tràm."""
+
+    def __init__(self):
+        super().__init__("river")
+        ox = RIVER_X
+        grass = knit("#8dbb5e", st=0.05, name="grass")
+        mud = knit("#9b7b55", st=0.04, name="bank_mud")
+        water = knit("#4f9a98", color2="#6cb3ac", pattern="stripes_x", pscale=26, st=0.04, rough=0.28, sheen=0.25,
+                     bump=0.35, name="water")
+        thatch = knit("#c49a55", color2="#a87e3d", pattern="stripes_z", pscale=30, st=0.04, name="thatch")
+        wall = knit("#d9bd8e", color2="#c4a173", pattern="stripes_x", pscale=9, st=0.03, name="wall_weave")
+        plank = knit("#a7784a", color2="#8d6238", pattern="stripes_x", pscale=16, st=0.02, name="plank")
+        with self:
+            self.root = empty("river_root", (ox, 0, 0))
+            box("water", (ox, 2.0, WATER_Z - 0.05), (60, 40, 0.1), water)
+            # bờ xa (y > 2.6) và bờ gần (y < -1.4), mép đất bùn
+            box("bank_far", (ox, 12.6, 0.0), (60, 20, 0.24), grass)
+            box("bank_far_mud", (ox, 2.62, -0.02), (60, 0.25, 0.2), mud, rot=(-25, 0, 0))
+            box("bank_near", (ox, -11.4, 0.0), (60, 20, 0.24), grass)
+            box("bank_near_mud", (ox, -1.42, -0.02), (60, 0.25, 0.2), mud, rot=(25, 0, 0))
+            # nhà lá bên kia kênh
+            hx, hy = ox + 1.2, 5.0
+            box("rhouse_wall", (hx, hy, 1.15), (4.2, 2.2, 2.1), wall)
+            for side in (-1, 1):
+                box(f"rroof{side}", (hx, hy + side * 0.8, 2.65), (4.9, 1.95, 0.16), thatch, rot=(side * 32, 0, 0))
+            box("rridge", (hx, hy, 3.18), (5.0, 0.22, 0.2), thatch)
+            box("rdoor", (hx - 0.6, hy - 1.11, 0.95), (0.85, 0.05, 1.7), knit("#6b4426", st=0.02, name="door"))
+            box("rwin", (hx + 0.9, hy - 1.11, 1.3), (0.75, 0.05, 0.6),
+                knit("#3f7c69", color2="#356a59", pattern="stripes_x", pscale=12, st=0.02, name="shutter"))
+            # cầu ván ra kênh
+            box("dock", (hx - 0.6, 2.75, 0.2), (0.7, 1.9, 0.06), plank)
+            for i, (dx, dy) in enumerate(((-0.3, 2.0), (0.3, 2.0), (-0.3, 3.0), (0.3, 3.0))):
+                cyl(f"dock_post{i}", (hx - 0.6 + dx, dy, 0.05), 0.04, 0.4, plank, seg=10)
+            # dừa nước hai bên mép kênh
+            for i, (x, y, sc) in enumerate(((ox - 2.6, 2.55, 1.1), (ox - 4.2, 2.7, 1.3), (ox + 3.6, 2.6, 1.2),
+                                             (ox + 5.4, 2.7, 1.0), (ox - 1.2, 2.75, 0.8), (ox + 2.6, -1.35, 0.9),
+                                             (ox - 3.4, -1.3, 1.0), (ox + 6.5, -1.3, 1.2), (ox - 6.0, 2.6, 1.2))):
+                nipa(f"nipa{i}", (x, y, WATER_Z), sc, i + 3)
+            # rừng tràm phía sau + bụi
+            rnd = random.Random(11)
+            k = 0
+            while k < 22:
+                x, y = ox + rnd.uniform(-10, 10), rnd.uniform(7.0, 18)
+                if abs(x - hx) < 2.8 and y < 7.5:
+                    continue
+                tram_tree(f"rtram{k}", (x, y, 0.1), rnd.uniform(5.0, 8.0), k + 7)
+                k += 1
+            for i in range(10):
+                x, y = ox + rnd.uniform(-7, 7), rnd.uniform(3.2, 6.5)
+                if abs(x - hx) < 2.6:
+                    continue
+                bush(f"rbush{i}", (x, y, 0.1), rnd.uniform(0.35, 0.6), i + 50, rnd.choice(["#5f9446", "#6aa34f"]))
+            for i in range(14):
+                x = ox + rnd.uniform(-5, 5)
+                sphere(f"rtuft{i}", (x, rnd.uniform(-3.5, -1.6), 0.12), (0.14, 0.14, 0.07),
+                       knit("#79a94f", st=0.03, name="tuft"), seg=12)
 
 
 # =================================================================== phòng học ban đêm
@@ -527,6 +606,49 @@ class Props:
             for i, (x, z, r) in enumerate(((-0.35, 0.18, 0.3), (0.1, 0.22, 0.34), (0.5, 0.16, 0.28), (-0.05, 0.4, 0.24))):
                 sphere(f"fgbush{i}", (x, 0, z), r, m, P.bush.root, seg=20)
         P.stool = Group("stool")
+        # xuồng ba lá + sào
+        P.xuong = Group("xuong")
+        with P.xuong:
+            P.xuong.root = empty("xuong_root")
+            hull = knit("#8a5a32", color2="#74482a", pattern="stripes_z", pscale=22, st=0.025, name="hull")
+            sphere("xuong_hull", (0, 0, 0), (1.25, 0.34, 0.2), hull, P.xuong.root, seg=40)
+            sphere("xuong_in", (0, 0, 0.165), (1.12, 0.27, 0.04), knit("#5a3a22", st=0.02, name="hull_in"),
+                   P.xuong.root, seg=40)
+            torus("xuong_rim", (0, 0, 0.18), 1.0, 0.03, hull, P.xuong.root, scale=(1.17, 0.3, 1.0))
+            box("xuong_seat", (0.35, 0, 0.17), (0.08, 0.5, 0.04), knit("#a7784a", st=0.02, name="plank"),
+                P.xuong.root)
+        P.pole = Group("pole")
+        with P.pole:
+            P.pole.root = empty("pole_root")
+            cyl("pole_c", (0, 0, 1.5), 0.022, 3.0, knit("#cdb98f", color2="#b49f74", pattern="stripes_z", pscale=30,
+                                                         st=0.012, name="pole"), P.pole.root, seg=10)
+        P.ripples = []
+        for i in range(4):
+            g = Group(f"ripple{i}")
+            with g:
+                g.root = empty(f"ripple{i}_root")
+                torus(f"ripple{i}_t", (0, 0, 0), 0.3, 0.012, knit("#d6efe9", st=0.01, name="ripple"), g.root,
+                      scale=(1.0, 0.45, 0.4))
+            P.ripples.append(g)
+        # miếng tàng mật đang vắt + dòng mật chảy
+        P.squeeze = Group("squeeze")
+        with P.squeeze:
+            P.squeeze.root = empty("squeeze_root")
+            P.chunk = empty("chunk", (0, 0, 0.36), P.squeeze.root)
+            sphere("chunk_h", (0, 0, 0), (0.2, 0.09, 0.13), knit("#f3b52f", st=0.012, rough=0.32, sheen=0.2, lo=0.8,
+                                                                hi=1.15, name="comb_honey"), P.chunk, seg=24)
+            for i in range(6):
+                sphere(f"chunk_d{i}", (-0.15 + 0.06 * i, -0.06, -0.1 - 0.012 * (i % 2)), 0.022,
+                       plain("#f0a020", rough=0.1, coat=1.0, name="honey_drop"), P.chunk, seg=12)
+            P.stream = empty("stream", (0, 0, 0.26), P.squeeze.root)
+            cyl("stream_c", (0, 0, -0.13), 0.018, 0.26, plain("#f0a020", rough=0.08, coat=1.0, emit=0.4,
+                                                              name="honey_stream"), P.stream, seg=12)
+            basin_m = plain("#c9ced3", rough=0.3, metal=0.8)
+            cyl("sq_basin", (0, 0, 0.04), 0.22, 0.08, basin_m, P.squeeze.root, r2=0.26, seg=28)
+            torus("sq_rim", (0, 0, 0.08), 0.26, 0.012, basin_m, P.squeeze.root)
+            P.sq_honey = empty("sq_hpiv", (0, 0, 0.01), P.squeeze.root)
+            cyl("sq_honey_c", (0, 0, 0.03), 0.215, 0.06, plain("#e0860a", rough=0.12, coat=1.0, name="honey",
+                                                              emit=0.35), P.sq_honey, seg=28)
         with P.stool:
             P.stool.root = empty("stool_root")
             tb = knit("#b07a45", color2="#94622f", pattern="stripes_x", pscale=20, st=0.02, name="bamboo")

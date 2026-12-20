@@ -181,6 +181,13 @@ class Mao(Actor):
             self.bump = empty("mao_bump", (-0.2, -0.16, 0.17), self.head)
             sphere("mao_bumps", (0, 0, 0), (0.12, 0.1, 0.11), knit("#f08a8a", st=0.014, name="bump"), self.bump)
             self.bump.scale = (1e-3,) * 3
+            # mí mắt sưng híp (bị ong chích, "ba ngày hổng mở mắt nổi") — ẩn mặc định
+            self.puff = empty("mao_puff", (0, -0.215, 0.28), self.head)
+            pm = knit("#e9a3a3", st=0.012, name="puff")
+            for side in (-1, 1):
+                sphere(f"mao_puff{side}", (side * 0.12, 0, 0.0), (0.085, 0.06, 0.07), pm, self.puff, seg=20)
+                box(f"mao_slit{side}", (side * 0.12, -0.058, -0.005), (0.075, 0.006, 0.008), bead(), self.puff)
+            self.puff.scale = (1e-3,) * 3
         self._finish()
 
     def pose(self, t, loc=(0, 0, 0), face=0.0, talk=0.0, mood="neutral", arm_l=(10, 0), arm_r=(10, 0),

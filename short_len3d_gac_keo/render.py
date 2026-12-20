@@ -20,8 +20,35 @@ import bpy  # noqa: E402
 
 import lib3d as L  # noqa: E402
 
-FPS = 24
+FPS = 30          # video mẫu 30 fps
 W, H = 576, 1024
+
+
+def face_boxes(stage):
+    """Khung mặt (pixel trên 1080x1920) của các nhân vật đang hiện — để compose đặt phụ đề không che mặt."""
+    from bpy_extras.object_utils import world_to_camera_view
+    from mathutils import Vector
+    sc = bpy.context.scene
+    bpy.context.view_layer.update()
+    out = []
+    for actor, off, r in ((stage.mao, 0.24, 0.31), (stage.ong, 0.27, 0.31), (stage.ba, 0.27, 0.31)):
+        if actor.coll.hide_render:
+            continue
+        m = actor.head.matrix_world
+        c = m @ Vector((0, 0, off))
+        k = m.to_scale()[0]
+        pts = [c + Vector(v) * r * k for v in ((0, 0, 0), (1, 0, 0), (-1, 0, 0), (0, 0, 1), (0, 0, -1),
+                                                (0, 1, 0), (0, -1, 0))]
+        uv = [world_to_camera_view(sc, sc.camera, p) for p in pts]
+        if uv[0].z <= 0:
+            continue
+        xs = [p.x * 1080 for p in uv]
+        ys = [(1 - p.y) * 1920 for p in uv]
+        x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
+        if x1 < 0 or x0 > 1080 or y1 < 0 or y0 > 1920:
+            continue
+        out.append([round(x0), round(y0), round(x1), round(y1)])
+    return out
 
 
 def build():
@@ -67,12 +94,15 @@ def main():
                 jobs.append((f, s["i"], T - s["t0"]))
         outdir = a.out or os.path.join(HERE, "out", "frames")
     os.makedirs(outdir, exist_ok=True)
+    fdir = os.path.join(HERE, "out", "faces")
+    os.makedirs(fdir, exist_ok=True)
     cur = None
     t_start = time.time()
     done = 0
     for f, i, t in jobs:
         path = os.path.join(outdir, (f"shot_{f:02d}.png" if a.mid else f"f_{f:05d}.png"))
-        if os.path.exists(path):
+        fpath = os.path.join(fdir, f"f_{f:05d}.json")
+        if os.path.exists(path) and (a.mid or os.path.exists(fpath)):
             continue
         s = tl["shots"][i]
         spec = shots[i]
@@ -86,6 +116,11 @@ def main():
         def sp(tt, v0=v0, v1=v1):
             return 1.0 if v0 + 0.02 <= tt <= v1 - 0.05 else 0.0
         spec["fn"](stage, t, d, sp)
+        if not a.mid:
+            with open(fpath, "w") as fh:
+                json.dump(face_boxes(stage), fh)
+            if os.path.exists(path):
+                continue
         sc.render.filepath = path
         bpy.ops.render.render(write_still=True)
         done += 1

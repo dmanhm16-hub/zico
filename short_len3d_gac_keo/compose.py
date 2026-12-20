@@ -18,11 +18,36 @@ from PIL import Image, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
 FR = os.path.join(OUT, "frames")
-FPS = 24
+FPS = 30
 W, H = 1080, 1920
 CAP_FONT = "Montserrat SemiBold"
 EMPH_FONT = "Playfair Display"
-CAP_Y = 1185          # ~62% chiều cao, như video mẫu
+CAP_Y = 1185          # ~62% chiều cao, như video mẫu (vị trí ưu tiên)
+CAP_CANDS = [1185, 1300, 1420, 1540, 1660, 1060, 940]   # dời phụ đề khi khung mặt nằm ở dải này
+BAND = (-110, 34)     # phần phụ đề chiếm theo chiều dọc quanh đường chân chữ (chữ nhấn to nhất)
+
+
+def caption_rows(tl):
+    """Chọn cao độ phụ đề cho từng shot sao cho không đè lên mặt nhân vật (theo out/faces/*.json)."""
+    rows = []
+    fdir = os.path.join(OUT, "faces")
+    for s in tl["shots"]:
+        f0, f1 = int(round(s["t0"] * FPS)), int(round(s["t1"] * FPS))
+        boxes = []
+        for f in range(f0, f1):
+            p = os.path.join(fdir, f"f_{f:05d}.json")
+            if os.path.exists(p):
+                boxes.append(json.load(open(p)))
+        best, best_bad = CAP_Y, 1e9
+        for y in CAP_CANDS:
+            top, bot = y + BAND[0], y + BAND[1]
+            bad = sum(any(b[1] < bot and b[3] > top and b[0] < 1020 and b[2] > 60 for b in fb) for fb in boxes)
+            if bad < best_bad - 0.5:
+                best, best_bad = y, bad
+            if bad == 0:
+                break
+        rows.append(best)
+    return rows
 
 
 def nfc(s):
@@ -69,7 +94,7 @@ def text_shadowed(ctx, s, x, y, size, face, slant, weight, color, shadow=0.6):
     ctx.restore()
 
 
-def draw_caption(ctx, caps, T):
+def draw_caption(ctx, caps, T, cy=CAP_Y):
     for c in caps:
         if c["t0"] <= T < c["t1"]:
             break
@@ -83,7 +108,7 @@ def draw_caption(ctx, caps, T):
         if w > 960:
             size *= 960 / w
         ctx.save()
-        ctx.translate(W / 2, CAP_Y)
+        ctx.translate(W / 2, cy)
         ctx.scale(a, a)
         text_shadowed(ctx, txt, 0, 0, size, EMPH_FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_BOLD,
                       (0.99, 0.92, 0.76, 1), 0.85)
@@ -94,7 +119,7 @@ def draw_caption(ctx, caps, T):
         if w > 960:
             size *= 960 / w
         ctx.save()
-        ctx.translate(W / 2, CAP_Y)
+        ctx.translate(W / 2, cy)
         ctx.push_group()
         text_shadowed(ctx, txt, 0, 0, size, CAP_FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL,
                       (1, 1, 1, 1), 0.7)
@@ -144,10 +169,12 @@ def frame_img(f, draft):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--draft", action="store_true")
-    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d.mp4"))
+    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v2.mp4"))
     a = ap.parse_args()
     tl = json.load(open(os.path.join(OUT, "timeline.json")))
     nfr = int(round(tl["total"] * FPS))
+    rows = caption_rows(tl)
+    print("cao độ phụ đề theo shot:", rows, flush=True)
     audio = os.path.join(OUT, "tmp", "audio.wav")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-i", audio,
@@ -170,7 +197,7 @@ def main():
         ctx = cairo.Context(surf)
         for s in tl["shots"]:
             if s["t0"] <= T < s["t1"]:
-                draw_caption(ctx, s["caps"], T)
+                draw_caption(ctx, s["caps"], T, rows[s["i"]])
                 break
         surf.flush()
         p.stdin.write(bgra.tobytes())
