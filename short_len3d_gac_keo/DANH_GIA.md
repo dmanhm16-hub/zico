@@ -1,0 +1,84 @@
+# Đánh giá video len 2D cũ so với 2 video mẫu, và các điểm sửa
+
+**Video cũ:** `short_len_gac_keo/out/ong_ngoai_gac_keo_len.mp4`, dài 81,4 s, 34 shot.
+
+**Video mẫu:**
+- A: kiến, 107,9 s
+- B: dơi, 100,3 s
+
+**Cách xem:** tách mỗi giây 1 khung hình ở cả 3 video rồi đặt cạnh nhau.
+
+**Đo âm thanh:**
+
+| Nguồn | Năng lượng tần cao (>4 kHz) | Độ phẳng phổ | Bị clip |
+|---|---|---|---|
+| Video cũ | 0,258 | 0,088 | 0 |
+| Mẫu A | 0,104 | 0,163 | 0 |
+
+Năng lượng tần cao của video cũ gấp khoảng 2,5 lần mẫu A, nên nghe bị rè và chói.
+
+## 1. Bảng soi từng giây (video cũ)
+
+| Giây | Hình ảnh | Lỗi so với mẫu | Cách sửa ở bản 3D |
+|---|---|---|---|
+| 0–2,6 | Cận tổ ong trên kèo, ong bò | Câu hook không có nhân vật nào. Mẫu mở đầu bằng nhân vật chính cận mặt, biểu cảm. | Mở bằng ông ngoại 3D cười, vỗ kèo. Tổ ong 3D phía sau, ong bay quanh. |
+| 2,6–5,4 | Kèo trống, ong bay | Cảnh tĩnh, kèo nhỏ giữa khung, không có ai | Ong 3D lớn bay lượn gần máy quay, máy lia theo đàn ong. |
+| 5,4–7,2 | Mão bị ong bay quanh | Ong quá nhỏ. Mão đứng yên, chỉ đổi miệng. | Mão giật mình nhảy lùi, tay ôm mặt, ong to bay sát. |
+| 7,2–10,5 | Ông đứng trước nhà, 4 hũ mật | Đứng thẳng như hình dán. 4 giây không cử động. | Ông bê hũ mật đưa về phía máy, gật gù. Máy đẩy vào. |
+| 10,5–11,3 | (lấp vào shot sau) | Câu "Tôi là Mão" chỉ 0,8 s và không thấy Mão cận mặt | Cận mặt Mão vẫy tay chào. |
+| 11,3–13,2 | Một con ong to lơ lửng | Nền trống | Ong 3D cận, cánh vỗ, nhún nhảy |
+| 13,2–17,4 | Ông giơ tay; kèo nhỏ bên cạnh | Tay chỉ đổi góc. Kèo mảnh, không ra khúc tràm. | Ông vác khúc tràm đi vào khung rồi gác lên chạc |
+| 17,4–19,5 | **Chỉ có kèo trống** | Mẫu không bao giờ để cảnh trống không nhân vật | Ông gác kèo, nghiêng đầu ngắm |
+| 19,5–23,4 | Ông chỉ tay; vài con ong nhỏ | Nhân vật đứng một chỗ 4 giây | Ông đi vòng quanh kèo, giơ tay đo "cao vừa tầm đầu" |
+| 23,4–25,4 | Mão cầm vợt | Câu hỏi bẫy nhưng không có động tác bắt | Mão vung vợt bắt ong, ong né |
+| 25,4–26,1 | Ông nói "Hổng có!" | Chỉ 0,8 s, chữ nhấn đè lên mặt | Ông lắc đầu, xua tay; chữ nhấn đặt dưới mặt. |
+| 26,1–29,7 | **Kèo trống**, ong bay tới | Không nhân vật | Ong bay tới bám kèo, ông và Mão núp sau bụi nhìn. |
+| 29,7–32,3 | Cành bông tràm phẳng | Ảnh 2D phẳng | Cận bông tràm 3D, ong đáp hút mật, nền mờ DOF |
+| 32,3–35,9 | Tờ lịch ngày 1→12→20, tổ lớn dần | Ổn về ý, nhưng thiếu nhân vật | Giữ lịch. Thêm Mão nhìn tổ lớn dần và há miệng. |
+| 35,9–36,9 | Mão "ăn ong" | Ổn | Mão xoa tay, mắt sáng |
+| 36,9–41,2 | Ông cầm bó un, khói | Ông đứng yên, khói là hình tròn mờ | Ông quơ bó un, khói 3D cuộn, ong dạt |
+| 41,2–44,9 | **Cận tổ + dao**, không người | Cắt mật mà không thấy tay ai | Ông cầm dao cắt phần mật, Mão bưng thau hứng. |
+| 44,9–47,7 | **Kèo trống**, tổ còn lại | Không nhân vật | Ông chỉ phần ổ con chừa lại, ong bay về |
+| 47,7–50,0 | Hũ mật đầy dần | Không nhân vật | Ông rót mật vào hũ, Mão đếm |
+| 50,0–52,0 | Ông cầm hũ, đồng xu | Đứng thẳng | Ông giơ hũ lên khoe, đồng xu nảy |
+| 52,0–53,7 | Ông lau mồ hôi | Ổn, nhưng cận quá, mất đầu | Khung trung cận, ông thở dài |
+| 53,7–55,2 | Ông và đốm lửa nhỏ | Lửa là hình dán | Ông xách thùng nước canh lửa, khói cam |
+| 55,2–57,7 | Mây mưa nhỏ, ong bỏ đi | Mây bé, không nhân vật | Mây len 3D mưa, ong bay đi, ông che nón |
+| 57,7–60,0 | Mão bị chích sưng má | Ổn. Má sưng là hình tròn dán. | Má sưng phồng 3D, Mão ôm má nhảy lò cò |
+| 60,0–63,5 | **Hũ mật, sáp, đĩa nhộng, không người** | 3,5 s không nhân vật | Bà ngoại xuất hiện ngay: khuấy sáp, đưa hũ |
+| 63,5–65,6 | Bà và Mão, đĩa nhộng | Ổn | Bà đảo chảo, Mão ngửi, hơi bốc |
+| 65,6–67,1 | Chữ "Không bỏ thứ gì hết" trên đồ vật | Không người | Cả nhà quây quần, ông gật đầu |
+| 67,1–73,0 | Ông nói chuyện, Mão nghe | Cảnh hay nhất nhưng tĩnh. Shot ông cận bị cắt chân và lặp khung. | Ông ngồi trên ghế đẩu, vuốt râu, nói. Máy chậm rãi tiến vào. |
+| 73,0–75,4 | Phòng tối, Mão và bàn học | Bàn nhỏ, Mão không làm gì | Mão gác kèo nhỏ lên bàn học, phủi tay |
+| 75,4–81,4 | Ông hỏi, Mão trả lời | Ông bị cắt ngoài khung phải; câu chốt yếu | Ông ló vào cửa, nhướng mày. Mão nói câu chốt. Một con ong bay tới đậu lên vở. |
+
+## 2. Tổng hợp những điểm cần cải thiện
+
+**Đồ hoạ và hoạt cảnh:**
+1. Mẫu là hoạt hình 3D (búp bê len amigurumi: có khối, ánh sáng mềm, đổ bóng, nền mờ DOF). Bản cũ là 2D tô vân len giả nên trông phẳng.
+   → Dựng lại toàn bộ bằng **Blender 3D (Cycles)**. Nhân vật, bối cảnh và đạo cụ đều là khối 3D, phủ chất liệu len có vân mũi đan và độ xù.
+2. Ở bản cũ, **10 trên 34 shot không có nhân vật**. Ở mẫu gần như shot nào cũng có nhân vật phản ứng.
+   → Bản mới có nhân vật trong ~90% shot.
+3. Nhân vật đứng yên như hình dán; chuyển động chỉ là há miệng.
+   → Thêm thở, nhún, chớp mắt, quay đầu, đi bộ, vung tay, cầm đạo cụ và phản ứng giật mình.
+4. Máy quay gần như đứng yên.
+   → Mỗi shot có đẩy, lia hoặc xoay nhẹ, và tiêu cự nông như mẫu.
+5. Ong quá nhỏ, khó thấy.
+   → Ong 3D to, có cánh vỗ và quỹ đạo bay.
+6. Một số khung cắt mất đầu hoặc chân, nhân vật bị đè ra mép.
+   → Bố cục lại, giữ nhân vật trong vùng an toàn.
+
+**Âm thanh:**
+
+7. Giọng espeak là giọng máy formant nên nghe rè và đứt.
+   → Thay bằng giọng **neural TTS** (VITS/Piper `vi_VN-vais1000`), trong và tự nhiên. Lọc nhẹ dải chói, nén nhẹ.
+8. Nhạc nền dùng tiếng đàn gảy tạo từ nhiễu trắng (Karplus-Strong), shaker nhiễu, và tiếng "vo ve" sóng răng cưa. Những tiếng này là nguồn rè chính.
+   → Làm lại nhạc bằng âm sạch: kalimba hoặc marimba bằng sóng sin, pad êm, bass tròn, không dùng nhiễu. Lọc thông thấp. Tiếng ong đổi sang sóng sin rung.
+9. Đặt mục tiêu năng lượng tần cao khoảng 0,10 như mẫu, không clip, độ lớn −14 LUFS.
+
+**Phụ đề:**
+
+10. Chữ nhấn có lúc đè lên mặt nhân vật.
+    → Phụ đề nằm ở ~60% chiều cao như mẫu; bố cục đặt mặt nhân vật phía trên vùng đó.
+
+**Giữ nguyên:** ngoại hình nhân vật (Mão, ông ngoại, bà ngoại, ong), màu sắc, trang phục, kịch bản, cấu trúc 9 bước.

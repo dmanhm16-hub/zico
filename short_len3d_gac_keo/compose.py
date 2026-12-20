@@ -1,0 +1,173 @@
+# -*- coding: utf-8 -*-
+"""Ghép video: khung 3D (576x1024) -> 1080x1920, chèn phụ đề, ghép âm thanh.
+
+    python3 compose.py            # -> out/ong_ngoai_gac_keo_len3d.mp4
+    python3 compose.py --draft    # cho phép thiếu khung (dùng khung gần nhất) để xem thử
+"""
+import argparse
+import json
+import os
+import subprocess
+import sys
+import unicodedata
+
+import cairo
+import numpy as np
+from PIL import Image, ImageFilter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "out")
+FR = os.path.join(OUT, "frames")
+FPS = 24
+W, H = 1080, 1920
+CAP_FONT = "Montserrat SemiBold"
+EMPH_FONT = "Playfair Display"
+CAP_Y = 1185          # ~62% chiều cao, như video mẫu
+
+
+def nfc(s):
+    return unicodedata.normalize("NFC", s)
+
+
+def clamp01(x):
+    return max(0.0, min(1.0, x))
+
+
+def back_out(x, s=1.7):
+    x = clamp01(x) - 1
+    return 1 + (s + 1) * x ** 3 + s * x ** 2
+
+
+def text_w(ctx, s, size, face, slant, weight):
+    ctx.save()
+    ctx.select_font_face(face, slant, weight)
+    ctx.set_font_size(size)
+    w = ctx.text_extents(s).x_advance
+    ctx.restore()
+    return w
+
+
+def text_shadowed(ctx, s, x, y, size, face, slant, weight, color, shadow=0.6):
+    ctx.save()
+    ctx.select_font_face(face, slant, weight)
+    ctx.set_font_size(size)
+    ext = ctx.text_extents(s)
+    tx = x - ext.width / 2 - ext.x_bearing
+    for dx, dy, a in ((0, 3, 0.25), (0, 5, 0.18), (2, 7, 0.12), (-2, 7, 0.12), (0, 9, 0.08)):
+        ctx.move_to(tx + dx * size / 60, y + dy * size / 60)
+        ctx.text_path(s)
+        ctx.set_source_rgba(0, 0, 0, a * shadow / 0.55)
+        ctx.fill()
+    ctx.move_to(tx, y)
+    ctx.text_path(s)
+    ctx.set_source_rgba(0, 0, 0, 0.35)
+    ctx.set_line_width(size * 0.06)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    ctx.stroke_preserve()
+    ctx.set_source_rgba(*color)
+    ctx.fill()
+    ctx.restore()
+
+
+def draw_caption(ctx, caps, T):
+    for c in caps:
+        if c["t0"] <= T < c["t1"]:
+            break
+    else:
+        return
+    a = back_out(clamp01((T - c["t0"]) / 0.16))
+    txt = nfc(c["text"])
+    if c["emph"]:
+        size = 118
+        w = text_w(ctx, txt, size, EMPH_FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_BOLD)
+        if w > 960:
+            size *= 960 / w
+        ctx.save()
+        ctx.translate(W / 2, CAP_Y)
+        ctx.scale(a, a)
+        text_shadowed(ctx, txt, 0, 0, size, EMPH_FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_BOLD,
+                      (0.99, 0.92, 0.76, 1), 0.85)
+        ctx.restore()
+    else:
+        size = 62
+        w = text_w(ctx, txt, size, CAP_FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
+        if w > 960:
+            size *= 960 / w
+        ctx.save()
+        ctx.translate(W / 2, CAP_Y)
+        ctx.push_group()
+        text_shadowed(ctx, txt, 0, 0, size, CAP_FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL,
+                      (1, 1, 1, 1), 0.7)
+        ctx.pop_group_to_source()
+        ctx.paint_with_alpha(clamp01(a))
+        ctx.restore()
+
+
+_VIG = None
+
+
+def vignette():
+    global _VIG
+    if _VIG is None:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2)
+        _VIG = (1 - 0.22 * np.clip((r - 0.55) / 0.6, 0, 1) ** 1.5)[..., None]
+    return _VIG
+
+
+def frame_img(f, draft):
+    p = os.path.join(FR, f"f_{f:05d}.png")
+    if not os.path.exists(p):
+        if not draft:
+            raise FileNotFoundError(p)
+        k = f
+        while k > 0 and not os.path.exists(os.path.join(FR, f"f_{k:05d}.png")):
+            k -= 1
+        p = os.path.join(FR, f"f_{k:05d}.png")
+        if not os.path.exists(p):
+            return Image.new("RGB", (576, 1024), (40, 40, 40))
+    return Image.open(p).convert("RGB")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--draft", action="store_true")
+    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d.mp4"))
+    a = ap.parse_args()
+    tl = json.load(open(os.path.join(OUT, "timeline.json")))
+    nfr = int(round(tl["total"] * FPS))
+    audio = os.path.join(OUT, "tmp", "audio.wav")
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
+                          "-r", str(FPS), "-i", "-", "-i", audio,
+                          "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+                          "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+                          "-shortest", "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
+    vig = vignette()
+    for f in range(nfr):
+        T = f / FPS
+        im = frame_img(f, a.draft).resize((W, H), Image.LANCZOS)
+        im = im.filter(ImageFilter.UnsharpMask(radius=1.6, percent=45, threshold=2))
+        arr = np.asarray(im).astype(np.float32) * vig
+        rgb = np.clip(arr, 0, 255).astype(np.uint8)
+        bgra = np.empty((H, W, 4), np.uint8)
+        bgra[..., 0] = rgb[..., 2]
+        bgra[..., 1] = rgb[..., 1]
+        bgra[..., 2] = rgb[..., 0]
+        bgra[..., 3] = 255
+        surf = cairo.ImageSurface.create_for_data(bgra, cairo.FORMAT_ARGB32, W, H)
+        ctx = cairo.Context(surf)
+        for s in tl["shots"]:
+            if s["t0"] <= T < s["t1"]:
+                draw_caption(ctx, s["caps"], T)
+                break
+        surf.flush()
+        p.stdin.write(bgra.tobytes())
+        if f % 200 == 0:
+            print("ghép", f, "/", nfr, flush=True)
+    p.stdin.close()
+    p.wait()
+    print("xong:", a.out)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
