@@ -4,3 +4,4 @@ __pycache__/
 out/frames/
 models/
 out/*.log
+out/faces/
