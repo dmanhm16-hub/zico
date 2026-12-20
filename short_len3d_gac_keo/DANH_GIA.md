@@ -117,3 +117,22 @@ Bản 2 chỉnh theo số liệu đo từng giây ở `PHAN_TICH_AM_THANH.md`. N
 | Phụ đề | không che mặt | cố định giữa dưới | tự chọn 1 trong 7 độ cao mỗi shot, né mặt nhân vật |
 
 Bối cảnh mới: con kênh có xuồng, nhà lá và rặng dừa nước. Có 8 shot mới: kênh toàn cảnh, ông chống xuồng, vỗ kèo, ong về ở, ong ngủ gật, vắt mật, Mão cười tham, Mão bị ong chích sưng mặt.
+
+## 5. Bản 3 (`out/ong_ngoai_gac_keo_len3d_v3.mp4`): giọng và nhạc vui hơn
+
+Góp ý của bạn: bản 2 có giọng và nhạc nghe buồn ngủ. Có 3 nguyên nhân:
+
+- Giọng gốc của TTS khoảng 236 Hz nhưng bị hạ 5,4 nửa cung, lại hạ thêm formant, nên tiếng nghe đục và uể oải.
+- Tốc độ đọc 0,85 làm chữ bị kéo dài.
+- Nhạc có bass ngân cả ô nhịp, pad dày, giai điệu chủ yếu nốt đen và không có phách nhấn.
+
+| Hạng mục | Bản 2 | Bản 3 |
+|---|---|---|
+| Cao độ giọng | 173 Hz, formant hạ | 213 Hz, giữ formant gốc (sáng) |
+| Ngữ điệu | 4,8 nửa cung | 5,2 nửa cung (154–341 Hz) |
+| Nhịp đọc (lúc nói) | 4,5 âm tiết/s | 5,2 âm tiết/s |
+| Nhạc | 117 BPM, bass ngân, không trống | 126 BPM: bass nảy (gốc–năm–tám), trống bass mềm phách 1–3, mõ phách 2–4, lắc rất nhẹ, pizzicato nhún, hộp nhạc nhiều móc đơn |
+| Nhạc dưới giọng | 12 dB | 10 dB |
+| Độ dài | 90,6 s | 77,8 s |
+
+Hình 3D dùng lại các khung đã render. `compose.py` co giãn từng shot theo timeline mới (`out/timeline_render.json` là timeline lúc render): phần có lời co theo giọng mới, phần đuôi giữ nhịp cũ. Vì vậy cử động trong cảnh có lời nhanh hơn khoảng 12%.

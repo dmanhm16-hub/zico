@@ -27,6 +27,35 @@ CAP_CANDS = [1185, 1300, 1420, 1540, 1660, 1060, 940]   # dời phụ đề khi 
 BAND = (-110, 34)     # phần phụ đề chiếm theo chiều dọc quanh đường chân chữ (chữ nhấn to nhất)
 
 
+_MAP = None
+
+
+def src_frame(f, tl):
+    """Khung đã render ứng với khung f của timeline hiện tại.
+    Nếu giọng/nhịp đổi sau khi render (out/timeline_render.json là timeline lúc render), mỗi shot được
+    co giãn từng đoạn: phần có lời [0, voice_d] -> [0, voice_d cũ], phần đuôi -> đuôi cũ. Không cần render lại."""
+    global _MAP
+    if _MAP is None:
+        rp = os.path.join(OUT, "timeline_render.json")
+        old = json.load(open(rp)) if os.path.exists(rp) else tl
+        nfr = int(round(tl["total"] * FPS))
+        _MAP = []
+        for g in range(nfr):
+            T = g / FPS
+            s = next((x for x in tl["shots"] if x["t0"] <= T < x["t1"]), tl["shots"][-1])
+            o = old["shots"][s["i"]]
+            t = T - s["t0"]
+            vn, vo = s["voice_d"], o["voice_d"]
+            dn, do = s["t1"] - s["t0"], o["t1"] - o["t0"]
+            if t <= vn:
+                to = t * vo / vn
+            else:
+                to = vo + (t - vn) * (do - vo) / max(1e-6, dn - vn)
+            f0o, f1o = int(round(o["t0"] * FPS)), int(round(o["t1"] * FPS))
+            _MAP.append(int(min(max(round((o["t0"] + to) * FPS), f0o), f1o - 1)))
+    return _MAP[f]
+
+
 def caption_rows(tl):
     """Chọn cao độ phụ đề cho từng shot sao cho không đè lên mặt nhân vật (theo out/faces/*.json)."""
     rows = []
@@ -35,7 +64,7 @@ def caption_rows(tl):
         f0, f1 = int(round(s["t0"] * FPS)), int(round(s["t1"] * FPS))
         boxes = []
         for f in range(f0, f1):
-            p = os.path.join(fdir, f"f_{f:05d}.json")
+            p = os.path.join(fdir, f"f_{src_frame(f, tl):05d}.json")
             if os.path.exists(p):
                 boxes.append(json.load(open(p)))
         best, best_bad = CAP_Y, 1e9
@@ -169,7 +198,7 @@ def frame_img(f, draft):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--draft", action="store_true")
-    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v2.mp4"))
+    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v3.mp4"))
     a = ap.parse_args()
     tl = json.load(open(os.path.join(OUT, "timeline.json")))
     nfr = int(round(tl["total"] * FPS))
@@ -184,7 +213,7 @@ def main():
     vig = vignette()
     for f in range(nfr):
         T = f / FPS
-        im = frame_img(f, a.draft).resize((W, H), Image.LANCZOS)
+        im = frame_img(src_frame(f, tl), a.draft).resize((W, H), Image.LANCZOS)
         im = im.filter(ImageFilter.UnsharpMask(radius=1.6, percent=45, threshold=2))
         arr = grade(np.asarray(im).astype(np.float32)) * vig
         rgb = np.clip(arr, 0, 255).astype(np.uint8)

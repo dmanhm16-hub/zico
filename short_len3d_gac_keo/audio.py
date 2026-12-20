@@ -26,14 +26,14 @@ OUT = os.path.join(HERE, "out")
 TMP = os.path.join(OUT, "tmp")
 SR = 44100
 MODEL = os.path.join(HERE, "models", "vits-piper-vi_VN-vais1000-medium")
-SPEED = 0.85       # tốc độ đọc của mô hình (đo lại bằng speech_rate(): mẫu ~3,9 âm tiết/giây)
-F0_TARGET = 172.0  # cao độ trung vị giọng mẫu: A 177 Hz, B 163 Hz (TTS gốc ~238 Hz)
-F0_EXPAND = 1.22   # giãn biên độ ngữ điệu (mẫu dao động 5,3/4,5 bán cung, TTS 4,0)
-FORMANT = 1.07     # >1 hạ formant nhẹ cho khớp giọng trầm hơn (giữ tự nhiên)
-GAP = 0.08         # khoảng nghỉ giữa các câu: mẫu gần như đọc liền (0,06–0,12 s)
+SPEED = 1.30       # v3: đọc nhanh, gọn (v2 0,85 bị kéo dài chữ, nghe buồn ngủ)
+F0_TARGET = 212.0  # v3: chỉ hạ nhẹ 1,8 nửa cung từ giọng gốc ~236 Hz (v2 hạ 5,4 nửa cung -> uể oải)
+F0_EXPAND = 1.45   # v3: ngữ điệu lên xuống mạnh, tươi
+FORMANT = 1.0      # v3: giữ formant gốc cho giọng sáng, không bị "đục"
+GAP = 0.05         # khoảng nghỉ giữa các câu: đọc liền
 LEAD = 0.25
-MUSIC_DB = 12.0    # nhạc thấp hơn giọng (dB)
-BPM = 117          # nhịp nhạc nền đo được ở cả hai video mẫu (117,5 / 116,1)
+MUSIC_DB = 10.0    # nhạc thấp hơn giọng (dB)
+BPM = 126          # v3: nhanh hơn mẫu (117) một chút cho vui, nảy
 RNG = np.random.default_rng(7)
 
 
@@ -104,10 +104,10 @@ def tts(text, path):
     sos = signal.butter(2, 80, "highpass", fs=SR, output="sos")
     y = signal.sosfilt(sos, y)
     lo = signal.sosfilt(signal.butter(2, 6000, "lowpass", fs=SR, output="sos"), y)
-    y = 0.75 * y + 0.25 * lo
+    y = 0.85 * y + 0.15 * lo
     warm = signal.sosfilt(signal.butter(2, [150, 300], "bandpass", fs=SR, output="sos"), y)
     pres = signal.sosfilt(signal.butter(2, [2000, 3800], "bandpass", fs=SR, output="sos"), y)
-    y = y + 0.10 * warm + 0.35 * pres     # ấm + rõ chữ (dải 2–4 kHz), không đẩy dải xì
+    y = y + 0.04 * warm + 0.50 * pres     # v3: bớt ấm, nhấn rõ chữ (2–4 kHz) cho giọng tươi, không đẩy dải xì
     y = trim(y.astype(np.float32))
     fi = int(0.008 * SR)
     y[:fi] *= np.linspace(0, 1, fi)
@@ -225,7 +225,7 @@ def music_box(f, dur, amp):
     """Hộp nhạc / chuông nhỏ: sin cơ bản + bội lệch (thanh rung) tắt nhanh, không nhiễu."""
     n = int(dur * SR)
     t = np.arange(n) / SR
-    s = np.sin(2 * np.pi * f * t) * np.exp(-t * 2.6)
+    s = np.sin(2 * np.pi * f * t) * np.exp(-t * 4.0)
     s += 0.30 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 5)
     s += 0.06 * np.sin(2 * np.pi * 6.27 * f * t) * np.exp(-t * 22)
     s *= adsr(n, 0.002, 0.06)
@@ -240,9 +240,36 @@ def marimba(f, dur, amp):
     return (s * amp).astype(np.float32)
 
 
+def pluck(f, dur, amp):
+    """Gảy dây ngắn, nảy (pizzicato): tắt nhanh, có chút bội âm."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    s = np.sin(2 * np.pi * f * t) * np.exp(-t * 9) + 0.35 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 16)
+    s += 0.12 * np.sin(2 * np.pi * 3 * f * t) * np.exp(-t * 24)
+    s *= adsr(n, 0.002, 0.03)
+    return (s * amp).astype(np.float32)
+
+
+def kick(amp):
+    """Trống bass mềm: sin quét 110 -> 48 Hz, không nhiễu."""
+    n = int(0.22 * SR)
+    t = np.arange(n) / SR
+    f = 48 + 62 * np.exp(-t * 28)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 14)
+    return (s * amp).astype(np.float32)
+
+
+def shaker(amp):
+    """Lắc nhẹ: nhiễu lọc dải 3–7 kHz rất ngắn, nhỏ (không chói)."""
+    n = int(0.05 * SR)
+    t = np.arange(n) / SR
+    x = signal.sosfilt(signal.butter(2, [3000, 7000], "bandpass", fs=SR, output="sos"), RNG.normal(0, 1, n))
+    return (x * np.exp(-t * 90) * adsr(n, 0.004, 0.01) * amp).astype(np.float32)
+
+
 def music(total, drops=()):
-    """Nhạc nền như mẫu: 117 BPM, Rê trưởng ngũ cung (D–E–F#–A–B), hộp nhạc + marimba móc đơn,
-    bass D2/G2 ngân dài, pad rất nhẹ, không trống. drops = [(t, dài)] tắt nhạc để nhấn câu chốt."""
+    """v3 (vui, nảy): 126 BPM, Rê trưởng ngũ cung, hộp nhạc + pizzicato móc đơn, bass nảy (gốc–năm–tám),
+    trống bass mềm phách 1–3, mõ phách 2–4, lắc rất nhẹ. drops = [(t, dài)] tắt nhạc để nhấn câu chốt."""
     n = int((total + 2) * SR)
     out = np.zeros(n, np.float32)
 
@@ -254,34 +281,46 @@ def music(total, drops=()):
     beat = 60 / BPM
     e8 = beat / 2
     bar = 4 * beat
+    swing = 0.06 * beat                         # nhún nhẹ ở nốt móc đơn thứ hai
     # D – G – D – A  |  D – G – Bm – A
     prog = [(38, [62, 66, 69]), (43, [62, 67, 71]), (38, [62, 66, 69]), (45, [61, 64, 69]),
             (38, [62, 66, 69]), (43, [62, 67, 71]), (47, [62, 66, 71]), (45, [61, 64, 69])]
     penta = [74, 76, 78, 81, 83, 86, 88]          # D5 E5 F#5 A5 B5 D6 E6
-    motifs = [
-        [(0, 0), (0.5, 1), (1, 2), (2, 3), (3, 2), (3.5, 1)],
-        [(0, 3), (1, 4), (1.5, 3), (2, 2), (3, 1)],
-        [(0, 2), (0.5, 3), (1, 5), (2, 4), (2.5, 3), (3, 2)],
-        [(0, 1), (1, 2), (2, 0), (3, 1), (3.5, 2)],
-        [(0, 5), (0.5, 6), (1, 5), (2, 3), (3, 4)],
-        [(0, 4), (1, 3), (1.5, 2), (2, 3), (3, 1)],
-        [(0, 2), (1, 4), (2, 3), (2.5, 2), (3, 0)],
-        [(0, 1), (0.5, 2), (1, 3), (2, 1), (3.5, 0)],
+    motifs = [   # (phách, bậc) — nhiều móc đơn, nhảy quãng cho vui
+        [(0, 0), (0.5, 2), (1, 3), (1.5, 2), (2, 4), (3, 3), (3.5, 2)],
+        [(0, 3), (0.5, 4), (1, 5), (2, 4), (2.5, 3), (3, 2)],
+        [(0, 2), (0.5, 3), (1, 5), (1.5, 4), (2, 3), (2.5, 2), (3, 3)],
+        [(0, 1), (0.5, 2), (1, 4), (2, 2), (2.5, 1), (3, 0)],
+        [(0, 5), (0.5, 6), (1, 5), (1.5, 4), (2, 3), (3, 4), (3.5, 5)],
+        [(0, 4), (0.5, 3), (1, 2), (2, 3), (2.5, 4), (3, 2)],
+        [(0, 2), (0.5, 4), (1, 3), (1.5, 2), (2, 3), (3, 0)],
+        [(0, 1), (0.5, 2), (1, 3), (1.5, 4), (2, 5)],
     ]
-    arp = [0, 1, 2, 1, 0, 2, 1, 2]                 # marimba rải móc đơn
+    arp = [0, 2, 1, 2, 0, 2, 1, 2]
+    bass_pat = [(0, 0, 0.6), (1.5, 7, 0.35), (2, 12, 0.5), (3, 7, 0.4), (3.5, 0, 0.3)]   # (phách, quãng, dài)
     t, k = 0.0, 0
     while t < total + 1:
         root, ch = prog[k % 8]
-        add(bass(hz(root), bar * 1.05, 0.34), t)                       # bass ngân cả ô nhịp
-        add(pad([hz(m) for m in ch], bar + 0.6, 0.10), t)
-        for j in range(8):
+        for off, iv, dl in bass_pat:                                     # bass nảy
+            add(bass(hz(root + iv), dl * beat + 0.1, 0.30), t + off * beat)
+        add(pad([hz(m) for m in ch], bar + 0.3, 0.04), t)
+        for j in range(8):                                               # pizzicato rải móc đơn
             m = ch[arp[j]]
-            add(marimba(hz(m + 12 * (j % 2 == 1)), 0.5, 0.06 + 0.02 * (j % 2 == 0)), t + j * e8)
+            add(pluck(hz(m + 12 * (j % 2 == 1)), 0.35, 0.055 + 0.02 * (j % 2 == 0)), t + j * e8 + swing * (j % 2))
+        for b in range(4):
+            if b % 2 == 0:
+                add(kick(0.30), t + b * beat)
+            else:
+                add(soft_tick(0.07), t + b * beat)
+            add(shaker(0.025), t + b * beat + e8 + swing)
         if k % 8 != 7:                                                  # hộp nhạc: giai điệu ngũ cung
             for off, idx in motifs[k % 8]:
-                add(music_box(hz(penta[idx]), 1.3, 0.15), t + off * beat)
+                add(music_box(hz(penta[idx]), 0.8, 0.14), t + off * beat + (swing if off % 1 else 0))
+        else:                                                           # ô cuối: mõ dồn lấy đà
+            for j in range(4):
+                add(soft_tick(0.05 + 0.015 * j), t + 2 * beat + j * e8)
         t += bar; k += 1
-    out = signal.sosfiltfilt(signal.butter(3, 5000, "lowpass", fs=SR, output="sos"), out)
+    out = signal.sosfiltfilt(signal.butter(3, 7000, "lowpass", fs=SR, output="sos"), out)
     out = signal.sosfilt(signal.butter(2, 40, "highpass", fs=SR, output="sos"), out)
     # tắt nhạc ở câu chốt (fade 30 ms vào/ra) như video mẫu
     g = np.ones(n, np.float32)
