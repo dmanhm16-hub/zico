@@ -100,7 +100,7 @@ export const SUEZ: Episode = {
           { who: "diplomatFR", beats: B("idle suspicious yaw=-0.4", [r(16, 14, 0.8), "hold smug talk"]) },
         ],
         wall: "#2a2236", emblem: "#8a6ad0",
-        stamp: { text: "SECRET", at: 1.6 },
+        stamp: { text: "SECRET", at: 1.6, p: [0.45, 0.55, 0.9], w: 1.1 },
         cams: [[0, "truck"], [r(15, 14), "low"], [r(16, 14, 0.5), "close"]],
       } },
     // 11 "Militarily, it worked."

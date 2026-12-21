@@ -124,7 +124,7 @@ export const SHAH: Episode = {
           { who: "officer", beats: B("idle weary yaw=-0.4", [1.6, "spread sad"]) },
         ],
         wall: "#2a2a2a", flag: "iranShah", emblem: "#8a8a8a",
-        stamp: { text: "NEUTRAL", at: 1.9 },
+        stamp: { text: "NEUTRAL", at: 1.9, p: [0.45, 0.55, 0.9], w: 1.1 },
         cams: [[0, "wide"], [1.8, "low"]],
       } },
     // 12 "and Iran soon became an Islamic Republic."

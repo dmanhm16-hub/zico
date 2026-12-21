@@ -80,7 +80,7 @@ export const SIX_DAY: Episode = {
           { who: "nasser", beats: B("idle neutral yaw=-0.4", [0.9, "cheer happy wag"]) },
         ],
         wall: "#3a2a22", emblem: "#d9b24a",
-        stamp: { text: "PACT", at: 1.5 },
+        stamp: { text: "PACT", at: 1.5, p: [0.45, 0.55, 0.9], w: 1.1 },
         cams: [[0, "wide"], [1.4, "low"]],
       } },
     // 9  "On June 5th, Israel struck first, destroying most of Egypt's air force on the ground within hours."
