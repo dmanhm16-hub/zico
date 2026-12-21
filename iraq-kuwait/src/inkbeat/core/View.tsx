@@ -73,7 +73,7 @@ export const View: React.FC<ViewProps> = ({ mood: m, cam, t, focus, blur = 1.4, 
   const k = width / 1080; // post px values are authored at 1080 wide
   const post = {
     ...P,
-    outline: { ...P.outline, widthPx: P.outline.widthPx * k },
+    outline: { ...P.outline, widthPx: P.outline.widthPx * k, supersample: 1 as const },
     dof: { enabled: blur > 0, focusDistance: fd, focusRange: fd * 2.2, maxBlurPx: blur * k },
     bloom: { ...P.bloom, radiusPx: P.bloom.radiusPx * k },
     grade: { ...P.grade, exposure: P.grade.exposure + exposure },

@@ -416,6 +416,7 @@ export const PARTS: [number, number][] = [
   [18.75, 33.2],
   [33.2, 48.0],
   [48.0, TOTAL],
+  [0, TOTAL], // the whole film, for rendering in parallel frame ranges
 ];
 export const partFrames = (i: number) => Math.round(PARTS[i][1] * FPS) - Math.round(PARTS[i][0] * FPS);
 

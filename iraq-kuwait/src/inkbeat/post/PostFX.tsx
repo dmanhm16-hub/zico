@@ -175,6 +175,9 @@ export const postLooks = {
   }),
 };
 
+/** set while this frame's puppet drawings are still loading: the frame's first draw is skipped (it would be drawn
+ *  again by <Redraw/> once they are in), which halves the render time of puppet shots */
+export const renderGate = { pending: false };
 export const PostFX: React.FC<{ settings: PostSettings }> = ({ settings }) => {
   const frame = useCurrentFrame();
   const pipeline = useMemo(() => new PostPipeline(), []);
@@ -189,6 +192,7 @@ export const PostFX: React.FC<{ settings: PostSettings }> = ({ settings }) => {
     invalidate();
   }, [settings, frame, invalidate]);
   useFrame((state) => {
+    if (renderGate.pending) return;
     pipeline.render(state.gl, state.scene, state.camera, sRef.current, fRef.current);
   }, 1);
   return null;

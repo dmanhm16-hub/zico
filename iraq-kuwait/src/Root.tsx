@@ -17,9 +17,10 @@ import { KuwaitFilm, PARTS, partFrames } from "./kuwait/KuwaitFilm";
 // DemoMove: a 3 s beat-rig move (sharp). DemoMoveSub: the same at SUB × fps for motion blur (average with ffmpeg tmix).
 export const Root: React.FC = () => (
   <>
-    {PARTS.map((_, i) => (
+    {PARTS.slice(0, 4).map((_, i) => (
       <Composition key={`K${i}`} id={`KPart${i + 1}`} component={KuwaitFilm} durationInFrames={partFrames(i)} fps={30} width={1920} height={1080} defaultProps={{ part: i, audio: true }} />
     ))}
+    <Composition id="KFull" component={KuwaitFilm} durationInFrames={partFrames(4)} fps={30} width={1920} height={1080} defaultProps={{ part: 4, audio: false }} />
     <Composition id="Demo" component={Demo} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={{ mood: "day", wide: false }} />
     <Composition id="DemoHero" component={Demo} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={{ mood: "dusk", wide: false, hero: true }} />
     <Composition id="DemoWide" component={Demo} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={{ mood: "day", wide: true }} />

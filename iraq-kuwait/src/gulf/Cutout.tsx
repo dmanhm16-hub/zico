@@ -13,6 +13,7 @@ import type { V3 } from "../inkbeat/types";
 import { Flag, MW, Text, flagTex, mapTexture, slab, world } from "./Look";
 import { Desk, Phone } from "./props";
 import { charSVG } from "./rig2d.gen";
+import { renderGate } from "../inkbeat/post/PostFX";
 
 // ------------------------------------------------------------------ SVG -> texture (loaded before the frame renders)
 const texStore = new Map<string, THREE.CanvasTexture>();
@@ -62,6 +63,7 @@ export const hashKey = (name: string, svg: string) => {
 /** returns a counter that goes up each time a new set of drawings has become textures; pass it to <Redraw/> */
 export const useLiveSprites = (sprites: Record<string, string>) => {
   const sig = Object.keys(sprites).join("|");
+  renderGate.pending = Object.keys(sprites).some((k) => !liveStore.has(k));
   const [ver, setVer] = React.useState(0);
   const hold = React.useRef<number | null>(null);
   React.useLayoutEffect(() => {
@@ -103,6 +105,7 @@ export const Redraw: React.FC<{ ver: number; done: () => void }> = ({ ver, done 
   const { advance } = useThree();
   React.useEffect(() => {
     if (ver === 0) return;
+    renderGate.pending = false;
     advance(performance.now());
     done();
   }, [ver, advance, done]);
