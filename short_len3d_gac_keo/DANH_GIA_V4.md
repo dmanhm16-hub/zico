@@ -80,3 +80,9 @@ Cách xem: trích 1 khung/giây từ `out/ong_ngoai_gac_keo_len3d_v4.mp4` (92 kh
 - Làm nét rất nhẹ, ngưỡng cao.
 - Khử nhấp nháy theo thời gian (hqdn3d chỉ theo trục thời gian) để bỏ hạt.
 - Mã hoá H.264 crf 18.
+
+## Kết quả bản 5 (đo trên file đã xuất)
+- `out/ong_ngoai_gac_keo_len3d_v5.mp4`: 1080×1920, 50 fps, 4.617 khung, 92,34 s, H.264 CRF 18 (~6,1 Mb/s).
+- Âm thanh: AAC 192 kb/s 44,1 kHz; -12,1 LUFS (mẫu -15,7 → to hơn ~3,6 dB), true peak -0,9 dBFS, không có mẫu bị cắt.
+- Sửa lỗi lúc ghép: lệnh ffmpeg cũ bị comment nuốt mất `-c:a aac -b:a 192k`, khiến tiếng ra 96 kHz/70 kb/s;
+  loudnorm một lượt còn vọt +0,8 dBFS. Đã thay bằng tăng âm + limiter lấy mẫu ×4 (compose.py).

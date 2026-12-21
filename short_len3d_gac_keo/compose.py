@@ -209,7 +209,9 @@ def main():
                           "-r", str(FPS), "-i", "-", "-i", audio,
                           "-vf", "hqdn3d=0:0:2.5:2.5",          # v5: khử nhấp nháy/hạt theo thời gian (không làm mờ chi tiết)
                           "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
-                          "-af", "loudnorm=I=-12:TP=-1:LRA=7",      # v5: to hơn (mẫu -15,7 LUFS) "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+                          # v5: to hơn mẫu (-15,7 LUFS) -> ~-12 LUFS; limiter lấy mẫu x4 giữ true peak < -1 dBFS sau AAC
+                          "-af", "aresample=176400,volume=7.8dB,alimiter=limit=0.81:attack=2:release=60:level=false,aresample=44100",
+                          "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
                           "-shortest", "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
     vig = vignette()
     for f in range(nfr):
