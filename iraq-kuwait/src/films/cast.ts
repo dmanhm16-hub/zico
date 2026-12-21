@@ -10,6 +10,7 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   argSoldier: { hair: "none", hat: "helmet", hatColor: "#4f5a3c", outfit: { type: "uniform", color: "#56603f", accent: "#2a2a24" } },
   // Crimea 2014
   putin: { hair: "short", hairColor: "#b9a58c", outfit: { type: "suit", color: "#262a33", accent: "#8f1c1c" } },
+  putinPen: { hair: "short", hairColor: "#b9a58c", prop: "pen", outfit: { type: "suit", color: "#262a33", accent: "#8f1c1c" } },
   yanukovych: { hair: "side", hairColor: "#6b5d50", outfit: { type: "suit", color: "#3f4250", accent: "#1f5fbf" } },
   greenman: { hair: "none", hat: "helmet", hatColor: "#3a4434", glasses: true, outfit: { type: "uniform", color: "#465238", accent: "#2a2e24", plain: true } },
   // Cuba 1962
