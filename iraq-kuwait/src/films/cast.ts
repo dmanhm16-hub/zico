@@ -60,7 +60,7 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   navy: { hair: "none", hat: "cap", hatColor: "#f0ece4", outfit: { type: "uniform", color: "#1c2236", accent: "#d9b25a" } },
   mcnamara: { hair: "side", hairColor: "#2a2420", glasses: true, outfit: { type: "suit", color: "#2a2c34", accent: "#6a6a70" } },
   // Iran-Iraq 1980
-  khomeini: { hair: "none", hat: "ghutra", hatColor: "#141414", beard: true, hairColor: "#e8e4dc", outfit: { type: "robe", color: "#1a1a1e", accent: "#3a3a3e", plain: true } },
+  khomeini: { hair: "none", hat: "beret", hatColor: "#141414", beard: true, hairColor: "#e8e4dc", outfit: { type: "robe", color: "#1a1a1e", accent: "#3a3a3e", plain: true } },
   shah: { hair: "side", hairColor: "#6a6460", outfit: { type: "uniform", color: "#2a3e5a", accent: "#d9b25a", medals: true } },
   basij: { hair: "short", hairColor: "#1c1816", beard: true, outfit: { type: "uniform", color: "#4a5a3a", accent: "#2a2a24", plain: true } },
   iraqSoldier: { hair: "none", hat: "helmet", hatColor: "#6a6a48", outfit: { type: "uniform", color: "#6a6a4a", accent: "#c8201c" } },
