@@ -16,7 +16,7 @@ import wave
 import numpy as np
 
 film, video_in, video_out = sys.argv[1], sys.argv[2], sys.argv[3]
-music_db = float(sys.argv[4]) if len(sys.argv) > 4 else -4.0
+music_db = float(sys.argv[4]) if len(sys.argv) > 4 else -9.0
 F = json.load(open(f"src/films/{film}.json"))
 LEN = F["len"]
 SHOTS = F["shots"]
