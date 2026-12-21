@@ -262,6 +262,7 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
       </svg>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 78% 70% at 50% 52%, transparent 34%, rgba(4,2,6,.55) 74%, rgba(2,1,3,.93) 100%)" }} />
       {sh.html(P)}
+      <div style={{ position: "absolute", right: 120, bottom: 150, font: `400 17px ${SANS}`, letterSpacing: "0.04em", color: "rgba(244,241,234,.55)", textShadow: "0 1px 6px rgba(0,0,0,.9)" }}>{"Map imagery \u00A9 Esri, Maxar, Earthstar Geographics"}</div>
     </AbsoluteFill>
   );
 };
@@ -538,7 +539,8 @@ export const shotTitle = (u: number, t: number): Shot => {
 };
 // "Due to its previous war with Iran," : the long border lights up, clashes flash along it
 const IRAN_BORDER: V3[] = [[44.8, 37.15], [45.0, 36.5], [45.4, 35.95], [46.0, 35.7], [46.3, 35.1], [45.7, 34.55], [45.4, 33.95], [46.2, 32.95], [47.4, 32.4], [47.85, 31.8], [47.7, 31.0], [48.0, 30.45], [48.55, 29.95]].map(([lo, la]) => at(GULF, lo, la));
-export const shotIran = (u: number, t: number): Shot => {
+export type MapLabels = { slug?: string; strip?: string; tag?: string; at?: [number, number] };
+export const shotIran = (u: number, t: number, o: MapLabels = {}): Shot => {
   const f = at(GULF, 46.6, 33.2);
   const cam = drift(
     camAt(
@@ -581,7 +583,7 @@ export const shotIran = (u: number, t: number): Shot => {
         <Strip x={P(at(GULF, 43.3, 32.8)).x} y={P(at(GULF, 43.3, 32.8)).y} text="IRAQ" k={(u - 0.1) / 0.25} size={40} />
         <Strip x={P(at(GULF, 51.5, 33.0)).x} y={P(at(GULF, 51.5, 33.0)).y} text="IRAN" k={(u - 0.9) / 0.25} rot={3} size={40} />
         <Tag x={1380} y={760} text={"Iran\u2013Iraq War · 1980\u20131988"} k={(u - 1.1) / 0.3} size={34} />
-        <Slug text="ARCHIVE 08 // THE LAST WAR" />
+        <Slug text={o.slug ?? "ARCHIVE 08 // THE LAST WAR"} />
       </>
     ),
   };
@@ -593,7 +595,7 @@ const RUMAILA: V3[] = Array.from({ length: 20 }, (_, i) => {
   return at(GULF, 47.36 + 0.17 * Math.cos(a) + 0.05 * Math.sin(a), 30.33 + 0.36 * Math.sin(a));
 });
 // "...of stealing oil from right underneath it": the oil field on the border, drained from the Kuwaiti side
-export const shotOil = (u: number, t: number): Shot => {
+export const shotOil = (u: number, t: number, o: MapLabels = {}): Shot => {
   const f = at(GULF, 47.5, 30.0);
   const cam = drift(
     camAt(
@@ -632,15 +634,15 @@ export const shotOil = (u: number, t: number): Shot => {
         <Pin P={P} p={fc} text="Rumaila oil field" k={(u - 0.4) / 0.3} color="#f2b23a" fg="#14080c" up={150} size={30} />
         <Strip x={P(at(GULF, 46.1, 31.0)).x} y={P(at(GULF, 46.1, 31.0)).y} text="IRAQ" k={(u - 0.1) / 0.25} size={38} />
         <Strip x={P(at(GULF, 47.75, 29.3)).x} y={P(at(GULF, 47.75, 29.3)).y} text="KUWAIT" k={(u - 0.3) / 0.25} rot={3} size={38} />
-        <Strip x={1300} y={300} text={"\u201CSTOLEN OIL\u201D"} k={(u - 1.5) / 0.25} rot={-4} size={54} bg="#c1272d" fg="#fff" />
-        <Tag x={1300} y={372} text={"Iraq\u2019s accusation \u00B7 July 1990"} k={(u - 1.8) / 0.3} size={30} />
-        <Slug text="ARCHIVE 12 // THE BORDER FIELD" />
+        <Strip x={o.at?.[0] ?? 1300} y={o.at?.[1] ?? 300} text={o.strip ?? "\u201CSTOLEN OIL\u201D"} k={(u - 1.5) / 0.25} rot={-4} size={54} bg="#c1272d" fg="#fff" />
+        <Tag x={o.at?.[0] ?? 1300} y={(o.at?.[1] ?? 300) + 72} text={o.tag ?? "Iraq\u2019s accusation \u00B7 July 1990"} k={(u - 1.8) / 0.3} size={30} />
+        <Slug text={o.slug ?? "ARCHIVE 12 // THE BORDER FIELD"} />
       </>
     ),
   };
 };
 // "and Kuwait was conquered in no time at all."
-export const shotConquest = (u: number, t: number): Shot => {
+export const shotConquest = (u: number, t: number, o: MapLabels = {}): Shot => {
   const f = at(GULF, 47.5, 29.6);
   const cam = drift(
     camAt(
@@ -678,9 +680,9 @@ export const shotConquest = (u: number, t: number): Shot => {
       <>
         <Pin P={P} p={KUWAIT_CITY} text="Kuwait City" k={(u - 0.5) / 0.3} up={70} size={28} />
         <Strip x={P(at(GULF, 45.9, 30.9)).x} y={P(at(GULF, 45.9, 30.9)).y} text="IRAQ" k={u / 0.25} size={38} />
-        <Strip x={1240} y={330} text="CONQUERED" k={(u - 1.7) / 0.22} rot={-5} size={84} bg="#c1272d" fg="#fff" />
-        <Tag x={1240} y={430} text={"2\u20134 August 1990 \u00B7 about two days"} k={(u - 2.0) / 0.3} size={32} />
-        <Slug text="ARCHIVE 14 // KUWAIT" />
+        <Strip x={1240} y={330} text={o.strip ?? "CONQUERED"} k={(u - 1.7) / 0.22} rot={-5} size={84} bg="#c1272d" fg="#fff" />
+        <Tag x={1240} y={430} text={o.tag ?? "2\u20134 August 1990 \u00B7 about two days"} k={(u - 2.0) / 0.3} size={32} />
+        <Slug text={o.slug ?? "ARCHIVE 14 // KUWAIT"} />
       </>
     ),
   };

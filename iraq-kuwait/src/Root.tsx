@@ -10,12 +10,16 @@ import { DARK_FRAMES, GulfDarkFilm, GulfPart2, GulfPart3, GulfPart4, PART2_FRAME
 import { GulfMapFilm, MAP_FRAMES } from "./gulf/MapFilm";
 import { GulfLook } from "./gulf/Look";
 import { SUB } from "./inkbeat/core/frame";
+import { KuwaitFilm, PARTS, partFrames } from "./kuwait/KuwaitFilm";
 
 // DemoHero: a low hero framing with foreground props. Demo: one still. Demo-<mood>: the same frame in each act light. DemoWide: the whole set.
 // DemoCast: the three example characters in a row (a landscape family sheet).
 // DemoMove: a 3 s beat-rig move (sharp). DemoMoveSub: the same at SUB × fps for motion blur (average with ffmpeg tmix).
 export const Root: React.FC = () => (
   <>
+    {PARTS.map((_, i) => (
+      <Composition key={`K${i}`} id={`KPart${i + 1}`} component={KuwaitFilm} durationInFrames={partFrames(i)} fps={30} width={1920} height={1080} defaultProps={{ part: i, audio: true }} />
+    ))}
     <Composition id="Demo" component={Demo} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={{ mood: "day", wide: false }} />
     <Composition id="DemoHero" component={Demo} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={{ mood: "dusk", wide: false, hero: true }} />
     <Composition id="DemoWide" component={Demo} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={{ mood: "day", wide: true }} />
