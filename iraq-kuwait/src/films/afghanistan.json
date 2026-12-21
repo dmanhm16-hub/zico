@@ -1,87 +1,775 @@
 {
- "id": "afghanistan", "len": 59.1, "music": {"hit": 36.5, "beat": 18.7},
+ "id": "afghanistan",
+ "len": 59.1,
+ "music": {
+  "hit": 36.5,
+  "beat": 18.7
+ },
  "shots": [
-  {"s": 0, "type": "convoy", "ground": "#b8bcc6", "tank": "#5e6a48", "fires": true, "n": 5,
-   "cams": [["high", 0], ["low", 3.3]],
+  {
+   "s": 0,
+   "type": "convoy",
+   "ground": "#b8bcc6",
+   "tank": "#5e6a48",
+   "fires": true,
+   "n": 5,
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "low",
+     3.3
+    ]
+   ],
    "slug": "ARCHIVE 01 // 1979",
-   "lts": [["24 December 1979", "AFGHANISTAN", 0.3, 3.0], ["The Soviet Army", "POURS IN", 3.4, 5.9]]},
-  {"s": 6.2, "type": "map", "sheet": "afghan", "f": [67.0, 34.0], "h": 2.0, "wash": "charcoal",
-   "keys": [{"t": 0, "f": [66.5, 33.5], "h": 2.3, "dx": -0.12, "roll": -4}, {"t": 5.0, "f": [68.5, 34.4], "h": 1.3, "dx": 0.04, "roll": -1}],
-   "fills": [{"c": "afghanistan", "color": "#3f8f5a", "op": 0.3, "at": 0.1, "to": "#e0262e", "turn": 2.8}],
-   "borders": [{"c": "afghanistan", "at": 0.2, "dur": 1.3, "color": "#f4f1ea", "w": 2.6}],
-   "pins": [{"p": [69.17, 34.53], "text": "Kabul", "at": 0.6, "up": 70, "size": 28}],
-   "strips": [{"xy": [1300, 320], "text": "COMMUNIST COUP", "at": 3.0, "size": 70, "rot": -4, "red": true}],
-   "tags": [{"xy": [1300, 410], "text": "April 1978 \u00B7 the Saur Revolution", "at": 3.4}],
-   "slug": "ARCHIVE 02 // KABUL"},
-  {"s": 11.2, "type": "duo", "L": "taraki", "R": "rebel", "flagL": "afghanistan", "flagR": "afghanOld", "wallL": "#7a2420", "wallR": "#3a4a2c",
-   "cams": [["arc", 0], ["closeR", 4.1]],
+   "lts": [
+    [
+     "24 December 1979",
+     "AFGHANISTAN",
+     0.3,
+     3.0
+    ],
+    [
+     "The Soviet Army",
+     "POURS IN",
+     3.4,
+     5.9
+    ]
+   ]
+  },
+  {
+   "s": 6.2,
+   "type": "map",
+   "sheet": "afghan",
+   "f": [
+    67.0,
+    34.0
+   ],
+   "h": 2.0,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "f": [
+      66.5,
+      33.5
+     ],
+     "h": 2.3,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.0,
+     "f": [
+      68.5,
+      34.4
+     ],
+     "h": 1.3,
+     "dx": 0.04,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "afghanistan",
+     "color": "#3f8f5a",
+     "op": 0.3,
+     "at": 0.1,
+     "to": "#e0262e",
+     "turn": 2.8
+    }
+   ],
+   "borders": [
+    {
+     "c": "afghanistan",
+     "at": 0.2,
+     "dur": 1.3,
+     "color": "#f4f1ea",
+     "w": 2.6
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      69.17,
+      34.53
+     ],
+     "text": "Kabul",
+     "at": 0.6,
+     "up": 70,
+     "size": 28
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "COMMUNIST COUP",
+     "at": 3.0,
+     "size": 70,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "April 1978 \u00b7 the Saur Revolution",
+     "at": 3.4
+    }
+   ],
+   "slug": "ARCHIVE 02 // KABUL"
+  },
+  {
+   "s": 11.2,
+   "type": "duo",
+   "L": "taraki",
+   "R": "rebel",
+   "flagL": "afghanistan",
+   "flagR": "afghanOld",
+   "wallL": "#7a2420",
+   "wallR": "#3a4a2c",
+   "cams": [
+    [
+     "arc",
+     0
+    ],
+    [
+     "closeR",
+     4.1
+    ]
+   ],
    "beatsL": [
-    {"t": -1, "pose": "point", "expr": "smug", "yaw": 0.45, "talk": true, "wag": 8},
-    {"t": 3.0, "pose": "spread", "expr": "shocked", "yaw": 0.5, "dur": 0.6}],
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "yaw": 0.45,
+     "talk": true,
+     "wag": 8
+    },
+    {
+     "t": 3.0,
+     "pose": "spread",
+     "expr": "shocked",
+     "yaw": 0.5,
+     "dur": 0.6
+    }
+   ],
    "beatsR": [
-    {"t": -1, "pose": "hips", "expr": "angry", "yaw": 0.45},
-    {"t": 1.6, "pose": "point", "expr": "angry", "talk": true, "wag": 10, "yaw": 0.6, "stomp": 0.03, "dur": 0.6},
-    {"t": 5.0, "pose": "cheer", "expr": "angry", "wag": 12, "dur": 0.6}],
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.45
+    },
+    {
+     "t": 1.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 10,
+     "yaw": 0.6,
+     "stomp": 0.03,
+     "dur": 0.6
+    },
+    {
+     "t": 5.0,
+     "pose": "cheer",
+     "expr": "angry",
+     "wag": 12,
+     "dur": 0.6
+    }
+   ],
    "slug": "ARCHIVE 03 // THE COUNTRYSIDE",
-   "lts": [["Harsh reforms", "REVOLT IN THE COUNTRYSIDE", 0.3, 3.8], ["The mujahideen", "ISLAMIC REBELS", 4.3, 7.2]]},
-  {"s": 18.7, "type": "duo", "L": "amin", "R": "taraki", "flagL": "afghanistan", "flagR": "afghanistan", "wallL": "#7a2420", "wallR": "#5a2420", "stamp": {"text": "KILLED", "at": 7.3},
-   "cams": [["wide", 0], ["closeL", 2.74], ["closeR", 6.9]],
+   "lts": [
+    [
+     "Harsh reforms",
+     "REVOLT IN THE COUNTRYSIDE",
+     0.3,
+     3.8
+    ],
+    [
+     "The mujahideen",
+     "ISLAMIC REBELS",
+     4.3,
+     7.2
+    ]
+   ]
+  },
+  {
+   "s": 18.7,
+   "type": "duo",
+   "L": "amin",
+   "R": "taraki",
+   "flagL": "afghanistan",
+   "flagR": "afghanistan",
+   "wallL": "#7a2420",
+   "wallR": "#5a2420",
+   "stamp": {
+    "text": "KILLED",
+    "at": 7.3
+   },
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "closeL",
+     2.74
+    ],
+    [
+     "closeR",
+     6.9
+    ]
+   ],
    "beatsL": [
-    {"t": -1, "pose": "hips", "expr": "suspicious", "yaw": 0.45},
-    {"t": 2.9, "pose": "point", "expr": "angry", "talk": true, "wag": 10, "yaw": 0.6, "lean": -0.06, "dur": 0.6},
-    {"t": 5.6, "pose": "hips", "expr": "smug", "head": -5, "dur": 0.6}],
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.45
+    },
+    {
+     "t": 2.9,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 10,
+     "yaw": 0.6,
+     "lean": -0.06,
+     "dur": 0.6
+    },
+    {
+     "t": 5.6,
+     "pose": "hips",
+     "expr": "smug",
+     "head": -5,
+     "dur": 0.6
+    }
+   ],
    "beatsR": [
-    {"t": -1, "pose": "hips", "expr": "suspicious", "yaw": 0.45},
-    {"t": 0.6, "pose": "point", "expr": "angry", "talk": true, "wag": 9, "yaw": 0.6, "dur": 0.6},
-    {"t": 3.4, "pose": "spread", "expr": "shocked", "dur": 0.5},
-    {"t": 7.1, "pose": "idle", "expr": "dazed", "pitch": 0.5, "head": 8, "dur": 0.6}],
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.45
+    },
+    {
+     "t": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9,
+     "yaw": 0.6,
+     "dur": 0.6
+    },
+    {
+     "t": 3.4,
+     "pose": "spread",
+     "expr": "shocked",
+     "dur": 0.5
+    },
+    {
+     "t": 7.1,
+     "pose": "idle",
+     "expr": "dazed",
+     "pitch": 0.5,
+     "head": 8,
+     "dur": 0.6
+    }
+   ],
    "slug": "ARCHIVE 04 // THE PURGE",
-   "lts": [["Hafizullah Amin", "TAKES POWER -- SEPT 1979", 2.9, 5.8], ["Nur Muhammad Taraki", "KILLED -- OCTOBER 1979", 7.0, 8.1]]},
-  {"s": 26.9, "type": "office", "who": "brezhnev", "flag": "ussr", "wall": "#6a5a52",
-   "cams": [["push", 0], ["close", 2.7]],
+   "lts": [
+    [
+     "Hafizullah Amin",
+     "TAKES POWER -- SEPT 1979",
+     2.9,
+     5.8
+    ],
+    [
+     "Nur Muhammad Taraki",
+     "KILLED -- OCTOBER 1979",
+     7.0,
+     8.1
+    ]
+   ]
+  },
+  {
+   "s": 26.9,
+   "type": "office",
+   "who": "brezhnev",
+   "flag": "ussr",
+   "wall": "#6a5a52",
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.7
+    ]
+   ],
    "beats": [
-    {"t": -1, "pose": "idle", "expr": "bored", "yaw": 0.0},
-    {"t": 0.4, "pose": "hips", "expr": "suspicious", "yaw": 0.5, "head": 4, "dur": 0.7},
-    {"t": 2.9, "pose": "point", "expr": "angry", "yaw": 0.6, "talk": true, "wag": 8, "dur": 0.6}],
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "bored",
+     "yaw": 0.0
+    },
+    {
+     "t": 0.4,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.5,
+     "head": 4,
+     "dur": 0.7
+    },
+    {
+     "t": 2.9,
+     "pose": "point",
+     "expr": "angry",
+     "yaw": 0.6,
+     "talk": true,
+     "wag": 8,
+     "dur": 0.6
+    }
+   ],
    "slug": "ARCHIVE 05 // THE KREMLIN",
-   "lts": [["Moscow", "DOES NOT TRUST AMIN", 0.3, 2.5], ["The fear", "LOSING AFGHANISTAN", 2.9, 4.9]]},
-  {"s": 31.9, "type": "hall", "who": ["polit1", "brezhnev", "polit2"], "flag": "ussr", "wall": "#4a2020", "stamp": {"text": "INVADE", "at": 4.6},
-   "cams": [["wide", 0], ["close", 2.0], ["low", 4.2]],
+   "lts": [
+    [
+     "Moscow",
+     "DOES NOT TRUST AMIN",
+     0.3,
+     2.5
+    ],
+    [
+     "The fear",
+     "LOSING AFGHANISTAN",
+     2.9,
+     4.9
+    ]
+   ]
+  },
+  {
+   "s": 31.9,
+   "type": "hall",
+   "who": [
+    "polit1",
+    "brezhnev",
+    "polit2"
+   ],
+   "flag": "ussr",
+   "wall": "#4a2020",
+   "stamp": {
+    "text": "INVADE",
+    "at": 4.6
+   },
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "close",
+     2.0
+    ],
+    [
+     "low",
+     4.2
+    ]
+   ],
    "beats": [
-    [{"t": -1, "pose": "idle", "expr": "suspicious", "yaw": 0.3}, {"t": 4.3, "pose": "hold", "expr": "angry", "yaw": 0.4, "dur": 0.6}],
-    [{"t": -1, "pose": "hips", "expr": "stare"}, {"t": 2.2, "pose": "point", "expr": "angry", "talk": true, "wag": 9, "dur": 0.6}, {"t": 4.5, "pose": "hips", "expr": "smug", "dur": 0.6}],
-    [{"t": -1, "pose": "idle", "expr": "bored", "yaw": -0.35}, {"t": 4.4, "pose": "hips", "expr": "angry", "yaw": -0.4, "dur": 0.6}]],
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "suspicious",
+      "yaw": 0.3
+     },
+     {
+      "t": 4.3,
+      "pose": "hold",
+      "expr": "angry",
+      "yaw": 0.4,
+      "dur": 0.6
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare"
+     },
+     {
+      "t": 2.2,
+      "pose": "point",
+      "expr": "angry",
+      "talk": true,
+      "wag": 9,
+      "dur": 0.6
+     },
+     {
+      "t": 4.5,
+      "pose": "hips",
+      "expr": "smug",
+      "dur": 0.6
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "bored",
+      "yaw": -0.35
+     },
+     {
+      "t": 4.4,
+      "pose": "hips",
+      "expr": "angry",
+      "yaw": -0.4,
+      "dur": 0.6
+     }
+    ]
+   ],
    "slug": "ARCHIVE 06 // THE POLITBURO",
-   "lts": [["Leonid Brezhnev", "THE POLITBURO DECIDES", 0.3, 4.1]]},
-  {"s": 37.4, "type": "map", "sheet": "afghan", "f": [69.15, 34.6], "h": 0.75, "wash": "blood",
-   "keys": [{"t": 0, "h": 0.95, "dx": -0.25, "roll": -6}, {"t": 7.2, "h": 0.6, "dx": -0.05, "roll": -2}],
-   "fills": [{"c": "afghanistan", "color": "#e0262e", "op": 0.22, "at": 0}],
-   "routes": [{"a": [69.26, 34.95], "b": [69.12, 34.47], "at": 0.6, "dur": 1.2, "lift": 0.1}, {"a": [69.45, 34.9], "b": [69.13, 34.46], "at": 1.0, "dur": 1.2, "lift": 0.1}],
-   "blasts": [{"p": [69.11, 34.45], "at": 2.6}, {"p": [69.13, 34.46], "at": 3.1}, {"p": [69.1, 34.44], "at": 3.6}],
-   "pins": [{"p": [69.26, 34.95], "text": "Bagram airbase", "at": 0.3, "color": "#c1272d", "up": 60, "size": 24}, {"p": [69.11, 34.45], "text": "Tajbeg Palace", "at": 2.0, "up": 70, "size": 26}],
-   "strips": [{"xy": [1300, 320], "text": "AMIN KILLED", "at": 4.5, "size": 80, "rot": -4, "red": true}],
-   "tags": [{"xy": [1300, 420], "text": "27 December 1979", "at": 4.8}],
-   "slug": "ARCHIVE 07 // KABUL"},
-  {"s": 44.6, "type": "office", "who": "karmal", "flag": "afghanistan", "wall": "#6a5a5a",
-   "cams": [["side", 0], ["close", 2.0]],
+   "lts": [
+    [
+     "Leonid Brezhnev",
+     "THE POLITBURO DECIDES",
+     0.3,
+     4.1
+    ]
+   ]
+  },
+  {
+   "s": 37.4,
+   "type": "map",
+   "sheet": "afghan",
+   "f": [
+    69.15,
+    34.6
+   ],
+   "h": 0.75,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.95,
+     "dx": -0.25,
+     "roll": -6
+    },
+    {
+     "t": 7.2,
+     "h": 0.6,
+     "dx": -0.05,
+     "roll": -2
+    }
+   ],
+   "fills": [
+    {
+     "c": "afghanistan",
+     "color": "#e0262e",
+     "op": 0.22,
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      69.26,
+      34.95
+     ],
+     "b": [
+      69.12,
+      34.47
+     ],
+     "at": 0.6,
+     "dur": 1.2,
+     "lift": 0.1
+    },
+    {
+     "a": [
+      69.45,
+      34.9
+     ],
+     "b": [
+      69.13,
+      34.46
+     ],
+     "at": 1.0,
+     "dur": 1.2,
+     "lift": 0.1
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      69.11,
+      34.45
+     ],
+     "at": 2.6
+    },
+    {
+     "p": [
+      69.13,
+      34.46
+     ],
+     "at": 3.1
+    },
+    {
+     "p": [
+      69.1,
+      34.44
+     ],
+     "at": 3.6
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      69.26,
+      34.95
+     ],
+     "text": "Bagram airbase",
+     "at": 0.3,
+     "color": "#c1272d",
+     "up": 60,
+     "size": 24
+    },
+    {
+     "p": [
+      69.11,
+      34.45
+     ],
+     "text": "Tajbeg Palace",
+     "at": 2.0,
+     "up": 70,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "AMIN KILLED",
+     "at": 4.5,
+     "size": 80,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      420
+     ],
+     "text": "27 December 1979",
+     "at": 4.8
+    }
+   ],
+   "slug": "ARCHIVE 07 // KABUL"
+  },
+  {
+   "s": 44.6,
+   "type": "office",
+   "who": "karmal",
+   "flag": "afghanistan",
+   "wall": "#6a5a5a",
+   "cams": [
+    [
+     "side",
+     0
+    ],
+    [
+     "close",
+     2.0
+    ]
+   ],
    "beats": [
-    {"t": -1, "pose": "hips", "expr": "smug", "yaw": 0.2},
-    {"t": 1.2, "pose": "cheer", "expr": "happy", "wag": 8, "hop": 0.08, "dur": 0.6}],
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.2
+    },
+    {
+     "t": 1.2,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 8,
+     "hop": 0.08,
+     "dur": 0.6
+    }
+   ],
    "slug": "ARCHIVE 08 // THE NEW MAN",
-   "lts": [["Babrak Karmal", "MOSCOW'S CHOICE", 0.5, 3.8]]},
-  {"s": 48.6, "type": "convoy", "ground": "#8a7a62", "tank": "#5e6a48", "fires": true, "town": false, "n": 4,
-   "cams": [["side", 0], ["troop", 3.2]],
-   "troops": [{"who": "sovSoldier", "p": [1.6, 0, 2.3], "beats": [{"t": -1, "pose": "hold", "expr": "smug", "yaw": 0.3}, {"t": 3.4, "pose": "idle", "expr": "weary", "pitch": 0.4, "head": 6, "dur": 0.8}]}],
+   "lts": [
+    [
+     "Babrak Karmal",
+     "MOSCOW'S CHOICE",
+     0.5,
+     3.8
+    ]
+   ]
+  },
+  {
+   "s": 48.6,
+   "type": "convoy",
+   "ground": "#8a7a62",
+   "tank": "#5e6a48",
+   "fires": true,
+   "town": false,
+   "n": 4,
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "troop",
+     3.2
+    ]
+   ],
+   "troops": [
+    {
+     "who": "sovSoldier",
+     "p": [
+      1.6,
+      0,
+      2.3
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "smug",
+       "yaw": 0.3
+      },
+      {
+       "t": 3.4,
+       "pose": "idle",
+       "expr": "weary",
+       "pitch": 0.4,
+       "head": 6,
+       "dur": 0.8
+      }
+     ]
+    }
+   ],
    "slug": "ARCHIVE 09 // 1979 -- 1989",
-   "lts": [["A short war?", "IT LASTS NINE YEARS", 0.3, 4.8]]},
-  {"s": 53.7, "type": "map", "sheet": "afghan", "f": [68.2, 35.9], "h": 1.3, "wash": "charcoal",
-   "keys": [{"t": 0, "h": 1.0, "dx": 0.2, "roll": 5}, {"t": 5.4, "h": 1.4, "dx": 0.05, "roll": 2}],
-   "fills": [{"c": "afghanistan", "color": "#3f8f5a", "op": 0.3, "at": 0}],
-   "borders": [{"c": "afghanistan", "at": 0, "dur": 0.6, "color": "#f4f1ea", "w": 2.4}],
-   "routes": [{"a": [69.17, 34.53], "b": [67.43, 37.23], "at": 0.3, "dur": 1.4, "lift": 0.08}],
-   "pins": [{"p": [67.43, 37.23], "text": "Friendship Bridge", "at": 1.2, "up": 60, "size": 26}],
-   "strips": [{"xy": [1300, 320], "text": "WITHDRAWN", "at": 1.8, "size": 80, "rot": -4, "red": true}],
-   "tags": [{"xy": [1300, 420], "text": "15 February 1989", "at": 2.1}],
-   "slug": "ARCHIVE 10 // THE LAST SOLDIER"}
+   "lts": [
+    [
+     "A short war?",
+     "IT LASTS NINE YEARS",
+     0.3,
+     4.8
+    ]
+   ]
+  },
+  {
+   "s": 53.7,
+   "type": "map",
+   "sheet": "afghan",
+   "f": [
+    68.2,
+    35.9
+   ],
+   "h": 1.3,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": 0.2,
+     "roll": 5
+    },
+    {
+     "t": 5.4,
+     "h": 1.4,
+     "dx": 0.05,
+     "roll": 2
+    }
+   ],
+   "fills": [
+    {
+     "c": "afghanistan",
+     "color": "#3f8f5a",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "borders": [
+    {
+     "c": "afghanistan",
+     "at": 0,
+     "dur": 0.6,
+     "color": "#f4f1ea",
+     "w": 2.4
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      69.17,
+      34.53
+     ],
+     "b": [
+      67.43,
+      37.23
+     ],
+     "at": 0.3,
+     "dur": 1.4,
+     "lift": 0.08
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      67.43,
+      37.23
+     ],
+     "text": "Friendship Bridge",
+     "at": 1.2,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "WITHDRAWN",
+     "at": 1.8,
+     "size": 80,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      420
+     ],
+     "text": "15 February 1989",
+     "at": 2.1
+    }
+   ],
+   "slug": "ARCHIVE 10 // THE LAST SOLDIER"
+  }
  ]
 }
