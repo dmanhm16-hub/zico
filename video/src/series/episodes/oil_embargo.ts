@@ -24,7 +24,7 @@ export const OIL_EMBARGO: Episode = {
           { who: "sheikh2", beats: B("idle smug yaw=-0.4", [2.2, "cheer smug wag"]) },
         ],
         wall: "#2a2418", flag: "saudi", emblem: "#b8962e",
-        stamp: { text: "EMBARGO", at: 3.6 },
+        stamp: { text: "EMBARGO", at: 3.6, p: [0.45, 0.55, 0.9], w: 1.1 },
         cams: [[0, "truck"], [2.8, "low"]],
       } },
     // 1  "and the price of oil quadrupled. Why?"
@@ -62,7 +62,7 @@ export const OIL_EMBARGO: Episode = {
       p: {
         a: { who: "faisal", beats: B("idle suspicious yaw=0.3", [0.6, "point angry talk wag"], [3.2, "hips smug"]) },
         flag: "saudi", wall: "#3a3424",
-        stamp: { text: "OIL", at: 3.4 },
+        stamp: { text: "OIL", at: 3.4, p: [0.45, 1.45, 0.05], w: 0.7, yaw: 0.15 },
         cams: [[0, "push"], [2.9, "low"]],
       } },
     // 6  "They cut production month after month, and banned exports to the United States and the Netherlands."

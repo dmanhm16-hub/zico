@@ -24,7 +24,7 @@ printf '%s\n' "${jobs[@]}" | xargs -P 4 -L 1 bash -c 'chunk "$0" "$1" "$2"'
 for ((i = 0; i < k; i++)); do [ -s "$dir/c$(printf %02d $i).mp4" ] || { echo "missing chunk $i" >&2; exit 1; }; done
 ls "$dir"/c??.mp4 | sed "s#^$dir/#file '#; s#\$#'#" > "$dir/list.txt"
 ffmpeg -v error -y -f concat -safe 0 -i "$dir/list.txt" -c copy "$dir/full_540.mp4"
-got=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 "$dir/full_540.mp4")
+got=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 "$dir/full_540.mp4" | tr -dc 0-9)
 [ "$got" -eq "$n" ] || { echo "frame count $got, expected $n" >&2; exit 1; }
 ffmpeg -v error -y -i "$dir/full_540.mp4" -i "public/ep/$id/mix.wav" \
   -vf "scale=1920:1080:flags=lanczos,unsharp=5:5:0.6" -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p \
