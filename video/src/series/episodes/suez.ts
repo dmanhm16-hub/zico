@@ -39,7 +39,7 @@ export const SUEZ: Episode = {
     // 3  "when Egypt's president, Gamal Abdel Nasser, nationalised the Suez Canal Company,"
     { a: c[4], type: "office", slug: "ARCHIVE 04 // ALEXANDRIA",
       lts: [{ title: "Gamal Abdel Nasser", slug: "PRESIDENT OF EGYPT", at: 0.2, out: r(5, 4, -0.2) }, { title: "The canal is seized", slug: "26 JULY 1956", at: r(5, 4, 0.1), out: r(6, 4, -0.1) }],
-      p: { a: { who: "nasser", beats: B("hold neutral yaw=0", [0.5, "hips smug head=-4"], [r(5, 4), "point angry talk wag stomp lean=-0.06"], [r(5, 4, 1.6), "cheer happy hop=0.1"]) }, flag: "egypt56", stamp: { text: "NATIONALISED", at: r(5, 4, 1.4), w: 1.2 }, cams: [[0, "push"], [r(5, 4), "side"]] } },
+      p: { a: { who: "nasser", beats: B("hold neutral yaw=0", [0.5, "hips smug head=-4"], [r(5, 4), "point angry talk wag stomp lean=-0.06"], [r(5, 4, 1.6), "cheer happy hop=0.1"]) }, flag: "egypt56", stamp: { text: "NATIONALISED", at: r(5, 4, 1.4), p: [0.5, 1.2, 0.5], w: 1.0, yaw: -0.3 }, cams: [[0, "push"], [r(5, 4), "side"]] } },
     // 4  "owned largely by British and French shareholders."
     { a: c[6], type: "hall", slug: "ARCHIVE 05 // THE COMPANY",
       lts: [{ title: "The Suez Canal Company", slug: "BRITISH AND FRENCH SHAREHOLDERS", at: 0.2, out: 2.9 }],
@@ -113,7 +113,7 @@ export const SUEZ: Episode = {
       p: {
         L: { who: "eisenhower", wall: "#23407e", flag: "usa", beats: B("hips angry yaw=0.45", [r(19, 18, 0.1), "point angry talk wag stomp lean=-0.06"]) },
         R: { who: "soviet", wall: "#8a2420", flag: "ussr", beats: B("hips angry yaw=0.45", [r(19, 18, 0.6), "point angry talk wag stomp lean=-0.06"]) },
-        stamp: { text: "WITHDRAW", at: r(19, 18, 1.8) },
+        stamp: { text: "WITHDRAW", at: r(19, 18, 1.8), p: [1.15, 1.08, 0.75], w: 0.7, yaw: -0.15 },
         cams: [[0, "arc"], [r(19, 18), "closeL"], [r(19, 18, 1.2), "closeR"]],
       } },
     // 13 "and by the spring, they were all gone."
