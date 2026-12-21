@@ -1,7 +1,8 @@
 """Mix synthesized effects under the narration (a bash/Python port of tools/mix_sfx.ps1).
 
-usage: python3 tools/mix_sfx.py <video_in> <video_out>
-Writes out/sfx_stem.wav (effects alone) and muxes narration + effects onto the video (video stream copied).
+usage: python3 tools/mix_sfx.py <video_in> <video_out> [<music.wav> <music_gain_db>]
+Writes out/sfx_stem.wav (effects alone) and muxes narration + effects (+ music, ducked under the voice) onto the
+video (video stream copied).
 Event times are seconds into the narration; they follow the cuts and overlays in src/kuwait/KuwaitFilm.tsx.
 """
 import subprocess
@@ -41,19 +42,33 @@ for n, (k, t) in enumerate(ev, start=1):
 mix = f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0"
 
 video_in, video_out = sys.argv[1], sys.argv[2]
+music = sys.argv[3] if len(sys.argv) > 3 else None
+music_db = float(sys.argv[4]) if len(sys.argv) > 4 else -4.0
 stem_graph = ";".join(fc + [f"{mix},atrim=0:{LEN}[a]"])
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "public/narration.mp3", *inputs, "-filter_complex", stem_graph, "-map", "[a]", "-t", str(LEN), "out/sfx_stem.wav"], check=True)
-full_graph = ";".join(
-    fc
-    + [
+vi = len(ev) + 1  # index of the video input
+if music:
+    mi = vi + 1
+    # the music dips a few dB whenever the voice speaks (the narration is the sidechain key)
+    tail = [
+        f"{mix}[sfx]",
+        "[0:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[v][key]",
+        f"[{mi}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={music_db}dB[m]",
+        "[m][key]sidechaincompress=threshold=0.05:ratio=2:attack=40:release=600:knee=4[duck]",
+        "[v][sfx][duck]amix=inputs=3:normalize=0,alimiter=limit=0.89[a]",
+    ]
+    extra = ["-i", music]
+else:
+    tail = [
         f"{mix}[sfx]",
         "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[v]",
         "[v][sfx]amix=inputs=2:normalize=0,alimiter=limit=0.89[a]",
     ]
-)
+    extra = []
+full_graph = ";".join(fc + tail)
 subprocess.run(
-    ["ffmpeg", "-y", "-loglevel", "error", "-i", "public/narration.mp3", *inputs, "-i", video_in, "-filter_complex", full_graph,
-     "-map", f"{len(ev) + 1}:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(LEN), "-movflags", "+faststart", video_out],
+    ["ffmpeg", "-y", "-loglevel", "error", "-i", "public/narration.mp3", *inputs, "-i", video_in, *extra, "-filter_complex", full_graph,
+     "-map", f"{vi}:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(LEN), "-movflags", "+faststart", video_out],
     check=True,
 )
 print("events", len(ev))
