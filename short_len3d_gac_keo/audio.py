@@ -32,7 +32,7 @@ F0_EXPAND = 1.50   # v4: ngữ điệu rộng như mẫu (p10–p90: mẫu 106�
 FORMANT = 1.08     # v4: hạ formant nhẹ cho hợp cao độ trầm
 GAP = 0.22         # v4: nghỉ giữa câu để tỉ lệ thời gian nói ~70% như mẫu (v3 78%)
 LEAD = 0.25
-MUSIC_DB = 6.5     # v5: nhạc to hơn (mẫu 9–11 dB dưới giọng; bạn muốn nhạc to và cuốn hơn), có nhường giọng
+MUSIC_DB = 11.0    # v5.1: giọng to, nhạc nhỏ lại (cùng với nhường giọng: nhạc thấp hơn giọng ~16 dB khi đang nói)
 # Nhạc nền mẫu (bạn đã có quyền dùng): tách bằng tach_nhac_mau.py. Có file thì dùng, không thì tự tổng hợp.
 MUSIC_FILE = os.path.join(HERE, "models", "nhac_mau_A.wav")
 # Đoạn nhạc liền mạch trong video mẫu A, giữa các lần nhạc tự tắt (đo bằng RMS, giây)
@@ -514,7 +514,7 @@ def build_audio(tl, clips, path):
     # v5: nén giọng chặt hơn (giọng đều, nổi, "sát tai" như video mẫu)
     k = int(0.03 * SR)
     env = np.sqrt(np.convolve(voice ** 2, np.ones(k) / k, mode="same")) + 1e-4
-    gain = np.clip((0.12 / env) ** 0.55, 0.5, 2.4)
+    gain = np.clip((0.12 / env) ** 0.75, 0.45, 3.2)   # v5.1: nén giọng chặt hơn nữa -> giọng dày, to đều
     gain = np.convolve(gain, np.ones(k) / k, mode="same")
     voice = voice * gain
     # v5: chữ nhấn (*...* trong kịch bản) to hơn 3,5 dB
@@ -541,7 +541,7 @@ def build_audio(tl, clips, path):
     print("nhạc nền:", "nhạc mẫu A" if use_sample else "tự tổng hợp", flush=True)
     k = int(0.25 * SR)
     venv = np.convolve(np.abs(voice), np.ones(k) / k, mode="same")
-    duck = 1 - (0.30 if use_sample else 0.35) * np.clip(venv * 12, 0, 1)   # v5: nhạc to hơn nên nhường giọng khi nói
+    duck = 1 - (0.45 if use_sample else 0.45) * np.clip(venv * 12, 0, 1)   # v5.1: nhạc nhường giọng sâu hơn (~-5 dB khi nói)
     mus = mus * duck
     # mức nhạc: thấp hơn giọng ~12 dB (mẫu 10–14 dB), đo trên đoạn có tiếng nói
     vm = venv > 0.02
@@ -565,7 +565,7 @@ def build_audio(tl, clips, path):
             i = int((sh["t0"] + at_time(at, d)) * SR)
             if 0 <= i < n:
                 fx[i:i + len(s)] += s[:n - i]
-    mix = voice + mus + fx * 0.6
+    mix = voice + mus + fx * 0.45   # v5.1: hiệu ứng nhỏ lại theo nhạc
     # v5: hạ nhẹ dải >6 kHz của cả bản trộn để to mà không chói/rè
     mix = 0.8 * mix + 0.2 * signal.sosfiltfilt(signal.butter(2, 6000, "lowpass", fs=SR, output="sos"), mix)
     fo = int(1.5 * SR)

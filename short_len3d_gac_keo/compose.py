@@ -198,7 +198,7 @@ def frame_img(f, draft):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--draft", action="store_true")
-    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v5.mp4"))
+    ap.add_argument("--out", default=os.path.join(OUT, "ong_ngoai_gac_keo_len3d_v5_1.mp4"))
     a = ap.parse_args()
     tl = json.load(open(os.path.join(OUT, "timeline.json")))
     nfr = int(round(tl["total"] * FPS))
@@ -210,7 +210,7 @@ def main():
                           "-vf", "hqdn3d=0:0:2.5:2.5",          # v5: khử nhấp nháy/hạt theo thời gian (không làm mờ chi tiết)
                           "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
                           # v5: to hơn mẫu (-15,7 LUFS) -> ~-12 LUFS; limiter lấy mẫu x4 giữ true peak < -1 dBFS sau AAC
-                          "-af", "aresample=176400,volume=7.8dB,alimiter=limit=0.81:attack=2:release=60:level=false,aresample=44100",
+                          "-af", "aresample=176400,volume=8.6dB,alimiter=limit=0.81:attack=2:release=60:level=false,aresample=44100",
                           "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
                           "-shortest", "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
     vig = vignette()

@@ -86,3 +86,10 @@ Cách xem: trích 1 khung/giây từ `out/ong_ngoai_gac_keo_len3d_v4.mp4` (92 kh
 - Âm thanh: AAC 192 kb/s 44,1 kHz; -12,1 LUFS (mẫu -15,7 → to hơn ~3,6 dB), true peak -0,9 dBFS, không có mẫu bị cắt.
 - Sửa lỗi lúc ghép: lệnh ffmpeg cũ bị comment nuốt mất `-c:a aac -b:a 192k`, khiến tiếng ra 96 kHz/70 kb/s;
   loudnorm một lượt còn vọt +0,8 dBFS. Đã thay bằng tăng âm + limiter lấy mẫu ×4 (compose.py).
+
+## Bản 5.1: giọng to lên, nhạc nhỏ lại (chỉ trộn lại âm thanh, giữ nguyên hình bản 5)
+- Nhạc: `MUSIC_DB` 6,5 → 11 dB dưới giọng, nhường giọng khi nói 30% → 45%; hiệu ứng ×0,6 → ×0,45.
+- Giọng nén chặt hơn (gain mũ 0,55 → 0,75, trần 2,4 → 3,2) để dày và to đều; master +8,6 dB qua limiter.
+- Đo trên file xuất `out/ong_ngoai_gac_keo_len3d_v5_1.mp4`: -11,5 LUFS, true peak -1,3 dBFS.
+  Lúc nói -10,6 dB (bản 5: -11,3); đoạn chỉ có nhạc -16,2 dB (bản 5: -15,4); nhạc nằm dưới giọng ~16 dB
+  khi nói (bản 5: ~10 dB).
