@@ -1,3 +1,8 @@
 node_modules/
 out/
 build/
+# regenerable: Esri imagery (tools/fetch_tiles.mjs) and the synthesised score and mix (tools/make_audio.py)
+public/maps/*.jpg
+public/music.wav
+public/sfx.wav
+public/kuwait_mix.wav

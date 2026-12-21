@@ -9,6 +9,7 @@ import { GulfDark } from "./gulf/Dark";
 import { DARK_FRAMES, GulfDarkFilm, GulfPart2, GulfPart3, GulfPart4, PART2_FRAMES, PART3_FRAMES, PART4_FRAMES } from "./gulf/DarkFilm";
 import { GulfMapFilm, MAP_FRAMES } from "./gulf/MapFilm";
 import { GulfLook } from "./gulf/Look";
+import { KUWAIT_FRAMES, KuwaitFilm } from "./gulf/KuwaitFilm";
 import { SUB } from "./inkbeat/core/frame";
 
 // DemoHero: a low hero framing with foreground props. Demo: one still. Demo-<mood>: the same frame in each act light. DemoWide: the whole set.
@@ -28,6 +29,7 @@ export const Root: React.FC = () => (
     <Composition id="CutOffice" component={GulfCut} durationInFrames={30} fps={30} width={1920} height={1080} defaultProps={{ shot: "office" as const }} />
     <Composition id="DarkOffice" component={GulfDark} durationInFrames={30} fps={30} width={1920} height={1080} defaultProps={{ shot: "office" as const }} />
     <Composition id="DarkMap" component={GulfDark} durationInFrames={30} fps={30} width={1920} height={1080} defaultProps={{ shot: "map" as const }} />
+    <Composition id="KuwaitFilm" component={KuwaitFilm} durationInFrames={KUWAIT_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ audio: false }} />
     <Composition id="DarkFilm" component={GulfDarkFilm} durationInFrames={DARK_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ audio: true }} />
     <Composition id="MapFilm" component={GulfMapFilm} durationInFrames={MAP_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ audio: true }} />
     <Composition id="Part2" component={GulfPart2} durationInFrames={PART2_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ audio: true }} />

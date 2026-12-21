@@ -33,9 +33,9 @@ const mix = (a: number, b: number, k: number) => a + (b - a) * k;
 const mixV = (a: V3, b: V3, k: number): V3 => [mix(a[0], b[0], k), mix(a[1], b[1], k), mix(a[2], b[2], k)];
 
 // ------------------------------------------------------------------ camera
-type Key = { t: number; pos: V3; look: V3; fov: number; roll?: number };
+export type Key = { t: number; pos: V3; look: V3; fov: number; roll?: number };
 /** a set-up is a run of keys; a new set-up is a cut. The camera eases between the keys of the set-up that is on. */
-const camAt = (setups: Key[][], u: number): Cam => {
+export const camAt = (setups: Key[][], u: number): Cam => {
   let s = setups[0];
   for (const x of setups) if (u >= x[0].t) s = x;
   let i = 0;
@@ -45,7 +45,7 @@ const camAt = (setups: Key[][], u: number): Cam => {
   return { pos: mixV(a.pos, b.pos, k), look: mixV(a.look, b.look, k), fov: mix(a.fov, b.fov, k), roll: mix(a.roll ?? 0, b.roll ?? 0, k) };
 };
 /** hand-held drift (slow, under 2 Hz) plus decaying impact shakes at the given times */
-const handheld = (c: Cam, t: number, amp: number, hits: [number, number][] = [], u = 0): Cam => {
+export const handheld = (c: Cam, t: number, amp: number, hits: [number, number][] = [], u = 0): Cam => {
   const d = Math.hypot(c.pos[0] - c.look[0], c.pos[1] - c.look[1], c.pos[2] - c.look[2]);
   const n = (a: number, b: number, p: number) => Math.sin(t * a + p) * 0.6 + Math.sin(t * b + p * 1.7) * 0.4;
   let sx = 0, sy = 0;
@@ -69,10 +69,10 @@ const handheld = (c: Cam, t: number, amp: number, hits: [number, number][] = [],
 // round the shoulder, fingers re-shape, brows slide. Each move has an anticipation (a small dip the other way), a
 // springy overshoot and a settle; the body squashes and stretches with it, the head drags behind, the eyes blink on
 // the change of expression. On top: breathing, blinks, hand sway, shouting mouths, finger wags and hops.
-type Beat = { t: number; pose: string; expr: string; dur?: number; yaw?: number; pitch?: number; lean?: number; talk?: boolean; wag?: number; hop?: number; nod?: boolean; stomp?: number; head?: number };
-type Reg = Record<string, string>;
+export type Beat = { t: number; pose: string; expr: string; dur?: number; yaw?: number; pitch?: number; lean?: number; talk?: boolean; wag?: number; hop?: number; nod?: boolean; stomp?: number; head?: number };
+export type Reg = Record<string, string>;
 const ANT = 0.2; // share of a move spent on the anticipation
-const perform = (reg: Reg, who: string, beats: Beat[], u: number, t: number, seed: number, hits: number[] = []) => {
+export const perform = (reg: Reg, who: string, beats: Beat[], u: number, t: number, seed: number, hits: number[] = []) => {
   let i = 0;
   while (i < beats.length - 1 && u >= beats[i + 1].t) i++;
   const cur = beats[i], prev = beats[Math.max(0, i - 1)];
@@ -149,7 +149,7 @@ const perform = (reg: Reg, who: string, beats: Beat[], u: number, t: number, see
 const SERIF = 'Georgia, "Times New Roman", serif';
 const TYPE = '"Courier New", Courier, monospace';
 /** lower third: a thin rule that draws on, a serif title in tracked capitals, and a typewritten slug under it */
-const LowerThird: React.FC<{ title: string; slug: string; u: number; at: number; out: number }> = ({ title, slug, u, at, out }) => {
+export const LowerThird: React.FC<{ title: string; slug: string; u: number; at: number; out: number }> = ({ title, slug, u, at, out }) => {
   const a = u - at;
   if (a < 0 || u > out + 0.3) return null;
   const fade = 1 - ease((u - out) / 0.3);
@@ -167,7 +167,7 @@ const LowerThird: React.FC<{ title: string; slug: string; u: number; at: number;
   );
 };
 /** a small archive slug in the corner (reel and date), as on documentary footage */
-const Slug: React.FC<{ text: string }> = ({ text }) => (
+export const Slug: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", right: 120, top: 164, font: `700 25px ${TYPE}`, letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
 );
 /** a country name printed on the map in tracked serif capitals */
@@ -191,7 +191,7 @@ const MapName: React.FC<{ text: string; p: V3; w: number; color?: string }> = ({
 );
 
 // ------------------------------------------------------------------ cast and their drawings
-const CAST = {
+export const CAST = {
   ...C2,
   usa: { hair: "side", hairColor: "#b9b3ad", outfit: { type: "suit", color: "#243a66", accent: "#c8322c" } },
   ussr: { hair: "sides", hairColor: "#8a8a90", outfit: { type: "suit", color: "#4a4650", accent: "#a82020" } },
@@ -228,7 +228,7 @@ const LEADER_A: Beat[] = [
   { t: 0.6, pose: "point", expr: "angry", yaw: 0.75, lean: -0.07, wag: 9, stomp: 0.03, head: 4 },
   { t: 3.85, pose: "cheer", expr: "happy", yaw: 0.15, hop: 0.16, wag: 12, dur: 0.6, stomp: 0.05 },
 ];
-const ShotMap = (u: number, t: number, reg: Reg) => {
+export const ShotMap = (u: number, t: number, reg: Reg, stamp = "ANNEXED") => {
   const A = perform(reg, "leader", LEADER_A, u, t, 1, [4.02]);
   const cam = handheld(camAt(MAP_CAM, u), t, u < 1.7 ? 0.002 : 0.006, [[4.02, 0.012]], u);
   const roll = ease((u - 0.6) / 3.0);
@@ -264,7 +264,7 @@ const ShotMap = (u: number, t: number, reg: Reg) => {
           return <Tank key={i} p={[k.p[0], 0.05 + (i === 2 ? 0.02 * ease((roll - 0.4) / 0.3) : 0) + rumble, k.p[2]]} yaw={Math.atan2(-(k.b[2] - k.a[2]), k.b[0] - k.a[0])} s={0.3} />;
         })}
         <GroundArrow a={[world(45.7, 32.7)[0], world(45.7, 32.7)[2]]} b={[world(47.9, 30.3)[0], world(47.9, 30.3)[2]]} y={0.06} w={0.12} color="#a8141a" grow={ease((u - 0.3) / 2.2)} />
-        <Stamp text="ANNEXED" p={[KW[0] + 0.1, 0.62, KW[2] - 0.25]} w={1.0} k={(u - 4.0) / 0.3} yaw={0.55} />
+        <Stamp text={stamp} p={[KW[0] + 0.1, 0.62, KW[2] - 0.25]} w={1.0} k={(u - 4.0) / 0.3} yaw={0.55} />
         {/* the hanging lamp and its pool of light */}
         <M g={cylG(0.012, 0.012, 6, 8)} c="#1a1620" p={[0.9, 5.7, -0.2]} />
         <M g={cylG(0.1, 0.42, 0.28, 24, true)} c="#2a2a30" p={[0.9, 2.65, -0.2]} side={THREE.DoubleSide} />
@@ -317,7 +317,7 @@ const HALL: { id: string; x: number; beats: Beat[] }[] = [
     { t: 2.25, pose: "hips", expr: "angry", yaw: -0.3, talk: true, head: -4, dur: 0.6 },
   ] },
 ];
-const ShotHall = (u: number, t: number, reg: Reg) => {
+export const ShotHall = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(HALL_CAM, u), t, 0.006, [[1.62, 0.014]], u);
   const acts = HALL.map((w, i) => perform(reg, w.id, w.beats, u, t + i, 2 + i, [1.62]));
   return {
@@ -390,7 +390,7 @@ const USSR: Beat[] = [
   { t: 5.75, pose: "idle", expr: "smug", yaw: 0.1, nod: true, dur: 0.8, head: -7 },
   { t: 7.15, pose: "hold", expr: "smug", yaw: 0.5, dur: 0.7, wag: 5 },
 ];
-const ShotRivals = (u: number, t: number, reg: Reg) => {
+export const ShotRivals = (u: number, t: number, reg: Reg) => {
   const A = perform(reg, "usa", USA, u, t, 5), B = perform(reg, "ussr", USSR, u, t + 1, 6);
   const cam = handheld(camAt(RIV_CAM, u), t, 0.005);
   // rack focus in the arc: from the American to the Soviet as he answers
@@ -525,7 +525,7 @@ const ENVOY_R: Beat[] = [
   { t: 0.9, pose: "hold", expr: "angry", yaw: 0.6, talk: true, wag: 9, lean: -0.07, head: 5 },
   { t: 2.6, pose: "point", expr: "angry", yaw: 0.6, talk: true, wag: 11, stomp: 0.03 },
 ];
-const ShotPress = (u: number, t: number, reg: Reg) => {
+export const ShotPress = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(PRESS_CAM, u), t, 0.005);
   const A = perform(reg, "leader", PRESS_LEADER, u, t, 1);
   const B = perform(reg, "d1", ENVOY_L, u, t + 1, 3), C = perform(reg, "d3", ENVOY_R, u, t + 2, 4);
@@ -580,7 +580,7 @@ const DEFY: Beat[] = [
   { t: 6.9, pose: "spread", expr: "angry", yaw: 0.2, talk: true, lean: 0.04, dur: 0.7 }, // waves it all away
   { t: 8.2, pose: "hips", expr: "smug", yaw: 0, head: -5, dur: 0.8 },
 ];
-const ShotDefy = (u: number, t: number, reg: Reg) => {
+export const ShotDefy = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(DEFY_CAM, u), t, 0.005);
   const A = perform(reg, "leader", DEFY, u, t, 1);
   const focus: V3 = u < 3.2 ? mixV([PH[0], PH[1] + 0.1, PH[2]], HEAD2, ease((u - 1.5) / 0.6)) : u < 6.4 ? HEAD2 : [0, 1.4, -0.6];
@@ -651,7 +651,7 @@ const CAST3 = { emirBill: { ...C2.emir, prop: "paper" } } as Record<string, Reco
 Object.assign(CAST, CAST3);
 
 /** a big glowing character standing in the scene (the question mark) */
-const Glyph: React.FC<{ ch: string; p: V3; h: number; k: number; rot?: number; color?: string }> = ({ ch, p, h, k, rot = 0, color = "#f2c23a" }) =>
+export const Glyph: React.FC<{ ch: string; p: V3; h: number; k: number; rot?: number; color?: string }> = ({ ch, p, h, k, rot = 0, color = "#f2c23a" }) =>
   k <= 0 ? null : (
     <mesh position={p} rotation={[0, 0, rot]} scale={Math.max(0.001, k)} userData={{ outline: false }}>
       <planeGeometry args={[h * 0.75, h]} />
@@ -673,7 +673,7 @@ const Glyph: React.FC<{ ch: string; p: V3; h: number; k: number; rot?: number; c
       />
     </mesh>
   );
-const pop = (x: number) => {
+export const pop = (x: number) => {
   const q = cl(x);
   return q <= 0 ? 0 : 1 - Math.exp(-6 * q) * Math.cos(9 * q);
 };
@@ -695,7 +695,7 @@ const Q_LEADER: Beat[] = [
   { t: 0.45, pose: "spread", expr: "smug", yaw: 0, head: -7, dur: 0.8 }, // the shrug
   { t: 2.3, pose: "idle", expr: "suspicious", yaw: 0.3, head: 6, dur: 0.6 },
 ];
-const ShotQuestion = (u: number, t: number, reg: Reg) => {
+export const ShotQuestion = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(Q_CAM, u), t, 0.005);
   const A = perform(reg, "leader", Q_LEADER, u, t, 1);
   const qk = pop((u - 0.7) / 0.9);
@@ -755,7 +755,7 @@ const FEUD_E: Beat[] = [
   { t: 1.9, pose: "point", expr: "angry", yaw: 0.7, talk: true, wag: 10, lean: -0.07, stomp: 0.03 },
   { t: 3.9, pose: "hold", expr: "angry", yaw: 0.6, talk: true, wag: 9, dur: 0.6 },
 ];
-const ShotFeud = (u: number, t: number, reg: Reg) => {
+export const ShotFeud = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(FEUD_CAM, u), t, 0.006);
   const A = perform(reg, "leader", FEUD_L, u, t, 1), B = perform(reg, "emir", FEUD_E, u, t + 1, 7);
   const kw = world(47.7, 29.3);
@@ -821,7 +821,7 @@ const DEBT_E: Beat[] = [
   { t: -1, pose: "hold", expr: "smug", yaw: 0.5 },
   { t: 2.9, pose: "hold", expr: "smug", yaw: 0.6, wag: 8, head: -5, dur: 0.5 },
 ];
-const ShotDebt = (u: number, t: number, reg: Reg) => {
+export const ShotDebt = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(DEBT_CAM, u), t, 0.005);
   const A = perform(reg, "leader", DEBT_L, u, t, 1), B = perform(reg, "emirBill", DEBT_E, u, t + 1, 7);
   const n = Math.floor(ease(u / 2.1) * 14);
@@ -935,7 +935,7 @@ const OIL_L: Beat[] = [
   { t: 2.5, pose: "spread", expr: "shocked", yaw: 0.7, dur: 0.6 },
   { t: 4.5, pose: "facepalm", expr: "weary", yaw: 0.2, pitch: 0.5, head: -6, dur: 0.9 },
 ];
-const ShotOilPrice = (u: number, t: number, reg: Reg) => {
+export const ShotOilPrice = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(OIL_CAM, u), t, 0.005);
   const A = perform(reg, "leader", OIL_L, u, t, 1);
   const g = ease((u - 1.3) / 3.0) * (CHART.length - 1);
@@ -1027,7 +1027,7 @@ const ACC_E: Beat[] = [
   { t: 1.3, pose: "spread", expr: "shocked", yaw: 0.6, hop: 0.05, dur: 0.5 },
   { t: 2.7, pose: "spread", expr: "smug", yaw: 0.5, head: -6, dur: 0.6 },
 ];
-const ShotAccuse = (u: number, t: number, reg: Reg) => {
+export const ShotAccuse = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(ACC_CAM, u), t, 0.006, [[0.3, 0.01]], u);
   const A = perform(reg, "leader", ACC_L, u, t, 1), B = perform(reg, "emir", ACC_E, u, t + 1, 7);
   const kw = world(47.7, 29.3);
@@ -1089,7 +1089,7 @@ const ORDER_L: Beat[] = [
   { t: 4.2, pose: "point", expr: "angry", yaw: 0.6, talk: true, wag: 10, lean: -0.08, stomp: 0.04, dur: 0.5 },
   { t: 5.9, pose: "hips", expr: "smug", yaw: 0.4, head: -5, dur: 0.6 },
 ];
-const ShotOrder = (u: number, t: number, reg: Reg) => {
+export const ShotOrder = (u: number, t: number, reg: Reg) => {
   const cam = handheld(camAt(ORDER_CAM, u), t, 0.005, [[5.42, 0.014]], u);
   const A = perform(reg, "leader", ORDER_L, u, t, 1);
   return {
