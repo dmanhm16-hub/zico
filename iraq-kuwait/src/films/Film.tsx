@@ -1,0 +1,93 @@
+// The player for the JSON-defined films: picks the shot for each frame, runs its scene or map, adds bars.
+// Audio is mixed afterwards (narration + effects + music) with ffmpeg, so the compositions are silent.
+import React from "react";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { useFonts } from "../inkbeat/core/frame";
+import { View } from "../inkbeat/core/View";
+import { Cutout, Redraw, useLiveSprites } from "../gulf/Cutout";
+import { Bars, NOIR } from "../gulf/Dark";
+import { perform } from "../gulf/DarkFilm";
+import type { Reg } from "../gulf/DarkFilm";
+import { Frame as MapFrame, WORLD, useSheets } from "../gulf/MapFilm";
+import { SHEETS, mapLower, mapShot, sceneShot } from "./scenes";
+import type { MapSpec, Spec } from "./scenes";
+import { CAST_FILMS } from "./cast";
+
+export type FilmDef = { id: string; len: number; shots: Spec[] };
+import falklands from "./falklands.json";
+export const FILMS: Record<string, FilmDef> = {
+  falklands: falklands as unknown as FilmDef,
+};
+export const filmFrames = (id: string) => Math.round(FILMS[id].len * 30);
+
+export const FilmPlayer: React.FC<{ film: string }> = ({ film }) => {
+  const def = FILMS[film];
+  const fonts = useFonts();
+  const sheetIds = Array.from(new Set(def.shots.filter((s): s is MapSpec => s.type === "map").map((s) => s.sheet)));
+  const sheets = useSheets([WORLD, ...sheetIds.map((k) => SHEETS[k]).filter((s) => s && s !== WORLD)]);
+  const f = useCurrentFrame();
+  const s = f / 30;
+  let i = 0;
+  while (i < def.shots.length - 1 && s >= def.shots[i + 1].s) i++;
+  const sp = def.shots[i];
+  const len = (i + 1 < def.shots.length ? def.shots[i + 1].s : def.len) - sp.s;
+  const u = s - sp.s;
+  const t = 1.2 + s;
+  const { sh, reg } = React.useMemo(() => {
+    const reg: Reg = {};
+    const sh = sp.type === "map" ? null : sceneShot(sp, u, t, reg, len);
+    return { sh, reg };
+  }, [f, film]);
+  const live = useLiveSprites(reg);
+  if (!fonts || !sheets) return <AbsoluteFill style={{ background: "#000" }} />;
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      {sh ? (
+        <>
+          <View key={i} mood={sh.mood} cam={sh.cam} t={t} focus={sh.focus} blur={sh.blur} sky={false} width={1920} height={1080}>
+            {sh.scene}
+            <Redraw ver={live.ver} done={live.done} />
+          </View>
+          {sh.overlay}
+        </>
+      ) : sp.type === "map" ? (
+        <>
+          <MapFrame sh={mapShot(sp, u, t, len)} id={i} />
+          {mapLower(sp, u)}
+        </>
+      ) : null}
+      <Bars />
+    </AbsoluteFill>
+  );
+};
+
+/** every new character in a row, for checking the drawings */
+export const CastSheet: React.FC<{ from: number }> = ({ from }) => {
+  const fonts = useFonts();
+  const ids = Object.keys(CAST_FILMS).slice(from, from + 7);
+  const f = useCurrentFrame();
+  const { acts, reg } = React.useMemo(() => {
+    const reg: Reg = {};
+    const acts = ids.map((id, i) => perform(reg, id, [{ t: -1, pose: i % 2 ? "hips" : "point", expr: i % 3 ? "angry" : "smug", yaw: 0.3 }], 1, 1 + i, i));
+    return { acts, reg };
+  }, [f, from]);
+  const live = useLiveSprites(reg);
+  if (!fonts) return <AbsoluteFill style={{ background: "#000" }} />;
+  const cam = { pos: [0, 1.2, 8.5] as [number, number, number], look: [0, 1.05, 0] as [number, number, number], fov: 34 };
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <View mood={NOIR} cam={cam} t={1} focus={[0, 1, 0]} blur={0.2} sky={false} width={1920} height={1080}>
+        <pointLight position={[0, 4, 4]} intensity={30} distance={14} decay={2} color="#fff0e0" />
+        {acts.map((a, i) => (
+          <Cutout key={i} sprite={a.sprite} p={[(i - (ids.length - 1) / 2) * 1.55, 0, 0]} h={1.9} cam={cam.pos} lit />
+        ))}
+        <Redraw ver={live.ver} done={live.done} />
+      </View>
+      <div style={{ position: "absolute", bottom: 60, left: 0, right: 0, display: "flex", justifyContent: "space-around", color: "#fff", font: "700 26px monospace" }}>
+        {ids.map((id) => (
+          <span key={id}>{id}</span>
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+};

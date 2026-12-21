@@ -184,6 +184,8 @@ function hand(side,hx,hy,o,pose,type){const id=++uid,g=geo(side,hx,hy,pose),[ty,
 const PROP={
   mic:(x,y)=>`<g transform="translate(${x} ${y}) rotate(-20)"><rect x="-6" y="-34" width="12" height="46" rx="5" fill="#3b3540" ${S(4)}/><circle cx="0" cy="-44" r="14" fill="#9aa0a8" ${S(5)}/></g>`,
   flag:(x,y)=>`<g transform="translate(${x} ${y})"><line x1="0" y1="20" x2="0" y2="-90" ${S(6)}/><path d="M0,-90 L60,-82 L60,-48 L0,-56Z" fill="#f2c23a" ${S(5)}/><circle cx="26" cy="-70" r="6" fill="#d9981a"/></g>`,
+  vial:(x,y)=>`<g transform="translate(${x} ${y-8}) rotate(-6)"><rect x="-8" y="-46" width="16" height="50" rx="7" fill="#e8f2f6" ${S(4)}/><rect x="-8" y="-22" width="16" height="26" rx="7" fill="#d8e8c8"/><rect x="-10" y="-56" width="20" height="12" rx="3" fill="#5a5f6a" ${S(4)}/></g>`,
+  pen:(x,y)=>`<g transform="translate(${x} ${y}) rotate(-35)"><rect x="-5" y="-52" width="10" height="56" rx="4" fill="#1d1a22" ${S(3)}/><path d="M-5,4 L0,16 L5,4Z" fill="#d9b25a"/></g>`,
   paper:(x,y)=>`<g transform="translate(${x-6} ${y}) rotate(8)"><rect x="-26" y="-56" width="52" height="66" rx="4" fill="#fbf3dc" ${S(5)}/><path d="M-14,-40 h28 M-14,-26 h22 M-14,-12 h26" stroke="${O}" stroke-width="4" opacity=".5" stroke-linecap="round"/></g>`};
 
 /* ---------- full character: origin at the feet, about 290 tall ---------- */

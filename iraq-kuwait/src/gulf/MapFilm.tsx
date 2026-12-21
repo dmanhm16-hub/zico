@@ -35,25 +35,27 @@ const mix = (a: number, b: number, k: number) => a + (b - a) * k;
 const mixV = (a: V3, b: V3, k: number): V3 => [mix(a[0], b[0], k), mix(a[1], b[1], k), mix(a[2], b[2], k)];
 
 // ------------------------------------------------------------------ geography (web mercator, like the tiles)
-const K = 80; // world units per full map width
-const mx = (lon: number) => (lon + 180) / 360;
-const my = (lat: number) => (1 - Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / Math.PI) / 2;
-type Sheet = { file: string; x0: number; x1: number; y0: number; y1: number; cx: number; cy: number };
+export const K = 80; // world units per full map width
+export const mx = (lon: number) => (lon + 180) / 360;
+export const my = (lat: number) => (1 - Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / Math.PI) / 2;
+export type Sheet = { file: string; x0: number; x1: number; y0: number; y1: number; cx: number; cy: number };
 export const GULF: Sheet = { file: "maps/gulf_sat.jpg", x0: 72 / 128, x1: 88 / 128, y0: 44 / 128, y1: 60 / 128, cx: mx(45), cy: my(30.5) };
 export const WORLD: Sheet = { file: "maps/world_sat.jpg", x0: 0, x1: 1, y0: 2 / 16, y1: 10 / 16, cx: mx(-12), cy: my(38) };
-const at = (s: Sheet, lon: number, lat: number, h = 0): V3 => [(mx(lon) - s.cx) * K, h, (my(lat) - s.cy) * K];
+export const at = (s: Sheet, lon: number, lat: number, h = 0): V3 => [(mx(lon) - s.cx) * K, h, (my(lat) - s.cy) * K];
 
 // ------------------------------------------------------------------ camera
-type Cam = { pos: V3; look: V3; fov: number; roll?: number };
-type Key = Cam & { t: number };
-const camAt = (keys: Key[], u: number): Cam => {
+export type MapCam = { pos: V3; look: V3; fov: number; roll?: number };
+type Cam = MapCam;
+export type MapKey = Cam & { t: number };
+type Key = MapKey;
+export const mapCamAt = (keys: Key[], u: number): Cam => {
   let i = 0;
   while (i < keys.length - 2 && u >= keys[i + 1].t) i++;
   const a = keys[i], b = keys[Math.min(i + 1, keys.length - 1)];
   const k = b.t > a.t ? ease((u - a.t) / (b.t - a.t)) : 0;
   return { pos: mixV(a.pos, b.pos, k), look: mixV(a.look, b.look, k), fov: mix(a.fov, b.fov, k), roll: mix(a.roll ?? 0, b.roll ?? 0, k) };
 };
-const drift = (c: Cam, t: number, amp: number): Cam => {
+export const drift = (c: Cam, t: number, amp: number): Cam => {
   const d = Math.hypot(c.pos[0] - c.look[0], c.pos[1] - c.look[1], c.pos[2] - c.look[2]);
   const n = (a: number, b: number, p: number) => Math.sin(t * a + p) * 0.6 + Math.sin(t * b + p * 1.7) * 0.4;
   return { ...c, look: [c.look[0] + n(0.9, 1.9, 1) * amp * d, c.look[1], c.look[2] + n(0.8, 2.1, 3) * amp * d], roll: (c.roll ?? 0) + n(0.6, 1.3, 5) * amp * 20 };
@@ -87,7 +89,7 @@ const projector = (cam: Cam) => {
     return { x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H, s: d0 / dist, ok: v.z < 1 };
   };
 };
-type Proj = ReturnType<typeof projector>;
+export type Proj = ReturnType<typeof projector>;
 
 // ------------------------------------------------------------------ satellite textures (loaded before the canvas mounts)
 const texStore = new Map<string, THREE.Texture>();
@@ -136,7 +138,7 @@ const SANS = "Poppins, Helvetica, Arial, sans-serif";
 const SERIF = 'Georgia, "Times New Roman", serif';
 const CRIMSON = "#e0364a", IVORY = "#f4f1ea";
 
-const pathOf = (P: Proj, pts: V3[], close = false) => {
+export const pathOf = (P: Proj, pts: V3[], close = false) => {
   let d = "";
   pts.forEach((p, i) => {
     const q = P(p);
@@ -146,7 +148,7 @@ const pathOf = (P: Proj, pts: V3[], close = false) => {
 };
 const outline = (s: Sheet, k: keyof typeof GEO) => (GEO[k] as number[][]).map(([lo, la]) => at(s, lo, la));
 /** a glowing border: warm glow under a cream core, drawn on along its length */
-const Border: React.FC<{ P: Proj; pts: V3[]; grow?: number; close?: boolean; w?: number; color?: string }> = ({ P, pts, grow = 1, close = true, w = 3, color = "#f97316" }) => {
+export const Border: React.FC<{ P: Proj; pts: V3[]; grow?: number; close?: boolean; w?: number; color?: string }> = ({ P, pts, grow = 1, close = true, w = 3, color = "#f97316" }) => {
   const d = pathOf(P, pts, close);
   const dash = { pathLength: 1, strokeDasharray: 1, strokeDashoffset: 1 - cl(grow) };
   return (
@@ -157,7 +159,7 @@ const Border: React.FC<{ P: Proj; pts: V3[]; grow?: number; close?: boolean; w?:
   );
 };
 /** a dashed ring lying on the terrain: every dash is a ground-space quad, so dashes shrink with distance */
-const Ring: React.FC<{ P: Proj; c: V3; r: number; grow: number; spin?: number; n?: number; w?: number; color?: string }> = ({ P, c, r, grow, spin = 0, n = 44, w = 0.085, color = CRIMSON }) => {
+export const Ring: React.FC<{ P: Proj; c: V3; r: number; grow: number; spin?: number; n?: number; w?: number; color?: string }> = ({ P, c, r, grow, spin = 0, n = 44, w = 0.085, color = CRIMSON }) => {
   const dashes: string[] = [];
   const shown = Math.floor(cl(grow) * n);
   for (let i = 0; i < shown; i++) {
@@ -181,7 +183,7 @@ const Ring: React.FC<{ P: Proj; c: V3; r: number; grow: number; spin?: number; n
   );
 };
 /** a thin white route that rises off the map and lands on its target */
-const Route: React.FC<{ P: Proj; a: V3; b: V3; grow: number; lift?: number }> = ({ P, a, b, grow, lift = 0.22 }) => {
+export const Route: React.FC<{ P: Proj; a: V3; b: V3; grow: number; lift?: number }> = ({ P, a, b, grow, lift = 0.22 }) => {
   const len = Math.hypot(b[0] - a[0], b[2] - a[2]);
   const pts: V3[] = [];
   for (let i = 0; i <= 48; i++) {
@@ -201,7 +203,7 @@ const Route: React.FC<{ P: Proj; a: V3; b: V3; grow: number; lift?: number }> = 
   );
 };
 /** an upright pin: a dot on the terrain, a stem, and a boxed label that pops in */
-const Pin: React.FC<{ P: Proj; p: V3; text: string; k: number; color?: string; fg?: string; up?: number; size?: number }> = ({ P, p, text, k, color = "#3f5fd0", fg = "#fff", up = 46, size = 22 }) => {
+export const Pin: React.FC<{ P: Proj; p: V3; text: string; k: number; color?: string; fg?: string; up?: number; size?: number }> = ({ P, p, text, k, color = "#3f5fd0", fg = "#fff", up = 46, size = 22 }) => {
   if (k <= 0) return null;
   const q = P(p);
   const s = back(k);
@@ -214,12 +216,12 @@ const Pin: React.FC<{ P: Proj; p: V3; text: string; k: number; color?: string; f
   );
 };
 /** bold capitals in a slightly tilted black strip, stamped onto the map */
-const Strip: React.FC<{ x: number; y: number; text: string; k: number; rot?: number; size?: number; bg?: string; fg?: string }> = ({ x, y, text, k, rot = -3, size = 34, bg = "#0c0c10", fg = "#fff" }) =>
+export const Strip: React.FC<{ x: number; y: number; text: string; k: number; rot?: number; size?: number; bg?: string; fg?: string }> = ({ x, y, text, k, rot = -3, size = 34, bg = "#0c0c10", fg = "#fff" }) =>
   k <= 0 ? null : (
     <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${mix(1.5, 1, back(k))})`, opacity: cl(k * 4), background: bg, color: fg, font: `800 ${size}px ${SANS}`, letterSpacing: "0.04em", padding: "6px 18px 4px", whiteSpace: "nowrap", boxShadow: "0 10px 30px rgba(0,0,0,.6)" }}>{text}</div>
   );
 /** an ivory box with crimson text (dates, sources) */
-const Tag: React.FC<{ x: number; y: number; text: string; k: number; size?: number; inv?: boolean }> = ({ x, y, text, k, size = 30, inv }) =>
+export const Tag: React.FC<{ x: number; y: number; text: string; k: number; size?: number; inv?: boolean }> = ({ x, y, text, k, size = 30, inv }) =>
   k <= 0 ? null : (
     <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) translateY(${(1 - ease(k)) * 16}px)`, opacity: ease(k), background: inv ? "#c1272d" : IVORY, color: inv ? "#fff" : "#c1272d", font: `700 ${size}px ${SANS}`, padding: "6px 16px 4px", whiteSpace: "nowrap", boxShadow: "0 8px 24px rgba(0,0,0,.5)" }}>{text}</div>
   );
@@ -238,14 +240,14 @@ const Words: React.FC<{ x: number; y: number; words: [string, number, boolean?][
 );
 
 // ------------------------------------------------------------------ the frame: graded terrain + drawn layers + type
-type Shot = { sheet: Sheet; cam: Cam; wash: string; washK: number; filter: string; svg: (P: Proj) => React.ReactNode; html: (P: Proj) => React.ReactNode };
+export type Shot = { sheet: Sheet; cam: Cam; wash: string; washK: number; filter: string; svg: (P: Proj) => React.ReactNode; html: (P: Proj) => React.ReactNode };
 export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
   const P = projector(sh.cam);
   return (
     <AbsoluteFill style={{ background: "#050406" }}>
       <ThreeCanvas key={id} width={W} height={H} flat style={{ position: "absolute", inset: 0, filter: sh.filter }}>
         <CamSet cam={sh.cam} />
-        {sh.sheet === GULF ? <Terrain s={WORLD} o={GULF} y={-0.02} /> : null}
+        {sh.sheet !== WORLD ? <Terrain s={WORLD} o={sh.sheet} y={-0.02} /> : null}
         <Terrain s={sh.sheet} />
       </ThreeCanvas>
       {/* the colour wash that makes the look: dark charcoal or deep crimson, multiplied over the terrain */}
@@ -266,14 +268,14 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
     </AbsoluteFill>
   );
 };
-const Header: React.FC<{ text: string; k: number }> = ({ text, k }) => (
+export const Header: React.FC<{ text: string; k: number }> = ({ text, k }) => (
   <div style={{ position: "absolute", left: 120, top: 176, font: `italic 700 50px ${SERIF}`, color: IVORY, opacity: ease(k), letterSpacing: "0.02em", textShadow: "0 4px 22px rgba(0,0,0,.9)", transform: `translateY(${(1 - ease(k)) * -12}px)` }}>{text}</div>
 );
-const Slug: React.FC<{ text: string }> = ({ text }) => (
+export const MapSlug: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", right: 120, top: 164, font: '700 25px "Courier New", Courier, monospace', letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
 );
-const CHARCOAL = "grayscale(0.9) contrast(1.35) brightness(1.05)";
-const BLOOD = "grayscale(0.55) contrast(1.22) brightness(0.86)";
+export const CHARCOAL = "grayscale(0.9) contrast(1.35) brightness(1.05)";
+export const BLOOD = "grayscale(0.55) contrast(1.22) brightness(0.86)";
 
 // A: diplomatic pressure --------------------------------------------------------------------------------
 const BAGHDAD_W = at(WORLD, 44.4, 33.3);
@@ -287,7 +289,7 @@ const CAPITALS: { name: string; p: V3; t: number; red?: boolean }[] = [
 ];
 const shotA = (u: number, t: number): Shot => {
   const cam = drift(
-    camAt(
+    mapCamAt(
       [
         { t: 0, pos: [-2, 31, 20], look: [-2, 0, -0.5], fov: 34, roll: -2 },
         { t: 2.4, pos: [1.5, 27, 17.5], look: [2, 0, -0.8], fov: 33, roll: 1 },
@@ -320,7 +322,7 @@ const shotA = (u: number, t: number): Shot => {
         ))}
         <Pin P={P} p={BAGHDAD_W} text="Baghdad" k={(u - 2.3) / 0.3} color="#0c0c10" up={62} size={26} />
         <Tag x={P(BAGHDAD_W).x + 210} y={P(BAGHDAD_W).y - 14} text="Diplomatic pressure" k={(u - 3.0) / 0.35} size={26} />
-        <Slug text="ARCHIVE 04 // AUG 1990 - JAN 1991" />
+        <MapSlug text="ARCHIVE 04 // AUG 1990 - JAN 1991" />
       </>
     ),
   };
@@ -330,7 +332,7 @@ const shotA = (u: number, t: number): Shot => {
 const IRAQ_C = at(GULF, 43.9, 33.1);
 export const shotB = (u: number, t: number): Shot => {
   const cam = drift(
-    camAt(
+    mapCamAt(
       [
         { t: 0, pos: [IRAQ_C[0] + 0.3, 5.4, IRAQ_C[2] + 3.6], look: [IRAQ_C[0], 0, IRAQ_C[2] + 0.1], fov: 34, roll: -4 },
         { t: 2.2, pos: [IRAQ_C[0] - 0.2, 4.7, IRAQ_C[2] + 3.2], look: [IRAQ_C[0], 0, IRAQ_C[2] + 0.1], fov: 33, roll: -1 },
@@ -359,7 +361,7 @@ export const shotB = (u: number, t: number): Shot => {
         <Strip x={P(IRAQ_C).x} y={P(IRAQ_C).y - 10} text="IRAQ" k={(u - 0.15) / 0.25} size={40} />
         <Strip x={520} y={742} text="ECONOMIC SANCTIONS" k={(u - 0.55) / 0.25} rot={-4} size={50} bg={IVORY} fg="#c1272d" />
         <Tag x={500} y={826} text="UN Resolution 661 · 6 Aug 1990" k={(u - 1.0) / 0.3} size={24} inv />
-        <Slug text="ARCHIVE 05 // EMBARGO" />
+        <MapSlug text="ARCHIVE 05 // EMBARGO" />
       </>
     ),
   };
@@ -376,7 +378,7 @@ const BORDER_S: V3[] = [[39.2, 32.15], [40.4, 31.95], [42.08, 31.1], [44.72, 29.
 export const shotC = (u: number, t: number): Shot => {
   const f = at(GULF, 46.2, 28.5);
   const cam = drift(
-    camAt(
+    mapCamAt(
       [
         { t: 0, pos: [f[0] - 1.1, 1.25, f[2] + 2.0], look: [f[0] - 0.5, 0, f[2] - 0.1], fov: 36, roll: 3 },
         { t: 3.7, pos: [f[0] + 0.1, 1.55, f[2] + 2.5], look: [f[0] + 0.35, 0, f[2] - 0.35], fov: 34, roll: -1 },
@@ -415,7 +417,7 @@ export const shotC = (u: number, t: number): Shot => {
         ))}
         <Pin P={P} p={at(GULF, 44.4, 33.3)} text="Iraq" k={(u - 0.2) / 0.3} color="#0c0c10" up={30} />
         <Strip x={1340} y={760} text="35-NATION COALITION" k={(u - 2.3) / 0.25} rot={-3} size={46} bg="#f2c23a" fg="#14100c" />
-        <Slug text="ARCHIVE 06 // SAUDI BORDER" />
+        <MapSlug text="ARCHIVE 06 // SAUDI BORDER" />
       </>
     ),
   };
@@ -425,7 +427,7 @@ export const shotC = (u: number, t: number): Shot => {
 const shotD = (u: number, t: number): Shot => {
   const f = at(GULF, 45.6, 31.2);
   const cam = drift(
-    camAt(
+    mapCamAt(
       [
         { t: 0, pos: [f[0] - 1.2, 2.5, f[2] + 4.6], look: [f[0], 0, f[2]], fov: 36, roll: -5 },
         { t: 4.5, pos: [f[0] - 0.4, 3.0, f[2] + 4.0], look: [f[0], 0, f[2]], fov: 34, roll: -2 },
@@ -469,7 +471,7 @@ const shotD = (u: number, t: number): Shot => {
             ["No", 5.0], ["attempt", 5.3], ["to", 5.9], ["back down", 6.2, true], ["or", 7.2], ["defuse", 7.5, true], ["the", 8.1], ["situation.", 8.3],
           ]}
         />
-        <Slug text="ARCHIVE 07 // BAGHDAD" />
+        <MapSlug text="ARCHIVE 07 // BAGHDAD" />
       </>
     ),
   };
@@ -498,7 +500,7 @@ export const GulfMapFilm: React.FC<{ audio?: boolean }> = ({ audio = true }) => 
 export const shotTitle = (u: number, t: number): Shot => {
   const f = at(GULF, 45.0, 31.5);
   const cam = drift(
-    camAt(
+    mapCamAt(
       [
         { t: 0, pos: [f[0] + 0.8, 4.6, f[2] + 4.4], look: [f[0], 0, f[2]], fov: 34, roll: 4 },
         { t: 4, pos: [f[0] + 0.2, 3.6, f[2] + 3.6], look: [f[0], 0, f[2]], fov: 33, roll: 1 },
@@ -532,7 +534,7 @@ export const shotTitle = (u: number, t: number): Shot => {
           <div style={{ font: `700 112px ${SERIF}`, letterSpacing: "0.01em", lineHeight: 1.1 }}>{line1.map(([w, a], i) => word(w, a, i, w === "back" || w === "down"))}</div>
           <div style={{ font: `italic 400 58px ${SERIF}`, marginTop: 18 }}>{line2.map(([w, a], i) => word(w, a, i))}</div>
         </div>
-        <Slug text="CHAPTER 01 // THE QUESTION" />
+        <MapSlug text="CHAPTER 01 // THE QUESTION" />
       </>
     ),
   };
@@ -543,7 +545,7 @@ export type MapLabels = { slug?: string; strip?: string; tag?: string; at?: [num
 export const shotIran = (u: number, t: number, o: MapLabels = {}): Shot => {
   const f = at(GULF, 46.6, 33.2);
   const cam = drift(
-    camAt(
+    mapCamAt(
       [
         { t: 0, pos: [f[0] - 0.6, 2.6, f[2] + 3.3], look: [f[0], 0, f[2]], fov: 36, roll: -5 },
         { t: 2.1, pos: [f[0] + 0.2, 2.2, f[2] + 2.9], look: [f[0] + 0.1, 0, f[2] - 0.1], fov: 34, roll: -2 },
@@ -583,7 +585,7 @@ export const shotIran = (u: number, t: number, o: MapLabels = {}): Shot => {
         <Strip x={P(at(GULF, 43.3, 32.8)).x} y={P(at(GULF, 43.3, 32.8)).y} text="IRAQ" k={(u - 0.1) / 0.25} size={40} />
         <Strip x={P(at(GULF, 51.5, 33.0)).x} y={P(at(GULF, 51.5, 33.0)).y} text="IRAN" k={(u - 0.9) / 0.25} rot={3} size={40} />
         <Tag x={1380} y={760} text={"Iran\u2013Iraq War · 1980\u20131988"} k={(u - 1.1) / 0.3} size={34} />
-        <Slug text={o.slug ?? "ARCHIVE 08 // THE LAST WAR"} />
+        <MapSlug text={o.slug ?? "ARCHIVE 08 // THE LAST WAR"} />
       </>
     ),
   };
@@ -598,7 +600,7 @@ const RUMAILA: V3[] = Array.from({ length: 20 }, (_, i) => {
 export const shotOil = (u: number, t: number, o: MapLabels = {}): Shot => {
   const f = at(GULF, 47.5, 30.0);
   const cam = drift(
-    camAt(
+    mapCamAt(
       [
         { t: 0, pos: [f[0] - 0.2, 0.85, f[2] + 1.0], look: [f[0], 0, f[2] - 0.03], fov: 36, roll: 5 },
         { t: 3.1, pos: [f[0] + 0.03, 0.7, f[2] + 0.82], look: [f[0], 0, f[2] - 0.05], fov: 34, roll: 2 },
@@ -636,7 +638,7 @@ export const shotOil = (u: number, t: number, o: MapLabels = {}): Shot => {
         <Strip x={P(at(GULF, 47.75, 29.3)).x} y={P(at(GULF, 47.75, 29.3)).y} text="KUWAIT" k={(u - 0.3) / 0.25} rot={3} size={38} />
         <Strip x={o.at?.[0] ?? 1300} y={o.at?.[1] ?? 300} text={o.strip ?? "\u201CSTOLEN OIL\u201D"} k={(u - 1.5) / 0.25} rot={-4} size={54} bg="#c1272d" fg="#fff" />
         <Tag x={o.at?.[0] ?? 1300} y={(o.at?.[1] ?? 300) + 72} text={o.tag ?? "Iraq\u2019s accusation \u00B7 July 1990"} k={(u - 1.8) / 0.3} size={30} />
-        <Slug text={o.slug ?? "ARCHIVE 12 // THE BORDER FIELD"} />
+        <MapSlug text={o.slug ?? "ARCHIVE 12 // THE BORDER FIELD"} />
       </>
     ),
   };
@@ -645,7 +647,7 @@ export const shotOil = (u: number, t: number, o: MapLabels = {}): Shot => {
 export const shotConquest = (u: number, t: number, o: MapLabels = {}): Shot => {
   const f = at(GULF, 47.5, 29.6);
   const cam = drift(
-    camAt(
+    mapCamAt(
       [
         { t: 0, pos: [f[0] - 0.5, 1.9, f[2] + 1.5], look: [f[0], 0, f[2] - 0.15], fov: 36, roll: -6 },
         { t: 1.6, pos: [f[0] + 0.05, 0.8, f[2] + 0.95], look: [f[0] + 0.05, 0, f[2] - 0.02], fov: 34, roll: -2 },
@@ -682,7 +684,7 @@ export const shotConquest = (u: number, t: number, o: MapLabels = {}): Shot => {
         <Strip x={P(at(GULF, 45.9, 30.9)).x} y={P(at(GULF, 45.9, 30.9)).y} text="IRAQ" k={u / 0.25} size={38} />
         <Strip x={1240} y={330} text={o.strip ?? "CONQUERED"} k={(u - 1.7) / 0.22} rot={-5} size={84} bg="#c1272d" fg="#fff" />
         <Tag x={1240} y={430} text={o.tag ?? "2\u20134 August 1990 \u00B7 about two days"} k={(u - 2.0) / 0.3} size={32} />
-        <Slug text={o.slug ?? "ARCHIVE 14 // KUWAIT"} />
+        <MapSlug text={o.slug ?? "ARCHIVE 14 // KUWAIT"} />
       </>
     ),
   };

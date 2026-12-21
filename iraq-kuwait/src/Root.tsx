@@ -11,12 +11,19 @@ import { GulfMapFilm, MAP_FRAMES } from "./gulf/MapFilm";
 import { GulfLook } from "./gulf/Look";
 import { SUB } from "./inkbeat/core/frame";
 import { KuwaitFilm, PARTS, partFrames } from "./kuwait/KuwaitFilm";
+import { CastSheet, FILMS, FilmPlayer, filmFrames } from "./films/Film";
 
 // DemoHero: a low hero framing with foreground props. Demo: one still. Demo-<mood>: the same frame in each act light. DemoWide: the whole set.
 // DemoCast: the three example characters in a row (a landscape family sheet).
 // DemoMove: a 3 s beat-rig move (sharp). DemoMoveSub: the same at SUB × fps for motion blur (average with ffmpeg tmix).
 export const Root: React.FC = () => (
   <>
+    {Object.keys(FILMS).map((id) => (
+      <Composition key={id} id={`F-${id}`} component={FilmPlayer} durationInFrames={filmFrames(id)} fps={30} width={1920} height={1080} defaultProps={{ film: id }} />
+    ))}
+    <Composition id="CastA" component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ from: 0 }} />
+    <Composition id="CastB" component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ from: 7 }} />
+    <Composition id="CastC" component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ from: 14 }} />
     {PARTS.slice(0, 4).map((_, i) => (
       <Composition key={`K${i}`} id={`KPart${i + 1}`} component={KuwaitFilm} durationInFrames={partFrames(i)} fps={30} width={1920} height={1080} defaultProps={{ part: i, audio: true }} />
     ))}
