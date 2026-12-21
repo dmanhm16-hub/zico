@@ -241,7 +241,7 @@ const hallShot = (sp: HallSpec, u: number, t: number, reg: Reg, len: number): Sh
         <M g={boxG(5.4, 0.08, 0.9)} c="#4a3426" tex="wood" p={[0, 0.66, 0.15]} />
         <DeskLamp p={[-2.2, 0.7, 0.2]} yaw={0.3} power={6} />
         <DeskLamp p={[2.2, 0.7, 0.2]} yaw={2.8} power={6} />
-        {sp.stamp ? <Stamp text={sp.stamp.text} p={[1.05, 0.36, 0.55]} w={1.6} k={(u - sp.stamp.at) / 0.25} roll={-0.06} /> : null}
+        {sp.stamp ? <Stamp text={sp.stamp.text} p={[0.98, 0.66, 0.6]} w={1.4} k={(u - sp.stamp.at) / 0.25} roll={-0.06} /> : null}
       </>
     ),
     overlay: lower(sp, u),
