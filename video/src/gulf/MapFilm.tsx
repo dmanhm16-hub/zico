@@ -22,38 +22,38 @@ export const MAP_FRAMES = Math.round(T1 * FPS) - MAP_START;
 export const CUTS = [T0, 20.3667, 22.5667, 26.2, T1];
 const W = 1920, H = 1080;
 
-const cl = (x: number) => Math.max(0, Math.min(1, x));
-const ease = (x: number) => {
+export const cl = (x: number) => Math.max(0, Math.min(1, x));
+export const ease = (x: number) => {
   const t = cl(x);
   return t * t * (3 - 2 * t);
 };
-const back = (x: number) => {
+export const back = (x: number) => {
   const t = cl(x);
   return 1 + 2.2 * Math.pow(t - 1, 3) + 1.2 * Math.pow(t - 1, 2);
 };
-const mix = (a: number, b: number, k: number) => a + (b - a) * k;
-const mixV = (a: V3, b: V3, k: number): V3 => [mix(a[0], b[0], k), mix(a[1], b[1], k), mix(a[2], b[2], k)];
+export const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+export const mixV = (a: V3, b: V3, k: number): V3 => [mix(a[0], b[0], k), mix(a[1], b[1], k), mix(a[2], b[2], k)];
 
 // ------------------------------------------------------------------ geography (web mercator, like the tiles)
-const K = 80; // world units per full map width
-const mx = (lon: number) => (lon + 180) / 360;
-const my = (lat: number) => (1 - Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / Math.PI) / 2;
-type Sheet = { file: string; x0: number; x1: number; y0: number; y1: number; cx: number; cy: number };
+export const K = 80; // world units per full map width
+export const mx = (lon: number) => (lon + 180) / 360;
+export const my = (lat: number) => (1 - Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / Math.PI) / 2;
+export type Sheet = { file: string; x0: number; x1: number; y0: number; y1: number; cx: number; cy: number };
 export const GULF: Sheet = { file: "maps/gulf_sat.jpg", x0: 72 / 128, x1: 88 / 128, y0: 44 / 128, y1: 60 / 128, cx: mx(45), cy: my(30.5) };
 export const WORLD: Sheet = { file: "maps/world_sat.jpg", x0: 0, x1: 1, y0: 2 / 16, y1: 10 / 16, cx: mx(-12), cy: my(38) };
-const at = (s: Sheet, lon: number, lat: number, h = 0): V3 => [(mx(lon) - s.cx) * K, h, (my(lat) - s.cy) * K];
+export const at = (s: Sheet, lon: number, lat: number, h = 0): V3 => [(mx(lon) - s.cx) * K, h, (my(lat) - s.cy) * K];
 
 // ------------------------------------------------------------------ camera
-type Cam = { pos: V3; look: V3; fov: number; roll?: number };
-type Key = Cam & { t: number };
-const camAt = (keys: Key[], u: number): Cam => {
+export type Cam = { pos: V3; look: V3; fov: number; roll?: number };
+export type Key = Cam & { t: number };
+export const camAt = (keys: Key[], u: number): Cam => {
   let i = 0;
   while (i < keys.length - 2 && u >= keys[i + 1].t) i++;
   const a = keys[i], b = keys[Math.min(i + 1, keys.length - 1)];
   const k = b.t > a.t ? ease((u - a.t) / (b.t - a.t)) : 0;
   return { pos: mixV(a.pos, b.pos, k), look: mixV(a.look, b.look, k), fov: mix(a.fov, b.fov, k), roll: mix(a.roll ?? 0, b.roll ?? 0, k) };
 };
-const drift = (c: Cam, t: number, amp: number): Cam => {
+export const drift = (c: Cam, t: number, amp: number): Cam => {
   const d = Math.hypot(c.pos[0] - c.look[0], c.pos[1] - c.look[1], c.pos[2] - c.look[2]);
   const n = (a: number, b: number, p: number) => Math.sin(t * a + p) * 0.6 + Math.sin(t * b + p * 1.7) * 0.4;
   return { ...c, look: [c.look[0] + n(0.9, 1.9, 1) * amp * d, c.look[1], c.look[2] + n(0.8, 2.1, 3) * amp * d], roll: (c.roll ?? 0) + n(0.6, 1.3, 5) * amp * 20 };
@@ -70,13 +70,13 @@ const setCam = (c: THREE.PerspectiveCamera, cam: Cam) => {
   c.updateProjectionMatrix();
   c.updateMatrixWorld(true);
 };
-const CamSet: React.FC<{ cam: Cam }> = ({ cam }) => {
+export const CamSet: React.FC<{ cam: Cam }> = ({ cam }) => {
   const { camera } = useThree();
   setCam(camera as THREE.PerspectiveCamera, cam);
   return null;
 };
 /** screen position (px) of a point on the terrain, and its distance scale (1 at the look point) */
-const projector = (cam: Cam) => {
+export const projector = (cam: Cam) => {
   const c = new THREE.PerspectiveCamera();
   setCam(c, cam);
   const d0 = new THREE.Vector3(...cam.pos).distanceTo(new THREE.Vector3(...cam.look));
@@ -87,7 +87,7 @@ const projector = (cam: Cam) => {
     return { x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H, s: d0 / dist, ok: v.z < 1 };
   };
 };
-type Proj = ReturnType<typeof projector>;
+export type Proj = ReturnType<typeof projector>;
 
 // ------------------------------------------------------------------ satellite textures (loaded before the canvas mounts)
 const texStore = new Map<string, THREE.Texture>();
@@ -121,7 +121,7 @@ export const useSheets = (sheets: Sheet[]) => {
   }, []);
   return ok;
 };
-const Terrain: React.FC<{ s: Sheet; o?: Sheet; y?: number }> = ({ s, o = s, y = 0 }) => {
+export const Terrain: React.FC<{ s: Sheet; o?: Sheet; y?: number }> = ({ s, o = s, y = 0 }) => {
   const w = (s.x1 - s.x0) * K, h = (s.y1 - s.y0) * K;
   return (
     <mesh rotation={[-Math.PI / 2, 0, 0]} position={[((s.x0 + s.x1) / 2 - o.cx) * K, y, ((s.y0 + s.y1) / 2 - o.cy) * K]}>
@@ -132,11 +132,11 @@ const Terrain: React.FC<{ s: Sheet; o?: Sheet; y?: number }> = ({ s, o = s, y = 
 };
 
 // ------------------------------------------------------------------ drawn layers
-const SANS = "Poppins, Helvetica, Arial, sans-serif";
+export const SANS = "Poppins, Helvetica, Arial, sans-serif";
 const SERIF = 'Georgia, "Times New Roman", serif';
-const CRIMSON = "#e0364a", IVORY = "#f4f1ea";
+export const CRIMSON = "#e0364a", IVORY = "#f4f1ea";
 
-const pathOf = (P: Proj, pts: V3[], close = false) => {
+export const pathOf = (P: Proj, pts: V3[], close = false) => {
   let d = "";
   pts.forEach((p, i) => {
     const q = P(p);
@@ -144,9 +144,9 @@ const pathOf = (P: Proj, pts: V3[], close = false) => {
   });
   return d + (close ? "Z" : "");
 };
-const outline = (s: Sheet, k: keyof typeof GEO) => (GEO[k] as number[][]).map(([lo, la]) => at(s, lo, la));
+export const outline = (s: Sheet, k: keyof typeof GEO) => (GEO[k] as number[][]).map(([lo, la]) => at(s, lo, la));
 /** a glowing border: warm glow under a cream core, drawn on along its length */
-const Border: React.FC<{ P: Proj; pts: V3[]; grow?: number; close?: boolean; w?: number; color?: string }> = ({ P, pts, grow = 1, close = true, w = 3, color = "#f97316" }) => {
+export const Border: React.FC<{ P: Proj; pts: V3[]; grow?: number; close?: boolean; w?: number; color?: string }> = ({ P, pts, grow = 1, close = true, w = 3, color = "#f97316" }) => {
   const d = pathOf(P, pts, close);
   const dash = { pathLength: 1, strokeDasharray: 1, strokeDashoffset: 1 - cl(grow) };
   return (
@@ -157,7 +157,7 @@ const Border: React.FC<{ P: Proj; pts: V3[]; grow?: number; close?: boolean; w?:
   );
 };
 /** a dashed ring lying on the terrain: every dash is a ground-space quad, so dashes shrink with distance */
-const Ring: React.FC<{ P: Proj; c: V3; r: number; grow: number; spin?: number; n?: number; w?: number; color?: string }> = ({ P, c, r, grow, spin = 0, n = 44, w = 0.085, color = CRIMSON }) => {
+export const Ring: React.FC<{ P: Proj; c: V3; r: number; grow: number; spin?: number; n?: number; w?: number; color?: string }> = ({ P, c, r, grow, spin = 0, n = 44, w = 0.085, color = CRIMSON }) => {
   const dashes: string[] = [];
   const shown = Math.floor(cl(grow) * n);
   for (let i = 0; i < shown; i++) {
@@ -181,7 +181,7 @@ const Ring: React.FC<{ P: Proj; c: V3; r: number; grow: number; spin?: number; n
   );
 };
 /** a thin white route that rises off the map and lands on its target */
-const Route: React.FC<{ P: Proj; a: V3; b: V3; grow: number; lift?: number }> = ({ P, a, b, grow, lift = 0.22 }) => {
+export const Route: React.FC<{ P: Proj; a: V3; b: V3; grow: number; lift?: number }> = ({ P, a, b, grow, lift = 0.22 }) => {
   const len = Math.hypot(b[0] - a[0], b[2] - a[2]);
   const pts: V3[] = [];
   for (let i = 0; i <= 48; i++) {
@@ -201,7 +201,7 @@ const Route: React.FC<{ P: Proj; a: V3; b: V3; grow: number; lift?: number }> = 
   );
 };
 /** an upright pin: a dot on the terrain, a stem, and a boxed label that pops in */
-const Pin: React.FC<{ P: Proj; p: V3; text: string; k: number; color?: string; fg?: string; up?: number; size?: number }> = ({ P, p, text, k, color = "#3f5fd0", fg = "#fff", up = 46, size = 22 }) => {
+export const Pin: React.FC<{ P: Proj; p: V3; text: string; k: number; color?: string; fg?: string; up?: number; size?: number }> = ({ P, p, text, k, color = "#3f5fd0", fg = "#fff", up = 46, size = 22 }) => {
   if (k <= 0) return null;
   const q = P(p);
   const s = back(k);
@@ -214,17 +214,17 @@ const Pin: React.FC<{ P: Proj; p: V3; text: string; k: number; color?: string; f
   );
 };
 /** bold capitals in a slightly tilted black strip, stamped onto the map */
-const Strip: React.FC<{ x: number; y: number; text: string; k: number; rot?: number; size?: number; bg?: string; fg?: string }> = ({ x, y, text, k, rot = -3, size = 34, bg = "#0c0c10", fg = "#fff" }) =>
+export const Strip: React.FC<{ x: number; y: number; text: string; k: number; rot?: number; size?: number; bg?: string; fg?: string }> = ({ x, y, text, k, rot = -3, size = 34, bg = "#0c0c10", fg = "#fff" }) =>
   k <= 0 ? null : (
     <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${mix(1.5, 1, back(k))})`, opacity: cl(k * 4), background: bg, color: fg, font: `800 ${size}px ${SANS}`, letterSpacing: "0.04em", padding: "6px 18px 4px", whiteSpace: "nowrap", boxShadow: "0 10px 30px rgba(0,0,0,.6)" }}>{text}</div>
   );
 /** an ivory box with crimson text (dates, sources) */
-const Tag: React.FC<{ x: number; y: number; text: string; k: number; size?: number; inv?: boolean }> = ({ x, y, text, k, size = 30, inv }) =>
+export const Tag: React.FC<{ x: number; y: number; text: string; k: number; size?: number; inv?: boolean }> = ({ x, y, text, k, size = 30, inv }) =>
   k <= 0 ? null : (
     <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) translateY(${(1 - ease(k)) * 16}px)`, opacity: ease(k), background: inv ? "#c1272d" : IVORY, color: inv ? "#fff" : "#c1272d", font: `700 ${size}px ${SANS}`, padding: "6px 16px 4px", whiteSpace: "nowrap", boxShadow: "0 8px 24px rgba(0,0,0,.5)" }}>{text}</div>
   );
 /** words that appear one by one on their spoken moment; key words snap into inverted boxes */
-const Words: React.FC<{ x: number; y: number; words: [string, number, boolean?][]; u: number; size?: number; width?: number }> = ({ x, y, words, u, size = 56, width = 900 }) => (
+export const Words: React.FC<{ x: number; y: number; words: [string, number, boolean?][]; u: number; size?: number; width?: number }> = ({ x, y, words, u, size = 56, width = 900 }) => (
   <div style={{ position: "absolute", left: x, top: y, width, display: "flex", flexWrap: "wrap", gap: `${size * 0.16}px ${size * 0.3}px`, font: `700 ${size}px ${SANS}`, lineHeight: 1.18, textShadow: "0 3px 16px rgba(0,0,0,.8)" }}>
     {words.map(([w, t, hot], i) => {
       const k = cl((u - t) / 0.16);
@@ -238,7 +238,7 @@ const Words: React.FC<{ x: number; y: number; words: [string, number, boolean?][
 );
 
 // ------------------------------------------------------------------ the frame: graded terrain + drawn layers + type
-type Shot = { sheet: Sheet; cam: Cam; wash: string; washK: number; filter: string; svg: (P: Proj) => React.ReactNode; html: (P: Proj) => React.ReactNode };
+export type Shot = { sheet: Sheet; cam: Cam; wash: string; washK: number; filter: string; svg: (P: Proj) => React.ReactNode; html: (P: Proj) => React.ReactNode };
 export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
   const P = projector(sh.cam);
   return (
@@ -265,14 +265,14 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
     </AbsoluteFill>
   );
 };
-const Header: React.FC<{ text: string; k: number }> = ({ text, k }) => (
+export const Header: React.FC<{ text: string; k: number }> = ({ text, k }) => (
   <div style={{ position: "absolute", left: 120, top: 176, font: `italic 700 50px ${SERIF}`, color: IVORY, opacity: ease(k), letterSpacing: "0.02em", textShadow: "0 4px 22px rgba(0,0,0,.9)", transform: `translateY(${(1 - ease(k)) * -12}px)` }}>{text}</div>
 );
-const Slug: React.FC<{ text: string }> = ({ text }) => (
+export const Slug: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", right: 120, top: 164, font: '700 25px "Courier New", Courier, monospace', letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
 );
-const CHARCOAL = "grayscale(0.9) contrast(1.35) brightness(1.05)";
-const BLOOD = "grayscale(0.55) contrast(1.22) brightness(0.86)";
+export const CHARCOAL = "grayscale(0.9) contrast(1.35) brightness(1.05)";
+export const BLOOD = "grayscale(0.55) contrast(1.22) brightness(0.86)";
 
 // A: diplomatic pressure --------------------------------------------------------------------------------
 const BAGHDAD_W = at(WORLD, 44.4, 33.3);

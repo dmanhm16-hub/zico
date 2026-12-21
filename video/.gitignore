@@ -6,3 +6,5 @@ public/maps/*.jpg
 public/music.wav
 public/sfx.wav
 public/kuwait_mix.wav
+build2/
+public/ep/*/mix.wav
