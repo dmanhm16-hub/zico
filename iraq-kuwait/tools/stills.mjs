@@ -6,7 +6,7 @@ import { openBrowser, renderStill, selectComposition } from "@remotion/renderer"
 
 const [outDir, scaleArg, ...jobs] = process.argv.slice(2);
 const scale = Number(scaleArg);
-const serveUrl = path.resolve("build");
+const serveUrl = path.resolve(process.env.BUILD ?? "build");
 fs.mkdirSync(outDir, { recursive: true });
 const browser = await openBrowser("chrome", {
   browserExecutable: process.env.CHROME ?? "/usr/bin/google-chrome",

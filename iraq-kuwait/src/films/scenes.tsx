@@ -241,7 +241,7 @@ const hallShot = (sp: HallSpec, u: number, t: number, reg: Reg, len: number): Sh
         <M g={boxG(5.4, 0.08, 0.9)} c="#4a3426" tex="wood" p={[0, 0.66, 0.15]} />
         <DeskLamp p={[-2.2, 0.7, 0.2]} yaw={0.3} power={6} />
         <DeskLamp p={[2.2, 0.7, 0.2]} yaw={2.8} power={6} />
-        {sp.stamp ? <Stamp text={sp.stamp.text} p={[0, 0.32, 0.52]} w={1.9} k={(u - sp.stamp.at) / 0.25} roll={-0.06} /> : null}
+        {sp.stamp ? <Stamp text={sp.stamp.text} p={[1.05, 0.36, 0.55]} w={1.6} k={(u - sp.stamp.at) / 0.25} roll={-0.06} /> : null}
       </>
     ),
     overlay: lower(sp, u),
@@ -358,6 +358,7 @@ const convoyShot = (sp: ConvoySpec, u: number, t: number, reg: Reg, len: number)
         ) : null}
         <pointLight position={[0, 3.5, 2]} color="#9fb4ff" intensity={8} distance={12} decay={2} />
         <Shafts from={[-5, 6, -6]} to={[0, 0, -2 + Math.sin(u * 0.8) * 2]} w={1.2} color="#cfe0ff" op={0.08} n={2} />
+        {troops.length ? <pointLight position={[0.6, 2.6, 4.6]} color="#ffd0a0" intensity={14} distance={8} decay={2} /> : null}
         {troops.map((tr, i) => (
           <Cutout key={i} sprite={tr.a.sprite} p={tr.p ?? [1.7, 0, 2.2 - i * 1.2]} h={1.8} cam={cam.pos} lit flip={(tr.p ?? [1.7])[0] > 0} squash={tr.a.squash} tilt={tr.a.tilt} hop={tr.a.hop} />
         ))}
