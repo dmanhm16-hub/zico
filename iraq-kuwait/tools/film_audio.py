@@ -20,7 +20,8 @@ music_db = float(sys.argv[4]) if len(sys.argv) > 4 else -4.0
 F = json.load(open(f"src/films/{film}.json"))
 LEN = F["len"]
 SHOTS = F["shots"]
-VO = f"public/films/{film}.mp3"
+import os
+VO = os.environ.get("VO", f"public/films/{film}.mp3")
 OUT = f"out/{film}"
 
 # ------------------------------------------------------------------ cues from the shot list
