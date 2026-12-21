@@ -398,6 +398,8 @@ export const SHEETS: Record<string, Sheet> = {
   crimea: sheet("maps/crimea_sat.jpg", 68, 83, 38, 53),
   cuba: sheet("maps/cuba_sat.jpg", 28, 43, 48, 63),
   afghan: sheet("maps/afghan_sat.jpg", 80, 95, 43, 58),
+  eastasia: sheet("maps/eastasia_sat.jpg", 98, 113, 46, 61),
+  europe: sheet("maps/europe_sat.jpg", 60, 75, 36, 51),
 };
 const KD = 80 / 360; // world units per degree of longitude
 const country = (P: Proj, s: Sheet, c: string) => (COUNTRIES[c] ?? []).map((ring) => pathOf(P, ring.map(([lo, la]) => at(s, lo, la)), true)).join("");

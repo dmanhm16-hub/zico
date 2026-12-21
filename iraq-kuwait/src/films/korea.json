@@ -1,0 +1,1186 @@
+{
+ "id": "korea",
+ "len": 52.35,
+ "music": {
+  "hit": 39.26,
+  "beat": 20.41
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "convoy",
+   "ground": "#3a3e44",
+   "tank": "#4f5a3c",
+   "fires": true,
+   "n": 5,
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "low",
+     1.4
+    ]
+   ],
+   "slug": "ARCHIVE 01 // 1950",
+   "lts": [
+    [
+     "25 June 1950",
+     "KOREA",
+     0.3,
+     2.6
+    ]
+   ]
+  },
+  {
+   "s": 2.83,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    127.2,
+    38.0
+   ],
+   "h": 1.3,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "f": [
+      127.0,
+      38.4
+     ],
+     "h": 1.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.5,
+     "f": [
+      127.0,
+      37.8
+     ],
+     "h": 1.1,
+     "dx": 0.04,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "nkorea",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0.1
+    },
+    {
+     "c": "skorea",
+     "color": "#3f5fd0",
+     "op": 0.3,
+     "at": 0.1
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       124.6,
+       38.0
+      ],
+      [
+       129.0,
+       38.0
+      ]
+     ],
+     "at": 0.3,
+     "dur": 0.8,
+     "color": "#f4f1ea",
+     "w": 3
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      126.6,
+      38.7
+     ],
+     "b": [
+      126.95,
+      37.65
+     ],
+     "at": 1.3,
+     "dur": 1.2
+    },
+    {
+     "a": [
+      127.3,
+      38.8
+     ],
+     "b": [
+      127.5,
+      37.5
+     ],
+     "at": 1.5,
+     "dur": 1.2
+    },
+    {
+     "a": [
+      128.2,
+      38.6
+     ],
+     "b": [
+      128.6,
+      37.4
+     ],
+     "at": 1.7,
+     "dur": 1.2
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      126.98,
+      37.57
+     ],
+     "text": "Seoul",
+     "at": 0.6,
+     "up": 70,
+     "size": 28
+    }
+   ],
+   "strips": [
+    {
+     "p": [
+      126.6,
+      39.7
+     ],
+     "text": "NORTH KOREA",
+     "at": 0.1,
+     "size": 38
+    },
+    {
+     "p": [
+      128.2,
+      36.5
+     ],
+     "text": "SOUTH KOREA",
+     "at": 0.3,
+     "size": 38,
+     "rot": 3
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1380,
+      330
+     ],
+     "text": "38th parallel",
+     "at": 0.9
+    }
+   ],
+   "slug": "ARCHIVE 02 // THE 38TH PARALLEL"
+  },
+  {
+   "s": 7.32,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    127.5,
+    38.0
+   ],
+   "h": 2.4,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.0,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 4.97,
+     "h": 2.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "nkorea",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 1.2
+    },
+    {
+     "c": "skorea",
+     "color": "#3f5fd0",
+     "op": 0.45,
+     "at": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       124.6,
+       38.0
+      ],
+      [
+       129.0,
+       38.0
+      ]
+     ],
+     "at": 0.6,
+     "dur": 0.8,
+     "color": "#f4f1ea",
+     "w": 3
+    }
+   ],
+   "strips": [
+    {
+     "p": [
+      126.4,
+      40.6
+     ],
+     "text": "SOVIET ZONE",
+     "at": 1.2,
+     "size": 40,
+     "red": true
+    },
+    {
+     "p": [
+      128.4,
+      36.0
+     ],
+     "text": "US ZONE",
+     "at": 1.8,
+     "size": 40,
+     "rot": 3
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1380,
+      330
+     ],
+     "text": "1945 \u00b7 the end of World War II",
+     "at": 0.4
+    }
+   ],
+   "slug": "ARCHIVE 03 // 1945"
+  },
+  {
+   "s": 12.29,
+   "type": "duo",
+   "L": "kim",
+   "R": "rhee",
+   "flagL": "nkorea",
+   "flagR": "skorea",
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "closeR",
+     2.87
+    ]
+   ],
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.45
+    },
+    {
+     "t": 0.4,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9,
+     "yaw": 0.6,
+     "lean": -0.05,
+     "dur": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.45
+    },
+    {
+     "t": 3.1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 04 // TWO KOREAS",
+   "lts": [
+    [
+     "Kim Il Sung",
+     "LEADER OF THE NORTH",
+     0.3,
+     2.6
+    ],
+    [
+     "Syngman Rhee",
+     "LEADER OF THE SOUTH",
+     3.0,
+     5.7
+    ]
+   ]
+  },
+  {
+   "s": 18.28,
+   "type": "office",
+   "who": "kim",
+   "flag": "nkorea",
+   "wall": "#5a4a44",
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "hop": 0.1,
+     "wag": 8
+    }
+   ],
+   "slug": "ARCHIVE 05 // PYONGYANG",
+   "lts": [
+    [
+     "Kim's dream",
+     "ONE KOREA, UNDER HIM",
+     0.2,
+     2.0
+    ]
+   ]
+  },
+  {
+   "s": 20.41,
+   "type": "office",
+   "who": "stalin",
+   "flag": "ussr",
+   "wall": "#6a5a52",
+   "stamp": {
+    "text": "APPROVED",
+    "at": 3.0
+   },
+   "cams": [
+    [
+     "close",
+     0
+    ],
+    [
+     "high",
+     2.6
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "suspicious",
+     "yaw": -0.2
+    },
+    {
+     "t": 1.0,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.4,
+     "dur": 0.7
+    },
+    {
+     "t": 2.9,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 6,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 06 // MOSCOW",
+   "lts": [
+    [
+     "Joseph Stalin",
+     "SOVIET LEADER",
+     0.3,
+     2.7
+    ]
+   ]
+  },
+  {
+   "s": 25.14,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    127.6,
+    36.6
+   ],
+   "h": 1.0,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "f": [
+      127.0,
+      37.5
+     ],
+     "h": 0.75,
+     "dx": -0.1,
+     "roll": -4
+    },
+    {
+     "t": 2.2,
+     "f": [
+      127.1,
+      37.2
+     ],
+     "h": 0.9,
+     "dx": -0.05,
+     "roll": -3
+    },
+    {
+     "t": 5.94,
+     "f": [
+      128.4,
+      35.8
+     ],
+     "h": 1.0,
+     "dx": 0.05,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "nkorea",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "skorea",
+     "color": "#3f5fd0",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      126.98,
+      37.57
+     ],
+     "at": 0.4
+    },
+    {
+     "p": [
+      127.03,
+      37.52
+     ],
+     "at": 0.7
+    },
+    {
+     "p": [
+      126.93,
+      37.6
+     ],
+     "at": 1.0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      127.0,
+      37.3
+     ],
+     "b": [
+      127.5,
+      36.4
+     ],
+     "at": 2.0,
+     "dur": 1.0
+    },
+    {
+     "a": [
+      126.9,
+      37.2
+     ],
+     "b": [
+      126.9,
+      35.6
+     ],
+     "at": 2.2,
+     "dur": 1.0
+    },
+    {
+     "a": [
+      128.2,
+      37.2
+     ],
+     "b": [
+      128.6,
+      36.4
+     ],
+     "at": 2.4,
+     "dur": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       128.3,
+       36.45
+      ],
+      [
+       129.45,
+       36.1
+      ],
+      [
+       129.3,
+       35.15
+      ],
+      [
+       128.9,
+       35.0
+      ],
+      [
+       128.1,
+       35.05
+      ],
+      [
+       128.25,
+       35.6
+      ],
+      [
+       128.4,
+       36.0
+      ]
+     ],
+     "close": true,
+     "color": "#3f5fd0",
+     "w": 4,
+     "at": 3.0,
+     "dur": 1.0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      126.98,
+      37.57
+     ],
+     "text": "Seoul",
+     "at": 0.2,
+     "up": 70,
+     "size": 28,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      129.04,
+      35.1
+     ],
+     "text": "Pusan",
+     "at": 3.3,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "SEOUL FALLS",
+     "at": 0.9,
+     "size": 70,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "28 June 1950",
+     "at": 1.2
+    }
+   ],
+   "slug": "ARCHIVE 07 // THE COLLAPSE"
+  },
+  {
+   "s": 31.08,
+   "type": "hall",
+   "who": [
+    "d2",
+    "d1",
+    "d3"
+   ],
+   "flag": "un",
+   "cams": [
+    [
+     "truck",
+     0
+    ]
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "neutral",
+      "yaw": 0.3
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "angry",
+      "talk": true,
+      "wag": 7
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": -0.35
+     }
+    ]
+   ],
+   "slug": "ARCHIVE 08 // NEW YORK",
+   "lts": [
+    [
+     "United Nations",
+     "16 NATIONS SEND TROOPS",
+     0.2,
+     2.3
+    ]
+   ]
+  },
+  {
+   "s": 33.53,
+   "type": "office",
+   "who": "macarthur",
+   "flag": "usa",
+   "wall": "#4a5466",
+   "cams": [
+    [
+     "side",
+     0
+    ],
+    [
+     "close",
+     1.4
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.3
+    },
+    {
+     "t": 1.0,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 09 // TOKYO",
+   "lts": [
+    [
+     "Douglas MacArthur",
+     "UN COMMANDER",
+     0.3,
+     2.6
+    ]
+   ]
+  },
+  {
+   "s": 36.3,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    126.4,
+    38.6
+   ],
+   "h": 1.5,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "f": [
+      126.4,
+      37.7
+     ],
+     "h": 1.0,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 2.96,
+     "f": [
+      126.0,
+      39.1
+     ],
+     "h": 1.7,
+     "dx": 0.04,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "skorea",
+     "color": "#3f5fd0",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "nkorea",
+     "color": "#e0262e",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      124.9,
+      37.0
+     ],
+     "b": [
+      126.62,
+      37.47
+     ],
+     "at": 0.1,
+     "dur": 0.8
+    },
+    {
+     "a": [
+      126.7,
+      37.6
+     ],
+     "b": [
+      125.75,
+      39.0
+     ],
+     "at": 0.9,
+     "dur": 0.9
+    },
+    {
+     "a": [
+      125.75,
+      39.0
+     ],
+     "b": [
+      124.7,
+      40.0
+     ],
+     "at": 1.7,
+     "dur": 0.9
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      126.62,
+      37.47
+     ],
+     "text": "Inchon",
+     "at": 0.4,
+     "up": 60,
+     "size": 26
+    },
+    {
+     "p": [
+      124.4,
+      40.1
+     ],
+     "text": "Chinese border",
+     "at": 2.1,
+     "up": 60,
+     "size": 24,
+     "color": "#c1272d"
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      330
+     ],
+     "text": "15 September 1950",
+     "at": 0.4
+    }
+   ],
+   "slug": "ARCHIVE 10 // INCHON"
+  },
+  {
+   "s": 39.26,
+   "type": "office",
+   "who": "mao",
+   "flag": "china",
+   "wall": "#6a3a34",
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.3
+    },
+    {
+     "t": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 11 // BEIJING",
+   "lts": [
+    [
+     "Mao Zedong",
+     "LEADER OF CHINA",
+     0.2,
+     2.2
+    ]
+   ]
+  },
+  {
+   "s": 41.6,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    125.6,
+    40.3
+   ],
+   "h": 1.4,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.7,
+     "dx": 0.15,
+     "roll": 4
+    },
+    {
+     "t": 2.49,
+     "h": 1.3,
+     "dx": 0.04,
+     "roll": 1
+    }
+   ],
+   "fills": [
+    {
+     "c": "chinaE",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "nkorea",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      124.2,
+      41.2
+     ],
+     "b": [
+      125.3,
+      39.6
+     ],
+     "at": 0.2,
+     "dur": 0.9
+    },
+    {
+     "a": [
+      125.4,
+      41.4
+     ],
+     "b": [
+      126.2,
+      39.8
+     ],
+     "at": 0.35,
+     "dur": 0.9
+    },
+    {
+     "a": [
+      126.8,
+      41.8
+     ],
+     "b": [
+      127.2,
+      40.1
+     ],
+     "at": 0.5,
+     "dur": 0.9
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      124.4,
+      40.1
+     ],
+     "text": "Yalu River",
+     "at": 0.1,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "CHINA ENTERS",
+     "at": 0.8,
+     "size": 70,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "October 1950",
+     "at": 1.1
+    }
+   ],
+   "slug": "ARCHIVE 12 // THE YALU"
+  },
+  {
+   "s": 44.09,
+   "type": "hall",
+   "who": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "flag": "un",
+   "stamp": {
+    "text": "ARMISTICE",
+    "at": 0.9
+   },
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     0.7
+    ]
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "weary",
+      "yaw": 0.3
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "neutral"
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "weary",
+      "yaw": -0.35
+     }
+    ]
+   ],
+   "slug": "ARCHIVE 13 // PANMUNJOM",
+   "lts": [
+    [
+     "27 July 1953",
+     "ARMISTICE SIGNED",
+     0.2,
+     2.0
+    ]
+   ]
+  },
+  {
+   "s": 46.28,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    127.3,
+    38.0
+   ],
+   "h": 1.4,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 6.07,
+     "h": 1.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "nkorea",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "skorea",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       124.6,
+       38.0
+      ],
+      [
+       129.0,
+       38.0
+      ]
+     ],
+     "at": 0,
+     "dur": 0.5,
+     "color": "#8a8680",
+     "w": 2
+    },
+    {
+     "pts": [
+      [
+       124.7,
+       37.75
+      ],
+      [
+       126.1,
+       37.75
+      ],
+      [
+       126.7,
+       37.95
+      ],
+      [
+       127.1,
+       38.3
+      ],
+      [
+       127.8,
+       38.3
+      ],
+      [
+       128.3,
+       38.45
+      ],
+      [
+       128.37,
+       38.62
+      ]
+     ],
+     "at": 0.6,
+     "dur": 1.2,
+     "color": "#f4f1ea",
+     "w": 4
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      127.1,
+      38.3
+     ],
+     "text": "DMZ",
+     "at": 1.6,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "NO PEACE TREATY",
+     "at": 2.6,
+     "size": 66,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Still divided today",
+     "at": 3.3
+    }
+   ],
+   "slug": "ARCHIVE 14 // THE DMZ"
+  }
+ ]
+}
