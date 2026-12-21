@@ -63,7 +63,7 @@ export const SHAH: Episode = {
         a: { who: "officer", beats: B("idle suspicious yaw=0.3", [0.6, "point angry talk wag"]) },
         flag: "iranShah", wall: "#4a4a52",
         visitors: [{ who: "protester", side: "R", enter: 0.2, beats: B("idle shocked yaw=0.5", [1.6, "spread shocked dur=0.5"], [2.6, "idle sad pitch=0.4"]) }],
-        stamp: { text: "ARRESTED", at: 2.0, p: [1.1, 1.05, 0.7], w: 1.2 },
+        stamp: { text: "ARRESTED", at: 2.0, p: [0.4, 1.38, 0.05], w: 0.75, yaw: 0.25 },
         cams: [[0, "room"], [1.8, "low"]],
       } },
     // 6  "When oil money flooded in during the 1970s, inflation followed, and many Iranians felt left behind."
