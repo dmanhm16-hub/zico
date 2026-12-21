@@ -20,6 +20,12 @@ import cuba from "./cuba.json";
 import afghanistan from "./afghanistan.json";
 import iraq2003 from "./iraq2003.json";
 import korea from "./korea.json";
+import suez from "./suez.json";
+import berlin from "./berlin.json";
+import prague from "./prague.json";
+import tonkin from "./tonkin.json";
+import iraniraq from "./iraniraq.json";
+import georgia from "./georgia.json";
 export const FILMS: Record<string, FilmDef> = {
   falklands: falklands as unknown as FilmDef,
   crimea: crimea as unknown as FilmDef,
@@ -27,6 +33,12 @@ export const FILMS: Record<string, FilmDef> = {
   afghanistan: afghanistan as unknown as FilmDef,
   iraq2003: iraq2003 as unknown as FilmDef,
   korea: korea as unknown as FilmDef,
+  suez: suez as unknown as FilmDef,
+  berlin: berlin as unknown as FilmDef,
+  prague: prague as unknown as FilmDef,
+  tonkin: tonkin as unknown as FilmDef,
+  iraniraq: iraniraq as unknown as FilmDef,
+  georgia: georgia as unknown as FilmDef,
 };
 export const filmFrames = (id: string) => Math.round(FILMS[id].len * 30);
 

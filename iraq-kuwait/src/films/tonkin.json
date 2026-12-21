@@ -1,0 +1,805 @@
+{
+ "id": "tonkin",
+ "len": 56.84,
+ "music": {
+  "hit": 29.75,
+  "beat": 21.5
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    106.5,
+    19.8
+   ],
+   "h": 0.8,
+   "wash": "night",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.15,
+     "roll": -4
+    },
+    {
+     "t": 6.7,
+     "h": 0.65,
+     "dx": 0.02,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "nvietnam",
+     "color": "#e0262e",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      106.0,
+      19.95
+     ],
+     "b": [
+      106.72,
+      19.73
+     ],
+     "at": 3.4,
+     "dur": 1.0
+    },
+    {
+     "a": [
+      106.05,
+      19.45
+     ],
+     "b": [
+      106.74,
+      19.66
+     ],
+     "at": 3.7,
+     "dur": 1.0
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      106.78,
+      19.71
+     ],
+     "at": 4.9
+    },
+    {
+     "p": [
+      106.82,
+      19.68
+     ],
+     "at": 5.3
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      106.8,
+      19.7
+     ],
+     "text": "USS Maddox",
+     "at": 1.0,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "AUGUST 1964",
+     "at": 0.5,
+     "size": 64,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Gulf of Tonkin",
+     "at": 1.3
+    }
+   ],
+   "slug": "ARCHIVE 01 // 1964"
+  },
+  {
+   "s": 6.7,
+   "type": "office",
+   "who": "navy",
+   "flag": "usa",
+   "wall": "#2a3550",
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "shocked",
+     "yaw": 0.3
+    },
+    {
+     "t": 2.1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 02 // USS MADDOX",
+   "lts": [
+    [
+     "USS Maddox",
+     "US DESTROYER",
+     0.3,
+     3.4
+    ]
+   ]
+  },
+  {
+   "s": 10.45,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    106.3,
+    16.0
+   ],
+   "h": 2.4,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.8,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 3.32,
+     "h": 2.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "nvietnam",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0.3
+    },
+    {
+     "c": "svietnam",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       105.6,
+       17.0
+      ],
+      [
+       107.3,
+       17.0
+      ]
+     ],
+     "at": 0.2,
+     "dur": 0.6,
+     "color": "#f4f1ea",
+     "w": 3
+    }
+   ],
+   "strips": [
+    {
+     "p": [
+      104.6,
+      21.6
+     ],
+     "text": "NORTH",
+     "at": 0.3,
+     "size": 40,
+     "red": true
+    },
+    {
+     "p": [
+      107.4,
+      12.6
+     ],
+     "text": "SOUTH",
+     "at": 0.6,
+     "size": 40,
+     "rot": 3
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      330
+     ],
+     "text": "1954 \u00b7 the French leave",
+     "at": 0.4
+    }
+   ],
+   "slug": "ARCHIVE 03 // A SPLIT COUNTRY"
+  },
+  {
+   "s": 13.77,
+   "type": "office",
+   "who": "ho",
+   "flag": "nvietnam",
+   "wall": "#6a3a34",
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.3
+    },
+    {
+     "t": 0.8,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 6,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 04 // HANOI",
+   "lts": [
+    [
+     "Ho Chi Minh",
+     "LEADER OF THE NORTH",
+     0.3,
+     2.5
+    ]
+   ]
+  },
+  {
+   "s": 16.4,
+   "type": "convoy",
+   "ground": "#3e4a32",
+   "tank": "#5a6240",
+   "fires": true,
+   "town": false,
+   "n": 2,
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "troop",
+     2.4
+    ]
+   ],
+   "troops": [
+    {
+     "who": "gi",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.3
+      },
+      {
+       "t": 3.0,
+       "pose": "idle",
+       "expr": "shocked",
+       "yaw": 0.5,
+       "dur": 0.6
+      }
+     ]
+    }
+   ],
+   "slug": "ARCHIVE 05 // SOUTH VIETNAM",
+   "lts": [
+    [
+     "South Vietnam",
+     "LOSING THE WAR",
+     0.3,
+     2.6
+    ],
+    [
+     "The Viet Cong",
+     "COMMUNIST GUERRILLAS",
+     2.8,
+     5.0
+    ]
+   ]
+  },
+  {
+   "s": 21.5,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    106.7,
+    19.6
+   ],
+   "h": 0.7,
+   "wash": "night",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.6,
+     "dx": 0.12,
+     "roll": 4
+    },
+    {
+     "t": 3.44,
+     "h": 0.75,
+     "dx": 0.02,
+     "roll": 1
+    }
+   ],
+   "fills": [
+    {
+     "c": "nvietnam",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "rings": [
+    {
+     "c": [
+      106.95,
+      19.45
+     ],
+     "r": 0.12,
+     "at": 1.0,
+     "dur": 0.6
+    },
+    {
+     "c": [
+      106.6,
+      19.5
+     ],
+     "r": 0.09,
+     "at": 1.5,
+     "dur": 0.6
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      106.85,
+      19.55
+     ],
+     "text": "USS Maddox",
+     "at": 0.2,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "4 AUGUST",
+     "at": 0.4,
+     "size": 64,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "A second attack?",
+     "at": 1.2
+    }
+   ],
+   "slug": "ARCHIVE 06 // THE SECOND NIGHT"
+  },
+  {
+   "s": 24.94,
+   "type": "office",
+   "who": "navy",
+   "flag": "usa",
+   "wall": "#2a3550",
+   "stamp": {
+    "text": "NEVER HAPPENED",
+    "at": 3.1
+   },
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "side",
+     2.2
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "dazed",
+     "yaw": 0.2
+    },
+    {
+     "t": 1.4,
+     "pose": "spread",
+     "expr": "shocked",
+     "dur": 0.6
+    },
+    {
+     "t": 3.2,
+     "pose": "facepalm",
+     "expr": "weary",
+     "pitch": 0.5,
+     "dur": 0.7
+    }
+   ],
+   "slug": "ARCHIVE 07 // THE RADAR",
+   "lts": [
+    [
+     "Storm, darkness",
+     "RADAR AND SONAR GHOSTS",
+     0.3,
+     3.0
+    ]
+   ]
+  },
+  {
+   "s": 29.75,
+   "type": "office",
+   "who": "johnson",
+   "flag": "usa",
+   "wall": "#4a5466",
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.8
+    ],
+    [
+     "side",
+     5.2
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.3
+    },
+    {
+     "t": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.6,
+     "dur": 0.6
+    },
+    {
+     "t": 3.0,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 11,
+     "yaw": 0.6,
+     "stomp": 0.03,
+     "dur": 0.5
+    },
+    {
+     "t": 5.4,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.4,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 08 // WASHINGTON",
+   "lts": [
+    [
+     "Lyndon Johnson",
+     "US PRESIDENT",
+     0.3,
+     2.6
+    ],
+    [
+     "Air strikes",
+     "ON NORTH VIETNAM",
+     2.9,
+     5.0
+    ],
+    [
+     "Congress",
+     "ASKED FOR WAR POWERS",
+     5.4,
+     8.0
+    ]
+   ]
+  },
+  {
+   "s": 37.92,
+   "type": "hall",
+   "who": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "flag": "usa",
+   "stamp": {
+    "text": "PASSED",
+    "at": 2.0
+   },
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     1.8
+    ]
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "cheer",
+      "expr": "happy",
+      "wag": 5
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "smug",
+      "talk": true,
+      "wag": 6
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "cheer",
+      "expr": "happy",
+      "wag": 5
+     }
+    ]
+   ],
+   "slug": "ARCHIVE 09 // CONGRESS",
+   "lts": [
+    [
+     "7 August 1964",
+     "TONKIN RESOLUTION",
+     0.3,
+     2.4
+    ],
+    [
+     "Votes against",
+     "JUST TWO",
+     2.6,
+     4.8
+    ]
+   ]
+  },
+  {
+   "s": 42.88,
+   "type": "podium",
+   "who": "johnson",
+   "flag": "usa",
+   "wall": "#2a3550",
+   "screen": [
+    "A BLANK CHECK",
+    "FOR WAR"
+   ],
+   "screenAt": 0.4,
+   "cams": [
+    [
+     "screen",
+     0
+    ],
+    [
+     "low",
+     1.5
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.3
+    }
+   ],
+   "slug": "ARCHIVE 10 // THE BLANK CHECK"
+  },
+  {
+   "s": 45.85,
+   "type": "convoy",
+   "ground": "#3e4a32",
+   "tank": "#5a6240",
+   "fires": true,
+   "town": false,
+   "n": 4,
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.4
+    ]
+   ],
+   "troops": [
+    {
+     "who": "gi",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "gi",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ],
+   "slug": "ARCHIVE 11 // 1968",
+   "lts": [
+    [
+     "1968",
+     "OVER 500,000 US TROOPS",
+     0.3,
+     4.6
+    ]
+   ]
+  },
+  {
+   "s": 51.31,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    106.3,
+    15.5
+   ],
+   "h": 2.4,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.0,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 5.53,
+     "h": 2.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "nvietnam",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "svietnam",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0,
+     "to": "#e0262e",
+     "turn": 1.4
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      106.7,
+      10.78
+     ],
+     "text": "Saigon",
+     "at": 1.6,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "1975",
+     "at": 0.6,
+     "size": 70,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Saigon falls \u00b7 the North wins",
+     "at": 2.0
+    }
+   ],
+   "slug": "ARCHIVE 12 // THE END"
+  }
+ ]
+}

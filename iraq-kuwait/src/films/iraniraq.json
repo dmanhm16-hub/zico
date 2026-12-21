@@ -1,0 +1,888 @@
+{
+ "id": "iraniraq",
+ "len": 52.58,
+ "music": {
+  "hit": 35.14,
+  "beat": 19.12
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    47.6,
+    33.0
+   ],
+   "h": 1.4,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.7,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.47,
+     "f": [
+      48.0,
+      32.2
+     ],
+     "h": 1.3,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0.2
+    },
+    {
+     "c": "iran",
+     "color": "#3f5fd0",
+     "op": 0.25,
+     "at": 0.2
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      44.37,
+      33.31
+     ],
+     "b": [
+      51.39,
+      35.69
+     ],
+     "at": 3.3,
+     "dur": 1.0,
+     "lift": 0.12
+    },
+    {
+     "a": [
+      44.37,
+      33.31
+     ],
+     "b": [
+      48.7,
+      31.3
+     ],
+     "at": 3.5,
+     "dur": 1.0,
+     "lift": 0.1
+    },
+    {
+     "a": [
+      47.8,
+      30.8
+     ],
+     "b": [
+      48.5,
+      30.6
+     ],
+     "at": 5.4,
+     "dur": 0.9
+    },
+    {
+     "a": [
+      46.4,
+      32.9
+     ],
+     "b": [
+      47.4,
+      32.4
+     ],
+     "at": 5.6,
+     "dur": 0.9
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      51.39,
+      35.69
+     ],
+     "at": 4.3
+    },
+    {
+     "p": [
+      48.7,
+      31.3
+     ],
+     "at": 4.5
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      44.37,
+      33.31
+     ],
+     "text": "Baghdad",
+     "at": 0.6,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      51.39,
+      35.69
+     ],
+     "text": "Tehran",
+     "at": 0.9,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "SEPTEMBER 1980",
+     "at": 0.5,
+     "size": 60,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "slug": "ARCHIVE 01 // 1980"
+  },
+  {
+   "s": 8.47,
+   "type": "office",
+   "who": "shah",
+   "flag": "iran",
+   "wall": "#4a5466",
+   "stamp": {
+    "text": "OVERTHROWN",
+    "at": 2.0
+   },
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "high",
+     1.6
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.3
+    },
+    {
+     "t": 1.4,
+     "pose": "spread",
+     "expr": "shocked",
+     "dur": 0.5
+    }
+   ],
+   "slug": "ARCHIVE 02 // TEHRAN",
+   "lts": [
+    [
+     "The Shah of Iran",
+     "OVERTHROWN \u00b7 1979",
+     0.3,
+     3.6
+    ]
+   ]
+  },
+  {
+   "s": 12.38,
+   "type": "podium",
+   "who": "khomeini",
+   "flag": "iran",
+   "wall": "#3a4a3a",
+   "screen": [
+    "EXPORT",
+    "THE REVOLUTION"
+   ],
+   "screenAt": 3.0,
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.2
+    ],
+    [
+     "screen",
+     4.4
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "angry",
+     "yaw": 0.1
+    },
+    {
+     "t": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.4,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 03 // THE REVOLUTION",
+   "lts": [
+    [
+     "Ayatollah Khomeini",
+     "IRAN'S NEW LEADER",
+     0.3,
+     3.2
+    ]
+   ]
+  },
+  {
+   "s": 19.12,
+   "type": "office",
+   "who": "leader",
+   "flag": "iraq",
+   "cams": [
+    [
+     "close",
+     0
+    ],
+    [
+     "high",
+     2.9
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.2
+    },
+    {
+     "t": 0.8,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 6,
+     "yaw": 0.6,
+     "dur": 0.6
+    },
+    {
+     "t": 2.9,
+     "pose": "spread",
+     "expr": "smug",
+     "head": -5,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 04 // BAGHDAD",
+   "lts": [
+    [
+     "Saddam Hussein",
+     "LEADER OF IRAQ",
+     0.3,
+     2.6
+    ],
+    [
+     "Iran's army",
+     "IN CHAOS",
+     2.9,
+     4.9
+    ]
+   ]
+  },
+  {
+   "s": 24.15,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    48.6,
+    30.9
+   ],
+   "h": 0.8,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "f": [
+      48.3,
+      30.4
+     ],
+     "h": 0.6,
+     "dx": 0.1,
+     "roll": 3
+    },
+    {
+     "t": 5.02,
+     "f": [
+      48.8,
+      31.0
+     ],
+     "h": 0.9,
+     "dx": 0.02,
+     "roll": 1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iran",
+     "color": "#3f5fd0",
+     "op": 0.2,
+     "at": 0
+    },
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       47.85,
+       31.0
+      ],
+      [
+       48.0,
+       30.7
+      ],
+      [
+       48.2,
+       30.4
+      ],
+      [
+       48.5,
+       30.1
+      ],
+      [
+       48.75,
+       29.95
+      ]
+     ],
+     "at": 0.3,
+     "dur": 0.8,
+     "color": "#f4f1ea",
+     "w": 4
+    },
+    {
+     "pts": [
+      [
+       47.7,
+       31.6
+      ],
+      [
+       48.0,
+       32.9
+      ],
+      [
+       49.5,
+       32.6
+      ],
+      [
+       50.2,
+       31.4
+      ],
+      [
+       50.0,
+       30.2
+      ],
+      [
+       49.0,
+       30.0
+      ],
+      [
+       48.5,
+       29.95
+      ],
+      [
+       48.0,
+       30.5
+      ]
+     ],
+     "close": true,
+     "at": 2.4,
+     "dur": 1.0,
+     "color": "#f2c23a",
+     "w": 3
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      48.2,
+      30.4
+     ],
+     "text": "Shatt al-Arab",
+     "at": 0.5,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "p": [
+      49.1,
+      31.5
+     ],
+     "text": "OIL",
+     "at": 2.7,
+     "size": 44,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      330
+     ],
+     "text": "Khuzestan \u00b7 Iran's oil province",
+     "at": 2.9
+    }
+   ],
+   "slug": "ARCHIVE 05 // THE PRIZE"
+  },
+  {
+   "s": 29.17,
+   "type": "convoy",
+   "ground": "#b09a72",
+   "tank": "#6a6a4a",
+   "fires": true,
+   "town": false,
+   "n": 5,
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "slug": "ARCHIVE 06 // THE INVASION",
+   "lts": [
+    [
+     "A quick win?",
+     "SADDAM'S PLAN",
+     0.2,
+     1.8
+    ]
+   ]
+  },
+  {
+   "s": 31.02,
+   "type": "convoy",
+   "ground": "#8a7a62",
+   "tank": "#6a6a4a",
+   "fires": true,
+   "town": false,
+   "n": 2,
+   "cams": [
+    [
+     "troop",
+     0
+    ],
+    [
+     "low",
+     2.2
+    ]
+   ],
+   "troops": [
+    {
+     "who": "basij",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "angry",
+       "wag": 8,
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "basij",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "talk": true,
+       "wag": 9,
+       "yaw": 0.4
+      }
+     ]
+    }
+   ],
+   "slug": "ARCHIVE 07 // THE FRONT",
+   "lts": [
+    [
+     "Human waves",
+     "YOUNG VOLUNTEERS",
+     0.3,
+     3.9
+    ]
+   ]
+  },
+  {
+   "s": 35.14,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    47.6,
+    32.6
+   ],
+   "h": 1.4,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.2,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 5.62,
+     "f": [
+      47.8,
+      33.2
+     ],
+     "h": 1.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.25,
+     "at": 0
+    },
+    {
+     "c": "iran",
+     "color": "#3f5fd0",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       45.5,
+       34.5
+      ],
+      [
+       45.9,
+       33.6
+      ],
+      [
+       46.6,
+       32.8
+      ],
+      [
+       47.5,
+       31.9
+      ],
+      [
+       47.7,
+       31.0
+      ],
+      [
+       48.0,
+       30.5
+      ]
+     ],
+     "at": 0.3,
+     "dur": 1.0,
+     "color": "#e0262e",
+     "w": 5
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      44.37,
+      33.31
+     ],
+     "b": [
+      51.39,
+      35.69
+     ],
+     "at": 2.0,
+     "dur": 0.9,
+     "lift": 0.12
+    },
+    {
+     "a": [
+      51.39,
+      35.69
+     ],
+     "b": [
+      44.37,
+      33.31
+     ],
+     "at": 2.3,
+     "dur": 0.9,
+     "lift": 0.12
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      51.39,
+      35.69
+     ],
+     "at": 2.9
+    },
+    {
+     "p": [
+      44.37,
+      33.31
+     ],
+     "at": 3.2
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      45.98,
+      35.18
+     ],
+     "text": "Halabja \u00b7 gas, 1988",
+     "at": 3.8,
+     "up": 60,
+     "size": 24,
+     "color": "#c1272d"
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "STALEMATE",
+     "at": 0.4,
+     "size": 70,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Trenches \u00b7 missiles \u00b7 poison gas",
+     "at": 0.9
+    }
+   ],
+   "slug": "ARCHIVE 08 // EIGHT YEARS"
+  },
+  {
+   "s": 40.76,
+   "type": "hall",
+   "who": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "flag": "un",
+   "stamp": {
+    "text": "CEASEFIRE",
+    "at": 0.8
+   },
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     0.6
+    ]
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "weary",
+      "yaw": 0.3
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "neutral"
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "weary",
+      "yaw": -0.35
+     }
+    ]
+   ],
+   "slug": "ARCHIVE 09 // NEW YORK",
+   "lts": [
+    [
+     "August 1988",
+     "UN CEASEFIRE",
+     0.2,
+     2.0
+    ]
+   ]
+  },
+  {
+   "s": 42.85,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    47.0,
+    32.6
+   ],
+   "h": 1.5,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.3,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 6.29,
+     "h": 1.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "iran",
+     "color": "#3f5fd0",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "borders": [
+    {
+     "c": "iraq",
+     "at": 0.2,
+     "dur": 1.2,
+     "color": "#f4f1ea",
+     "w": 3
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "NO LAND GAINED",
+     "at": 0.3,
+     "size": 60,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Hundreds of thousands dead",
+     "at": 2.1
+    },
+    {
+     "xy": [
+      1300,
+      480
+     ],
+     "text": "Iraq buried in debt",
+     "at": 3.3
+    }
+   ],
+   "slug": "ARCHIVE 10 // FOR NOTHING"
+  },
+  {
+   "s": 49.14,
+   "type": "office",
+   "who": "leader",
+   "flag": "iraq",
+   "stamp": {
+    "text": "KUWAIT",
+    "at": 1.3
+   },
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.3
+    },
+    {
+     "t": 0.5,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 11 // 1990",
+   "lts": [
+    [
+     "August 1990",
+     "NEXT TARGET",
+     0.3,
+     3.2
+    ]
+   ]
+  }
+ ]
+}

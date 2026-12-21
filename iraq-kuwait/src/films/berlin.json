@@ -1,0 +1,979 @@
+{
+ "id": "berlin",
+ "len": 54.57,
+ "music": {
+  "hit": 34.52,
+  "beat": 25.02
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "convoy",
+   "ground": "#3a3e44",
+   "tank": "#3e4636",
+   "fires": false,
+   "town": true,
+   "n": 2,
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "troop",
+     3.0
+    ]
+   ],
+   "troops": [
+    {
+     "who": "eGuard",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    }
+   ],
+   "slug": "ARCHIVE 01 // 1961",
+   "lts": [
+    [
+     "13 August 1961",
+     "BERLIN",
+     0.3,
+     2.8
+    ],
+    [
+     "Overnight",
+     "A CITY CUT IN TWO",
+     3.2,
+     6.0
+    ]
+   ]
+  },
+  {
+   "s": 6.48,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    10.8,
+    51.3
+   ],
+   "h": 1.3,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.6,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 8.57,
+     "f": [
+      11.6,
+      51.6
+     ],
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "frg",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 3.6
+    },
+    {
+     "c": "gdr",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 6.6
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       10.9,
+       53.95
+      ],
+      [
+       10.75,
+       53.7
+      ],
+      [
+       10.6,
+       53.37
+      ],
+      [
+       11.6,
+       53.04
+      ],
+      [
+       11.2,
+       52.85
+      ],
+      [
+       10.75,
+       52.6
+      ],
+      [
+       11.0,
+       52.2
+      ],
+      [
+       10.6,
+       51.8
+      ],
+      [
+       10.2,
+       51.4
+      ],
+      [
+       10.05,
+       51.2
+      ],
+      [
+       9.95,
+       50.9
+      ],
+      [
+       10.05,
+       50.6
+      ],
+      [
+       10.6,
+       50.35
+      ],
+      [
+       11.0,
+       50.25
+      ],
+      [
+       11.6,
+       50.4
+      ],
+      [
+       11.9,
+       50.3
+      ],
+      [
+       12.1,
+       50.2
+      ]
+     ],
+     "at": 0.5,
+     "dur": 1.4,
+     "color": "#f4f1ea",
+     "w": 3
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      13.4,
+      52.52
+     ],
+     "text": "Berlin",
+     "at": 7.4,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "strips": [
+    {
+     "p": [
+      8.6,
+      50.4
+     ],
+     "text": "WEST GERMANY",
+     "at": 3.6,
+     "size": 38
+    },
+    {
+     "p": [
+      12.6,
+      51.2
+     ],
+     "text": "EAST GERMANY",
+     "at": 6.6,
+     "size": 38,
+     "rot": 3,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      330
+     ],
+     "text": "1945 \u00b7 Germany divided",
+     "at": 0.4
+    }
+   ],
+   "slug": "ARCHIVE 02 // GERMANY"
+  },
+  {
+   "s": 15.05,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    13.4,
+    52.52
+   ],
+   "h": 0.35,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.6,
+     "dx": 0.1,
+     "roll": 3
+    },
+    {
+     "t": 4.21,
+     "h": 0.3,
+     "dx": 0.02,
+     "roll": 1
+    }
+   ],
+   "fills": [
+    {
+     "c": "gdr",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       13.12,
+       52.58
+      ],
+      [
+       13.2,
+       52.66
+      ],
+      [
+       13.32,
+       52.66
+      ],
+      [
+       13.37,
+       52.57
+      ],
+      [
+       13.4,
+       52.52
+      ],
+      [
+       13.45,
+       52.49
+      ],
+      [
+       13.5,
+       52.45
+      ],
+      [
+       13.47,
+       52.39
+      ],
+      [
+       13.35,
+       52.38
+      ],
+      [
+       13.2,
+       52.39
+      ],
+      [
+       13.11,
+       52.42
+      ],
+      [
+       13.12,
+       52.5
+      ]
+     ],
+     "close": true,
+     "at": 0.6,
+     "dur": 1.2,
+     "color": "#3f5fd0",
+     "w": 3
+    },
+    {
+     "pts": [
+      [
+       13.33,
+       52.65
+      ],
+      [
+       13.38,
+       52.55
+      ],
+      [
+       13.4,
+       52.52
+      ],
+      [
+       13.43,
+       52.5
+      ],
+      [
+       13.5,
+       52.45
+      ],
+      [
+       13.55,
+       52.38
+      ]
+     ],
+     "at": 1.2,
+     "dur": 1.0,
+     "color": "#f4f1ea",
+     "w": 4
+    }
+   ],
+   "strips": [
+    {
+     "p": [
+      13.2,
+      52.47
+     ],
+     "text": "WEST",
+     "at": 1.6,
+     "size": 34
+    },
+    {
+     "p": [
+      13.58,
+      52.55
+     ],
+     "text": "EAST",
+     "at": 1.9,
+     "size": 34,
+     "rot": 3,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      330
+     ],
+     "text": "Berlin \u00b7 deep inside the East",
+     "at": 0.3
+    }
+   ],
+   "slug": "ARCHIVE 03 // BERLIN"
+  },
+  {
+   "s": 19.26,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    13.4,
+    52.52
+   ],
+   "h": 0.55,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.7,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 5.76,
+     "h": 0.5,
+     "dx": 0.02,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "gdr",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       13.12,
+       52.58
+      ],
+      [
+       13.2,
+       52.66
+      ],
+      [
+       13.32,
+       52.66
+      ],
+      [
+       13.37,
+       52.57
+      ],
+      [
+       13.4,
+       52.52
+      ],
+      [
+       13.45,
+       52.49
+      ],
+      [
+       13.5,
+       52.45
+      ],
+      [
+       13.47,
+       52.39
+      ],
+      [
+       13.35,
+       52.38
+      ],
+      [
+       13.2,
+       52.39
+      ],
+      [
+       13.11,
+       52.42
+      ],
+      [
+       13.12,
+       52.5
+      ]
+     ],
+     "close": true,
+     "at": 0,
+     "dur": 0.6,
+     "color": "#3f5fd0",
+     "w": 3
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      14.3,
+      52.9
+     ],
+     "b": [
+      13.3,
+      52.52
+     ],
+     "at": 2.3,
+     "dur": 1.0
+    },
+    {
+     "a": [
+      14.2,
+      52.1
+     ],
+     "b": [
+      13.28,
+      52.47
+     ],
+     "at": 2.5,
+     "dur": 1.0
+    },
+    {
+     "a": [
+      12.6,
+      51.9
+     ],
+     "b": [
+      13.22,
+      52.45
+     ],
+     "at": 2.7,
+     "dur": 1.0
+    },
+    {
+     "a": [
+      13.6,
+      53.3
+     ],
+     "b": [
+      13.27,
+      52.55
+     ],
+     "at": 2.9,
+     "dur": 1.0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      13.27,
+      52.5
+     ],
+     "text": "West Berlin",
+     "at": 0.3,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "AN OPEN DOOR",
+     "at": 0.6,
+     "size": 60,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Millions flee west",
+     "at": 2.6
+    }
+   ],
+   "slug": "ARCHIVE 04 // THE ESCAPE"
+  },
+  {
+   "s": 25.02,
+   "type": "podium",
+   "who": "ulbricht",
+   "flag": "gdr",
+   "wall": "#3a3a40",
+   "screen": [
+    "\u201cNOBODY INTENDS",
+    "TO BUILD A WALL\u201d"
+   ],
+   "screenAt": 3.4,
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "screen",
+     3.3
+    ],
+    [
+     "low",
+     5.4
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "smug",
+     "yaw": 0.1
+    },
+    {
+     "t": 0.6,
+     "pose": "spread",
+     "expr": "smug",
+     "talk": true,
+     "dur": 0.6
+    },
+    {
+     "t": 5.5,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 6,
+     "yaw": 0.3,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 05 // EAST BERLIN",
+   "lts": [
+    [
+     "Walter Ulbricht",
+     "EAST GERMAN LEADER",
+     0.3,
+     3.0
+    ],
+    [
+     "15 June 1961",
+     "PRESS CONFERENCE",
+     3.6,
+     6.6
+    ]
+   ]
+  },
+  {
+   "s": 32.1,
+   "type": "office",
+   "who": "khrushchev",
+   "flag": "ussr",
+   "wall": "#6a5a52",
+   "stamp": {
+    "text": "BUILD IT",
+    "at": 1.0
+   },
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.3
+    },
+    {
+     "t": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 06 // MOSCOW",
+   "lts": [
+    [
+     "Nikita Khrushchev",
+     "GIVES THE ORDER",
+     0.2,
+     2.3
+    ]
+   ]
+  },
+  {
+   "s": 34.52,
+   "type": "convoy",
+   "ground": "#4a4a44",
+   "tank": "#3e4636",
+   "fires": false,
+   "town": true,
+   "n": 1,
+   "cams": [
+    [
+     "troop",
+     0
+    ],
+    [
+     "low",
+     3.0
+    ]
+   ],
+   "troops": [
+    {
+     "who": "eGuard",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "eGuard",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "stare",
+       "yaw": 0.4
+      },
+      {
+       "t": 2.2,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.6,
+       "dur": 0.6
+      }
+     ]
+    }
+   ],
+   "slug": "ARCHIVE 07 // THE WIRE",
+   "lts": [
+    [
+     "Barbed wire",
+     "FIRST",
+     0.3,
+     2.8
+    ],
+    [
+     "Then concrete",
+     "THE WALL RISES",
+     3.1,
+     4.6
+    ]
+   ]
+  },
+  {
+   "s": 39.18,
+   "type": "duo",
+   "L": "gi",
+   "R": "sovSoldier",
+   "flagL": "usa",
+   "flagR": "ussr",
+   "cams": [
+    [
+     "arc",
+     0
+    ],
+    [
+     "closeL",
+     2.0
+    ],
+    [
+     "closeR",
+     3.6
+    ]
+   ],
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.45
+    },
+    {
+     "t": 2.1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.45
+    },
+    {
+     "t": 3.7,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9,
+     "yaw": 0.6,
+     "stomp": 0.03,
+     "dur": 0.5
+    }
+   ],
+   "slug": "ARCHIVE 08 // CHECKPOINT CHARLIE",
+   "lts": [
+    [
+     "Checkpoint Charlie",
+     "OCTOBER 1961",
+     0.3,
+     2.8
+    ],
+    [
+     "US and Soviet tanks",
+     "FACE TO FACE",
+     3.0,
+     5.2
+    ]
+   ]
+  },
+  {
+   "s": 44.61,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    13.4,
+    52.52
+   ],
+   "h": 0.33,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.28,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 6.0,
+     "h": 0.42,
+     "dx": 0.02,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "gdr",
+     "color": "#e0262e",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       13.12,
+       52.58
+      ],
+      [
+       13.2,
+       52.66
+      ],
+      [
+       13.32,
+       52.66
+      ],
+      [
+       13.37,
+       52.57
+      ],
+      [
+       13.4,
+       52.52
+      ],
+      [
+       13.45,
+       52.49
+      ],
+      [
+       13.5,
+       52.45
+      ],
+      [
+       13.47,
+       52.39
+      ],
+      [
+       13.35,
+       52.38
+      ],
+      [
+       13.2,
+       52.39
+      ],
+      [
+       13.11,
+       52.42
+      ],
+      [
+       13.12,
+       52.5
+      ]
+     ],
+     "close": true,
+     "at": 0.2,
+     "dur": 1.8,
+     "color": "#f4f1ea",
+     "w": 5
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "28 YEARS",
+     "at": 0.4,
+     "size": 70,
+     "rot": -4
+    },
+    {
+     "xy": [
+      1300,
+      430
+     ],
+     "text": "140+ KILLED",
+     "at": 2.4,
+     "size": 56,
+     "rot": -3,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      520
+     ],
+     "text": "1961 \u2013 1989",
+     "at": 0.8
+    }
+   ],
+   "slug": "ARCHIVE 09 // THE WALL"
+  },
+  {
+   "s": 50.61,
+   "type": "office",
+   "who": "berliner",
+   "flag": "frg",
+   "wall": "#4a5466",
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "hop": 0.12,
+     "wag": 9
+    }
+   ],
+   "slug": "ARCHIVE 10 // 1989",
+   "lts": [
+    [
+     "9 November 1989",
+     "THE WALL FALLS",
+     0.3,
+     3.6
+    ]
+   ]
+  }
+ ]
+}

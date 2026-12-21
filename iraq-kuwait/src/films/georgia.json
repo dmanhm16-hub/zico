@@ -1,0 +1,859 @@
+{
+ "id": "georgia",
+ "len": 53.52,
+ "music": {
+  "hit": 34.17,
+  "beat": 24.95
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    43.8,
+    42.4
+   ],
+   "h": 1.0,
+   "wash": "night",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.45,
+     "h": 0.95,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "georgia",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0.2
+    },
+    {
+     "c": "russia",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      44.79,
+      41.72
+     ],
+     "text": "Tbilisi",
+     "at": 0.8,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "AUGUST 2008",
+     "at": 0.5,
+     "size": 64,
+     "rot": -4
+    },
+    {
+     "p": [
+      43.4,
+      41.6
+     ],
+     "text": "GEORGIA",
+     "at": 0.3,
+     "size": 40,
+     "rot": 3
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "8 August \u00b7 Olympic opening night",
+     "at": 1.7
+    }
+   ],
+   "slug": "ARCHIVE 01 // 2008"
+  },
+  {
+   "s": 7.45,
+   "type": "office",
+   "who": "saakashvili",
+   "flag": "georgia",
+   "wall": "#4a5466",
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.6
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "happy",
+     "yaw": 0.3
+    },
+    {
+     "t": 0.8,
+     "pose": "point",
+     "expr": "happy",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6,
+     "dur": 0.6
+    },
+    {
+     "t": 2.8,
+     "pose": "cheer",
+     "expr": "happy",
+     "hop": 0.08,
+     "wag": 7,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 02 // TBILISI",
+   "lts": [
+    [
+     "Mikheil Saakashvili",
+     "PRESIDENT OF GEORGIA",
+     0.3,
+     2.8
+    ],
+    [
+     "The goal",
+     "JOIN NATO",
+     3.0,
+     4.9
+    ]
+   ]
+  },
+  {
+   "s": 12.45,
+   "type": "office",
+   "who": "putin",
+   "flag": "russia",
+   "wall": "#5a5a62",
+   "stamp": {
+    "text": "RED LINE",
+    "at": 1.2
+   },
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.3
+    },
+    {
+     "t": 0.5,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 03 // MOSCOW",
+   "lts": [
+    [
+     "Vladimir Putin",
+     "RUSSIAN PRIME MINISTER",
+     0.3,
+     2.5
+    ]
+   ]
+  },
+  {
+   "s": 15.09,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    42.8,
+    42.6
+   ],
+   "h": 0.8,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 5.91,
+     "h": 0.75,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "georgia",
+     "color": "#3f5fd0",
+     "op": 0.25,
+     "at": 0
+    },
+    {
+     "c": "abkhazia",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 1.5
+    },
+    {
+     "c": "sossetia",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 2.6
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      44.79,
+      41.72
+     ],
+     "text": "Tbilisi",
+     "at": 0.3,
+     "up": 60,
+     "size": 24
+    }
+   ],
+   "strips": [
+    {
+     "p": [
+      40.8,
+      43.55
+     ],
+     "text": "ABKHAZIA",
+     "at": 1.6,
+     "size": 34,
+     "red": true
+    },
+    {
+     "p": [
+      44.2,
+      42.85
+     ],
+     "text": "SOUTH OSSETIA",
+     "at": 2.8,
+     "size": 34,
+     "rot": 3,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      330
+     ],
+     "text": "Broke away in the early 1990s",
+     "at": 4.4
+    }
+   ],
+   "slug": "ARCHIVE 04 // THE BREAKAWAYS"
+  },
+  {
+   "s": 21.0,
+   "type": "convoy",
+   "ground": "#5a5a50",
+   "tank": "#3e4636",
+   "fires": false,
+   "town": true,
+   "n": 2,
+   "cams": [
+    [
+     "troop",
+     0
+    ],
+    [
+     "low",
+     2.4
+    ]
+   ],
+   "troops": [
+    {
+     "who": "greenman",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "smug",
+       "yaw": 0.3
+      }
+     ]
+    }
+   ],
+   "slug": "ARCHIVE 05 // THE PEACEKEEPERS",
+   "lts": [
+    [
+     "Russian \u2018peacekeepers\u2019",
+     "BASED INSIDE GEORGIA",
+     0.3,
+     3.7
+    ]
+   ]
+  },
+  {
+   "s": 24.95,
+   "type": "office",
+   "who": "saakashvili",
+   "flag": "georgia",
+   "wall": "#4a5466",
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "close",
+     2.0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.3
+    },
+    {
+     "t": 2.1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9,
+     "yaw": 0.6,
+     "lean": -0.05,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 06 // TBILISI",
+   "lts": [
+    [
+     "7 August 2008",
+     "THE NIGHT ORDER",
+     0.3,
+     4.2
+    ]
+   ]
+  },
+  {
+   "s": 29.4,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    44.0,
+    42.2
+   ],
+   "h": 0.4,
+   "wash": "night",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.5,
+     "dx": 0.12,
+     "roll": 4
+    },
+    {
+     "t": 4.77,
+     "h": 0.38,
+     "dx": 0.02,
+     "roll": 1
+    }
+   ],
+   "fills": [
+    {
+     "c": "sossetia",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "georgia",
+     "color": "#3f5fd0",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      44.11,
+      41.98
+     ],
+     "b": [
+      43.97,
+      42.23
+     ],
+     "at": 0.3,
+     "dur": 0.9
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      43.97,
+      42.23
+     ],
+     "at": 1.2
+    },
+    {
+     "p": [
+      43.99,
+      42.21
+     ],
+     "at": 1.5
+    },
+    {
+     "p": [
+      43.95,
+      42.25
+     ],
+     "at": 1.8
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      43.97,
+      42.23
+     ],
+     "text": "Tskhinvali",
+     "at": 0.2,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      44.11,
+      41.98
+     ],
+     "text": "Gori",
+     "at": 0.4,
+     "up": 50,
+     "size": 22
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "RUSSIA WAS READY",
+     "at": 3.4,
+     "size": 56,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "slug": "ARCHIVE 07 // SOUTH OSSETIA"
+  },
+  {
+   "s": 34.17,
+   "type": "convoy",
+   "ground": "#5a5a50",
+   "tank": "#3e4636",
+   "fires": true,
+   "town": false,
+   "n": 5,
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "low",
+     1.2
+    ]
+   ],
+   "slug": "ARCHIVE 08 // THE ROKI TUNNEL",
+   "lts": [
+    [
+     "The Russian army",
+     "THROUGH THE ROKI TUNNEL",
+     0.3,
+     2.1
+    ]
+   ]
+  },
+  {
+   "s": 36.4,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    43.2,
+    42.3
+   ],
+   "h": 0.8,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.65,
+     "dx": 0.1,
+     "roll": 3
+    },
+    {
+     "t": 2.63,
+     "h": 0.85,
+     "dx": 0.02,
+     "roll": 1
+    }
+   ],
+   "fills": [
+    {
+     "c": "georgia",
+     "color": "#3f5fd0",
+     "op": 0.25,
+     "at": 0
+    },
+    {
+     "c": "sossetia",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "abkhazia",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      43.97,
+      42.65
+     ],
+     "b": [
+      43.97,
+      42.23
+     ],
+     "at": 0.1,
+     "dur": 0.6
+    },
+    {
+     "a": [
+      43.97,
+      42.23
+     ],
+     "b": [
+      44.11,
+      41.98
+     ],
+     "at": 0.6,
+     "dur": 0.6
+    },
+    {
+     "a": [
+      41.6,
+      42.6
+     ],
+     "b": [
+      41.67,
+      42.15
+     ],
+     "at": 0.8,
+     "dur": 0.7
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      44.11,
+      41.98
+     ],
+     "text": "Gori",
+     "at": 1.1,
+     "up": 60,
+     "size": 24,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      41.67,
+      42.15
+     ],
+     "text": "Poti",
+     "at": 1.4,
+     "up": 60,
+     "size": 24,
+     "color": "#c1272d"
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "DEEP INTO GEORGIA",
+     "at": 1.0,
+     "size": 56,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "slug": "ARCHIVE 09 // THE ADVANCE"
+  },
+  {
+   "s": 39.03,
+   "type": "hall",
+   "who": [
+    "medvedev",
+    "sarkozy",
+    "saakashvili"
+   ],
+   "flag": "france",
+   "stamp": {
+    "text": "CEASEFIRE",
+    "at": 2.6
+   },
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "close",
+     1.9
+    ],
+    [
+     "low",
+     2.5
+    ]
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "smug",
+      "yaw": 0.3
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "spread",
+      "expr": "neutral",
+      "talk": true
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "weary",
+      "yaw": -0.35
+     }
+    ]
+   ],
+   "slug": "ARCHIVE 10 // 12 AUGUST",
+   "lts": [
+    [
+     "Five days",
+     "THE WAR IS OVER",
+     0.2,
+     1.8
+    ],
+    [
+     "Nicolas Sarkozy",
+     "FRANCE BROKERS A CEASEFIRE",
+     2.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "s": 43.18,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    42.8,
+    42.6
+   ],
+   "h": 0.85,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.75,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 5.7,
+     "h": 0.95,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "georgia",
+     "color": "#3f5fd0",
+     "op": 0.25,
+     "at": 0
+    },
+    {
+     "c": "abkhazia",
+     "color": "#e0262e",
+     "op": 0.6,
+     "at": 0.4
+    },
+    {
+     "c": "sossetia",
+     "color": "#e0262e",
+     "op": 0.6,
+     "at": 0.6
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "RECOGNISED BY RUSSIA",
+     "at": 0.8,
+     "size": 52,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Russian troops stay",
+     "at": 3.0
+    }
+   ],
+   "slug": "ARCHIVE 11 // THE AFTERMATH"
+  },
+  {
+   "s": 48.88,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    39.0,
+    44.2
+   ],
+   "h": 1.9,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.6,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 4.64,
+     "h": 2.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "abkhazia",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "sossetia",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "crimea",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 1.4
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      43.97,
+      42.23
+     ],
+     "b": [
+      34.1,
+      44.95
+     ],
+     "at": 0.6,
+     "dur": 1.4,
+     "lift": 0.1
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "2014: CRIMEA",
+     "at": 1.8,
+     "size": 64,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "The same playbook",
+     "at": 2.4
+    }
+   ],
+   "slug": "ARCHIVE 12 // THE PLAYBOOK"
+  }
+ ]
+}

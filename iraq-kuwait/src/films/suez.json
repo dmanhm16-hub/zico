@@ -1,0 +1,1033 @@
+{
+ "id": "suez",
+ "len": 54.8,
+ "music": {
+  "hit": 34.8,
+  "beat": 24.51
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    32.4,
+    30.6
+   ],
+   "h": 0.8,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.95,
+     "dx": -0.15,
+     "roll": -4
+    },
+    {
+     "t": 2.53,
+     "h": 0.75,
+     "dx": 0.0,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "egypt",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       32.31,
+       31.26
+      ],
+      [
+       32.32,
+       30.9
+      ],
+      [
+       32.35,
+       30.6
+      ],
+      [
+       32.55,
+       30.3
+      ],
+      [
+       32.56,
+       30.0
+      ],
+      [
+       32.55,
+       29.95
+      ]
+     ],
+     "at": 0.2,
+     "dur": 1.0,
+     "color": "#f4f1ea",
+     "w": 4
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      32.35,
+      30.6
+     ],
+     "text": "Suez Canal",
+     "at": 0.7,
+     "up": 70,
+     "size": 28
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "JULY 1956",
+     "at": 0.4,
+     "size": 64,
+     "rot": -4
+    }
+   ],
+   "slug": "ARCHIVE 01 // 1956"
+  },
+  {
+   "s": 2.53,
+   "type": "office",
+   "who": "nasser",
+   "flag": "egypt",
+   "wall": "#5a4a3a",
+   "stamp": {
+    "text": "NATIONALISED",
+    "at": 3.0
+   },
+   "cams": [
+    [
+     "close",
+     0
+    ],
+    [
+     "push",
+     2.4
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.3
+    },
+    {
+     "t": 0.5,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.6,
+     "dur": 0.6
+    },
+    {
+     "t": 2.6,
+     "pose": "cheer",
+     "expr": "happy",
+     "hop": 0.08,
+     "wag": 8,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 02 // CAIRO",
+   "lts": [
+    [
+     "Gamal Abdel Nasser",
+     "PRESIDENT OF EGYPT",
+     0.3,
+     2.4
+    ]
+   ]
+  },
+  {
+   "s": 7.48,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    40.0,
+    24.0
+   ],
+   "h": 3.0,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "f": [
+      34.0,
+      29.0
+     ],
+     "h": 1.6,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 6.43,
+     "f": [
+      38.0,
+      26.0
+     ],
+     "h": 3.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       32.31,
+       31.26
+      ],
+      [
+       32.32,
+       30.9
+      ],
+      [
+       32.35,
+       30.6
+      ],
+      [
+       32.55,
+       30.3
+      ],
+      [
+       32.56,
+       30.0
+      ],
+      [
+       32.55,
+       29.95
+      ]
+     ],
+     "at": 0,
+     "dur": 0.4,
+     "color": "#f4f1ea",
+     "w": 4
+    },
+    {
+     "pts": [
+      [
+       50.2,
+       27.0
+      ],
+      [
+       56.3,
+       26.4
+      ],
+      [
+       58.6,
+       22.6
+      ],
+      [
+       52.0,
+       15.5
+      ],
+      [
+       43.4,
+       12.6
+      ],
+      [
+       38.6,
+       18.5
+      ],
+      [
+       33.9,
+       27.4
+      ],
+      [
+       32.56,
+       29.95
+      ],
+      [
+       32.31,
+       31.26
+      ],
+      [
+       28.0,
+       33.5
+      ],
+      [
+       22.5,
+       35.3
+      ]
+     ],
+     "at": 3.2,
+     "dur": 2.4,
+     "color": "#f2c23a",
+     "w": 4
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      32.35,
+      30.6
+     ],
+     "text": "Suez Canal",
+     "at": 0.2,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Suez Canal Company \u00b7 British & French",
+     "at": 0.4
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "OIL TO EUROPE",
+     "at": 3.4,
+     "size": 64,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "slug": "ARCHIVE 03 // THE CANAL"
+  },
+  {
+   "s": 13.91,
+   "type": "office",
+   "who": "eden",
+   "flag": "uk",
+   "wall": "#4a5466",
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.2
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.3
+    },
+    {
+     "t": 2.4,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9,
+     "yaw": 0.6,
+     "lean": -0.05,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 04 // LONDON",
+   "lts": [
+    [
+     "Anthony Eden",
+     "BRITISH PRIME MINISTER",
+     0.3,
+     2.9
+    ],
+    [
+     "A new Mussolini?",
+     "EDEN'S VIEW OF NASSER",
+     3.2,
+     4.9
+    ]
+   ]
+  },
+  {
+   "s": 18.96,
+   "type": "office",
+   "who": "mollet",
+   "flag": "france",
+   "wall": "#4a4a5a",
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "close",
+     1.8
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.3
+    },
+    {
+     "t": 1.9,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 8,
+     "yaw": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 05 // PARIS",
+   "lts": [
+    [
+     "Guy Mollet",
+     "FRENCH PRIME MINISTER",
+     0.3,
+     2.8
+    ],
+    [
+     "Algeria",
+     "NASSER ARMS THE REBELS",
+     3.0,
+     5.3
+    ]
+   ]
+  },
+  {
+   "s": 24.51,
+   "type": "hall",
+   "who": [
+    "d1",
+    "mollet",
+    "bengurion"
+   ],
+   "flag": "france",
+   "stamp": {
+    "text": "TOP SECRET",
+    "at": 1.0
+   },
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     0.8
+    ]
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "suspicious",
+      "yaw": 0.3
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "smug",
+      "talk": true,
+      "wag": 6
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "smug",
+      "yaw": -0.35
+     }
+    ]
+   ],
+   "slug": "ARCHIVE 06 // S\u00c8VRES",
+   "lts": [
+    [
+     "S\u00e8vres, October 1956",
+     "A SECRET PLAN",
+     0.2,
+     2.3
+    ]
+   ]
+  },
+  {
+   "s": 26.96,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    33.6,
+    30.2
+   ],
+   "h": 1.0,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.15,
+     "dx": 0.15,
+     "roll": 4
+    },
+    {
+     "t": 2.03,
+     "h": 0.95,
+     "dx": 0.05,
+     "roll": 1
+    }
+   ],
+   "fills": [
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "egypt",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      34.5,
+      31.2
+     ],
+     "b": [
+      33.0,
+      30.5
+     ],
+     "at": 0.2,
+     "dur": 0.9
+    },
+    {
+     "a": [
+      34.8,
+      30.6
+     ],
+     "b": [
+      33.4,
+      29.9
+     ],
+     "at": 0.35,
+     "dur": 0.9
+    },
+    {
+     "a": [
+      34.9,
+      29.6
+     ],
+     "b": [
+      33.6,
+      29.3
+     ],
+     "at": 0.5,
+     "dur": 0.9
+    }
+   ],
+   "strips": [
+    {
+     "p": [
+      33.8,
+      29.2
+     ],
+     "text": "SINAI",
+     "at": 0.2,
+     "size": 40,
+     "rot": 3
+    },
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "29 OCTOBER",
+     "at": 0.6,
+     "size": 56,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "slug": "ARCHIVE 07 // SINAI"
+  },
+  {
+   "s": 28.99,
+   "type": "convoy",
+   "ground": "#b09a72",
+   "tank": "#6a6a48",
+   "fires": true,
+   "town": false,
+   "n": 3,
+   "cams": [
+    [
+     "troop",
+     0
+    ],
+    [
+     "low",
+     1.5
+    ]
+   ],
+   "troops": [
+    {
+     "who": "para",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "smug",
+       "yaw": 0.3
+      }
+     ]
+    }
+   ],
+   "slug": "ARCHIVE 08 // PORT SAID",
+   "lts": [
+    [
+     "Britain & France",
+     "\u2018PEACEKEEPERS\u2019",
+     0.3,
+     2.5
+    ]
+   ]
+  },
+  {
+   "s": 31.6,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    32.4,
+    31.0
+   ],
+   "h": 0.6,
+   "wash": "blood",
+   "keys": [
+    {
+     "t": 0,
+     "f": [
+      32.4,
+      31.6
+     ],
+     "h": 0.8,
+     "dx": -0.1,
+     "roll": -3
+    },
+    {
+     "t": 3.2,
+     "f": [
+      32.35,
+      31.1
+     ],
+     "h": 0.55,
+     "dx": 0.0,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "egypt",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "pts": [
+      [
+       32.31,
+       31.26
+      ],
+      [
+       32.32,
+       30.9
+      ],
+      [
+       32.35,
+       30.6
+      ],
+      [
+       32.55,
+       30.3
+      ],
+      [
+       32.56,
+       30.0
+      ],
+      [
+       32.55,
+       29.95
+      ]
+     ],
+     "at": 0,
+     "dur": 0.4,
+     "color": "#f4f1ea",
+     "w": 4
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      31.9,
+      32.4
+     ],
+     "b": [
+      32.29,
+      31.27
+     ],
+     "at": 0.2,
+     "dur": 0.9
+    },
+    {
+     "a": [
+      32.6,
+      32.5
+     ],
+     "b": [
+      32.33,
+      31.28
+     ],
+     "at": 0.4,
+     "dur": 0.9
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      32.3,
+      31.26
+     ],
+     "at": 1.2
+    },
+    {
+     "p": [
+      32.32,
+      31.24
+     ],
+     "at": 1.5
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      32.3,
+      31.26
+     ],
+     "text": "Port Said",
+     "at": 0.3,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      330
+     ],
+     "text": "5 November 1956",
+     "at": 0.6
+    }
+   ],
+   "slug": "ARCHIVE 09 // THE LANDING"
+  },
+  {
+   "s": 34.8,
+   "type": "office",
+   "who": "eisenhower",
+   "flag": "usa",
+   "wall": "#4a5466",
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "close",
+     1.8
+    ],
+    [
+     "side",
+     5.0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "stare",
+     "yaw": 0.1
+    },
+    {
+     "t": 1.8,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.4,
+     "dur": 0.6
+    },
+    {
+     "t": 2.5,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9,
+     "yaw": 0.6,
+     "dur": 0.6
+    },
+    {
+     "t": 5.2,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 11,
+     "yaw": 0.6,
+     "stomp": 0.03,
+     "dur": 0.5
+    }
+   ],
+   "slug": "ARCHIVE 10 // WASHINGTON",
+   "lts": [
+    [
+     "The plan",
+     "COLLAPSES",
+     0.2,
+     1.6
+    ],
+    [
+     "Dwight Eisenhower",
+     "US PRESIDENT",
+     1.8,
+     4.6
+    ],
+    [
+     "The British pound",
+     "\u201cWE WILL SINK IT\u201d",
+     5.2,
+     7.3
+    ]
+   ]
+  },
+  {
+   "s": 42.27,
+   "type": "office",
+   "who": "khrushchev",
+   "flag": "ussr",
+   "wall": "#6a5a52",
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 10,
+     "yaw": 0.5
+    }
+   ],
+   "slug": "ARCHIVE 11 // MOSCOW",
+   "lts": [
+    [
+     "Moscow",
+     "THREATENS ROCKETS",
+     0.2,
+     2.2
+    ]
+   ]
+  },
+  {
+   "s": 44.53,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    32.4,
+    31.3
+   ],
+   "h": 0.7,
+   "wash": "charcoal",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.6,
+     "dx": 0.1,
+     "roll": 3
+    },
+    {
+     "t": 2.76,
+     "h": 0.8,
+     "dx": 0.02,
+     "roll": 1
+    }
+   ],
+   "fills": [
+    {
+     "c": "egypt",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      32.3,
+      31.3
+     ],
+     "b": [
+      31.8,
+      32.5
+     ],
+     "at": 0.2,
+     "dur": 1.0
+    },
+    {
+     "a": [
+      32.33,
+      31.3
+     ],
+     "b": [
+      32.8,
+      32.6
+     ],
+     "at": 0.3,
+     "dur": 1.0
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "PULL OUT",
+     "at": 0.9,
+     "size": 70,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "December 1956",
+     "at": 1.2
+    }
+   ],
+   "slug": "ARCHIVE 12 // RETREAT"
+  },
+  {
+   "s": 47.29,
+   "type": "office",
+   "who": "eden",
+   "flag": "uk",
+   "wall": "#4a5466",
+   "stamp": {
+    "text": "RESIGNED",
+    "at": 0.4
+   },
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "facepalm",
+     "expr": "weary",
+     "pitch": 0.5,
+     "head": -5
+    }
+   ],
+   "slug": "ARCHIVE 13 // LONDON",
+   "lts": [
+    [
+     "January 1957",
+     "EDEN RESIGNS",
+     0.1,
+     1.4
+    ]
+   ]
+  },
+  {
+   "s": 48.69,
+   "type": "office",
+   "who": "nasser",
+   "flag": "egypt",
+   "wall": "#5a4a3a",
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.6
+    ]
+   ],
+   "beats": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "hop": 0.1,
+     "wag": 8
+    },
+    {
+     "t": 3.0,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.4,
+     "dur": 0.7
+    }
+   ],
+   "slug": "ARCHIVE 14 // CAIRO",
+   "lts": [
+    [
+     "Nasser",
+     "HERO OF THE ARAB WORLD",
+     0.3,
+     3.0
+    ],
+    [
+     "The end of empire",
+     "BRITAIN'S AGE IS OVER",
+     3.4,
+     6.0
+    ]
+   ]
+  }
+ ]
+}
