@@ -81,6 +81,8 @@ export const FLAGS: Record<string, () => ReturnType<typeof canvasTex>> = {
     g.arc(92, 96, 52, 0.2 * Math.PI, 0.8 * Math.PI);
     g.stroke();
   }),
+  // the black-red-green tricolour of the old Afghan state, carried by many rebel groups
+  afghanOld: mk("afgold", (g, w, h) => bands(g, w, h, ["#1a1a1a", "#c8201c", "#1f7a3c"], true)),
   un: mk("un", (g, w, h) => {
     g.fillStyle = "#4b92db";
     g.fillRect(0, 0, w, h);

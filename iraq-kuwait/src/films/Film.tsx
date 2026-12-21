@@ -15,8 +15,16 @@ import { CAST_FILMS } from "./cast";
 
 export type FilmDef = { id: string; len: number; shots: Spec[] };
 import falklands from "./falklands.json";
+import crimea from "./crimea.json";
+import cuba from "./cuba.json";
+import afghanistan from "./afghanistan.json";
+import iraq2003 from "./iraq2003.json";
 export const FILMS: Record<string, FilmDef> = {
   falklands: falklands as unknown as FilmDef,
+  crimea: crimea as unknown as FilmDef,
+  cuba: cuba as unknown as FilmDef,
+  afghanistan: afghanistan as unknown as FilmDef,
+  iraq2003: iraq2003 as unknown as FilmDef,
 };
 export const filmFrames = (id: string) => Math.round(FILMS[id].len * 30);
 

@@ -21,6 +21,9 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   brezhnev: { hair: "side", hairColor: "#4a4644", outfit: { type: "suit", color: "#35343a", accent: "#a82020", medals: true, db: true } },
   amin: { hair: "side", hairColor: "#262022", facial: "moustache", outfit: { type: "suit", color: "#4a4440", accent: "#c8201c" } },
   taraki: { hair: "sides", hairColor: "#d8d2c8", outfit: { type: "suit", color: "#3c3a3e", accent: "#8a8a90" } },
+  karmal: { hair: "side", hairColor: "#3a3432", outfit: { type: "suit", color: "#3c3e46", accent: "#c8201c" } },
+  polit1: { hair: "none", hairColor: "#9a9690", glasses: true, outfit: { type: "suit", color: "#3a3940", accent: "#7a1c1c" } },
+  polit2: { hair: "sides", hairColor: "#bcb6ac", outfit: { type: "suit", color: "#2e3036", accent: "#7a1c1c", medals: true } },
   rebel: { hair: "none", hat: "beret", hatColor: "#8a7a5a", beard: true, hairColor: "#2a2018", outfit: { type: "robe", color: "#6a5a44", accent: "#3a3024", plain: true } },
   sovSoldier: { hair: "none", hat: "helmet", hatColor: "#55603f", outfit: { type: "uniform", color: "#5e6a48", accent: "#a82020" } },
   // Iraq 2003
