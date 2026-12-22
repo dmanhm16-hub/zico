@@ -1,0 +1,622 @@
+{
+ "id": "bayofpigs",
+ "len": 62.62,
+ "tall": true,
+ "music": {
+  "hit": 31.88,
+  "beat": 19.09
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "cuba",
+   "f": [
+    -81.0,
+    22.7
+   ],
+   "h": 0.95,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1961",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 9.14,
+     "h": 0.95,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "cuba",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "usa",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      -82.4,
+      23.1
+     ],
+     "text": "Havana",
+     "at": 0.8,
+     "up": 60,
+     "size": 30
+    },
+    {
+     "p": [
+      -81.2,
+      22.1
+     ],
+     "text": "Bay of Pigs",
+     "at": 6.3,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      -83.4,
+      18.8
+     ],
+     "b": [
+      -81.2,
+      22.1
+     ],
+     "at": 3.7,
+     "dur": 1.6,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "17 APRIL 1961",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 9.14,
+   "slug": "ARCHIVE 02 // THE SECRET ARMY",
+   "lts": [
+    [
+     "The exiles",
+     "TRAINED AND PAID BY THE CIA",
+     0.3,
+     2.68
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a5a3c",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "exile",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "ciaman",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "smug",
+       "talk": true,
+       "yaw": 0.4,
+       "wag": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 11.92,
+   "slug": "ARCHIVE 03 // HAVANA",
+   "lts": [
+    [
+     "Fidel Castro",
+     "IN POWER SINCE 1959",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "wide",
+     2.4
+    ]
+   ],
+   "type": "podium",
+   "who": "castro",
+   "flag": "cuba",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "US COMPANIES",
+    "TAKEN OVER"
+   ],
+   "screenAt": 2.4
+  },
+  {
+   "s": 19.01,
+   "slug": "ARCHIVE 04 // THE PLAN",
+   "lts": [
+    [
+     "Washington",
+     "WANTS HIM GONE, QUIETLY",
+     0.3,
+     3.97
+    ]
+   ],
+   "cams": [
+    [
+     "side",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "ciaman",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.8,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a4a5a"
+  },
+  {
+   "s": 23.08,
+   "slug": "ARCHIVE 05 // THE WHITE HOUSE",
+   "lts": [
+    [
+     "John F. Kennedy",
+     "HAS DOUBTS, BUT SAYS YES",
+     0.4,
+     4.6
+    ],
+    [
+     "The air strikes",
+     "CUT BACK",
+     5.71,
+     8.62
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     5.11
+    ]
+   ],
+   "type": "office",
+   "who": "kennedy",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "facepalm",
+     "expr": "weary",
+     "pitch": 0.4,
+     "yaw": 0.35
+    },
+    {
+     "t": 2.6,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.6
+    },
+    {
+     "t": 5.11,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#4a5a7a"
+  },
+  {
+   "s": 31.8,
+   "slug": "ARCHIVE 06 // THE SEA",
+   "lts": [
+    [
+     "Castro's planes",
+     "SINK THE SUPPLY SHIPS",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "sea",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 3,
+   "planes": 2,
+   "style": "prop",
+   "plane": "#7a8a6a",
+   "fires": true,
+   "ship": "#7a7468"
+  },
+  {
+   "s": 36.87,
+   "slug": "ARCHIVE 07 // THE HOPE",
+   "lts": [
+    [
+     "The uprising",
+     "NEVER CAME",
+     3.78,
+     4.97
+    ],
+    [
+     "Castro's troops",
+     "CLOSE IN",
+     5.12,
+     7.23
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 3,
+   "tank": "#5a6a4a",
+   "ground": "#5a5a3c",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "milicia",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "milicia",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 44.2,
+   "slug": "ARCHIVE 08 // THE DEFEAT",
+   "lts": [
+    [
+     "Three days",
+     "AND IT IS OVER",
+     0.2,
+     3.95
+    ],
+    [
+     "Almost 1,200",
+     "TAKEN PRISONER",
+     4.1,
+     7.18
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#8a7e62",
+   "fires": true,
+   "town": false,
+   "troops": [
+    {
+     "who": "exile",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "weary",
+       "wag": 3.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "exile",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 51.48,
+   "slug": "ARCHIVE 09 // WASHINGTON",
+   "lts": [
+    [
+     "Kennedy",
+     "TAKES THE BLAME",
+     0.2,
+     2.18
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "kennedy",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "sad",
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "BAY OF PIGS",
+    "A FAILURE"
+   ],
+   "screenAt": 0.4
+  },
+  {
+   "s": 53.76,
+   "slug": "ARCHIVE 10 // THE NEW FRIEND",
+   "lts": [
+    [
+     "Castro",
+     "MOVES CLOSER TO MOSCOW",
+     0.3,
+     3.98
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "castro",
+   "R": "khrushchev",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 5.0,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "smug",
+     "wag": 4.0,
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "cuba",
+   "flagR": "ussr"
+  },
+  {
+   "s": 57.84,
+   "type": "map",
+   "sheet": "cuba",
+   "f": [
+    -80.5,
+    23.8
+   ],
+   "h": 2.1,
+   "wash": "blood",
+   "slug": "ARCHIVE 11 // THE NEXT YEAR",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.9,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.78,
+     "h": 2.1,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "cuba",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 0
+    },
+    {
+     "c": "usa",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      -83.0,
+      22.6
+     ],
+     "text": "Soviet missiles",
+     "at": 0.7,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      -80.2,
+      25.76
+     ],
+     "text": "Miami",
+     "at": 1.1,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [
+    {
+     "c": [
+      -83.0,
+      22.6
+     ],
+     "r": 4.4,
+     "at": 1.2
+    }
+   ],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "OCTOBER 1962",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

@@ -265,6 +265,13 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
     <AbsoluteFill style={{ background: "#050406" }}>
       <ThreeCanvas key={id} width={FR.W} height={FR.H} flat style={{ position: "absolute", inset: 0, filter: sh.filter }}>
         <CamSet cam={sh.cam} />
+        {/* tall frames can look past the edge of the imagery: open sea lies under everything */}
+        {FR.tall ? (
+          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.05, 0]}>
+            <planeGeometry args={[400, 400]} />
+            <meshBasicMaterial color="#0e2438" toneMapped={false} />
+          </mesh>
+        ) : null}
         {sh.sheet !== WORLD ? <Terrain s={WORLD} o={sh.sheet} y={-0.02} /> : null}
         <Terrain s={sh.sheet} />
       </ThreeCanvas>

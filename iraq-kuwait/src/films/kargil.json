@@ -1,0 +1,771 @@
+{
+ "id": "kargil",
+ "len": 64.81,
+ "tall": true,
+ "music": {
+  "hit": 49.01,
+  "beat": 23.25
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    75.8,
+    34.1
+   ],
+   "h": 0.8,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1999",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 10.02,
+     "h": 0.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      76.13,
+      34.56
+     ],
+     "text": "Kargil",
+     "at": 0.9,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      74.8,
+      34.08
+     ],
+     "text": "Srinagar",
+     "at": 1.6,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       74.05,
+       32.9
+      ],
+      [
+       74.1,
+       33.3
+      ],
+      [
+       74.0,
+       33.75
+      ],
+      [
+       73.8,
+       34.35
+      ],
+      [
+       74.3,
+       34.75
+      ],
+      [
+       75.3,
+       34.6
+      ],
+      [
+       76.2,
+       34.65
+      ],
+      [
+       76.9,
+       34.8
+      ]
+     ],
+     "at": 1.0,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 6
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "MAY 1999",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Armed men on the peaks",
+     "at": 5.71,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 10.02,
+   "slug": "ARCHIVE 02 // THREE MONTHS EARLIER",
+   "lts": [
+    [
+     "Lahore, February 1999",
+     "A PROMISE OF PEACE",
+     0.4,
+     4.6
+    ],
+    [
+     "But both",
+     "HAVE NUCLEAR WEAPONS",
+     7.32,
+     9.92
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "vajpayee",
+   "R": "sharif",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 4.0,
+     "yaw": 0.35
+    },
+    {
+     "t": 7.12,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 4.0,
+     "yaw": 0.35
+    },
+    {
+     "t": 7.12,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "india",
+   "flagR": "pakistan",
+   "wallL": "#7a5a2a",
+   "wallR": "#2a5a3c"
+  },
+  {
+   "s": 20.04,
+   "slug": "ARCHIVE 03 // THE STORY",
+   "lts": [
+    [
+     "Pakistan",
+     "DENIES IT",
+     0.3,
+     3.04
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "sharif",
+   "flag": "pakistan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "LOCAL FIGHTERS",
+    "SAYS PAKISTAN"
+   ],
+   "screenAt": 0.6
+  },
+  {
+   "s": 23.18,
+   "slug": "ARCHIVE 04 // THE TRUTH",
+   "lts": [
+    [
+     "Pervez Musharraf",
+     "SENT SOLDIERS",
+     0.6,
+     4.8
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.8
+    ]
+   ],
+   "type": "office",
+   "who": "musharraf",
+   "flag": "pakistan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.6,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#3a5a44"
+  },
+  {
+   "s": 30.35,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    76.0,
+    34.4
+   ],
+   "h": 0.6,
+   "wash": "blood",
+   "slug": "ARCHIVE 05 // THE HIGH GROUND",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.75,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.09,
+     "h": 0.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      76.13,
+      34.56
+     ],
+     "text": "Kargil",
+     "at": 0.3,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      75.8,
+      34.43
+     ],
+     "at": 2.4
+    },
+    {
+     "p": [
+      76.2,
+      34.5
+     ],
+     "at": 2.9
+    }
+   ],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       74.05,
+       32.9
+      ],
+      [
+       74.1,
+       33.3
+      ],
+      [
+       74.0,
+       33.75
+      ],
+      [
+       73.8,
+       34.35
+      ],
+      [
+       74.3,
+       34.75
+      ],
+      [
+       75.3,
+       34.6
+      ],
+      [
+       76.2,
+       34.65
+      ],
+      [
+       76.9,
+       34.8
+      ]
+     ],
+     "at": 0.2,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 5
+    },
+    {
+     "pts": [
+      [
+       74.85,
+       34.1
+      ],
+      [
+       75.3,
+       34.28
+      ],
+      [
+       75.77,
+       34.43
+      ],
+      [
+       76.13,
+       34.52
+      ],
+      [
+       76.8,
+       34.3
+      ],
+      [
+       77.55,
+       34.17
+      ]
+     ],
+     "at": 0.9,
+     "dur": 0.9,
+     "color": "#f2c23a",
+     "w": 6
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "THE ROAD",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Under fire from above",
+     "at": 2.2,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 34.44,
+   "slug": "ARCHIVE 06 // THE CLIMB",
+   "lts": [
+    [
+     "India",
+     "CLIMBS THE CLIFFS AT NIGHT",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#8a90a0",
+   "fires": false,
+   "town": false,
+   "snow": true,
+   "troops": [
+    {
+     "who": "indWinter",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "indSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 39.64,
+   "slug": "ARCHIVE 07 // THE LIMIT",
+   "lts": [
+    [
+     "The air force",
+     "DO NOT CROSS THE LINE",
+     0.3,
+     3.39
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 3,
+   "style": "jet",
+   "plane": "#8a929c",
+   "ground": "#7a7f8c"
+  },
+  {
+   "s": 43.13,
+   "slug": "ARCHIVE 08 // THE CALL FOR HELP",
+   "lts": [
+    [
+     "Washington, 4 July",
+     "SHARIF ASKS FOR HELP",
+     0.4,
+     4.6
+    ],
+    [
+     "Bill Clinton",
+     "PULL BACK",
+     5.98,
+     8.22
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ],
+    [
+     "closeR",
+     5.88
+    ]
+   ],
+   "type": "duo",
+   "L": "sharif",
+   "R": "clinton",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "spread",
+     "expr": "shocked",
+     "yaw": 0.35
+    },
+    {
+     "t": 5.88,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "sad",
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 5.88,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "pakistan",
+   "flagR": "usa",
+   "wallL": "#2a5a3c",
+   "wallR": "#2a3a6a"
+  },
+  {
+   "s": 51.45,
+   "slug": "ARCHIVE 09 // THE END",
+   "lts": [
+    [
+     "End of July",
+     "IT IS OVER",
+     0.2,
+     2.44
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#7a7f8c",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "indSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "indSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "weary",
+       "wag": 4.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 53.99,
+   "slug": "ARCHIVE 10 // THE COST",
+   "lts": [
+    [
+     "The dead",
+     "OVER 500 INDIANS",
+     0.3,
+     2.65
+    ],
+    [
+     "And",
+     "HUNDREDS OF PAKISTANIS",
+     2.8,
+     5.4
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#5a5a5a",
+   "fires": true,
+   "town": false,
+   "troops": [
+    {
+     "who": "indSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "pakSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "sad",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 59.49,
+   "slug": "ARCHIVE 11 // THE COUP",
+   "lts": [
+    [
+     "Musharraf",
+     "THROWS SHARIF OUT",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "musharraf",
+   "flag": "pakistan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "OCTOBER 1999",
+    "THE ARMY TAKES OVER"
+   ],
+   "screenAt": 0.6
+  }
+ ]
+}

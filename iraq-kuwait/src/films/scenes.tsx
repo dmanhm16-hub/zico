@@ -45,7 +45,7 @@ export type StampSpec = { text: string; at: number };
 type Base = { s: number; slug?: string; lts?: LT[]; cams?: CamCut[]; stamp?: StampSpec };
 export type OfficeSpec = Base & { type: "office"; who: string; beats: Beat[]; flag?: string; wall?: string; guest?: string; guestBeats?: Beat[]; ring?: [number, number][] };
 export type DuoSpec = Base & { type: "duo"; L: string; R: string; beatsL: Beat[]; beatsR: Beat[]; flagL?: string; flagR?: string; wallL?: string; wallR?: string };
-export type HallSpec = Base & { type: "hall"; who: string[]; beats: Beat[][]; flag?: string; wall?: string };
+export type HallSpec = Base & { type: "hall"; who: string[]; beats: Beat[][]; flag?: string; wall?: string; sign?: string[] };
 export type PodiumSpec = Base & { type: "podium"; who: string; beats: Beat[]; screen?: string[]; screenAt?: number; flag?: string; wall?: string };
 export type ConvoySpec = Base & { type: "convoy"; ground?: string; tank?: string; n?: number; fires?: boolean; town?: boolean; snow?: boolean; troops?: { who: string; beats: Beat[]; p?: V3 }[] };
 export type FleetSpec = Base & { type: "fleet"; sea?: boolean; ships?: number; carrier?: boolean; planes?: number; style?: "prop" | "jet" | "cargo"; ship?: string; plane?: string; ground?: string; fires?: boolean; chutes?: number };
@@ -320,7 +320,14 @@ const hallShot = (sp: HallSpec, u: number, t: number, reg: Reg, len: number): Sh
         {[-4.2, -2.1, 2.1, 4.2].map((x) => (
           <M key={x} g={cylG(0.22, 0.24, 6, 20)} c="#8f8a80" p={[x, 3, -2.0]} />
         ))}
-        <WallFlag tex={flag(sp.flag)} p={[0, FR.tall ? 3.35 : 3.1, -2.26]} />
+        {sp.sign ? (
+          <mesh position={[0, 3.4, -2.24]} userData={{ outline: false }}>
+            <planeGeometry args={[2.56, 1.44]} />
+            <meshBasicMaterial map={screenTex(sp.sign)} toneMapped={false} />
+          </mesh>
+        ) : (
+          <WallFlag tex={flag(sp.flag)} p={[0, FR.tall ? 3.35 : 3.1, -2.26]} />
+        )}
         <pointLight position={[0, 3.2, -1.2]} color="#5f8fe0" intensity={9} distance={7} decay={2} />
         <Shafts from={[0, 5.2, -1.6]} to={[0, 0.4, -1.3]} w={4.6} color="#8fb0ff" op={0.07} n={3} />
         {sp.who.map((w, i) => (

@@ -513,7 +513,7 @@
     {
      "t": 2.6,
      "dur": 0.6,
-     "pose": "point",
+     "pose": "hips",
      "expr": "angry",
      "talk": true,
      "wag": 7,

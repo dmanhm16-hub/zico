@@ -12,10 +12,10 @@
    "type": "map",
    "sheet": "eastasia",
    "f": [
-    124.8,
-    38.2
+    123.6,
+    38.0
    ],
-   "h": 1.2,
+   "h": 1.45,
    "wash": "night",
    "slug": "ARCHIVE 01 // 1904",
    "keys": [
@@ -27,7 +27,7 @@
     },
     {
      "t": 7.75,
-     "h": 1.2,
+     "h": 1.45,
      "dx": 0.03,
      "roll": -1
     }
@@ -247,28 +247,28 @@
    "sheet": "eurasia",
    "f": [
     80,
-    54
+    42
    ],
-   "h": 14.5,
+   "h": 16,
    "wash": "charcoal",
    "slug": "ARCHIVE 04 // THE PROBLEM",
    "keys": [
     {
      "t": 0,
-     "h": 16,
+     "h": 17,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 5.18,
-     "h": 14.5,
+     "h": 16,
      "dx": 0.03,
      "roll": -1
     }
    ],
    "fills": [
     {
-     "c": "russiaF",
+     "c": "ussrAll",
      "color": "#3f9a5a",
      "op": 0.35,
      "at": 0
@@ -425,22 +425,22 @@
    "type": "map",
    "sheet": "world",
    "f": [
-    62,
-    18
+    58,
+    20
    ],
-   "h": 31,
-   "wash": "night",
+   "h": 25.5,
+   "wash": "ocean",
    "slug": "ARCHIVE 06 // THE LONG WAY",
    "keys": [
     {
      "t": 0,
-     "h": 34,
+     "h": 27,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 5.53,
-     "h": 31,
+     "h": 25.5,
      "dx": 0.03,
      "roll": -1
     }
@@ -550,7 +550,7 @@
     {
      "xy": [
       540,
-      400
+      330
      ],
      "text": "HALFWAY AROUND",
      "at": 0.3,
@@ -562,7 +562,7 @@
     {
      "xy": [
       540,
-      505
+      1330
      ],
      "text": "Seven months at sea",
      "at": 3.87,

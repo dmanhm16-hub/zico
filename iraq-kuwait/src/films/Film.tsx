@@ -48,6 +48,9 @@ import prague from "./prague.json";
 import tonkin from "./tonkin.json";
 import iraniraq from "./iraniraq.json";
 import georgia from "./georgia.json";
+import kargil from "./kargil.json";
+import partition47 from "./partition47.json";
+import bayofpigs from "./bayofpigs.json";
 import dday from "./dday.json";
 import stalingrad from "./stalingrad.json";
 import france40 from "./france40.json";
@@ -92,6 +95,9 @@ export const FILMS: Record<string, FilmDef> = {
   tonkin: tonkin as unknown as FilmDef,
   iraniraq: iraniraq as unknown as FilmDef,
   georgia: georgia as unknown as FilmDef,
+  kargil: kargil as unknown as FilmDef,
+  partition47: partition47 as unknown as FilmDef,
+  bayofpigs: bayofpigs as unknown as FilmDef,
   dday: dday as unknown as FilmDef,
   stalingrad: stalingrad as unknown as FilmDef,
   france40: france40 as unknown as FilmDef,

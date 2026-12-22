@@ -573,7 +573,11 @@
     ]
    ],
    "flag": "none",
-   "wall": "#5a4030"
+   "wall": "#5a4030",
+   "sign": [
+    "COMPIEGNE",
+    "JUNE 1940"
+   ]
   },
   {
    "s": 49.17,

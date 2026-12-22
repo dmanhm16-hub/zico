@@ -1,0 +1,770 @@
+{
+ "id": "partition47",
+ "len": 63.4,
+ "tall": true,
+ "music": {
+  "hit": 55.16,
+  "beat": 32.06
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    79,
+    24.6
+   ],
+   "h": 4.4,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1947",
+   "keys": [
+    {
+     "t": 0,
+     "h": 5.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 9.26,
+     "h": 4.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.0,
+     "at": 0.0,
+     "to": "#3f9a5a",
+     "turn": 5.08
+    },
+    {
+     "c": "bangladesh",
+     "color": "#3f9a5a",
+     "op": 0.0,
+     "at": 0.0,
+     "to": "#3f9a5a",
+     "turn": 5.08
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      77.2,
+      28.6
+     ],
+     "text": "Delhi",
+     "at": 0.9,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "AUGUST 1947",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "British rule ends",
+     "at": 3.28,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 9.26,
+   "slug": "ARCHIVE 02 // THE LEADERS",
+   "lts": [
+    [
+     "Jinnah",
+     "WANTS PAKISTAN",
+     0.3,
+     4.5
+    ],
+    [
+     "Nehru",
+     "WANTS ONE INDIA",
+     5.81,
+     9.33
+    ]
+   ],
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "closeR",
+     5.61
+    ]
+   ],
+   "type": "duo",
+   "L": "jinnah",
+   "R": "nehru",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 5.61,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "pakistan",
+   "flagR": "india",
+   "wallL": "#2a5a3c",
+   "wallR": "#7a5a2a"
+  },
+  {
+   "s": 18.69,
+   "slug": "ARCHIVE 03 // THE VICEROY",
+   "lts": [
+    [
+     "Britain",
+     "WANTS TO LEAVE FAST",
+     0.3,
+     3.93
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "mountbatten",
+   "flag": "uk",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "weary",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a5a6a"
+  },
+  {
+   "s": 22.72,
+   "slug": "ARCHIVE 04 // THE LINE",
+   "lts": [
+    [
+     "A London lawyer",
+     "5 WEEKS TO DRAW A BORDER",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "close",
+     2.6
+    ]
+   ],
+   "type": "office",
+   "who": "radcliffe",
+   "flag": "uk",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "weary",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.8,
+     "dur": 0.6,
+     "pose": "hold",
+     "expr": "stare",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#6a5a48"
+  },
+  {
+   "s": 28.84,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    80,
+    27.4
+   ],
+   "h": 3.6,
+   "wash": "blood",
+   "slug": "ARCHIVE 05 // THE SPLIT",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.9,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.04,
+     "h": 3.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "bangladesh",
+     "color": "#3f9a5a",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      74.35,
+      31.55
+     ],
+     "text": "Punjab",
+     "at": 0.5,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      88.36,
+      22.57
+     ],
+     "text": "Bengal",
+     "at": 1.2,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      75.6,
+      30.8
+     ],
+     "b": [
+      73.0,
+      31.4
+     ],
+     "at": 3.22,
+     "dur": 1.2,
+     "lift": 0.2
+    },
+    {
+     "a": [
+      73.2,
+      30.4
+     ],
+     "b": [
+      75.8,
+      30.0
+     ],
+     "at": 3.62,
+     "dur": 1.2,
+     "lift": 0.2
+    },
+    {
+     "a": [
+      87.6,
+      23.4
+     ],
+     "b": [
+      89.6,
+      23.9
+     ],
+     "at": 4.02,
+     "dur": 1.2,
+     "lift": 0.2
+    },
+    {
+     "a": [
+      89.9,
+      23.0
+     ],
+     "b": [
+      88.0,
+      22.6
+     ],
+     "at": 4.43,
+     "dur": 1.2,
+     "lift": 0.2
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "THE NEW BORDER",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "15 million people flee",
+     "at": 4.62,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 36.88,
+   "slug": "ARCHIVE 06 // THE VICTIMS",
+   "lts": [
+    [
+     "The violence",
+     "UP TO A MILLION KILLED",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#7a6a4c",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "punjabiW",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "punjabiM",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 42.59,
+   "slug": "ARCHIVE 07 // THE UNDECIDED STATE",
+   "lts": [
+    [
+     "Kashmir",
+     "A HINDU RULER",
+     0.3,
+     4.42
+    ],
+    [
+     "Its people",
+     "MOSTLY MUSLIM",
+     4.57,
+     6.59
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.97
+    ]
+   ],
+   "type": "office",
+   "who": "maharaja",
+   "flag": "none",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.0,
+     "dur": 0.6,
+     "pose": "facepalm",
+     "expr": "weary",
+     "pitch": 0.4,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#6a4a3a"
+  },
+  {
+   "s": 49.28,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    75.0,
+    33.8
+   ],
+   "h": 1.0,
+   "wash": "blood",
+   "slug": "ARCHIVE 08 // KASHMIR",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.25,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.8,
+     "h": 1.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      74.8,
+      34.08
+     ],
+     "text": "Srinagar",
+     "at": 0.4,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      73.0,
+      34.1
+     ],
+     "b": [
+      74.5,
+      34.15
+     ],
+     "at": 0.6,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      77.2,
+      28.6
+     ],
+     "b": [
+      75.0,
+      33.9
+     ],
+     "at": 2.8,
+     "dur": 1.2,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "OCTOBER 1947",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 55.08,
+   "slug": "ARCHIVE 09 // THE WAR",
+   "lts": [
+    [
+     "The first war",
+     "INDIA AND PAKISTAN",
+     0.3,
+     3.76
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#6a6a48",
+   "ground": "#5a5a48",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "indSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "indSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 58.94,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    75.4,
+    34.0
+   ],
+   "h": 1.25,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 10 // TODAY",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.1,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.46,
+     "h": 1.25,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      74.8,
+      34.08
+     ],
+     "text": "Srinagar",
+     "at": 0.3,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       74.05,
+       32.9
+      ],
+      [
+       74.1,
+       33.3
+      ],
+      [
+       74.0,
+       33.75
+      ],
+      [
+       73.8,
+       34.35
+      ],
+      [
+       74.3,
+       34.75
+      ],
+      [
+       75.3,
+       34.6
+      ],
+      [
+       76.2,
+       34.65
+      ],
+      [
+       76.9,
+       34.8
+      ]
+     ],
+     "at": 0.4,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 7
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "STILL DIVIDED",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

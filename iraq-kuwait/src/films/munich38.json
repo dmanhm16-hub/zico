@@ -155,7 +155,7 @@
     {
      "t": 1.0,
      "dur": 0.6,
-     "pose": "point",
+     "pose": "hold",
      "expr": "angry",
      "talk": true,
      "wag": 9.0,
@@ -163,7 +163,7 @@
     }
    ],
    "screen": [
-    "THE SUDETENLAND",
+    "SUDETENLAND",
     "3 MILLION GERMANS"
    ],
    "screenAt": 1.4,
@@ -355,7 +355,11 @@
     ]
    ],
    "flag": "none",
-   "wall": "#4a3a3a"
+   "wall": "#4a3a3a",
+   "sign": [
+    "MUNICH",
+    "SEPTEMBER 1938"
+   ]
   },
   {
    "s": 37.01,

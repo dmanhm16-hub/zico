@@ -472,7 +472,7 @@
    "beats": [
     {
      "t": -1,
-     "pose": "point",
+     "pose": "hips",
      "expr": "angry",
      "talk": true,
      "wag": 9.0,
@@ -640,7 +640,7 @@
    "type": "map",
    "sheet": "crimea",
    "f": [
-    34,
+    36.8,
     49.6
    ],
    "h": 4.0,
