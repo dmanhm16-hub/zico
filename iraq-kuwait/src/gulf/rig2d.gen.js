@@ -129,6 +129,9 @@ const POSE={ // hand positions [leftX,leftY,rightX,rightY]
   idle:[-136,-160,136,-160], point:[-136,-160,172,-566], cheer:[-180,-574,180,-574], hips:[-112,-192,112,-192], facepalm:[-136,-160,70,-428], hold:[-136,-160,178,-322], spread:[-262,-300,250,-232]};
 const HANDS={idle:['relaxed','drape'],point:['drape','point'],cheer:['cheer','cheer:8'],hips:['hip','hip'],facepalm:['relaxed','open:-38'],hold:['relaxed','fist'],spread:['rest:30','drape:20']};
 const SKIN='#f4eff7';
+// an optional skin colour (cast field `skin`): the white face and hands are multiplied by it, so the drawn shading and black lines stay
+const skinDef=(id,h)=>{const v=[1,3,5].map(i=>(parseInt(h.slice(i,i+2),16)/255).toFixed(3));return `<filter id="${id}" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="${v[0]} 0 0 0 0 0 ${v[1]} 0 0 0 0 0 ${v[2]} 0 0 0 0 0 1 0"/></filter>`};
+const skinned=(id,h,s)=>h?skinDef('sk'+id,h)+`<g filter="url(#sk${id})">${s}</g>`:s;
 let GEO_OVR=null;const geo=(side,hx,hy,pose)=>GEO_OVR?{sx:side*78,sy:-344,cx:GEO_OVR[side][0],cy:GEO_OVR[side][1]}:geo0(side,hx,hy,pose);const geo0=(side,hx,hy,pose)=>{const sx=side*78,sy=-344,sp=pose=='spread',bend=sp?26:pose=='hips'?74:hy>-200?22:40;if(pose=='hold'&&hy<-200)return{sx,sy,cx:sx+side*72,cy:sy+112};if(pose=='facepalm'&&hy<-400)return{sx,sy,cx:sx+side*62,cy:sy+58};return{sx,sy,cx:(sx+hx)/2+side*bend,cy:(sy+hy)/2+(sp?-58:hy<-400?40:12)}};function tube(g,hx,hy,t0,t1,w,w1=w){const L=[],R=[];for(let i=0;i<=14;i++){const k=i/14,t=t0+(t1-t0)*k,u=1-t,x=u*u*g.sx+2*u*t*g.cx+t*t*hx,y=u*u*g.sy+2*u*t*g.cy+t*t*hy;
     let tx=2*u*(g.cx-g.sx)+2*t*(hx-g.cx),ty=2*u*(g.cy-g.sy)+2*t*(hy-g.cy);const n=Math.hypot(tx,ty)||1;tx/=n;ty/=n;const ww=w+(w1-w)*k;
     L.push(`${(x-ty*ww).toFixed(1)},${(y+tx*ww).toFixed(1)}`);R.unshift(`${(x+ty*ww).toFixed(1)},${(y-tx*ww).toFixed(1)}`)}
@@ -188,7 +191,7 @@ function hand(side,hx,hy,o,pose,type){const id=++uid,g=geo(side,hx,hy,pose),[ty,
   const lines=`<g ${IL(2.6)}>${fs.map(d=>`<path d="M${d}"/>`).join('')}</g>`;
   // the open end of the sleeve sits over the wrist so the hand reads as coming out of it
   const end=short?'':`<path d="M-17.9,-22 L17.9,-22 L17.9,-8 C7,-4 -7,-4 -17.9,-8Z" fill="${tone(o.color,-.26)}"/><path d="M-17.9,-8 C-7,-4 7,-4 17.9,-8" ${IL(3.6)}/><path d="M-17.9,-22 V-8 M17.9,-22 V-8" ${IL(5.2)}/>`;
-  return `<g transform="translate(${hx} ${hy}) rotate(${(a*180/Math.PI).toFixed(1)}) scale(${-sd*1.45} 1.45)">${h.front?'':thumb}${main}${lines}${h.front?thumb:''}${end}</g>`}
+  return `<g transform="translate(${hx} ${hy}) rotate(${(a*180/Math.PI).toFixed(1)}) scale(${-sd*1.45} 1.45)">${skinned(id,o.skin,(h.front?'':thumb)+main+lines+(h.front?thumb:''))}${end}</g>`}
 const PROP={
   mic:(x,y)=>`<g transform="translate(${x} ${y}) rotate(-20)"><rect x="-6" y="-34" width="12" height="46" rx="5" fill="#3b3540" ${S(4)}/><circle cx="0" cy="-44" r="14" fill="#9aa0a8" ${S(5)}/></g>`,
   flag:(x,y)=>`<g transform="translate(${x} ${y})"><line x1="0" y1="20" x2="0" y2="-90" ${S(6)}/><path d="M0,-90 L60,-82 L60,-48 L0,-56Z" fill="#f2c23a" ${S(5)}/><circle cx="26" cy="-70" r="6" fill="#d9981a"/></g>`,
@@ -197,14 +200,15 @@ const PROP={
   paper:(x,y)=>`<g transform="translate(${x-6} ${y}) rotate(8)"><rect x="-26" y="-56" width="52" height="66" rx="4" fill="#fbf3dc" ${S(5)}/><path d="M-14,-40 h28 M-14,-26 h22 M-14,-12 h26" stroke="${O}" stroke-width="4" opacity=".5" stroke-linecap="round"/></g>`};
 
 /* ---------- full character: origin at the feet, about 290 tall ---------- */
-function character(c,expr,pose,L){const id=++uid,e=(L&&L.e)||EXPR[expr||c.expr||'neutral'],p=(L&&L.hands)||POSE[pose||c.pose||'idle'],oc=c.outfit.color,bl=L?L.blink:1,mo=L?L.mouthOpen:1;
+function character(c,expr,pose,L){if(c.skin)c={...c,outfit:{...c.outfit,skin:c.skin}};const id=++uid,e=(L&&L.e)||EXPR[expr||c.expr||'neutral'],p=(L&&L.hands)||POSE[pose||c.pose||'idle'],oc=c.outfit.color,bl=L?L.blink:1,mo=L?L.mouthOpen:1;
   const my=(c.facial=='big'||c.facial=='walrus')?62:c.facial=='goatee'?33:c.facial=='tooth'?46:c.facial?51:c.beard?40:30, hc=c.hairColor||'#5a3a24';
+  const skinA=c.skin?skinDef('sk'+id,c.skin)+`<g filter="url(#sk${id})">`:'',skinB=c.skin?'</g>':'';
   const head=`<g data-k="head"><g transform="translate(0 -462) scale(1.42)"><g class="bob" style="animation-delay:-${(id%7)*.3}s">
     <g data-k="hairB">${hairBack(c.hair,hc)}</g>
-    ${c.beard=="long"?beardLong(hc):""}<path d="${HEAD}" fill="url(#headG)"/><clipPath id="h${id}"><path d="${HEAD}"/></clipPath>
+    ${c.beard=="long"?beardLong(hc):""}${skinA}<path d="${HEAD}" fill="url(#headG)"/><clipPath id="h${id}"><path d="${HEAD}"/></clipPath>
     <g clip-path="url(#h${id})"><g data-k="shade"><ellipse cx="0" cy="-50" rx="84" ry="20" fill="#7a7078" opacity=".3" filter="url(#soft4)"/><ellipse cx="34" cy="50" rx="70" ry="38" fill="#dcd6dc" opacity=".45" filter="url(#soft4)"/><ellipse cx="6" cy="76" rx="80" ry="24" fill="#a69ca6" opacity=".4" filter="url(#soft4)"/>
       <ellipse cx="-30" cy="-12" rx="26" ry="20" fill="#fff" opacity=".9" filter="url(#soft4)"/><path d="M-72,-34 C-80,6 -68,42 -40,58" fill="none" stroke="#cfe8ff" stroke-width="9" stroke-linecap="round" filter="url(#soft4)"/>
-      <path d="${HEAD}" fill="none" stroke="url(#rimR)" stroke-width="13" filter="url(#soft2)"/><ellipse cx="-44" cy="26" rx="15" ry="9" fill="#ff9fc0" opacity="0" filter="url(#soft4)"/><ellipse cx="44" cy="26" rx="15" ry="9" fill="#ff9fc0" opacity="0" filter="url(#soft4)"/></g><g data-k="jaw">${c.beard?beard(hc):''}</g></g>
+      <path d="${HEAD}" fill="none" stroke="url(#rimR)" stroke-width="13" filter="url(#soft2)"/><ellipse cx="-44" cy="26" rx="15" ry="9" fill="#ff9fc0" opacity="0" filter="url(#soft4)"/><ellipse cx="44" cy="26" rx="15" ry="9" fill="#ff9fc0" opacity="0" filter="url(#soft4)"/></g>${c.skin?`</g>${skinB}<g clip-path="url(#h${id})">`:''}<g data-k="jaw">${c.beard?beard(hc):''}</g></g>
     <path d="${HEAD}" fill="none" ${S(8)}/>
     <g data-k="hairF">${hair(c.hair,hc)}</g><g data-k="hat"><g transform="scale(1.2 1.14)">${hat(c.hat,c.hatColor||'#7a5a3a')}</g></g>
     <g data-k="face">${c.glasses?`<g fill="rgba(210,235,255,.55)" ${S(4.5)}><circle cx="-33" cy="3" r="19"/><circle cx="33" cy="3" r="19"/><line x1="-14" y1="3" x2="14" y2="3"/></g><path d="M-45,-5 l9,-8 M-40,1 l5,-4 M21,-5 l9,-8 M26,1 l5,-4" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/>`:''}

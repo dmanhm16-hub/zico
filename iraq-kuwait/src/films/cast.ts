@@ -142,7 +142,10 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   reagan: { hair: "side", hairColor: "#5a3a26", outfit: { type: "suit", color: "#4a3a30", accent: "#8f1c1c" } },
   iranStudent: { hair: "curly", hairColor: "#1c1816", beard: true, outfit: { type: "suit", color: "#56604a", accent: "#d8d2c8", plain: true } },
   hostage: { hair: "short", hairColor: "#6a4a2a", glasses: true, outfit: { type: "suit", color: "#8a8a90", accent: "#4a5a7a", plain: true } },
-  bishop: { hair: "curly", hairColor: "#1c1816", beard: true, outfit: { type: "suit", color: "#5a6a4a", accent: "#5a6a4a", plain: true } },
+  bishop: { skin: "#b98560", hair: "curly", hairColor: "#1c1816", beard: true, outfit: { type: "suit", color: "#5a6a4a", accent: "#5a6a4a", plain: true } },
+  grenRebel: { skin: "#a5744c", hair: "none", hat: "beret", hatColor: "#4a5a34", outfit: { type: "uniform", color: "#5e6a44", accent: "#c8201c" } },
+  islander1: { skin: "#b07c55", hair: "curly", hairColor: "#1c1816", outfit: { type: "suit", color: "#d8b45a", accent: "#f2ead8", plain: true } },
+  islander2: { skin: "#9c6c48", hair: "short", hairColor: "#1c1816", outfit: { type: "suit", color: "#3f7a6a", accent: "#f2ead8", plain: true } },
   medstudent: { hair: "curly", hairColor: "#8a5a34", outfit: { type: "suit", color: "#d8dce2", accent: "#3a5a9a", plain: true } },
   grenSoldier: { hair: "none", hat: "beret", hatColor: "#4a5a34", outfit: { type: "uniform", color: "#5e6a44", accent: "#c8201c" } },
   // Panama 1989

@@ -279,7 +279,7 @@
      ]
     },
     {
-     "who": "grenSoldier",
+     "who": "grenRebel",
      "p": [
       1.1,
       0,
@@ -486,7 +486,7 @@
    "town": true,
    "troops": [
     {
-     "who": "medstudent",
+     "who": "islander1",
      "p": [
       2.1,
       0,
@@ -503,7 +503,7 @@
      ]
     },
     {
-     "who": "bengali",
+     "who": "islander2",
      "p": [
       1.1,
       0,
