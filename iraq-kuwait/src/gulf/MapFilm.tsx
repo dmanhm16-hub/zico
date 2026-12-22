@@ -82,11 +82,13 @@ const projector = (cam: Cam) => {
   const c = new THREE.PerspectiveCamera();
   setCam(c, cam);
   const d0 = new THREE.Vector3(...cam.pos).distanceTo(new THREE.Vector3(...cam.look));
+  const dir = new THREE.Vector3(...cam.look).sub(new THREE.Vector3(...cam.pos)).normalize();
   return (p: V3) => {
     const v = new THREE.Vector3(...p);
     const dist = v.distanceTo(c.position);
+    const depth = v.clone().sub(c.position).dot(dir);
     v.project(c);
-    return { x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H, s: d0 / dist, ok: v.z < 1 };
+    return { x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H, s: d0 / dist, ok: v.z < 1, depth: depth / d0 };
   };
 };
 export type Proj = ReturnType<typeof projector>;
@@ -140,6 +142,22 @@ const CRIMSON = "#e0364a", IVORY = "#f4f1ea";
 
 export const pathOf = (P: Proj, pts: V3[], close = false) => {
   let d = "";
+  if (close) {
+    // cut an area off where it passes behind the camera, or those corners come out mirrored on screen
+    const near = 0.05, dep = pts.map((p) => P(p).depth);
+    if (dep.some((x) => x < near)) {
+      const out: V3[] = [];
+      pts.forEach((p, i) => {
+        const j = (i + 1) % pts.length, a = dep[i] - near, b = dep[j] - near;
+        if (a >= 0) out.push(p);
+        if (a >= 0 !== b >= 0) {
+          const k = a / (a - b), q = pts[j];
+          out.push([p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k, p[2] + (q[2] - p[2]) * k]);
+        }
+      });
+      pts = out;
+    }
+  }
   pts.forEach((p, i) => {
     const q = P(p);
     d += (i ? "L" : "M") + q.x.toFixed(1) + "," + q.y.toFixed(1);

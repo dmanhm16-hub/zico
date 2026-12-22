@@ -82,7 +82,7 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   polSoldier: { hair: "none", hat: "helmet", hatColor: "#6a6448", outfit: { type: "uniform", color: "#76704e", accent: "#2a2a24" } },
   chamberlain: { hair: "side", hairColor: "#6a6460", facial: "moustache", outfit: { type: "suit", color: "#26282e", accent: "#6a6a70" } },
   // Winter War 1939 and the East 1941
-  finn: { hair: "none", hat: "cap", hatColor: "#eef0f4", outfit: { type: "uniform", color: "#e6e9ee", accent: "#8a8f98", plain: true } },
+  finn: { hair: "none", hat: "helmet", hatColor: "#eef0f4", outfit: { type: "uniform", color: "#e6e9ee", accent: "#8a8f98", plain: true } },
   mannerheim: { hair: "short", hairColor: "#6a6460", facial: "moustache", hat: "cap", hatColor: "#7a8088", outfit: { type: "uniform", color: "#828a92", accent: "#d9b25a", medals: true } },
   sovWinter: { hair: "none", hat: "helmet", hatColor: "#e2e6ea", outfit: { type: "uniform", color: "#dfe3e8", accent: "#a82020", plain: true } },
   // Pearl Harbor 1941
@@ -116,7 +116,7 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   sadat: { hair: "sides", hairColor: "#2a2420", facial: "moustache", outfit: { type: "uniform", color: "#3a4a6a", accent: "#d9b25a", medals: true } },
   sadatSuit: { hair: "sides", hairColor: "#2a2420", facial: "moustache", outfit: { type: "suit", color: "#3a3a44", accent: "#7a2a2a" } },
   begin: { hair: "sides", hairColor: "#5a5450", glasses: true, outfit: { type: "suit", color: "#2c2e36", accent: "#3a5a9a" } },
-  meir: { hair: "bun", hairColor: "#8a8680", outfit: { type: "suit", color: "#5a5a62", accent: "#d8d2c8", plain: true } },
+  meir: { hair: "curly", hairColor: "#9a958e", outfit: { type: "suit", color: "#5a5a62", accent: "#d8d2c8", plain: true } },
   egSoldier: { hair: "none", hat: "helmet", hatColor: "#9a8a5e", outfit: { type: "uniform", color: "#a8966a", accent: "#2a2a24" } },
   // Bangladesh 1971
   mujib: { hair: "side", hairColor: "#3a3430", facial: "moustache", glasses: true, outfit: { type: "suit", color: "#1f2024", accent: "#1f2024", plain: true } },
@@ -125,7 +125,7 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   bengali: { hair: "short", hairColor: "#1c1816", outfit: { type: "suit", color: "#5a6a4a", accent: "#d8d2c8", plain: true } },
   pakSoldier: { hair: "none", hat: "helmet", hatColor: "#6a6a42", outfit: { type: "uniform", color: "#7c7648", accent: "#2a2a24" } },
   // Cyprus 1974
-  makarios: { hair: "none", hat: "tophat", hatColor: "#17171b", beard: "long", hairColor: "#3a3436", outfit: { type: "robe", color: "#1f1f25", accent: "#d9b25a", plain: true } },
+  makarios: { hair: "none", hat: "kalimavkion", hatColor: "#1d1d24", beard: "long", hairColor: "#3a3436", outfit: { type: "robe", color: "#1f1f25", accent: "#d9b25a", plain: true } },
   ecevit: { hair: "side", hairColor: "#1c1816", facial: "moustache", outfit: { type: "suit", color: "#3a4a62", accent: "#c8202e" } },
   junta: { hair: "short", hairColor: "#2a2420", hat: "cap", hatColor: "#4f5a3c", glasses: true, outfit: { type: "uniform", color: "#5a6240", accent: "#d9b25a", medals: true } },
   turkSoldier: { hair: "none", hat: "helmet", hatColor: "#55603f", outfit: { type: "uniform", color: "#626a46", accent: "#c8202e" } },
@@ -136,7 +136,7 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   krouge: { hair: "none", hat: "cap", hatColor: "#26262a", outfit: { type: "uniform", color: "#2c2c30", accent: "#c8201c", plain: true } },
   vnSoldier: { hair: "none", hat: "helmet", hatColor: "#4a5a38", outfit: { type: "uniform", color: "#566a44", accent: "#c8201c" } },
   deng: { hair: "short", hairColor: "#2a2624", outfit: { type: "suit", color: "#4a4e56", accent: "#4a4e56", plain: true } },
-  villager: { hair: "short", hairColor: "#1c1816", outfit: { type: "suit", color: "#3a3a40", accent: "#8a2a24", plain: true } },
+  villager: { hair: "short", hairColor: "#1c1816", outfit: { type: "robe", color: "#2e2e34", accent: "#8a2a24", plain: true } },
   // Iran 1979 and the Reagan years
   carter: { hair: "side", hairColor: "#c0a070", outfit: { type: "suit", color: "#34405a", accent: "#8f1c1c" } },
   reagan: { hair: "side", hairColor: "#5a3a26", outfit: { type: "suit", color: "#4a3a30", accent: "#8f1c1c" } },

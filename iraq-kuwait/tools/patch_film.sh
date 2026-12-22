@@ -10,11 +10,11 @@ for r in "$@"; do
   if [ $a -gt $pos ]; then fc+="[0:v]trim=start_frame=$pos:end_frame=$a,setpts=PTS-STARTPTS[k$k];"; lab+="[k$k]"; fi
   fc+="[$k:v]setpts=PTS-STARTPTS[n$k];"; lab+="[n$k]"; pos=$((b+1))
 done
-total=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $D/video_only.mp4)
+total=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $D/video_only.mp4 | tr -dc 0-9)
 if [ $pos -lt $total ]; then fc+="[0:v]trim=start_frame=$pos,setpts=PTS-STARTPTS[z];"; lab+="[z]"; fi
 n=$(grep -o "\[[a-z0-9]*\]" <<< "$lab" | wc -l)
 ffmpeg -y -loglevel error "${in[@]}" -filter_complex "$fc$lab concat=n=$n:v=1:a=0[v]" -map "[v]" -r 30 -c:v libx264 -crf 15 -preset medium -pix_fmt yuv420p $D/patched.mp4 || exit 1
-got=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $D/patched.mp4)
+got=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $D/patched.mp4 | tr -dc 0-9)
 [ "$got" = "$total" ] || { echo "FAILED frame count $got vs $total"; exit 1; }
 cp $D/$film.mp4 $D/${film}_prev.mp4 && mv $D/patched.mp4 $D/video_only.mp4
 python3 -I tools/film_audio.py $film $D/video_only.mp4 $D/$film.mp4 && echo PATCHED $film

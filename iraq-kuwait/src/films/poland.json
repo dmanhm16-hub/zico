@@ -11,22 +11,22 @@
    "type": "map",
    "sheet": "europe",
    "f": [
-    18.6,
+    18.4,
     51.9
    ],
-   "h": 2.0,
+   "h": 2.7,
    "wash": "night",
    "slug": "ARCHIVE 01 // 1939",
    "keys": [
     {
      "t": 0,
-     "h": 2.6,
+     "h": 3.2,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 8.32,
-     "h": 2.0,
+     "h": 2.7,
      "dx": 0.03,
      "roll": -1
     }
@@ -40,8 +40,8 @@
     },
     {
      "c": "reich39",
-     "color": "#17141c",
-     "op": 0.55,
+     "color": "#3f5fd0",
+     "op": 0.4,
      "at": 0
     }
    ],
@@ -54,7 +54,8 @@
      "text": "Warsaw",
      "at": 1.0,
      "up": 60,
-     "size": 26
+     "size": 26,
+     "color": "#c1272d"
     }
    ],
    "routes": [
@@ -182,7 +183,7 @@
     {
      "t": 0.8,
      "dur": 0.6,
-     "pose": "point",
+     "pose": "spread",
      "expr": "angry",
      "talk": true,
      "wag": 9.0,
@@ -285,7 +286,7 @@
     {
      "t": 2.95,
      "dur": 0.6,
-     "pose": "point",
+     "pose": "spread",
      "expr": "smug",
      "talk": true,
      "wag": 7,
@@ -373,28 +374,34 @@
     21.5,
     52
    ],
-   "h": 2.0,
+   "h": 2.4,
    "wash": "charcoal",
    "slug": "ARCHIVE 06 // THE SECRET PROTOCOL",
    "keys": [
     {
      "t": 0,
-     "h": 2.2,
+     "h": 2.7,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 3.14,
-     "h": 2.0,
+     "h": 2.4,
      "dx": 0.03,
      "roll": -1
     }
    ],
    "fills": [
     {
+     "c": "reich39",
+     "color": "#3f5fd0",
+     "op": 0.25,
+     "at": 0
+    },
+    {
      "c": "polandW",
-     "color": "#17141c",
-     "op": 0.6,
+     "color": "#3f5fd0",
+     "op": 0.55,
      "at": 0.3
     },
     {
@@ -459,10 +466,6 @@
      2.6
     ]
    ],
-   "stamp": {
-    "text": "STAGED",
-    "at": 5.0
-   },
    "type": "convoy",
    "n": 0,
    "tank": "#5e6a48",
@@ -473,9 +476,9 @@
     {
      "who": "wehr",
      "p": [
-      1.5,
+      2.1,
       0,
-      2.4
+      2.35
      ],
      "beats": [
       {
@@ -496,9 +499,9 @@
     {
      "who": "wehr",
      "p": [
-      2.5,
+      1.1,
       0,
-      1.2
+      0.95
      ],
      "beats": [
       {
@@ -634,22 +637,22 @@
    "type": "map",
    "sheet": "europe",
    "f": [
-    23,
-    52.2
+    22.4,
+    52.0
    ],
-   "h": 2.1,
+   "h": 2.6,
    "wash": "blood",
    "slug": "ARCHIVE 12 // FROM THE EAST",
    "keys": [
     {
      "t": 0,
-     "h": 2.4,
+     "h": 2.9,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 6.46,
-     "h": 2.1,
+     "h": 2.6,
      "dx": 0.03,
      "roll": -1
     }
@@ -657,8 +660,8 @@
    "fills": [
     {
      "c": "polandW",
-     "color": "#17141c",
-     "op": 0.6,
+     "color": "#3f5fd0",
+     "op": 0.5,
      "at": 0
     },
     {
