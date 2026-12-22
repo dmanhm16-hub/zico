@@ -279,11 +279,13 @@ export const FLAGS: Record<string, () => ReturnType<typeof canvasTex>> = {
   }),
   // Greece's flag on land until 1978: a plain white cross on blue
   greece: mk("grc", (g, w, h) => {
-    g.fillStyle = "#1f5fae";
-    g.fillRect(0, 0, w, h);
+    const u = h / 9, b = "#17407f"; // the striped flag, in the dark blue of 1970-1975
+    bands(g, w, h, [b, "#fbfbf7", b, "#fbfbf7", b, "#fbfbf7", b, "#fbfbf7", b]);
+    g.fillStyle = b;
+    g.fillRect(0, 0, u * 5, u * 5);
     g.fillStyle = "#fbfbf7";
-    g.fillRect(w / 2 - 40, 0, 80, h);
-    g.fillRect(0, h / 2 - 40, w, 80);
+    g.fillRect(u * 2, 0, u, u * 5);
+    g.fillRect(0, u * 2, u * 5, u);
   }),
   turkey: mk("tur", (g, w, h) => {
     g.fillStyle = "#e30a17";
