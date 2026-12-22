@@ -49,7 +49,7 @@
     }
    ],
    "screen": [
-    "9 NOVEMBER 1989",
+    "9 NOVEMBER",
     "LIVE ON TV"
    ],
    "screenAt": 0.5
@@ -380,12 +380,7 @@
      "expr": "suspicious",
      "yaw": 0.6
     }
-   ],
-   "screen": [
-    "TRAVEL RULES",
-    "NEW"
-   ],
-   "screenAt": 0.6
+   ]
   },
   {
    "s": 38.09,

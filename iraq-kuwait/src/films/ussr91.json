@@ -95,7 +95,7 @@
     {
      "xy": [
       540,
-      400
+      1460
      ],
      "text": "LOCKED UP",
      "at": 2.4,
@@ -594,8 +594,8 @@
     }
    ],
    "screen": [
-    "25 DECEMBER 1991",
-    "RESIGNED"
+    "25 DECEMBER",
+    "GORBACHEV RESIGNS"
    ],
    "screenAt": 0.8
   },
