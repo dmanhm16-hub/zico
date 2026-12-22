@@ -2,12 +2,13 @@
 // tent, sheep, a wheelchair (occupied or as a gift), an aeroplane flying over and a derrick with a gusher.
 import React from "react";
 import * as THREE from "three";
-import { M, boxG, canvasTex, coreMat, cylG, sphG, torG } from "../inkbeat/core/kit";
+import { M, boxG, canvasTex, coreMat, cylG, sphG } from "../inkbeat/core/kit";
 import type { V3 } from "../inkbeat/types";
 import { Cutout } from "../gulf/Cutout";
 import { NOIR, Shafts } from "../gulf/Dark";
 import type { Reg } from "../gulf/DarkFilm";
 import { Stamp, WallFlag } from "../gulf/Film";
+import { LapBlanket, Wheelchair } from "./chair";
 import { flag } from "./flags";
 import { P, act, cl, ease, mix, shoot } from "./scenes";
 import type { Act, CamCuts, Preset, SceneOut, StampP } from "./scenes";
@@ -42,28 +43,11 @@ const Sheep: React.FC<{ p: V3; yaw: number; t: number; seed: number }> = ({ p, y
         <M g={sphG(0.12, 16)} c="#2f2826" s={[1.15, 1, 0.85]} />
         <M g={sphG(0.09, 12)} c="#f4ecdc" p={[-0.05, 0.1, 0]} />
         <M g={sphG(0.045, 10)} c="#2f2826" p={[-0.05, 0.03, 0.13]} s={[0.7, 0.6, 1.4]} />
-        <mesh geometry={sphG(0.02, 8)} material={coreMat("#fff6e0", 0.9)} position={[0.05, 0.03, 0.095]} userData={{ outline: false }} />
+        {[-0.095, 0.095].map((z) => <mesh key={z} geometry={sphG(0.02, 8)} material={coreMat("#fff6e0", 0.9)} position={[0.05, 0.03, z]} userData={{ outline: false }} />)}
       </group>
     </group>
   );
 };
-/** p is the point on the floor under the seat */
-const Wheelchair: React.FC<{ p: V3; yaw?: number; k?: number }> = ({ p, yaw = 0.5, k = 1 }) => (
-  <group position={p} rotation={[0, yaw, 0]} scale={Math.max(0.001, k)}>
-    <M g={boxG(0.84, 0.95, 0.06)} c="#7a5230" tex="wood" p={[0, 1.0, -0.32]} r={[-0.1, 0, 0]} />
-    <M g={boxG(0.84, 0.08, 0.64)} c="#5a3a22" tex="wood" p={[0, 0.52, 0]} />
-    <M g={boxG(0.6, 0.05, 0.3)} c="#5a3a22" tex="wood" p={[0, 0.14, 0.5]} />
-    {[-0.5, 0.5].map((x) => (
-      <group key={x}>
-        <M g={torG(0.44, 0.035)} c="#1c1a20" p={[x, 0.46, -0.08]} r={[0, Math.PI / 2, 0]} />
-        {[0, 1, 2].map((i) => <M key={i} g={boxG(0.015, 0.84, 0.015)} c="#a8a8b0" p={[x, 0.46, -0.08]} r={[(i * Math.PI) / 3, 0, 0]} />)}
-        <M g={torG(0.12, 0.025)} c="#1c1a20" p={[x * 0.8, 0.14, 0.48]} r={[0, Math.PI / 2, 0]} />
-        <M g={boxG(0.06, 0.05, 0.6)} c="#7a5230" tex="wood" p={[x * 0.88, 0.82, 0]} />
-        <M g={boxG(0.04, 0.32, 0.04)} c="#a8a8b0" p={[x * 0.88, 0.66, 0.26]} />
-      </group>
-    ))}
-  </group>
-);
 const Plane: React.FC<{ p: V3; t: number }> = ({ p, t }) => (
   <group position={p} rotation={[0.62, -0.35, 0.06 + 0.02 * Math.sin(t * 2)]}>
     <M g={cylG(0.26, 0.3, 2.3, 20)} c="#c4c8d0" r={[0, 0, Math.PI / 2]} />
@@ -218,8 +202,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
               {m.chair ? (
                 <>
                   <Wheelchair p={[m.x, 0, z - 0.12]} yaw={m.flip ? -0.4 : 0.4} k={0.9} />
-                  {/* a dark blanket over the knees */}
-                  <M g={boxG(0.74, 0.46, 0.34)} c="#27304e" tex="plaster" p={[m.x, 0.4, z + 0.24]} r={[-0.18, m.flip ? -0.25 : 0.25, 0]} />
+                  <LapBlanket p={[m.x, 0, z]} yaw={m.flip ? -0.25 : 0.25} />
                 </>
               ) : null}
               <Cutout sprite={A.sprite} p={[m.x, m.chair ? 0.14 : 0, z]} h={m.h ?? (m.chair ? 1.75 : 1.9)} cam={s.cam.pos} lit shadow={!m.chair} flip={m.flip} squash={A.squash} tilt={m.flip ? -A.tilt : A.tilt} hop={A.hop} />

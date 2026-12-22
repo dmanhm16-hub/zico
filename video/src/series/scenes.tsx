@@ -16,6 +16,7 @@ import type { Beat, Reg } from "../gulf/DarkFilm";
 import { Stamp, WallFlag } from "../gulf/Film";
 import { Flag as TableFlag, MW, mapTexture, slab, world } from "../gulf/Look";
 import { Desk, GroundArrow, Phone, Tank } from "../gulf/props";
+import { LapBlanket, Wheelchair } from "./chair";
 import { flag } from "./flags";
 
 export type Act = { who: string; beats: Beat[]; h?: number; flip?: boolean };
@@ -251,7 +252,8 @@ const DUO9: Record<string, Preset> = {
   closeR: { k: [P([0.05, 0.85, 3.5], HR9, 40, 5), P([0.35, 0.95, 3.0], HR9, 38, 2)], focus: HR9, blur: 1.8 },
   crane: { k: [P([0.3, 1.2, 5.2], [0, 1.45, 0], 41, 1), P([0.2, 2.6, 7.2], [0, 1.3, 0], 40, 0)], focus: [0, 1.3, 0], blur: 1.2 },
 };
-export type Side = Act & { wall: string; flag?: string; light?: string };
+/** chair (left side only): this side sits in a wheelchair */
+export type Side = Act & { wall: string; flag?: string; light?: string; chair?: boolean };
 export type DuoP = { L: Side; R: Side; stamp?: StampP; cams?: CamCuts };
 export const duo = (p: DuoP, tall = false) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
   const hits = p.stamp ? [p.stamp.at + 0.05] : [];
@@ -274,7 +276,13 @@ export const duo = (p: DuoP, tall = false) => (u: number, t: number, reg: Reg, d
         <pointLight position={[1.6, 3.4, 1.2]} color={p.R.light ?? "#ff9a70"} intensity={16} distance={7} decay={2} />
         <Shafts from={[-1.5, 5, -0.7]} to={[-1.3, 0.1, -0.9]} w={2.2} color={p.L.light ?? "#8fb0ff"} op={0.09} n={3} />
         <Shafts from={[1.5, 5, -0.7]} to={[1.3, 0.1, -0.9]} w={2.2} color={p.R.light ?? "#ff9a70"} op={0.09} n={3} />
-        <Cutout sprite={A.sprite} p={[-dx, 0, 0]} h={p.L.h ?? 1.9} cam={s.cam.pos} lit squash={A.squash} tilt={A.tilt} hop={A.hop} />
+        {p.L.chair ? (
+          <>
+            <Wheelchair p={[-dx, 0, -0.12]} yaw={0.4} k={0.9} />
+            <LapBlanket p={[-dx, 0, 0]} />
+          </>
+        ) : null}
+        <Cutout sprite={A.sprite} p={[-dx, p.L.chair ? 0.14 : 0, 0]} shadow={!p.L.chair} h={p.L.h ?? (p.L.chair ? 1.75 : 1.9)} cam={s.cam.pos} lit squash={A.squash} tilt={A.tilt} hop={A.hop} />
         <Cutout sprite={Bc.sprite} p={[dx, 0, 0]} h={p.R.h ?? 1.9} cam={s.cam.pos} lit flip squash={Bc.squash} tilt={-Bc.tilt} hop={Bc.hop} />
         {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? (tall ? [0, 0.5, 0.9] : [0, 0.9, 0.9])} w={p.stamp.w ?? 1.3} k={(u - p.stamp.at) / 0.25} yaw={p.stamp.yaw ?? 0} roll={p.stamp.roll ?? -0.08} /> : null}
       </>

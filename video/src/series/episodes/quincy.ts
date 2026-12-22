@@ -33,7 +33,7 @@ export const QUINCY: Episode = {
     // "His name was Ibn Saud, the founder of Saudi Arabia."
     { a: c[3], type: "office", slug: "ARCHIVE 03 // SAUDI ARABIA",
       lts: [{ title: "King Ibn Saud", slug: "FOUNDER OF SAUDI ARABIA, 1932", at: 0.2, out: 3.3 }],
-      p: { a: { who: "ibnSaud", beats: B("idle neutral yaw=0.2", [0.6, "hips smug head=-5"], [2.2, "hold neutral nod talk"]) }, flag: "saudi", wall: "#7a6444", papers: false, cams: [[0, "push"]] } },
+      p: { a: { who: "ibnSaud", beats: B("idle neutral yaw=0.2", [0.6, "hips smug head=-5"], [2.2, "hold neutral nod talk"]) }, flag: "saudi", wall: "#7a6444", papers: false, cams: [[0, "wide"]] } },
     // "Seven years earlier, American engineers had struck oil under his desert."
     { a: c[5], type: "outdoor", slug: "ARCHIVE 04 // DAMMAM, 1938",
       p: { set: "desert", gush: r(6, 5, 0.9),
@@ -44,7 +44,7 @@ export const QUINCY: Episode = {
         cams: [[0, "wide"], [r(6, 5, 0.75), "up"]] } },
     // "Now, the American president wanted to meet him."
     { a: c[7], type: "office", slug: "ARCHIVE 05 // WASHINGTON",
-      lts: [{ title: "Franklin D. Roosevelt", slug: "PRESIDENT OF THE UNITED STATES", at: 0.3, out: 2.85 }],
+      lts: [{ title: "Franklin Roosevelt", slug: "PRESIDENT OF THE UNITED STATES", at: 0.3, out: 2.85 }],
       p: { a: { who: "fdr", beats: B("idle neutral yaw=-0.2", [0.7, "point smug talk wag=6"], [1.9, "hold smug nod"]) }, flag: "usa", wall: "#4a5570", cams: [[0, "ots"]] } },
     // "Franklin Roosevelt was on his way home from Yalta. He waited on a cruiser, the Quincy, in the Great Bitter Lake, on the Suez Canal."
     { a: c[8], type: "map", p: {
@@ -69,7 +69,7 @@ export const QUINCY: Episode = {
     // "But on one question, they could not agree."
     { a: c[13], type: "duo", slug: "ARCHIVE 08 // ONE QUESTION",
       p: {
-        L: { who: "fdr", wall: "#1f3a6a", flag: "usa", beats: B("idle smug yaw=0.45", [0.8, "hips suspicious"]) },
+        L: { who: "fdr", chair: true, wall: "#1f3a6a", flag: "usa", beats: B("idle smug yaw=0.45", [0.8, "hips suspicious"]) },
         R: { who: "ibnSaud", wall: "#24503a", flag: "saudi", light: "#ffd0a0", beats: B("idle neutral yaw=0.45", [1.2, "hips angry"]) },
         cams: [[0, "two"]],
       } },
@@ -109,7 +109,7 @@ export const QUINCY: Episode = {
     // "People call it oil for security. Yet historians doubt that deal was ever agreed on the ship."
     { a: c[22], type: "duo", slug: "ARCHIVE 15 // THE LEGEND",
       p: {
-        L: { who: "fdr", wall: "#1f3a6a", flag: "usa", beats: B("hold smug yaw=0.45", [0.5, "hold smug talk nod"], [r(23, 22, 0.6), "spread suspicious dur=0.5"]) },
+        L: { who: "fdr", chair: true, wall: "#1f3a6a", flag: "usa", beats: B("hold smug yaw=0.45", [0.5, "hold smug talk nod"], [r(23, 22, 0.6), "spread suspicious dur=0.5"]) },
         R: { who: "ibnSaud", wall: "#24503a", flag: "saudi", light: "#ffd0a0", beats: B("hold smug yaw=0.45", [1.0, "hips smug nod"], [r(23, 22, 1.0), "idle suspicious"]) },
         stamp: { text: "NOT PROVEN", at: r(23, 22, 0.75) }, cams: [[0, "arc"], [r(23, 22, 0), "two"]],
       } },
