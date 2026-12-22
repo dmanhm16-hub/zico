@@ -1,0 +1,677 @@
+{
+ "id": "pearlharbor",
+ "len": 59.35,
+ "music": {
+  "hit": 31.68,
+  "beat": 17.08
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "pacific",
+   "f": [
+    200.5,
+    22.2
+   ],
+   "h": 2.4,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1941",
+   "keys": [
+    {
+     "t": 0,
+     "h": 4.2,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.28,
+     "h": 2.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "hawaii",
+     "color": "#f2c23a",
+     "op": 0.5,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      202.05,
+      21.36
+     ],
+     "text": "Pearl Harbor",
+     "at": 0.9,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "7 DECEMBER 1941",
+     "at": 0.5,
+     "size": 54,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Hawaii",
+     "at": 3.37
+    }
+   ]
+  },
+  {
+   "s": 5.28,
+   "slug": "ARCHIVE 02 // PEARL HARBOR",
+   "lts": [
+    [
+     "Pearl Harbor",
+     "SUNDAY MORNING",
+     0.2,
+     3.43
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 4,
+   "planes": 5,
+   "style": "prop",
+   "plane": "#6a7a5a",
+   "ship": "#76808c",
+   "fires": false
+  },
+  {
+   "s": 8.81,
+   "slug": "ARCHIVE 03 // CHINA",
+   "lts": [
+    [
+     "Japan's war in China",
+     "FOUR YEARS OLD",
+     0.3,
+     3.58
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 4,
+   "tank": "#7a7048",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true
+  },
+  {
+   "s": 12.49,
+   "type": "map",
+   "sheet": "pacific",
+   "f": [
+    121,
+    24
+   ],
+   "h": 5.2,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 04 // THE EMBARGO",
+   "keys": [
+    {
+     "t": 0,
+     "h": 6.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.51,
+     "h": 5.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "vietnam",
+     "color": "#e07a2a",
+     "op": 0.5,
+     "at": 0.4
+    },
+    {
+     "c": "laos",
+     "color": "#e07a2a",
+     "op": 0.5,
+     "at": 0.4
+    },
+    {
+     "c": "cambodia",
+     "color": "#e07a2a",
+     "op": 0.5,
+     "at": 0.4
+    },
+    {
+     "c": "chinaE",
+     "color": "#f2c23a",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      139.7,
+      35.7
+     ],
+     "text": "Tokyo",
+     "at": 0.3,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      106,
+      18
+     ],
+     "text": "Indochina",
+     "at": 0.8,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      131,
+      31
+     ],
+     "b": [
+      108,
+      19
+     ],
+     "at": 0.6,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "OIL CUT OFF",
+     "at": 2.6,
+     "size": 62,
+     "rot": -4,
+     "red": true
+    }
+   ]
+  },
+  {
+   "s": 17.0,
+   "slug": "ARCHIVE 05 // TOKYO",
+   "lts": [
+    [
+     "Hideki Tojo",
+     "PRIME MINISTER OF JAPAN",
+     0.3,
+     3.32
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "tojo",
+   "flag": "japan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "facepalm",
+     "expr": "angry",
+     "pitch": 0.3,
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#6a5a4a"
+  },
+  {
+   "s": 20.42,
+   "type": "map",
+   "sheet": "pacific",
+   "f": [
+    150,
+    12
+   ],
+   "h": 11.0,
+   "wash": "blood",
+   "slug": "ARCHIVE 06 // THE TARGET",
+   "keys": [
+    {
+     "t": 0,
+     "h": 11.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.11,
+     "h": 11.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "indonesia",
+     "color": "#f2c23a",
+     "op": 0.5,
+     "at": 0.6
+    },
+    {
+     "c": "malaysia",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0.6
+    },
+    {
+     "c": "hawaii",
+     "color": "#3f5fd0",
+     "op": 0.8,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      139.7,
+      35.7
+     ],
+     "text": "Tokyo",
+     "at": 0.3,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      113,
+      -1
+     ],
+     "text": "Dutch East Indies",
+     "at": 0.8,
+     "up": 60,
+     "size": 26
+    },
+    {
+     "p": [
+      202.05,
+      21.36
+     ],
+     "text": "US fleet",
+     "at": 4.15,
+     "up": 60,
+     "size": 26,
+     "color": "#3f5fd0"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      137,
+      31
+     ],
+     "b": [
+      116,
+      3
+     ],
+     "at": 1.4,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1260,
+      300
+     ],
+     "text": "OIL TO THE SOUTH",
+     "at": 0.8,
+     "size": 48,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 27.53,
+   "slug": "ARCHIVE 07 // THE PLAN",
+   "lts": [
+    [
+     "Admiral Yamamoto",
+     "JAPANESE NAVY",
+     0.3,
+     3.97
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.0
+    ]
+   ],
+   "type": "office",
+   "who": "yamamoto",
+   "flag": "japan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 0.8,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#6a5a4a"
+  },
+  {
+   "s": 31.6,
+   "slug": "ARCHIVE 08 // NORTH PACIFIC",
+   "lts": [
+    [
+     "Six aircraft carriers",
+     "IN SECRET",
+     0.3,
+     3.23
+    ]
+   ],
+   "cams": [
+    [
+     "sea",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 4,
+   "carrier": true,
+   "ship": "#6a6e72"
+  },
+  {
+   "s": 34.93,
+   "slug": "ARCHIVE 09 // THE ATTACK",
+   "lts": [
+    [
+     "About two hours",
+     "SOME 20 SHIPS SUNK OR DAMAGED",
+     0.3,
+     4.45
+    ],
+    [
+     "Over 2,400",
+     "AMERICANS KILLED",
+     4.6,
+     8.16
+    ]
+   ],
+   "cams": [
+    [
+     "sea",
+     0
+    ],
+    [
+     "above",
+     4.4
+    ]
+   ],
+   "type": "fleet",
+   "ships": 4,
+   "planes": 3,
+   "style": "prop",
+   "plane": "#6a7a5a",
+   "ship": "#76808c",
+   "fires": true
+  },
+  {
+   "s": 43.19,
+   "slug": "ARCHIVE 10 // WHAT THEY MISSED",
+   "lts": [
+    [
+     "The US carriers",
+     "WERE OUT AT SEA",
+     0.3,
+     4.43
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 3,
+   "carrier": true,
+   "ship": "#7a8896"
+  },
+  {
+   "s": 47.72,
+   "slug": "ARCHIVE 11 // WASHINGTON",
+   "lts": [
+    [
+     "Franklin Roosevelt",
+     "US PRESIDENT",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.6
+    ]
+   ],
+   "type": "podium",
+   "who": "fdr",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "yaw": 0.4,
+     "wag": 7
+    }
+   ],
+   "screen": [
+    "8 DECEMBER 1941",
+    "CONGRESS"
+   ],
+   "screenAt": 0.4
+  },
+  {
+   "s": 53.24,
+   "slug": "ARCHIVE 12 // AMERICA AT WAR",
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "gi",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 55.25,
+   "type": "map",
+   "sheet": "pacific",
+   "f": [
+    150,
+    28
+   ],
+   "h": 9.0,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 13 // THE END",
+   "keys": [
+    {
+     "t": 0,
+     "h": 8.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.1,
+     "h": 9.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0.0,
+     "to": "#17141c",
+     "turn": 1.4
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      139.7,
+      35.7
+     ],
+     "text": "Tokyo",
+     "at": 0.3,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "1945",
+     "at": 0.4,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Japan surrenders",
+     "at": 1.6
+    }
+   ]
+  }
+ ]
+}

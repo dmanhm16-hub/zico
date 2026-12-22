@@ -1,0 +1,777 @@
+{
+ "id": "poland",
+ "len": 59.32,
+ "music": {
+  "hit": 39.85,
+  "beat": 29.27
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    18.6,
+    51.9
+   ],
+   "h": 2.0,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1939",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.32,
+     "h": 2.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "poland39",
+     "color": "#f4f1ea",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "reich39",
+     "color": "#17141c",
+     "op": 0.55,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      21.0,
+      52.23
+     ],
+     "text": "Warsaw",
+     "at": 1.0,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      15.4,
+      53.4
+     ],
+     "b": [
+      17.8,
+      53.2
+     ],
+     "at": 3.28,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      16.2,
+      51.0
+     ],
+     "b": [
+      18.8,
+      51.6
+     ],
+     "at": 3.58,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      19.3,
+      48.9
+     ],
+     "b": [
+      20.2,
+      50.4
+     ],
+     "at": 3.88,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      20.6,
+      54.1
+     ],
+     "b": [
+      20.8,
+      52.8
+     ],
+     "at": 4.18,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      21.0,
+      52.23
+     ],
+     "at": 4.88
+    },
+    {
+     "p": [
+      19,
+      50.8
+     ],
+     "at": 6.09
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "1 SEPTEMBER 1939",
+     "at": 0.5,
+     "size": 52,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 8.32,
+   "slug": "ARCHIVE 02 // BERLIN",
+   "lts": [
+    [
+     "Adolf Hitler",
+     "DICTATOR OF GERMANY",
+     0.3,
+     2.55
+    ],
+    [
+     "Austria, Czechoslovakia",
+     "TAKEN ALMOST WITHOUT A FIGHT",
+     2.7,
+     5.78
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.6
+    ]
+   ],
+   "type": "office",
+   "who": "hitler",
+   "flag": "reich",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.35
+    },
+    {
+     "t": 0.8,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.6
+    },
+    {
+     "t": 3.4,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.5
+    }
+   ],
+   "wall": "#5a3a34"
+  },
+  {
+   "s": 14.2,
+   "slug": "ARCHIVE 03 // LONDON AND PARIS",
+   "lts": [
+    [
+     "Britain and France",
+     "KEPT GIVING WAY",
+     0.3,
+     4.08
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "chamberlain",
+   "R": "d2",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "weary",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.2,
+     "dur": 0.6,
+     "pose": "spread",
+     "expr": "sad",
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "facepalm",
+     "expr": "weary",
+     "pitch": 0.4,
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "uk",
+   "flagR": "france"
+  },
+  {
+   "s": 18.38,
+   "slug": "ARCHIVE 04 // WORST ENEMIES",
+   "lts": [
+    [
+     "The Soviet Union",
+     "STOOD IN HIS WAY",
+     0.3,
+     3.4
+    ],
+    [
+     "Joseph Stalin",
+     "SOVIET DICTATOR",
+     3.55,
+     7.56
+    ]
+   ],
+   "cams": [
+    [
+     "overL",
+     0
+    ],
+    [
+     "wide",
+     2.95
+    ]
+   ],
+   "type": "duo",
+   "L": "hitler",
+   "R": "stalin",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.95,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 4.15,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "smug",
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "reich",
+   "flagR": "ussr",
+   "wallL": "#3a4048"
+  },
+  {
+   "s": 26.04,
+   "slug": "ARCHIVE 05 // MOSCOW",
+   "lts": [
+    [
+     "23 August 1939",
+     "NON-AGGRESSION PACT",
+     0.3,
+     3.05
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "d1",
+    "stalin",
+    "d3"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "neutral",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "smug",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "smug",
+      "talk": true,
+      "wag": 7,
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "ussr",
+   "wall": "#5a2a2a"
+  },
+  {
+   "s": 29.19,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    21.5,
+    52
+   ],
+   "h": 2.0,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 06 // THE SECRET PROTOCOL",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.2,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.14,
+     "h": 2.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "polandW",
+     "color": "#17141c",
+     "op": 0.6,
+     "at": 0.3
+    },
+    {
+     "c": "polandE",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0.7
+    }
+   ],
+   "pins": [],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "THE SECRET DEAL",
+     "at": 0.4,
+     "size": 50,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Poland split in two",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "s": 32.33,
+   "slug": "ARCHIVE 07 // 31 AUGUST 1939",
+   "lts": [
+    [
+     "Gleiwitz",
+     "RADIO STATION ON THE BORDER",
+     0.4,
+     3.25
+    ],
+    [
+     "The attack was fake",
+     "STAGED BY THE GERMANS",
+     3.4,
+     7.34
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.6
+    ]
+   ],
+   "stamp": {
+    "text": "STAGED",
+    "at": 5.0
+   },
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "wehr",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "suspicious",
+       "yaw": 0.3
+      },
+      {
+       "t": 3.0,
+       "dur": 0.6,
+       "pose": "point",
+       "expr": "smug",
+       "yaw": 0.5
+      }
+     ]
+    },
+    {
+     "who": "wehr",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 39.77,
+   "slug": "ARCHIVE 08 // THE INVASION",
+   "lts": [
+    [
+     "1.5 million troops",
+     "INTO POLAND",
+     0.2,
+     2.51
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 5,
+   "tank": "#5a6260",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true
+  },
+  {
+   "s": 42.38,
+   "slug": "ARCHIVE 09 // DIVE BOMBERS",
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 3,
+   "style": "prop",
+   "plane": "#5a625e",
+   "ground": "#4a4a3c"
+  },
+  {
+   "s": 44.52,
+   "slug": "ARCHIVE 10 // LONDON",
+   "lts": [
+    [
+     "Britain and France",
+     "DECLARE WAR ON GERMANY",
+     0.4,
+     2.95
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "chamberlain",
+   "flag": "uk",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "yaw": 0.3,
+     "wag": 7
+    }
+   ],
+   "screen": [
+    "3 SEPTEMBER 1939",
+    "WAR"
+   ],
+   "screenAt": 0.3
+  },
+  {
+   "s": 47.57,
+   "slug": "ARCHIVE 11 // NO HELP",
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "polSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.3
+      },
+      {
+       "t": 1.0,
+       "dur": 0.6,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 49.45,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    23,
+    52.2
+   ],
+   "h": 2.1,
+   "wash": "blood",
+   "slug": "ARCHIVE 12 // FROM THE EAST",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.46,
+     "h": 2.1,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "polandW",
+     "color": "#17141c",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "polandE",
+     "color": "#f4f1ea",
+     "op": 0.3,
+     "at": 0.0,
+     "to": "#e0262e",
+     "turn": 0.9
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      21.0,
+      52.23
+     ],
+     "text": "Warsaw",
+     "at": 0.3,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      28.8,
+      54.2
+     ],
+     "b": [
+      25.6,
+      53.6
+     ],
+     "at": 0.3,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      28.6,
+      51.4
+     ],
+     "b": [
+      25.2,
+      51.2
+     ],
+     "at": 0.6,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      27.6,
+      49.2
+     ],
+     "b": [
+      25,
+      49.5
+     ],
+     "at": 0.9,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "17 SEPTEMBER",
+     "at": 0.3,
+     "size": 54,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Wiped off the map",
+     "at": 4.12
+    }
+   ]
+  },
+  {
+   "s": 55.91,
+   "slug": "ARCHIVE 13 // WHAT FOLLOWED",
+   "lts": [
+    [
+     "1939 \u2013 1945",
+     "ALMOST SIX YEARS OF WAR",
+     0.3,
+     3.31
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 3,
+   "tank": "#5a6260",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true
+  }
+ ]
+}

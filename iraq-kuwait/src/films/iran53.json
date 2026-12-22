@@ -1,0 +1,752 @@
+{
+ "id": "iran53",
+ "len": 62.17,
+ "music": {
+  "hit": 34.89,
+  "beat": 43.68
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    51.6,
+    34.6
+   ],
+   "h": 1.9,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1953",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.31,
+     "h": 1.9,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iran",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      51.4,
+      35.7
+     ],
+     "text": "Tehran",
+     "at": 0.8,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      51.4,
+      35.7
+     ],
+     "at": 3.24
+    },
+    {
+     "p": [
+      51.5,
+      35.75
+     ],
+     "at": 3.74
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "AUGUST 1953",
+     "at": 0.5,
+     "size": 62,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 5.31,
+   "slug": "ARCHIVE 02 // THE PLOTTERS",
+   "lts": [
+    [
+     "The coup",
+     "CIA AND BRITISH INTELLIGENCE",
+     0.3,
+     4.01
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "side",
+     2.0
+    ]
+   ],
+   "stamp": {
+    "text": "TOP SECRET",
+    "at": 1.4
+   },
+   "type": "office",
+   "who": "ciaman",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a4a44"
+  },
+  {
+   "s": 9.42,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    50,
+    31.6
+   ],
+   "h": 1.4,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 03 // THE OIL",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.47,
+     "h": 1.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iran",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "kuwait",
+     "color": "#f2c23a",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      48.28,
+      30.35
+     ],
+     "text": "Abadan refinery",
+     "at": 0.6,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      49.6,
+      31.8
+     ],
+     "b": [
+      48.4,
+      30.5
+     ],
+     "at": 1.4,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      48.4,
+      30.2
+     ],
+     "b": [
+      50.6,
+      28
+     ],
+     "at": 2.4,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "OIL",
+     "at": 1.61,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Pumped by a British company",
+     "at": 2.41
+    }
+   ]
+  },
+  {
+   "s": 16.89,
+   "slug": "ARCHIVE 04 // TEHRAN",
+   "lts": [
+    [
+     "Mohammad Mosaddegh",
+     "PRIME MINISTER OF IRAN",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.8
+    ]
+   ],
+   "type": "podium",
+   "who": "mosaddegh",
+   "flag": "iran",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    },
+    {
+     "t": 5.61,
+     "dur": 0.6,
+     "pose": "spread",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "1951",
+    "OIL FOR IRAN"
+   ],
+   "screenAt": 1.6
+  },
+  {
+   "s": 24.45,
+   "slug": "ARCHIVE 05 // LONDON",
+   "lts": [
+    [
+     "Britain",
+     "STOPS IRAN SELLING ITS OIL",
+     0.3,
+     4.18
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.2
+    ]
+   ],
+   "type": "office",
+   "who": "churchill",
+   "flag": "uk",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.35
+    },
+    {
+     "t": 2.4,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a4038"
+  },
+  {
+   "s": 28.73,
+   "slug": "ARCHIVE 06 // THE REQUEST",
+   "lts": [
+    [
+     "Washington",
+     "FEARED A COMMUNIST IRAN",
+     2.72,
+     5.98
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "churchill",
+   "R": "eisenhower",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "suspicious",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "suspicious",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.42,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "uk",
+   "flagR": "usa"
+  },
+  {
+   "s": 34.81,
+   "slug": "ARCHIVE 07 // WASHINGTON",
+   "lts": [
+    [
+     "Dwight Eisenhower",
+     "APPROVES THE PLAN",
+     0.3,
+     3.28
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "stamp": {
+    "text": "APPROVED",
+    "at": 1.8
+   },
+   "type": "office",
+   "who": "eisenhower",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a5466"
+  },
+  {
+   "s": 38.19,
+   "slug": "ARCHIVE 08 // THE STREETS",
+   "lts": [
+    [
+     "Paid by agents",
+     "NEWSPAPERS, POLITICIANS, GANGS",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.2
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "ciaman",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "smug",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "iranian",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4,
+       "talk": true,
+       "wag": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 43.6,
+   "slug": "ARCHIVE 09 // FIRST ATTEMPT",
+   "lts": [
+    [
+     "The Shah",
+     "FLEES THE COUNTRY",
+     0.6,
+     3.46
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "stamp": {
+    "text": "FAILED",
+    "at": 0.5
+   },
+   "type": "office",
+   "who": "shah",
+   "flag": "iran",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "spread",
+     "expr": "shocked",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "shocked",
+     "yaw": 0.7
+    }
+   ],
+   "wall": "#6a5a4a"
+  },
+  {
+   "s": 47.16,
+   "slug": "ARCHIVE 10 // SECOND ATTEMPT",
+   "lts": [
+    [
+     "19 August 1953",
+     "THE COUP SUCCEEDS",
+     0.2,
+     2.41
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 4,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true
+  },
+  {
+   "s": 49.67,
+   "slug": "ARCHIVE 11 // THE RETURN",
+   "lts": [
+    [
+     "The Shah",
+     "RULES FOR 25 MORE YEARS",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ],
+    [
+     "closeL",
+     2.8
+    ]
+   ],
+   "type": "duo",
+   "L": "shah",
+   "R": "eisenhower",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "smug",
+     "wag": 4.0,
+     "yaw": 0.35
+    },
+    {
+     "t": 2.0,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.4,
+     "dur": 0.6,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 4.0,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "iran",
+   "flagR": "usa",
+   "wallL": "#4a3a34"
+  },
+  {
+   "s": 55.04,
+   "slug": "ARCHIVE 12 // THE ANGER",
+   "lts": [
+    [
+     "Iranians",
+     "MANY NEVER FORGAVE IT",
+     0.2,
+     2.32
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "iranStudent",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "talk": true,
+       "wag": 7,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "iranian",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 57.46,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    52.5,
+    33.6
+   ],
+   "h": 2.7,
+   "wash": "blood",
+   "slug": "ARCHIVE 13 // THE ECHO",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.3,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.71,
+     "h": 2.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iran",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0.0,
+     "to": "#e0262e",
+     "turn": 1.2
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      51.4,
+      35.7
+     ],
+     "text": "Tehran",
+     "at": 0.4,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "1979",
+     "at": 0.4,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Revolution",
+     "at": 1.5
+    }
+   ]
+  }
+ ]
+}

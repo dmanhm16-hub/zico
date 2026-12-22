@@ -1,0 +1,757 @@
+{
+ "id": "sinoindia",
+ "len": 61.54,
+ "music": {
+  "hit": 41.95,
+  "beat": 39.35
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    86,
+    31.5
+   ],
+   "h": 3.3,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1962",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 9.0,
+     "h": 3.3,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "chinaF",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "aksaichin",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "nefa",
+     "color": "#f2c23a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [],
+   "routes": [
+    {
+     "a": [
+      80.2,
+      36.2
+     ],
+     "b": [
+      78.6,
+      34.4
+     ],
+     "at": 4.05,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      93.4,
+      29.8
+     ],
+     "b": [
+      92.6,
+      27.4
+     ],
+     "at": 4.35,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      78.7,
+      34.4
+     ],
+     "at": 5.25
+    },
+    {
+     "p": [
+      92.6,
+      27.5
+     ],
+     "at": 5.65
+    }
+   ],
+   "rings": [
+    {
+     "c": [
+      79.4,
+      35.2
+     ],
+     "r": 1.3,
+     "at": 6.25
+    },
+    {
+     "c": [
+      93.6,
+      28.2
+     ],
+     "r": 2.2,
+     "at": 6.65
+    }
+   ],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "20 OCTOBER 1962",
+     "at": 0.5,
+     "size": 54,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Two fronts at once",
+     "at": 6.45
+    }
+   ]
+  },
+  {
+   "s": 9.0,
+   "slug": "ARCHIVE 02 // THE BORDER",
+   "lts": [
+    [
+     "India",
+     "BRITISH EMPIRE BORDERS",
+     3.33,
+     7.03
+    ],
+    [
+     "China",
+     "REJECTS THEM",
+     7.18,
+     8.92
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "closeL",
+     3.33
+    ],
+    [
+     "closeR",
+     7.18
+    ]
+   ],
+   "type": "duo",
+   "L": "nehru",
+   "R": "mao",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 3.33,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    },
+    {
+     "t": 7.18,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "suspicious",
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 7.18,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "india",
+   "flagR": "china",
+   "wallL": "#5a4a3a"
+  },
+  {
+   "s": 18.02,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    79.4,
+    35.0
+   ],
+   "h": 1.05,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 03 // THE WEST",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.64,
+     "h": 1.05,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "aksaichin",
+     "color": "#f2c23a",
+     "op": 0.5,
+     "at": 0.6
+    },
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "chinaF",
+     "color": "#e0262e",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      79.4,
+      35.2
+     ],
+     "text": "Aksai Chin",
+     "at": 2.8,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       77.4,
+       36.4
+      ],
+      [
+       78.9,
+       35.8
+      ],
+      [
+       79.6,
+       35.1
+      ],
+      [
+       80.1,
+       34.2
+      ],
+      [
+       81,
+       33.2
+      ]
+     ],
+     "at": 1.0,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 5
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "THE CHINESE ROAD",
+     "at": 1.2,
+     "size": 48,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Claimed by India",
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "s": 25.66,
+   "slug": "ARCHIVE 04 // THE REFUGEE",
+   "lts": [
+    [
+     "The Dalai Lama",
+     "FLED TIBET IN 1959",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "side",
+     3.2
+    ]
+   ],
+   "type": "office",
+   "who": "dalai",
+   "flag": "india",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "sad",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.0,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "weary",
+     "yaw": 0.5
+    }
+   ],
+   "wall": "#5a4a3a",
+   "guest": "nehru",
+   "guestBeats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "neutral",
+     "yaw": 0.4
+    },
+    {
+     "t": 3.4,
+     "dur": 0.6,
+     "pose": "spread",
+     "expr": "happy",
+     "yaw": 0.6
+    }
+   ]
+  },
+  {
+   "s": 32.44,
+   "slug": "ARCHIVE 05 // NEW DELHI",
+   "lts": [
+    [
+     "Jawaharlal Nehru",
+     "PRIME MINISTER OF INDIA",
+     0.4,
+     3.85
+    ],
+    [
+     "Small posts",
+     "IN THE DISPUTED LAND",
+     4.0,
+     8.2
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "desk",
+     3.4
+    ],
+    [
+     "close",
+     6.91
+    ]
+   ],
+   "type": "office",
+   "who": "nehru",
+   "flag": "india",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    },
+    {
+     "t": 3.0,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.6
+    },
+    {
+     "t": 6.91,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#5a4a3a"
+  },
+  {
+   "s": 41.87,
+   "slug": "ARCHIVE 06 // BEIJING",
+   "lts": [
+    [
+     "Mao Zedong",
+     "DECIDED TO FIGHT",
+     0.1,
+     1.55
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "mao",
+   "flag": "china",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#6a2a24"
+  },
+  {
+   "s": 43.52,
+   "slug": "ARCHIVE 07 // THE MOUNTAINS",
+   "lts": [
+    [
+     "Indian troops",
+     "OUTNUMBERED, OLD RIFLES",
+     0.4,
+     4.25
+    ],
+    [
+     "The Himalayas",
+     "THE HIGHEST BATTLEFIELDS",
+     4.4,
+     8.23
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#aab4c2",
+   "fires": true,
+   "town": false,
+   "snow": true,
+   "troops": [
+    {
+     "who": "indSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.3
+      },
+      {
+       "t": 3.0,
+       "dur": 0.6,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.6
+      }
+     ]
+    },
+    {
+     "who": "indSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "shocked",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 51.85,
+   "slug": "ARCHIVE 08 // THE CEASEFIRE",
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "mao",
+   "flag": "china",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "21 NOVEMBER 1962",
+    "CEASEFIRE"
+   ],
+   "screenAt": 0.4,
+   "wall": "#6a2a24"
+  },
+  {
+   "s": 54.74,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    86,
+    31.5
+   ],
+   "h": 3.4,
+   "wash": "blood",
+   "slug": "ARCHIVE 09 // THE RESULT",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.48,
+     "h": 3.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "aksaichin",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#e0262e",
+     "turn": 1.8
+    },
+    {
+     "c": "nefa",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0.0,
+     "to": "#e07a2a",
+     "turn": 0.6
+    },
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      79.4,
+      35.2
+     ],
+     "text": "Aksai Chin",
+     "at": 1.8,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      92.8,
+      27.4
+     ],
+     "b": [
+      93.4,
+      29.8
+     ],
+     "at": 0.5,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "CHINA PULLS BACK",
+     "at": 0.4,
+     "size": 46,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "But keeps Aksai Chin",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "s": 58.22,
+   "slug": "ARCHIVE 10 // TODAY",
+   "lts": [
+    [
+     "Today",
+     "STILL DISPUTED",
+     0.3,
+     3.22
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#aab4c2",
+   "fires": false,
+   "town": false,
+   "snow": true,
+   "troops": [
+    {
+     "who": "indSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "pla",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

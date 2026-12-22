@@ -1,0 +1,701 @@
+{
+ "id": "sixday",
+ "len": 60.19,
+ "music": {
+  "hit": 31.29,
+  "beat": 21.79
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    33.2,
+    31.2
+   ],
+   "h": 1.2,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1967",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.66,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "egypt",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      31.24,
+      30.05
+     ],
+     "text": "Cairo",
+     "at": 0.9,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      34.6,
+      31.9
+     ],
+     "b": [
+      31.4,
+      30.4
+     ],
+     "at": 2.95,
+     "dur": 1.4,
+     "lift": 0.14
+    },
+    {
+     "a": [
+      34.5,
+      31.6
+     ],
+     "b": [
+      32.4,
+      30.5
+     ],
+     "at": 3.35,
+     "dur": 1.2,
+     "lift": 0.12
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      31.4,
+      30.3
+     ],
+     "at": 4.95
+    },
+    {
+     "p": [
+      32.3,
+      30.5
+     ],
+     "at": 5.35
+    },
+    {
+     "p": [
+      31.9,
+      30.8
+     ],
+     "at": 5.85
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "5 JUNE 1967",
+     "at": 0.5,
+     "size": 62,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 8.66,
+   "slug": "ARCHIVE 02 // CAIRO",
+   "lts": [
+    [
+     "Gamal Abdel Nasser",
+     "PRESIDENT OF EGYPT",
+     2.23,
+     6.43
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.83
+    ]
+   ],
+   "type": "podium",
+   "who": "nasser",
+   "flag": "egypt",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.23,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    },
+    {
+     "t": 5.83,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "SINAI",
+    "TROOPS MOVE IN"
+   ],
+   "screenAt": 2.23
+  },
+  {
+   "s": 16.01,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    34.0,
+    28.9
+   ],
+   "h": 0.7,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 03 // THE STRAITS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.95,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.7,
+     "h": 0.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "sinai",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "saudi",
+     "color": "#f2c23a",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      34.47,
+      28.0
+     ],
+     "text": "Straits of Tiran",
+     "at": 0.8,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       34.3,
+       27.95
+      ],
+      [
+       34.65,
+       28.05
+      ]
+     ],
+     "at": 1.2,
+     "dur": 0.9,
+     "color": "#e0262e",
+     "w": 8
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "CLOSED",
+     "at": 1.4,
+     "size": 62,
+     "rot": -4,
+     "red": true
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "to Israeli ships",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "s": 21.71,
+   "slug": "ARCHIVE 04 // THE AIR STRIKE",
+   "lts": [
+    [
+     "Israel",
+     "STRIKES FIRST",
+     0.2,
+     3.69
+    ],
+    [
+     "About 300 aircraft",
+     "DESTROYED IN HOURS",
+     3.84,
+     7.19
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 4,
+   "style": "jet",
+   "plane": "#a89a72",
+   "ground": "#9a8458"
+  },
+  {
+   "s": 29.0,
+   "slug": "ARCHIVE 05 // THE WAR SPREADS",
+   "lts": [
+    [
+     "Jordan and Syria",
+     "JOIN THE WAR",
+     0.2,
+     4.24
+    ]
+   ],
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "arc",
+     1.99
+    ]
+   ],
+   "type": "duo",
+   "L": "hussein",
+   "R": "eshkol",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.29,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "jordan",
+   "flagR": "israel"
+  },
+  {
+   "s": 33.34,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    34.4,
+    30.9
+   ],
+   "h": 1.35,
+   "wash": "blood",
+   "slug": "ARCHIVE 06 // THE MAP CHANGES",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.92,
+     "h": 1.35,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "sinai",
+     "color": "#f4f1ea",
+     "op": 0.25,
+     "at": 0.0,
+     "to": "#3f5fd0",
+     "turn": 1.08
+    },
+    {
+     "c": "gaza",
+     "color": "#f4f1ea",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#3f5fd0",
+     "turn": 1.88
+    },
+    {
+     "c": "westbank",
+     "color": "#f4f1ea",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#3f5fd0",
+     "turn": 4.08
+    },
+    {
+     "c": "golan",
+     "color": "#f4f1ea",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#3f5fd0",
+     "turn": 7.28
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      33.7,
+      29.6
+     ],
+     "text": "Sinai",
+     "at": 1.0,
+     "up": 60,
+     "size": 26
+    },
+    {
+     "p": [
+      34.4,
+      31.42
+     ],
+     "text": "Gaza",
+     "at": 1.8,
+     "up": 30,
+     "size": 26
+    },
+    {
+     "p": [
+      35.25,
+      31.9
+     ],
+     "text": "West Bank",
+     "at": 4.0,
+     "up": 60,
+     "size": 26
+    },
+    {
+     "p": [
+      35.78,
+      33.0
+     ],
+     "text": "Golan",
+     "at": 7.2,
+     "up": 70,
+     "size": 26
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1400,
+      560
+     ],
+     "text": "SIX DAYS",
+     "at": 0.4,
+     "size": 62,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 42.26,
+   "slug": "ARCHIVE 07 // THE VICTORY",
+   "lts": [
+    [
+     "Six days",
+     "MORE THAN 3 TIMES THE LAND",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 3,
+   "tank": "#8a7c58",
+   "ground": "#8a7550",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "israeli",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "israeli",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "smug",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 48.29,
+   "slug": "ARCHIVE 08 // THE PALESTINIANS",
+   "lts": [
+    [
+     "The displaced",
+     "HUNDREDS OF THOUSANDS",
+     0.3,
+     3.93
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#7a6a4c",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "refugee",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "cypriot",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "sad",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 52.32,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    34.6,
+    31.0
+   ],
+   "h": 1.6,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 09 // TODAY",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.3,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.87,
+     "h": 1.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "sinai",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#f4f1ea",
+     "turn": 0.7
+    },
+    {
+     "c": "gaza",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 2.69
+    },
+    {
+     "c": "westbank",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 2.69
+    },
+    {
+     "c": "golan",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 2.69
+    }
+   ],
+   "pins": [],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1400,
+      560
+     ],
+     "text": "SINAI RETURNED",
+     "at": 0.4,
+     "size": 48,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1400,
+      650
+     ],
+     "text": "The rest: still disputed",
+     "at": 2.99
+    }
+   ]
+  }
+ ]
+}

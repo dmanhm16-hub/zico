@@ -1,0 +1,857 @@
+{
+ "id": "ukraine",
+ "len": 62.41,
+ "music": {
+  "hit": 33.77,
+  "beat": 31.13
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    32.4,
+    48.9
+   ],
+   "h": 2.4,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 2022",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.33,
+     "h": 2.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ukraine",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "russia",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "belarus",
+     "color": "#e0262e",
+     "op": 0.15,
+     "at": 0
+    },
+    {
+     "c": "crimea",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      30.52,
+      50.45
+     ],
+     "text": "Kyiv",
+     "at": 0.8,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      36.8,
+      51.2
+     ],
+     "b": [
+      36.3,
+      50.05
+     ],
+     "at": 3.14,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      31.5,
+      52.6
+     ],
+     "b": [
+      30.6,
+      50.7
+     ],
+     "at": 3.44,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      38.6,
+      47.4
+     ],
+     "b": [
+      36.0,
+      48.3
+     ],
+     "at": 3.74,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      30.52,
+      50.45
+     ],
+     "at": 4.34
+    },
+    {
+     "p": [
+      36.25,
+      50.0
+     ],
+     "at": 4.64
+    },
+    {
+     "p": [
+      30.7,
+      46.5
+     ],
+     "at": 5.04
+    },
+    {
+     "p": [
+      35.05,
+      48.45
+     ],
+     "at": 5.44
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "24 FEBRUARY 2022",
+     "at": 0.5,
+     "size": 50,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.33,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    31.6,
+    48.7
+   ],
+   "h": 2.1,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 02 // INDEPENDENCE",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.3,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.67,
+     "h": 2.1,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ukraine",
+     "color": "#f2c23a",
+     "op": 0.45,
+     "at": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      30.52,
+      50.45
+     ],
+     "text": "Kyiv",
+     "at": 0.5,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "1991",
+     "at": 0.4,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Independent Ukraine",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "s": 11.0,
+   "slug": "ARCHIVE 03 // MOSCOW",
+   "lts": [
+    [
+     "Vladimir Putin",
+     "PRESIDENT OF RUSSIA",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     3.0
+    ]
+   ],
+   "type": "podium",
+   "who": "putin",
+   "flag": "russia",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "UKRAINE, NATO",
+    "PUTIN'S REASONS"
+   ],
+   "screenAt": 1.2,
+   "wall": "#4a2a2a"
+  },
+  {
+   "s": 17.48,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    34.2,
+    46.6
+   ],
+   "h": 1.2,
+   "wash": "blood",
+   "slug": "ARCHIVE 04 // EIGHT YEARS BEFORE",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.35,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ukraine",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "crimea",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0.0,
+     "to": "#e0262e",
+     "turn": 0.7
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      34.1,
+      44.95
+     ],
+     "text": "Crimea",
+     "at": 0.6,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "2014",
+     "at": 0.3,
+     "size": 62,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 20.83,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    30.6,
+    51.0
+   ],
+   "h": 0.95,
+   "wash": "night",
+   "slug": "ARCHIVE 05 // THE PLAN",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 10.22,
+     "h": 0.95,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ukraine",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "belarus",
+     "color": "#e0262e",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      30.52,
+      50.45
+     ],
+     "text": "Kyiv",
+     "at": 0.4,
+     "up": 60,
+     "size": 26
+    },
+    {
+     "p": [
+      30.19,
+      50.6
+     ],
+     "text": "Hostomel airport",
+     "at": 3.34,
+     "up": 120,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      30.1,
+      52.3
+     ],
+     "b": [
+      30.18,
+      50.75
+     ],
+     "at": 2.74,
+     "dur": 1.2,
+     "lift": 0.16
+    },
+    {
+     "a": [
+      30.2,
+      51.6
+     ],
+     "b": [
+      30.4,
+      50.6
+     ],
+     "at": 5.54,
+     "dur": 2.4,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "KYIV IN DAYS",
+     "at": 0.5,
+     "size": 54,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "A huge column from Belarus",
+     "at": 6.14
+    }
+   ]
+  },
+  {
+   "s": 31.05,
+   "slug": "ARCHIVE 06 // KYIV",
+   "lts": [
+    [
+     "Volodymyr Zelensky",
+     "PRESIDENT OF UKRAINE",
+     0.2,
+     2.54
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "zelensky",
+   "flag": "ukraine",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.35
+    },
+    {
+     "t": 0.8,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "ZELENSKY",
+    "STAYS IN KYIV"
+   ],
+   "screenAt": 0.6,
+   "wall": "#2a3a5a"
+  },
+  {
+   "s": 33.69,
+   "slug": "ARCHIVE 07 // THE RESISTANCE",
+   "lts": [
+    [
+     "Ukraine",
+     "DRONES AND ANTI-TANK MISSILES",
+     0.4,
+     4.19
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.0
+    ]
+   ],
+   "type": "convoy",
+   "n": 4,
+   "tank": "#465238",
+   "ground": "#5a5c50",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "ukrSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "ukrSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 37.98,
+   "slug": "ARCHIVE 08 // THE RETREAT",
+   "lts": [
+    [
+     "After five weeks",
+     "RUSSIA PULLS BACK FROM KYIV",
+     0.4,
+     3.91
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#465238",
+   "ground": "#5a5c50",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "ruSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "weary",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "ruSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 41.99,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    35.6,
+    48.0
+   ],
+   "h": 1.8,
+   "wash": "blood",
+   "slug": "ARCHIVE 09 // THE FRONT",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 2.66,
+     "h": 1.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ukraine",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "crimea",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "occupied",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 0.5
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      37.6,
+      48.05
+     ],
+     "text": "Donetsk",
+     "at": 0.8,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      32.6,
+      46.65
+     ],
+     "text": "Kherson",
+     "at": 1.2,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "EAST AND SOUTH",
+     "at": 0.4,
+     "size": 50,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 44.65,
+   "slug": "ARCHIVE 10 // MOSCOW",
+   "lts": [
+    [
+     "30 September 2022",
+     "RUSSIA CLAIMS FOUR REGIONS",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "wide",
+     2.0
+    ]
+   ],
+   "type": "podium",
+   "who": "putinPen",
+   "flag": "russia",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "4 REGIONS",
+    "ANNEXED ON PAPER"
+   ],
+   "screenAt": 1.6,
+   "wall": "#4a2a2a"
+  },
+  {
+   "s": 50.44,
+   "slug": "ARCHIVE 11 // THE LONG WAR",
+   "lts": [
+    [
+     "Europe's deadliest war",
+     "SINCE 1945",
+     2.0,
+     5.69
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 5,
+   "tank": "#465238",
+   "ground": "#5a5c50",
+   "fires": true,
+   "town": true
+  },
+  {
+   "s": 56.23,
+   "slug": "ARCHIVE 12 // THE COST",
+   "lts": [
+    [
+     "Hundreds of thousands",
+     "KILLED OR WOUNDED",
+     0.4,
+     3.05
+    ],
+    [
+     "Millions",
+     "FLED THEIR HOMES",
+     3.2,
+     6.08
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.6
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "refugee",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "berlinKid",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "sad",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

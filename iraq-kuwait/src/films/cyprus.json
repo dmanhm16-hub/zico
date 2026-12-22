@@ -1,0 +1,770 @@
+{
+ "id": "cyprus",
+ "len": 59.85,
+ "music": {
+  "hit": 43.84,
+  "beat": 20.04
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    33.2,
+    35.5
+   ],
+   "h": 0.75,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1974",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.1,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.9,
+     "h": 0.75,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "cyprus",
+     "color": "#e07a2a",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "turkey",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      33.37,
+      35.17
+     ],
+     "text": "Nicosia",
+     "at": 0.9,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      33.6,
+      36.3
+     ],
+     "b": [
+      33.25,
+      35.4
+     ],
+     "at": 4.1,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      33.0,
+      36.3
+     ],
+     "b": [
+      33.1,
+      35.38
+     ],
+     "at": 4.4,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      34.2,
+      36.4
+     ],
+     "b": [
+      33.45,
+      35.3
+     ],
+     "at": 4.7,
+     "dur": 1.0,
+     "lift": 0.2
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      33.25,
+      35.36
+     ],
+     "at": 5.5
+    },
+    {
+     "p": [
+      33.1,
+      35.36
+     ],
+     "at": 5.8
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "20 JULY 1974",
+     "at": 0.5,
+     "size": 62,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 8.9,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    33.2,
+    35.05
+   ],
+   "h": 0.62,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 02 // THE ISLAND",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.75,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.5,
+     "h": 0.62,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "cyprus",
+     "color": "#e07a2a",
+     "op": 0.5,
+     "at": 0
+    }
+   ],
+   "pins": [],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "GREEK CYPRIOTS",
+     "at": 0.4,
+     "size": 46,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "1 in 5: Turkish Cypriots",
+     "at": 3.28
+    }
+   ]
+  },
+  {
+   "s": 14.4,
+   "slug": "ARCHIVE 03 // 1963 \u2013 1974",
+   "lts": [
+    [
+     "Years of violence",
+     "THE TWO SIDES SEPARATE",
+     0.4,
+     3.05
+    ],
+    [
+     "The UN",
+     "SENDS PEACEKEEPERS",
+     3.2,
+     5.46
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.2
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#7a6e50",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "unSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      },
+      {
+       "t": 3.0,
+       "dur": 0.6,
+       "pose": "hips",
+       "expr": "weary",
+       "yaw": 0.5
+      }
+     ]
+    },
+    {
+     "who": "cypriot",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "sad",
+       "yaw": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 19.96,
+   "slug": "ARCHIVE 04 // ATHENS",
+   "lts": [
+    [
+     "The military junta",
+     "RULES GREECE",
+     0.6,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "junta",
+   "flag": "greece",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#3a4a6a"
+  },
+  {
+   "s": 24.56,
+   "slug": "ARCHIVE 05 // THE COUP",
+   "lts": [
+    [
+     "President Makarios",
+     "OVERTHROWN",
+     0.3,
+     3.55
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.2
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#5e6a48",
+   "ground": "#7a6e50",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "makarios",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "spread",
+       "expr": "shocked",
+       "yaw": 0.35
+      },
+      {
+       "t": 1.6,
+       "dur": 0.6,
+       "pose": "idle",
+       "expr": "angry",
+       "yaw": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 28.21,
+   "slug": "ARCHIVE 06 // ENOSIS",
+   "lts": [
+    [
+     "The goal",
+     "UNION WITH GREECE",
+     0.2,
+     2.69
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "junta",
+   "R": "makarios",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "greece",
+   "flagR": "cyprus"
+  },
+  {
+   "s": 31.0,
+   "slug": "ARCHIVE 07 // ANKARA",
+   "lts": [
+    [
+     "B\u00fclent Ecevit",
+     "PRIME MINISTER OF TURKEY",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "wide",
+     2.6
+    ]
+   ],
+   "type": "podium",
+   "who": "ecevit",
+   "flag": "turkey",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "PROTECT",
+    "TURKISH CYPRIOTS"
+   ],
+   "screenAt": 2.6,
+   "wall": "#6a2a2a"
+  },
+  {
+   "s": 37.47,
+   "slug": "ARCHIVE 08 // THE LANDING",
+   "lts": [
+    [
+     "Turkish troops",
+     "LAND ON THE NORTH COAST",
+     0.2,
+     2.64
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 3,
+   "planes": 2,
+   "style": "cargo",
+   "plane": "#7a8070",
+   "chutes": 6
+  },
+  {
+   "s": 40.21,
+   "slug": "ARCHIVE 09 // ATHENS",
+   "lts": [
+    [
+     "Athens",
+     "THE JUNTA FALLS",
+     0.3,
+     3.45
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "stamp": {
+    "text": "COLLAPSED",
+    "at": 0.9
+   },
+   "type": "office",
+   "who": "junta",
+   "flag": "greece",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "facepalm",
+     "expr": "angry",
+     "pitch": 0.4,
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#3a4a6a"
+  },
+  {
+   "s": 43.76,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    33.3,
+    35.1
+   ],
+   "h": 0.68,
+   "wash": "blood",
+   "slug": "ARCHIVE 10 // THE SECOND ATTACK",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.97,
+     "h": 0.68,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "cyprus",
+     "color": "#e07a2a",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "ncyprus",
+     "color": "#e0262e",
+     "op": 0.0,
+     "at": 0.0,
+     "to": "#e0262e",
+     "turn": 1.4
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      33.37,
+      35.17
+     ],
+     "text": "Nicosia",
+     "at": 0.4,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      33.2,
+      35.35
+     ],
+     "b": [
+      32.9,
+      35.12
+     ],
+     "at": 0.8,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      33.5,
+      35.25
+     ],
+     "b": [
+      33.9,
+      35.05
+     ],
+     "at": 1.1,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "AUGUST 1974",
+     "at": 0.3,
+     "size": 54,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "More than a third of the island",
+     "at": 4.59
+    }
+   ]
+  },
+  {
+   "s": 50.73,
+   "slug": "ARCHIVE 11 // THE DISPLACED",
+   "lts": [
+    [
+     "About 200,000 people",
+     "LOST THEIR HOMES",
+     0.3,
+     3.19
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#7a6e50",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "refugee",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "cypriot",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "sad",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 54.02,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    33.2,
+    35.1
+   ],
+   "h": 0.75,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 12 // TODAY",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.62,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.83,
+     "h": 0.75,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "cyprus",
+     "color": "#e07a2a",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "ncyprus",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 0
+    }
+   ],
+   "pins": [],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       32.62,
+       35.18
+      ],
+      [
+       33.0,
+       35.13
+      ],
+      [
+       33.37,
+       35.17
+      ],
+      [
+       33.65,
+       35.05
+      ],
+      [
+       33.98,
+       35.06
+      ]
+     ],
+     "at": 1.89,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 7
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "STILL DIVIDED",
+     "at": 0.5,
+     "size": 52,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "UN buffer zone",
+     "at": 2.49
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,853 @@
+{
+ "id": "ww1",
+ "len": 57.81,
+ "music": {
+  "hit": 42.08,
+  "beat": 28.27
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    18.6,
+    44.6
+   ],
+   "h": 1.2,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // SARAJEVO",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.03,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "austrohung",
+     "color": "#f2c23a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "serbia14",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      18.41,
+      43.86
+     ],
+     "text": "Sarajevo",
+     "at": 0.9,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      18.41,
+      43.86
+     ],
+     "at": 4.27
+    },
+    {
+     "p": [
+      18.45,
+      43.83
+     ],
+     "at": 4.77
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "28 JUNE 1914",
+     "at": 0.5,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Two shots",
+     "at": 4.37
+    }
+   ]
+  },
+  {
+   "s": 8.03,
+   "slug": "ARCHIVE 02 // THE HEIR",
+   "lts": [
+    [
+     "Franz Ferdinand",
+     "HEIR TO AUSTRIA-HUNGARY",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.6
+    ]
+   ],
+   "type": "office",
+   "who": "franz",
+   "flag": "austrohung",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.2,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "neutral",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#6a4a44"
+  },
+  {
+   "s": 13.33,
+   "slug": "ARCHIVE 03 // THE GUNMAN",
+   "lts": [
+    [
+     "Gavrilo Princip",
+     "BOSNIAN SERB, AGED 19",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.6
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "princip",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "stare",
+       "yaw": 0.3
+      },
+      {
+       "t": 1.4,
+       "dur": 0.6,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 18.67,
+   "slug": "ARCHIVE 04 // THE ALLIANCE",
+   "lts": [
+    [
+     "Austria-Hungary",
+     "BLAMES SERBIA",
+     0.2,
+     2.01
+    ],
+    [
+     "Germany",
+     "PROMISES FULL SUPPORT",
+     2.16,
+     4.48
+    ]
+   ],
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "closeR",
+     2.16
+    ]
+   ],
+   "type": "duo",
+   "L": "fjoseph",
+   "R": "wilhelm",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "yaw": 0.5,
+     "wag": 7
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.3
+    },
+    {
+     "t": 2.16,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "yaw": 0.5,
+     "wag": 7
+    }
+   ],
+   "flagL": "austrohung",
+   "flagR": "reich",
+   "wallL": "#6a4a34",
+   "wallR": "#3a4048"
+  },
+  {
+   "s": 23.25,
+   "slug": "ARCHIVE 05 // VIENNA",
+   "lts": [
+    [
+     "Vienna's demands",
+     "ALMOST IMPOSSIBLE TO ACCEPT",
+     0.8,
+     4.84
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.4
+    ]
+   ],
+   "type": "podium",
+   "who": "fjoseph",
+   "flag": "austrohung",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.35
+    },
+    {
+     "t": 0.9,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "yaw": 0.4,
+     "wag": 7
+    }
+   ],
+   "screen": [
+    "ULTIMATUM",
+    "TO SERBIA"
+   ],
+   "screenAt": 0.5
+  },
+  {
+   "s": 28.19,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    24,
+    48.6
+   ],
+   "h": 4.0,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 06 // THE ALLIANCES",
+   "keys": [
+    {
+     "t": 0,
+     "h": 4.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.17,
+     "h": 4.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "austrohung",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "serbia14",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "russia14",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 2.46
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      30.3,
+      59.0
+     ],
+     "text": "St Petersburg",
+     "at": 2.76,
+     "up": 60,
+     "size": 26,
+     "color": "#3f5fd0"
+    },
+    {
+     "p": [
+      20.46,
+      44.8
+     ],
+     "text": "Belgrade",
+     "at": 0.4,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      30,
+      53
+     ],
+     "b": [
+      23.5,
+      47
+     ],
+     "at": 3.46,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "THE CHAIN REACTION",
+     "at": 0.4,
+     "size": 48,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 33.36,
+   "slug": "ARCHIVE 07 // AUGUST 1914",
+   "lts": [
+    [
+     "Germany",
+     "DECLARES WAR ON RUSSIA",
+     0.2,
+     1.95
+    ],
+    [
+     "Two days later",
+     "WAR ON FRANCE",
+     2.1,
+     3.39
+    ]
+   ],
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "arc",
+     1.7
+    ]
+   ],
+   "type": "duo",
+   "L": "wilhelm",
+   "R": "tsar",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "stomp": 0.03,
+     "yaw": 0.5,
+     "wag": 7
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "shocked",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.4,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.5
+    }
+   ],
+   "flagL": "reich",
+   "flagR": "russia",
+   "wallL": "#3a4048",
+   "wallR": "#23407e"
+  },
+  {
+   "s": 36.85,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    5.2,
+    50.6
+   ],
+   "h": 1.5,
+   "wash": "blood",
+   "slug": "ARCHIVE 08 // THE WESTERN FRONT",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.7,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.15,
+     "h": 1.5,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "germany14",
+     "color": "#17141c",
+     "op": 0.55,
+     "at": 0
+    },
+    {
+     "c": "belgium",
+     "color": "#f2c23a",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "france",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "uk",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 3.28
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      4.35,
+      50.85
+     ],
+     "text": "Brussels",
+     "at": 0.6,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      8.2,
+      50.9
+     ],
+     "b": [
+      5.0,
+      50.7
+     ],
+     "at": 0.8,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      5.0,
+      50.7
+     ],
+     "b": [
+      3.2,
+      49.6
+     ],
+     "at": 1.8,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      0.6,
+      51.3
+     ],
+     "b": [
+      2.6,
+      50.4
+     ],
+     "at": 3.8,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "NEUTRAL BELGIUM",
+     "at": 0.5,
+     "size": 46,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Britain joins the war",
+     "at": 3.48
+    }
+   ]
+  },
+  {
+   "s": 42.0,
+   "slug": "ARCHIVE 09 // AUGUST 1914",
+   "lts": [
+    [
+     "Just over five weeks",
+     "FROM MURDER TO WORLD WAR",
+     0.4,
+     4.24
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "side",
+     2.0
+    ]
+   ],
+   "stamp": {
+    "text": "WORLD WAR",
+    "at": 2.0
+   },
+   "type": "office",
+   "who": "wilhelm",
+   "flag": "reich",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "spread",
+     "expr": "shocked",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.8,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.5
+    }
+   ],
+   "wall": "#3a4048"
+  },
+  {
+   "s": 46.34,
+   "slug": "ARCHIVE 10 // THE SOLDIERS",
+   "lts": [
+    [
+     "The recruits",
+     "HOME BY CHRISTMAS?",
+     0.4,
+     3.37
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "tommy",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "tommy",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "happy",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 49.81,
+   "slug": "ARCHIVE 11 // THE TRENCHES",
+   "lts": [
+    [
+     "The trenches",
+     "FOUR YEARS",
+     0.3,
+     2.48
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.2
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4034",
+   "fires": true,
+   "town": false,
+   "troops": [
+    {
+     "who": "tommy",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "tommy",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 52.39,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    22,
+    48.5
+   ],
+   "h": 4.4,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 12 // THE END",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.42,
+     "h": 4.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "austrohung",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#17141c",
+     "turn": 2.0
+    },
+    {
+     "c": "germany14",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0.0,
+     "to": "#17141c",
+     "turn": 2.4
+    },
+    {
+     "c": "russia14",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0.0,
+     "to": "#17141c",
+     "turn": 2.8
+    },
+    {
+     "c": "turkey",
+     "color": "#e07a2a",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#17141c",
+     "turn": 3.2
+    }
+   ],
+   "pins": [],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "1918",
+     "at": 0.4,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Four empires collapse",
+     "at": 2.2
+    }
+   ]
+  }
+ ]
+}

@@ -46,7 +46,8 @@ export type OfficeSpec = Base & { type: "office"; who: string; beats: Beat[]; fl
 export type DuoSpec = Base & { type: "duo"; L: string; R: string; beatsL: Beat[]; beatsR: Beat[]; flagL?: string; flagR?: string; wallL?: string; wallR?: string };
 export type HallSpec = Base & { type: "hall"; who: string[]; beats: Beat[][]; flag?: string; wall?: string };
 export type PodiumSpec = Base & { type: "podium"; who: string; beats: Beat[]; screen?: string[]; screenAt?: number; flag?: string; wall?: string };
-export type ConvoySpec = Base & { type: "convoy"; ground?: string; tank?: string; n?: number; fires?: boolean; town?: boolean; troops?: { who: string; beats: Beat[]; p?: V3 }[] };
+export type ConvoySpec = Base & { type: "convoy"; ground?: string; tank?: string; n?: number; fires?: boolean; town?: boolean; snow?: boolean; troops?: { who: string; beats: Beat[]; p?: V3 }[] };
+export type FleetSpec = Base & { type: "fleet"; sea?: boolean; ships?: number; carrier?: boolean; planes?: number; style?: "prop" | "jet" | "cargo"; ship?: string; plane?: string; ground?: string; fires?: boolean; chutes?: number };
 export type MapSpec = Base & {
   type: "map";
   sheet: string;
@@ -64,7 +65,7 @@ export type MapSpec = Base & {
   strips?: { p?: LL; xy?: [number, number]; text: string; at: number; size?: number; rot?: number; red?: boolean }[];
   tags?: { xy: [number, number]; text: string; at: number; size?: number; inv?: boolean }[];
 };
-export type Spec = OfficeSpec | DuoSpec | HallSpec | PodiumSpec | ConvoySpec | MapSpec;
+export type Spec = OfficeSpec | DuoSpec | HallSpec | PodiumSpec | ConvoySpec | FleetSpec | MapSpec;
 export type Sh = { cam: Cam; mood: typeof NOIR; focus: V3; blur: number; scene: React.ReactNode; overlay?: React.ReactNode };
 
 // ------------------------------------------------------------------ camera presets
@@ -301,7 +302,7 @@ const podiumShot = (sp: PodiumSpec, u: number, t: number, reg: Reg, len: number)
         <M g={cylG(0.012, 0.012, 0.42, 8)} c="#1a1a1e" p={[0.18, 1.36, 0.36]} r={[0.5, 0, -0.2]} />
         <M g={sphG(0.04, 12)} c="#2a2a30" p={[0.22, 1.56, 0.26]} />
         <pointLight position={[-0.8, 2.6, 1.8]} color="#ffd8a8" intensity={10} distance={6} decay={2} />
-        <Shafts from={[-0.6, 5, 0.6]} to={[0, 0.2, -0.2]} w={2.0} color="#ffe0b0" op={0.08} n={3} />
+        <Shafts from={[-0.8, 5, -1.2]} to={[-0.1, 0.2, -1.0]} w={2.0} color="#ffe0b0" op={0.08} n={3} />
         {sp.stamp ? <Stamp text={sp.stamp.text} p={[SCR[0], SCR[1], SCR[2] + 0.12]} w={2.4} k={(u - sp.stamp.at) / 0.25} roll={-0.08} /> : null}
       </>
     ),
@@ -356,6 +357,7 @@ const convoyShot = (sp: ConvoySpec, u: number, t: number, reg: Reg, len: number)
             <mesh geometry={sphG(0.3, 12)} material={coreMat("#ff8030", 2.2)} position={[3.2, 0.3 + 0.05 * Math.sin(u * 12), -9]} scale={[1, 1.7 + 0.3 * Math.sin(u * 8), 1]} userData={{ outline: false }} />
           </>
         ) : null}
+        {sp.snow ? <Snow u={u} /> : null}
         <pointLight position={[0, 3.5, 2]} color="#9fb4ff" intensity={8} distance={12} decay={2} />
         <Shafts from={[-5, 6, -6]} to={[0, 0, -2 + Math.sin(u * 0.8) * 2]} w={1.2} color="#cfe0ff" op={0.08} n={2} />
         {troops.length ? <pointLight position={[0.6, 2.6, 4.6]} color="#ffd0a0" intensity={14} distance={8} decay={2} /> : null}
@@ -363,6 +365,155 @@ const convoyShot = (sp: ConvoySpec, u: number, t: number, reg: Reg, len: number)
           <Cutout key={i} sprite={tr.a.sprite} p={tr.p ?? [1.7, 0, 2.2 - i * 1.2]} h={1.8} cam={cam.pos} lit flip={(tr.p ?? [1.7])[0] > 0} squash={tr.a.squash} tilt={tr.a.tilt} hop={tr.a.hop} />
         ))}
         {sp.stamp ? <Stamp text={sp.stamp.text} p={[0, 1.3, 2.4]} w={1.6} k={(u - sp.stamp.at) / 0.25} roll={-0.08} /> : null}
+      </>
+    ),
+    overlay: lower(sp, u),
+  };
+};
+
+// ------------------------------------------------------------------ fleet: ships on a night sea (or dark ground) with aircraft overhead
+const fr = (x: number) => x - Math.floor(x);
+const flake = coreMat("#dfe8ff", 1.1);
+const Snow: React.FC<{ u: number }> = ({ u }) => (
+  <>
+    {Array.from({ length: 90 }, (_, i) => {
+      const a = fr(Math.sin(i * 12.9898) * 43758.5453), b = fr(Math.sin(i * 78.233) * 12543.123), c = fr(Math.sin(i * 39.425) * 9631.77);
+      return <mesh key={i} geometry={sphG(0.022 + 0.018 * c, 6)} material={flake} position={[(a - 0.5) * 9 + 0.3 * Math.sin(u * 1.3 + i), 5 * fr(b - u * (0.13 + 0.08 * c)), 5 - c * 11]} userData={{ outline: false }} />;
+    })}
+  </>
+);
+const Ship: React.FC<{ p: V3; s?: number; yaw?: number; c: string; carrier?: boolean }> = ({ p, s = 1, yaw = 0, c, carrier }) => (
+  <group position={p} rotation={[0, yaw, 0]} scale={s}>
+    <M g={boxG(3.2, 0.42, 0.72)} c={c} p={[0, 0.2, 0]} />
+    <M g={boxG(0.509, 0.42, 0.509)} c={c} p={[1.6, 0.2, 0]} r={[0, Math.PI / 4, 0]} />
+    {carrier ? (
+      <>
+        <M g={boxG(4.0, 0.08, 1.05)} c="#6a6660" p={[0.1, 0.46, 0]} />
+        <M g={boxG(0.7, 0.5, 0.22)} c={c} p={[0.2, 0.74, -0.38]} />
+        <M g={cylG(0.02, 0.03, 0.7, 8)} c="#2a2a30" p={[0.2, 1.3, -0.38]} />
+      </>
+    ) : (
+      <>
+        <M g={boxG(0.95, 0.34, 0.46)} c={c} p={[0.1, 0.58, 0]} />
+        <M g={boxG(0.45, 0.32, 0.36)} c={c} p={[0.32, 0.9, 0]} />
+        <M g={cylG(0.11, 0.13, 0.46, 14)} c="#2c2c32" p={[-0.25, 0.95, 0]} r={[0, 0, 0.12]} />
+        <M g={cylG(0.018, 0.028, 0.9, 8)} c="#2a2a30" p={[0.32, 1.45, 0]} />
+        {[1.02, -0.95].map((x) => (
+          <group key={x} position={[x, 0.5, 0]} rotation={[0, x < 0 ? Math.PI : 0, 0]}>
+            <M g={boxG(0.34, 0.18, 0.36)} c={c} p={[0, 0, 0]} />
+            <M g={cylG(0.024, 0.024, 0.5, 8)} c="#2a2a30" p={[0.36, 0.06, 0.08]} r={[0, 0, Math.PI / 2 - 0.12]} />
+            <M g={cylG(0.024, 0.024, 0.5, 8)} c="#2a2a30" p={[0.36, 0.06, -0.08]} r={[0, 0, Math.PI / 2 - 0.12]} />
+          </group>
+        ))}
+      </>
+    )}
+    {[-1.1, -0.7, 0.75, 1.2].map((x) => (
+      <mesh key={x} geometry={sphG(0.035, 8)} material={coreMat("#ffcf7a", 1.6)} position={[x, 0.26, 0.37]} userData={{ outline: false }} />
+    ))}
+  </group>
+);
+// nose toward +z
+const Plane: React.FC<{ p: V3; s?: number; yaw?: number; bank?: number; c: string; style: string; u: number }> = ({ p, s = 1, yaw = 0, bank = 0, c, style, u }) => (
+  <group position={p} rotation={[0, yaw, bank]} scale={s}>
+    {style === "jet" ? (
+      <>
+        <M g={cylG(0.1, 0.13, 1.3, 14)} c={c} r={[Math.PI / 2, 0, 0]} p={[0, 0, 0]} />
+        <M g={cylG(0.01, 0.1, 0.45, 14)} c={c} r={[Math.PI / 2, 0, 0]} p={[0, 0, 0.87]} />
+        {[-1, 1].map((k) => (
+          <React.Fragment key={k}>
+            <M g={boxG(0.8, 0.03, 0.34)} c={c} p={[k * 0.42, 0, -0.18]} r={[0, k * 0.55, 0]} />
+            <M g={boxG(0.36, 0.025, 0.18)} c={c} p={[k * 0.2, 0.02, -0.66]} r={[0, k * 0.5, 0]} />
+          </React.Fragment>
+        ))}
+        <M g={boxG(0.03, 0.36, 0.26)} c={c} p={[0, 0.22, -0.6]} r={[-0.4, 0, 0]} />
+        <mesh geometry={sphG(0.09, 10)} material={coreMat("#ff9a40", 2.4)} position={[0, 0, -0.7]} scale={[1, 1, 2.2 + 0.4 * Math.sin(u * 40)]} userData={{ outline: false }} />
+      </>
+    ) : (
+      <>
+        <M g={cylG(style === "cargo" ? 0.17 : 0.13, 0.07, 1.4, 14)} c={c} r={[Math.PI / 2, 0, 0]} />
+        <M g={sphG(style === "cargo" ? 0.17 : 0.13, 14)} c={c} p={[0, 0, 0.7]} />
+        <M g={boxG(style === "cargo" ? 2.7 : 1.9, 0.04, 0.32)} c={c} p={[0, style === "cargo" ? 0.06 : -0.03, 0.22]} />
+        <M g={boxG(0.75, 0.03, 0.2)} c={c} p={[0, 0.03, -0.62]} />
+        <M g={boxG(0.035, 0.36, 0.24)} c={c} p={[0, 0.2, -0.62]} />
+        {(style === "cargo" ? [-0.95, -0.5, 0.5, 0.95] : [0]).map((x) => (
+          <React.Fragment key={x}>
+            {style === "cargo" ? <M g={cylG(0.065, 0.065, 0.32, 10)} c="#3a3a40" p={[x, 0.04, 0.42]} r={[Math.PI / 2, 0, 0]} /> : null}
+            <M g={boxG(style === "cargo" ? 0.42 : 0.62, 0.035, 0.015)} c="#1a1a1e" p={[x, style === "cargo" ? 0.04 : 0, style === "cargo" ? 0.6 : 0.86]} r={[0, 0, u * 31 + x]} />
+          </React.Fragment>
+        ))}
+        {style === "cargo" ? null : <M g={sphG(0.1, 12)} c="#9fc4e8" p={[0, 0.12, 0.2]} />}
+      </>
+    )}
+  </group>
+);
+const FLEET: Record<string, Preset> = {
+  sea: { keys: [{ f: 0, pos: [1.6, 0.55, 6.6], look: [0, 0.95, -2], fov: 34, roll: -4 }, { f: 1, pos: [0.9, 0.7, 5.6], look: [0, 1.05, -2], fov: 33, roll: -1 }], focus: [0, 0.8, -1.5], blur: 1.0 },
+  air: { keys: [{ f: 0, pos: [-2.9, 4.7, 5.6], look: [0.1, 2.55, -0.9], fov: 34, roll: 7 }, { f: 1, pos: [-2.0, 4.3, 5.0], look: [0.2, 2.6, -0.8], fov: 32, roll: 3 }], focus: [0, 2.8, 0], blur: 1.0 },
+  above: { keys: [{ f: 0, pos: [3.6, 5.4, 6.6], look: [0, 1.2, -1.6], fov: 34, roll: 5 }, { f: 1, pos: [2.8, 4.7, 6.0], look: [0, 1.3, -1.4], fov: 33, roll: 2 }], focus: [0, 1.6, -1], blur: 0.8 },
+};
+const fleetShot = (sp: FleetSpec, u: number, t: number, _reg: Reg, len: number): Sh => {
+  const r = rig(FLEET, sp.cams ?? [["sea", 0]], len)(u);
+  const cam = handheld(r.cam, t, 0.007, hits(sp), u);
+  const sea = sp.sea ?? true, ns = sp.ships ?? (sea ? 3 : 0), np = sp.planes ?? 0, fires = sp.fires ?? false;
+  const SP3: [number, number, number, number][] = [[-0.5, -1.2, 1, 0.12], [2.4, -4.4, 0.9, 0.05], [-3.4, -5.2, 0.9, 0.2], [0.6, -8.6, 0.9, 0.1]];
+  const PP: [number, number, number][] = [[0.2, 2.75, 0.4], [-1.7, 3.15, -1.1], [2.0, 3.05, -1.3], [-3.4, 3.5, -3.0], [3.9, 3.4, -3.2], [0.3, 3.7, -4.4]];
+  return {
+    cam,
+    mood: NOIR,
+    focus: r.focus,
+    blur: r.blur,
+    scene: (
+      <>
+        <M g={boxG(70, 0.1, 60)} c={sea ? "#1f3c5e" : (sp.ground ?? "#4a4a44")} tex={sea ? undefined : "stone"} p={[0, -0.05, -14]} />
+        {sea
+          ? Array.from({ length: 46 }, (_, i) => {
+              const a = fr(Math.sin(i * 12.9898) * 43758.5453), b = fr(Math.sin(i * 78.233) * 12543.123);
+              return <mesh key={i} geometry={boxG(0.5 + a * 0.9, 0.012, 0.035)} material={coreMat("#7fa6d8", 0.7)} position={[(b - 0.5) * 16 + 0.25 * Math.sin(u * 0.9 + i), 0.012, 4.5 - a * 15]} userData={{ outline: false }} />;
+            })
+          : null}
+        {SP3.slice(0, ns).map(([x, z, s, y], i) => (
+          <React.Fragment key={i}>
+            <Ship p={[x + u * 0.12, -0.04 + 0.03 * Math.sin(u * 1.4 + i), z]} s={s * 1.15} yaw={y} c={sp.ship ?? "#6f7884"} carrier={sp.carrier && i === 0} />
+            {fires && i !== 1 ? (
+              <>
+                <pointLight position={[x - 0.3, 1.2, z + 0.5]} color="#ff7a30" intensity={7 + 3 * Math.sin(u * 13 + i)} distance={6} decay={2} />
+                <mesh geometry={sphG(0.26, 12)} material={coreMat("#ff9a40", 2.2)} position={[x - 0.5 + u * 0.12, 0.85, z]} scale={[1, 1.7 + 0.3 * Math.sin(u * 9 + i), 1]} userData={{ outline: false }} />
+                {[0, 1, 2, 3].map((k) => (
+                  <M key={k} g={sphG(0.24 + 0.13 * k, 12)} c="#2a2830" p={[x - 0.6 - 0.22 * k + 0.05 * Math.sin(u + k), 1.35 + 0.42 * k + 0.05 * Math.sin(u * 2 + k), z - 0.1]} />
+                ))}
+              </>
+            ) : null}
+          </React.Fragment>
+        ))}
+        {PP.slice(0, np).map(([x, y, z], i) => (
+          <Plane key={i} p={[x, y + 0.05 * Math.sin(u * 1.7 + i), z + u * 0.22 - 0.4]} yaw={-0.35} bank={0.06 * Math.sin(u * 1.1 + i)} c={sp.plane ?? "#7c8590"} style={sp.style ?? "prop"} u={u} />
+        ))}
+        {np > 0 && !sea
+          ? [[-3.2, 0.9, -2.5], [2.6, 0.7, -4.2], [-0.6, 0.6, -6.5], [4.6, 1.0, -8], [-5.4, 1.1, -8.5], [1.4, 0.8, 1.2]].map(([x, y, z], i) => (
+              <group key={i} position={[x - u * 0.15, y, z]}>
+                {[[0, 0, 0.8], [0.75, -0.08, 0.6], [-0.75, -0.1, 0.55]].map(([a, b, r], k) => (
+                  <M key={k} g={sphG(r, 16)} c="#66708e" p={[a, b * 0.5, k * 0.1]} s={[1, 0.36, 0.7]} />
+                ))}
+              </group>
+            ))
+          : null}
+        {Array.from({ length: sp.chutes ?? 0 }, (_, i) => {
+          const x = ((i * 1.73) % 6) - 3, z = -0.4 - ((i * 2.3) % 5), y = 2.2 + ((i * 0.77) % 1.5) - u * 0.22;
+          return (
+            <group key={i} position={[x + 0.08 * Math.sin(u + i), y, z]} rotation={[0, 0, 0.1 * Math.sin(u * 1.2 + i)]} scale={0.8}>
+              <mesh geometry={sphG(0.42, 16)} scale={[1, 0.55, 1]} castShadow>
+                <meshLambertMaterial color="#d8d4c4" />
+              </mesh>
+              <M g={boxG(0.012, 0.6, 0.012)} c="#1a1a1e" p={[-0.12, -0.35, 0]} r={[0, 0, 0.35]} />
+              <M g={boxG(0.012, 0.6, 0.012)} c="#1a1a1e" p={[0.12, -0.35, 0]} r={[0, 0, -0.35]} />
+              <M g={boxG(0.13, 0.28, 0.1)} c="#4a5238" p={[0, -0.74, 0]} />
+            </group>
+          );
+        })}
+        <mesh geometry={sphG(0.55, 20)} material={coreMat("#e8ecff", 1.0)} position={[-6.5, 6.4, -17]} userData={{ outline: false }} />
+        <pointLight position={[-2.5, 4.5, 4]} color="#a9bcff" intensity={34} distance={16} decay={2} />
+        <pointLight position={[3, 1.5, 4]} color="#ffb070" intensity={9} distance={10} decay={2} />
+        {sp.stamp ? <Stamp text={sp.stamp.text} p={[0.6, 1.5, 1.6]} w={1.7} k={(u - sp.stamp.at) / 0.25} roll={-0.08} /> : null}
       </>
     ),
     overlay: lower(sp, u),
@@ -381,6 +532,8 @@ export const sceneShot = (sp: Spec, u: number, t: number, reg: Reg, len: number)
       return podiumShot(sp, u, t, reg, len);
     case "convoy":
       return convoyShot(sp, u, t, reg, len);
+    case "fleet":
+      return fleetShot(sp, u, t, reg, len);
     default:
       return null;
   }
@@ -391,6 +544,11 @@ void ease;
 
 // ------------------------------------------------------------------ satellite map shots
 const sheet = (file: string, x0: number, x1: number, y0: number, y1: number): Sheet => ({ file, x0: x0 / 128, x1: (x1 + 1) / 128, y0: y0 / 128, y1: (y1 + 1) / 128, cx: (x0 + x1 + 1) / 256, cy: (y0 + y1 + 1) / 256 });
+// the same for sheets stitched from zoom-5 or zoom-6 tiles
+const sheetZ = (file: string, z: number, x0: number, x1: number, y0: number, y1: number): Sheet => {
+  const n = 1 << z;
+  return { file, x0: x0 / n, x1: (x1 + 1) / n, y0: y0 / n, y1: (y1 + 1) / n, cx: (x0 + x1 + 1) / (2 * n), cy: (y0 + y1 + 1) / (2 * n) };
+};
 export const SHEETS: Record<string, Sheet> = {
   world: WORLD,
   gulf: GULF,
@@ -400,6 +558,10 @@ export const SHEETS: Record<string, Sheet> = {
   afghan: sheet("maps/afghan_sat.jpg", 80, 95, 43, 58),
   eastasia: sheet("maps/eastasia_sat.jpg", 98, 113, 46, 61),
   europe: sheet("maps/europe_sat.jpg", 60, 75, 36, 51),
+  nordic: sheet("maps/nordic_sat.jpg", 68, 83, 28, 43),
+  india: sheet("maps/india_sat.jpg", 86, 101, 45, 60),
+  eurasia: sheetZ("maps/eurasia_sat.jpg", 6, 32, 47, 13, 28),
+  pacific: sheetZ("maps/pacific_sat.jpg", 5, 24, 39, 8, 23), // longitudes run on past 180 (Hawaii is about 202)
 };
 const KD = 80 / 360; // world units per degree of longitude
 const country = (P: Proj, s: Sheet, c: string) => (COUNTRIES[c] ?? []).map((ring) => pathOf(P, ring.map(([lo, la]) => at(s, lo, la)), true)).join("");

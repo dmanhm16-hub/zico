@@ -1,0 +1,612 @@
+{
+ "id": "grenada",
+ "len": 61.91,
+ "music": {
+  "hit": 38.8,
+  "beat": 23.08
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "cuba",
+   "f": [
+    -63.5,
+    13.6
+   ],
+   "h": 1.1,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1983",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 9.78,
+     "h": 1.1,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "grenada",
+     "color": "#e0262e",
+     "op": 0.8,
+     "at": 0
+    },
+    {
+     "c": "venezuela",
+     "color": "#f2c23a",
+     "op": 0.2,
+     "at": 0
+    },
+    {
+     "c": "trinidad",
+     "color": "#f2c23a",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      -61.7,
+      12.1
+     ],
+     "text": "Grenada",
+     "at": 0.9,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      -64.6,
+      15.6
+     ],
+     "b": [
+      -61.9,
+      12.3
+     ],
+     "at": 4.48,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      -60.2,
+      14.4
+     ],
+     "b": [
+      -61.6,
+      12.3
+     ],
+     "at": 4.88,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "25 OCTOBER 1983",
+     "at": 0.5,
+     "size": 52,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "About 90,000 people",
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "s": 9.78,
+   "slug": "ARCHIVE 02 // THE ISLAND",
+   "lts": [
+    [
+     "Maurice Bishop",
+     "LEADER OF GRENADA",
+     4.38,
+     7.71
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     3.98
+    ]
+   ],
+   "type": "podium",
+   "who": "bishop",
+   "flag": "grenada",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "happy",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "happy",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "GRENADA",
+    "90,000 PEOPLE"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 17.59,
+   "slug": "ARCHIVE 03 // THE RUNWAY",
+   "lts": [
+    [
+     "The new runway",
+     "BUILT WITH CUBAN HELP",
+     0.3,
+     3.19
+    ],
+    [
+     "Bishop",
+     "SAYS IT IS FOR TOURISTS",
+     3.34,
+     5.31
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 1,
+   "style": "cargo",
+   "plane": "#c8ccd2",
+   "ground": "#6a7050"
+  },
+  {
+   "s": 23.0,
+   "slug": "ARCHIVE 04 // WASHINGTON",
+   "lts": [
+    [
+     "Ronald Reagan",
+     "CALLS IT A THREAT",
+     0.4,
+     3.35
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "reagan",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#4a5466"
+  },
+  {
+   "s": 26.45,
+   "slug": "ARCHIVE 05 // THE COUP",
+   "lts": [
+    [
+     "The coup",
+     "BISHOP IS OVERTHROWN AND SHOT",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 1,
+   "tank": "#5e6a48",
+   "ground": "#6a7050",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "bishop",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "spread",
+       "expr": "shocked",
+       "yaw": 0.35
+      },
+      {
+       "t": 2.54,
+       "dur": 0.6,
+       "pose": "idle",
+       "expr": "sad",
+       "yaw": 0.6
+      }
+     ]
+    },
+    {
+     "who": "grenSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 31.14,
+   "slug": "ARCHIVE 06 // THE REASONS",
+   "lts": [
+    [
+     "US medical students",
+     "SAID TO BE IN DANGER",
+     0.5,
+     4.67
+    ],
+    [
+     "Caribbean neighbours",
+     "ASK FOR HELP",
+     4.82,
+     7.48
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "side",
+     4.82
+    ]
+   ],
+   "type": "office",
+   "who": "reagan",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    },
+    {
+     "t": 4.82,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#4a5466",
+   "guest": "medstudent",
+   "guestBeats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "shocked",
+     "yaw": 0.4
+    }
+   ]
+  },
+  {
+   "s": 38.72,
+   "slug": "ARCHIVE 07 // THE INVASION",
+   "lts": [
+    [
+     "7,000 US troops",
+     "LAND ON THE ISLAND",
+     0.3,
+     3.16
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 3,
+   "carrier": true,
+   "planes": 2,
+   "style": "cargo",
+   "plane": "#6a7266",
+   "chutes": 8
+  },
+  {
+   "s": 41.98,
+   "slug": "ARCHIVE 08 // THE COST",
+   "lts": [
+    [
+     "The fighting",
+     "OVER IN DAYS",
+     0.1,
+     2.31
+    ],
+    [
+     "The dead",
+     "19 US, 45 GRENADIANS, 24+ CUBANS",
+     2.46,
+     6.66
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.0
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#5e6a48",
+   "ground": "#6a7050",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "gi",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.3
+      },
+      {
+       "t": 3.4,
+       "dur": 0.6,
+       "pose": "hips",
+       "expr": "stare",
+       "yaw": 0.5
+      }
+     ]
+    },
+    {
+     "who": "gi",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 50.35,
+   "slug": "ARCHIVE 09 // THE ISLANDERS",
+   "lts": [
+    [
+     "Many islanders",
+     "GLAD THE COUP WAS OVER",
+     0.3,
+     3.24
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#6a7050",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "medstudent",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "bengali",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 6.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 53.69,
+   "slug": "ARCHIVE 10 // NEW YORK",
+   "lts": [
+    [
+     "UN General Assembly",
+     "108 TO 9 AGAINST THE INVASION",
+     0.4,
+     3.56
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     1.8
+    ]
+   ],
+   "stamp": {
+    "text": "CONDEMNED",
+    "at": 2.0
+   },
+   "type": "hall",
+   "who": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "angry",
+      "talk": true,
+      "wag": 7,
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "stare",
+      "talk": true,
+      "wag": 7,
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "un"
+  },
+  {
+   "s": 57.35,
+   "slug": "ARCHIVE 11 // ONE YEAR LATER",
+   "lts": [
+    [
+     "The runway",
+     "OPENED IN 1984, FOR TOURISTS",
+     1.4,
+     4.46
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 1,
+   "style": "cargo",
+   "plane": "#d8dce2",
+   "ground": "#6a7050"
+  }
+ ]
+}

@@ -181,6 +181,214 @@ export const FLAGS: Record<string, () => ReturnType<typeof canvasTex>> = {
       g.fillRect(w * x - 34, h * y - 10, 68, 20);
     }
   }),
+  // Austria-Hungary's merchant flag of 1869-1918, without the shields
+  austrohung: mk("ah", (g, w, h) => {
+    bands(g, w, h, ["#c8202e", "#fbfbf7", "#c8202e"]);
+    g.fillStyle = "#2a7a3c";
+    g.fillRect(w / 2, (h * 2) / 3, w / 2, h / 3 + 1);
+  }),
+  serbia: mk("srb", (g, w, h) => bands(g, w, h, ["#c8202e", "#1f3f8f", "#fbfbf7"])),
+  // black-white-red: the German Empire, and again Germany's national colours from 1933
+  reich: mk("dr", (g, w, h) => bands(g, w, h, ["#1a1a1a", "#fbfbf7", "#c8202e"])),
+  poland: mk("pol", (g, w, h) => bands(g, w, h, ["#fbfbf7", "#d4213d"])),
+  finland: mk("fin", (g, w, h) => {
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#1f3f8f";
+    g.fillRect(w * 0.27, 0, 100, h);
+    g.fillRect(0, h / 2 - 50, w, 100);
+  }),
+  japan: mk("jpn", (g, w, h) => {
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#bc002d";
+    g.beginPath();
+    g.arc(w / 2, h / 2, 112, 0, Math.PI * 2);
+    g.fill();
+  }),
+  // Hungary 1956: the tricolour with the communist arms cut out of it
+  hungary56: mk("hun", (g, w, h) => {
+    bands(g, w, h, ["#c8202e", "#fbfbf7", "#2f7a4c"]);
+    g.fillStyle = "#17141c";
+    g.beginPath();
+    g.ellipse(w / 2, h / 2, 74, 82, 0, 0, Math.PI * 2);
+    g.fill();
+  }),
+  india: mk("ind", (g, w, h) => {
+    bands(g, w, h, ["#ff9933", "#fbfbf7", "#138808"]);
+    g.strokeStyle = "#1f2f8f";
+    g.lineWidth = 7;
+    g.beginPath();
+    g.arc(w / 2, h / 2, 50, 0, Math.PI * 2);
+    g.stroke();
+    g.lineWidth = 3;
+    for (let i = 0; i < 24; i++) {
+      const a = (i * Math.PI) / 12;
+      g.beginPath();
+      g.moveTo(w / 2, h / 2);
+      g.lineTo(w / 2 + Math.cos(a) * 50, h / 2 + Math.sin(a) * 50);
+      g.stroke();
+    }
+  }),
+  pakistan: mk("pak", (g, w, h) => {
+    g.fillStyle = "#0f5a32";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(0, 0, w / 4, h);
+    g.beginPath();
+    g.arc(w * 0.62, h / 2, 100, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#0f5a32";
+    g.beginPath();
+    g.arc(w * 0.66, h * 0.45, 92, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#fbfbf7";
+    star(g, w * 0.72, h * 0.36, 34);
+  }),
+  bangladesh: mk("bgd", (g, w, h) => {
+    g.fillStyle = "#0a6a4e";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#f42a41";
+    g.beginPath();
+    g.arc(w * 0.45, h / 2, 122, 0, Math.PI * 2);
+    g.fill();
+  }),
+  cyprus: mk("cyp", (g, w, h) => {
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#d57800";
+    g.beginPath();
+    ([[170, 210], [205, 165], [280, 160], [330, 130], [440, 82], [380, 145], [390, 180], [330, 215], [270, 238], [205, 236]] as const).forEach(([x, y]) => g.lineTo(x, y));
+    g.closePath();
+    g.fill();
+    g.strokeStyle = "#4e6b30";
+    g.lineWidth = 12;
+    g.lineCap = "round";
+    for (const k of [-1, 1]) {
+      g.beginPath();
+      g.arc(w / 2, 240, 80, Math.PI / 2 - k * 0.15, Math.PI / 2 - k * 0.95, k > 0);
+      g.stroke();
+    }
+  }),
+  // Greece's flag on land until 1978: a plain white cross on blue
+  greece: mk("grc", (g, w, h) => {
+    g.fillStyle = "#1f5fae";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(w / 2 - 40, 0, 80, h);
+    g.fillRect(0, h / 2 - 40, w, 80);
+  }),
+  turkey: mk("tur", (g, w, h) => {
+    g.fillStyle = "#e30a17";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#fbfbf7";
+    g.beginPath();
+    g.arc(w * 0.38, h / 2, 100, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#e30a17";
+    g.beginPath();
+    g.arc(w * 0.42, h / 2, 80, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#fbfbf7";
+    star(g, w * 0.6, h / 2, 46);
+  }),
+  // Democratic Kampuchea: a yellow three-towered temple on red
+  kampuchea: mk("dk", (g, w, h) => {
+    g.fillStyle = "#c8102e";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#f2c23a";
+    g.fillRect(170, 262, 260, 34);
+    g.fillRect(195, 232, 210, 34);
+    for (const [x, t] of [[215, 170], [300, 120], [385, 170]]) {
+      g.beginPath();
+      g.moveTo(x - 27, 235);
+      g.lineTo(x - 22, t + 30);
+      g.lineTo(x, t);
+      g.lineTo(x + 22, t + 30);
+      g.lineTo(x + 27, 235);
+      g.fill();
+    }
+  }),
+  grenada: mk("grd", (g, w, h) => {
+    g.fillStyle = "#ce1126";
+    g.fillRect(0, 0, w, h);
+    const x0 = 56, y0 = 56, x1 = w - 56, y1 = h - 56;
+    const tri = (c: string, pts: number[][]) => {
+      g.fillStyle = c;
+      g.beginPath();
+      pts.forEach(([x, y]) => g.lineTo(x, y));
+      g.fill();
+    };
+    tri("#fcd116", [[x0, y0], [x1, y0], [w / 2, h / 2]]);
+    tri("#fcd116", [[x0, y1], [x1, y1], [w / 2, h / 2]]);
+    tri("#0a7a4e", [[x0, y0], [x0, y1], [w / 2, h / 2]]);
+    tri("#0a7a4e", [[x1, y0], [x1, y1], [w / 2, h / 2]]);
+    g.fillStyle = "#ce1126";
+    g.beginPath();
+    g.arc(w / 2, h / 2, 48, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#fcd116";
+    star(g, w / 2, h / 2, 42);
+    for (const y of [28, h - 28]) for (const x of [130, 300, 470]) star(g, x, y, 22);
+  }),
+  panama: mk("pan", (g, w, h) => {
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#c8202e";
+    g.fillRect(w / 2, 0, w / 2, h / 2);
+    star(g, w * 0.75, h * 0.75, 56);
+    g.fillStyle = "#1f3f8f";
+    g.fillRect(0, h / 2, w / 2, h / 2);
+    star(g, w * 0.25, h * 0.25, 56);
+  }),
+  yugoslavia: mk("yug", (g, w, h) => bands(g, w, h, ["#1f3f8f", "#fbfbf7", "#c8202e"])),
+  nato: mk("nato", (g, w, h) => {
+    g.fillStyle = "#12357e";
+    g.fillRect(0, 0, w, h);
+    g.strokeStyle = "#fbfbf7";
+    g.lineWidth = 9;
+    g.beginPath();
+    g.arc(w / 2, h / 2, 88, 0, Math.PI * 2);
+    g.stroke();
+    g.fillStyle = "#fbfbf7";
+    star(g, w / 2, h / 2, 112, 4, 0.26);
+  }),
+  kuwait: mk("kwt", (g, w, h) => {
+    bands(g, w, h, ["#0a7a3c", "#fbfbf7", "#ce1126"]);
+    g.fillStyle = "#17141c";
+    g.beginPath();
+    g.moveTo(0, 0);
+    g.lineTo(w / 4, h / 3);
+    g.lineTo(w / 4, (h * 2) / 3);
+    g.lineTo(0, h);
+    g.fill();
+  }),
+  jordan: mk("jor", (g, w, h) => {
+    bands(g, w, h, ["#17141c", "#fbfbf7", "#0a7a3c"]);
+    g.fillStyle = "#ce1126";
+    g.beginPath();
+    g.moveTo(0, 0);
+    g.lineTo(w / 2, h / 2);
+    g.lineTo(0, h);
+    g.fill();
+    g.fillStyle = "#fbfbf7";
+    star(g, w * 0.16, h / 2, 26, 7);
+  }),
+  // the Holy See: yellow and white, with a simplified pair of crossed keys
+  vatican: mk("vat", (g, w, h) => {
+    bands(g, w, h, ["#ffe000", "#fbfbf7"], true);
+    g.lineWidth = 12;
+    for (const [k, c] of [[-1, "#c9a227"], [1, "#9a9aa2"]] as const) {
+      g.strokeStyle = c;
+      g.beginPath();
+      g.moveTo(w * 0.75 - k * 55, h / 2 + 70);
+      g.lineTo(w * 0.75 + k * 45, h / 2 - 50);
+      g.stroke();
+      g.beginPath();
+      g.arc(w * 0.75 - k * 62, h / 2 + 82, 18, 0, Math.PI * 2);
+      g.stroke();
+    }
+  }),
   un: mk("un", (g, w, h) => {
     g.fillStyle = "#4b92db";
     g.fillRect(0, 0, w, h);

@@ -60,6 +60,7 @@ function hair(t,c){const hi=`stroke="${tone(c,.28)}" stroke-width="6" fill="none
 const hairBack=(t,c)=>t=='long'?`<path d="M-80,-20 C-94,-104 94,-104 80,-20 L92,72 C58,94 -58,94 -92,72Z" fill="${c}" ${S(6)}/>`:'';
 function hat(t,c){
   if(t=='beret'){const B="M-72,-34 C-84,-88 22,-108 64,-74 C82,-58 72,-36 50,-36 C10,-54 -40,-50 -72,-34Z";return `<path d="${B}" fill="${c}" ${S(6)}/><path d="${B}" fill="url(#gloss)"/><path d="${B}" fill="url(#sheen)"/><path d="M-50,-58 C-24,-84 20,-90 46,-72" stroke="${tone(c,.3)}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-6,-98 q4,-12 12,-10" fill="none" ${S(5)}/>`}
+  if(t=='turban'){const B="M-72,-22 C-92,-52 -70,-98 -20,-104 C30,-110 86,-86 78,-46 C76,-34 72,-26 68,-20 C40,-40 -36,-42 -72,-22Z",l=tone(c,.34);return `<path d="${B}" fill="${c}" ${S(6)}/><path d="${B}" fill="url(#gloss)"/><g fill="none" stroke="${l}" stroke-width="5" stroke-linecap="round"><path d="M-70,-40 C-40,-66 20,-74 70,-60"/><path d="M-66,-62 C-30,-88 20,-94 60,-80"/><path d="M-60,-30 C-20,-56 10,-84 14,-102"/><path d="M66,-30 C40,-50 4,-60 -20,-62"/></g>`}
   if(t=='helmet'){const B="M-74,-16 C-80,-100 80,-100 74,-16 C40,-32 -40,-32 -74,-16Z";return `<path d="${B}" fill="${c}" ${S(6)}/><path d="${B}" fill="url(#gloss)"/><path d="${B}" fill="url(#sheen)"/><path d="M-52,-56 C-30,-84 20,-88 44,-72" stroke="${tone(c,.3)}" stroke-width="6" fill="none" stroke-linecap="round"/>`}
   if(t=='cap'){const B="M-66,-30 C-70,-92 70,-92 66,-30Z";return `<path d="${B}" fill="${c}" ${S(6)}/><path d="${B}" fill="url(#gloss)"/><path d="${B}" fill="url(#sheen)"/><path d="M-76,-30 C-40,-44 40,-44 76,-30 C40,-20 -40,-20 -76,-30Z" fill="${tone(c,-.35)}" ${S(6)}/><circle cx="0" cy="-58" r="9" fill="#f2c23a" ${S(4)}/>`}
   if(t=='tophat')return `<rect x="-42" y="-136" width="84" height="84" rx="6" fill="${c}" ${S(6)}/><rect x="-42" y="-74" width="84" height="14" fill="#c8392f"/><path d="M-74,-52 h148" ${S(14)}/>`;
@@ -69,12 +70,16 @@ function hat(t,c){
 function facial(t,c){
   if(t=='moustache'){const Q="M-28,22 C-28,15 -24,11 -20,10 L-13,13 L-7,10 L0,15 L7,10 L13,13 L20,10 C24,11 28,15 28,22 C28,27 26,31 23,34 C22,30 20,27 17,26 C10,24 5,24 0,25 C-5,24 -10,24 -17,26 C-20,27 -22,30 -23,34 C-26,31 -28,27 -28,22Z";
     return `<g transform="translate(0 5)"><path d="${Q}" fill="${c}" stroke="${O}" stroke-width="3.5" stroke-linejoin="miter" stroke-miterlimit="3"/><path d="${Q}" fill="url(#gloss)"/><path d="${Q}" fill="url(#sheen)"/><path d="M-21,15 L-13,18 L-7,15 L0,20 L7,15 L13,18 L21,15" fill="none" stroke="${tone(c,.32)}" stroke-width="2.5" stroke-linecap="round" opacity=".8"/></g>`}
+  if(t=='goatee'){const G="M-19,46 C-12,41 12,41 19,46 C20,64 9,84 0,90 C-9,84 -20,64 -19,46Z";
+    return `<path d="${G}" fill="${c}" stroke="${O}" stroke-width="4" stroke-linejoin="round"/><path d="M-8,54 C-7,66 -3,76 0,80 M8,54 C7,66 3,74 1,78" fill="none" stroke="${tone(c,-.25)}" stroke-width="2.5" stroke-linecap="round"/><path d="M-24,24 C-16,15 -6,15 0,19 C6,15 16,15 24,24 C14,23 6,23 0,24 C-6,23 -14,23 -24,24Z" fill="${c}" stroke="${O}" stroke-width="3"/>`}
+  if(t=='tooth')return `<path d="M-11,17 h22 l2,15 h-26Z" fill="${c}" stroke="${O}" stroke-width="3.5" stroke-linejoin="round"/>`;
   if(t=='walrus'){const W="M0,8 C-8,-2 -26,-4 -36,6 C-44,14 -44,28 -36,36 C-32,30 -24,27 -14,28 C-8,28 -3,26 0,23 C3,26 8,28 14,28 C24,27 32,30 36,36 C44,28 44,14 36,6 C26,-4 8,-2 0,8Z",k=tone(c,-.25);
     return `<g transform="translate(0 14)"><path d="M-8,37 q8,2 16,0" fill="none" stroke="${O}" stroke-width="3.5" stroke-linecap="round"/><path d="${W}" fill="${k}" stroke="${O}" stroke-width="4" stroke-linejoin="round"/><g fill="none" stroke="${tone(c,.22)}" stroke-width="3" stroke-linecap="round" opacity=".85"><path d="M-7,9 C-15,4 -26,6 -33,15"/><path d="M7,9 C15,4 26,6 33,15"/><path d="M-12,18 C-18,16 -25,18 -30,24"/><path d="M12,18 C18,16 25,18 30,24"/></g></g>`}
   if(t=='big'){const P="M-42,20 C-42,10 -36,4 -30,2 L-21,7 L-12,3 L0,10 L12,3 L21,7 L30,2 C36,4 42,10 42,20 C43,32 39,42 35,50 C33,42 31,35 27,31 C18,27 8,27 0,28 C-8,27 -18,27 -27,31 C-31,35 -33,42 -35,50 C-39,42 -43,32 -42,20Z";
     return `<g transform="translate(0 13)"><path d="${P}" fill="${c}" stroke="${O}" stroke-width="4" stroke-linejoin="miter" stroke-miterlimit="3"/><path d="${P}" fill="url(#gloss)"/><path d="${P}" fill="url(#sheen)"/><g fill="none" stroke-linecap="round"><path d="M-33,9 L-22,13 L-12,9 L0,16 L12,9 L22,13 L33,9" stroke="${tone(c,.32)}" stroke-width="3.5" opacity=".8"/><path d="M-37,24 C-37,32 -36,38 -35,43 M37,24 C37,32 36,38 35,43 M-21,12 L-22,22 M21,12 L22,22 M0,15 L0,23" stroke="${O}" stroke-width="1.6" opacity=".7"/></g></g>`}
   return ''}
-const beard=(c)=>{const B="M-82,6 C-50,26 -24,14 0,20 C24,14 50,26 82,6 L82,82 L-82,82Z";return `<path d="${B}" fill="${c}" ${S(5)}/><path d="${B}" fill="url(#gloss)"/><path d="${B}" fill="url(#sheen)"/>`};
+const beard=(c)=>{const B="M-84,-6 C-66,-6 -64,14 -55,28 C-46,40 -34,30 -22,22 C-12,16 -5,18 0,22 C5,18 12,16 22,22 C34,30 46,40 55,28 C64,14 66,-6 84,-6 L84,110 L-84,110Z",l=tone(c,-.22);return `<path d="${B}" fill="${c}" ${S(5)}/><path d="${B}" fill="url(#gloss)"/><g fill="none" stroke="${l}" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M-50,40 C-46,50 -38,56 -30,59 M50,40 C46,50 38,56 30,59 M-14,57 q4,5 5,7 M14,57 q-4,5 -5,7"/></g>`};
+const beardLong=(c)=>`<path d="M-52,36 C-44,84 -20,110 0,114 C20,110 44,84 52,36Z" fill="${c}" ${S(7)}/><path d="M-16,78 C-12,92 -6,100 -2,104 M16,78 C12,92 6,100 2,104" fill="none" stroke="${tone(c,-.22)}" stroke-width="3" stroke-linecap="round"/>`;
 
 /* ---------- body ---------- */
 const HEAD="M0,-66 C40,-66 68,-46 72,-8 C76,36 46,64 0,64 C-46,64 -76,36 -72,-8 C-68,-46 -40,-66 0,-66Z";
@@ -190,10 +195,10 @@ const PROP={
 
 /* ---------- full character: origin at the feet, about 290 tall ---------- */
 function character(c,expr,pose,L){const id=++uid,e=(L&&L.e)||EXPR[expr||c.expr||'neutral'],p=(L&&L.hands)||POSE[pose||c.pose||'idle'],oc=c.outfit.color,bl=L?L.blink:1,mo=L?L.mouthOpen:1;
-  const my=(c.facial=='big'||c.facial=='walrus')?62:c.facial?51:c.beard?40:30, hc=c.hairColor||'#5a3a24';
+  const my=(c.facial=='big'||c.facial=='walrus')?62:c.facial=='goatee'?33:c.facial=='tooth'?46:c.facial?51:c.beard?40:30, hc=c.hairColor||'#5a3a24';
   const head=`<g data-k="head"><g transform="translate(0 -462) scale(1.42)"><g class="bob" style="animation-delay:-${(id%7)*.3}s">
     <g data-k="hairB">${hairBack(c.hair,hc)}</g>
-    <path d="${HEAD}" fill="url(#headG)"/><clipPath id="h${id}"><path d="${HEAD}"/></clipPath>
+    ${c.beard=="long"?beardLong(hc):""}<path d="${HEAD}" fill="url(#headG)"/><clipPath id="h${id}"><path d="${HEAD}"/></clipPath>
     <g clip-path="url(#h${id})"><g data-k="shade"><ellipse cx="0" cy="-50" rx="84" ry="20" fill="#7a7078" opacity=".3" filter="url(#soft4)"/><ellipse cx="34" cy="50" rx="70" ry="38" fill="#dcd6dc" opacity=".45" filter="url(#soft4)"/><ellipse cx="6" cy="76" rx="80" ry="24" fill="#a69ca6" opacity=".4" filter="url(#soft4)"/>
       <ellipse cx="-30" cy="-12" rx="26" ry="20" fill="#fff" opacity=".9" filter="url(#soft4)"/><path d="M-72,-34 C-80,6 -68,42 -40,58" fill="none" stroke="#cfe8ff" stroke-width="9" stroke-linecap="round" filter="url(#soft4)"/>
       <path d="${HEAD}" fill="none" stroke="url(#rimR)" stroke-width="13" filter="url(#soft2)"/><ellipse cx="-44" cy="26" rx="15" ry="9" fill="#ff9fc0" opacity="0" filter="url(#soft4)"/><ellipse cx="44" cy="26" rx="15" ry="9" fill="#ff9fc0" opacity="0" filter="url(#soft4)"/></g><g data-k="jaw">${c.beard?beard(hc):''}</g></g>

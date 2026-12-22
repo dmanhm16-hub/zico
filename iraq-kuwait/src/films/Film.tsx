@@ -19,6 +19,26 @@ import crimea from "./crimea.json";
 import cuba from "./cuba.json";
 import afghanistan from "./afghanistan.json";
 import iraq2003 from "./iraq2003.json";
+import ww1 from "./ww1.json";
+import poland from "./poland.json";
+import winterwar from "./winterwar.json";
+import barbarossa from "./barbarossa.json";
+import pearlharbor from "./pearlharbor.json";
+import airlift from "./airlift.json";
+import iran53 from "./iran53.json";
+import hungary from "./hungary.json";
+import u2 from "./u2.json";
+import sinoindia from "./sinoindia.json";
+import sixday from "./sixday.json";
+import bangladesh from "./bangladesh.json";
+import yomkippur from "./yomkippur.json";
+import cyprus from "./cyprus.json";
+import cambodia from "./cambodia.json";
+import hostage from "./hostage.json";
+import grenada from "./grenada.json";
+import panama from "./panama.json";
+import kosovo from "./kosovo.json";
+import ukraine from "./ukraine.json";
 import korea from "./korea.json";
 import suez from "./suez.json";
 import berlin from "./berlin.json";
@@ -32,6 +52,26 @@ export const FILMS: Record<string, FilmDef> = {
   cuba: cuba as unknown as FilmDef,
   afghanistan: afghanistan as unknown as FilmDef,
   iraq2003: iraq2003 as unknown as FilmDef,
+  ww1: ww1 as unknown as FilmDef,
+  poland: poland as unknown as FilmDef,
+  winterwar: winterwar as unknown as FilmDef,
+  barbarossa: barbarossa as unknown as FilmDef,
+  pearlharbor: pearlharbor as unknown as FilmDef,
+  airlift: airlift as unknown as FilmDef,
+  iran53: iran53 as unknown as FilmDef,
+  hungary: hungary as unknown as FilmDef,
+  u2: u2 as unknown as FilmDef,
+  sinoindia: sinoindia as unknown as FilmDef,
+  sixday: sixday as unknown as FilmDef,
+  bangladesh: bangladesh as unknown as FilmDef,
+  yomkippur: yomkippur as unknown as FilmDef,
+  cyprus: cyprus as unknown as FilmDef,
+  cambodia: cambodia as unknown as FilmDef,
+  hostage: hostage as unknown as FilmDef,
+  grenada: grenada as unknown as FilmDef,
+  panama: panama as unknown as FilmDef,
+  kosovo: kosovo as unknown as FilmDef,
+  ukraine: ukraine as unknown as FilmDef,
   korea: korea as unknown as FilmDef,
   suez: suez as unknown as FilmDef,
   berlin: berlin as unknown as FilmDef,

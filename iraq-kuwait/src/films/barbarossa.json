@@ -1,0 +1,799 @@
+{
+ "id": "barbarossa",
+ "len": 58.1,
+ "music": {
+  "hit": 38.5,
+  "beat": 28.58
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "nordic",
+   "f": [
+    27.5,
+    53.6
+   ],
+   "h": 4.0,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1941",
+   "keys": [
+    {
+     "t": 0,
+     "h": 4.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 9.37,
+     "h": 4.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ussr41",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "germany",
+     "color": "#17141c",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "poland",
+     "color": "#17141c",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "romania",
+     "color": "#17141c",
+     "op": 0.45,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      37.62,
+      55.75
+     ],
+     "text": "Moscow",
+     "at": 0.9,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      22.5,
+      54.2
+     ],
+     "b": [
+      29.5,
+      57.4
+     ],
+     "at": 3.44,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      23.4,
+      52.4
+     ],
+     "b": [
+      31,
+      54
+     ],
+     "at": 3.74,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      24.2,
+      50.6
+     ],
+     "b": [
+      31.5,
+      50.2
+     ],
+     "at": 4.04,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      27,
+      47
+     ],
+     "b": [
+      32.5,
+      47.6
+     ],
+     "at": 4.34,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "22 JUNE 1941",
+     "at": 0.5,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "3 million soldiers",
+     "at": 4.44
+    }
+   ]
+  },
+  {
+   "s": 9.37,
+   "slug": "ARCHIVE 02 // THE INVASION",
+   "lts": [
+    [
+     "Operation Barbarossa",
+     "LARGEST INVASION IN HISTORY",
+     0.3,
+     2.89
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 6,
+   "tank": "#5a6260",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": false
+  },
+  {
+   "s": 12.36,
+   "slug": "ARCHIVE 03 // THE PACT",
+   "lts": [
+    [
+     "August 1939",
+     "HITLER AND STALIN SIGN A PACT",
+     0.3,
+     4.09
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "hitler",
+   "R": "stalin",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "reich",
+   "flagR": "ussr",
+   "wallL": "#3a4048"
+  },
+  {
+   "s": 16.55,
+   "slug": "ARCHIVE 04 // BERLIN",
+   "lts": [
+    [
+     "Land in the East",
+     "OIL AND GRAIN",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.6
+    ]
+   ],
+   "type": "office",
+   "who": "hitler",
+   "flag": "reich",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.35
+    },
+    {
+     "t": 2.6,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a3a34"
+  },
+  {
+   "s": 21.82,
+   "slug": "ARCHIVE 05 // MOSCOW",
+   "lts": [
+    [
+     "The warnings",
+     "EVEN FROM HIS OWN SPIES",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "side",
+     4.76
+    ]
+   ],
+   "stamp": {
+    "text": "IGNORED",
+    "at": 5.36
+   },
+   "type": "office",
+   "who": "stalin",
+   "flag": "ussr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "bored",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.8,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "suspicious",
+     "yaw": 0.6
+    },
+    {
+     "t": 4.76,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#5a2a2a",
+   "guest": "d1",
+   "guestBeats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "shocked",
+     "talk": true,
+     "yaw": 0.4,
+     "wag": 7
+    },
+    {
+     "t": 4.76,
+     "dur": 0.6,
+     "pose": "facepalm",
+     "expr": "weary",
+     "pitch": 0.4,
+     "yaw": 0.6
+    }
+   ]
+  },
+  {
+   "s": 28.5,
+   "type": "map",
+   "sheet": "nordic",
+   "f": [
+    30.5,
+    52.8
+   ],
+   "h": 3.8,
+   "wash": "blood",
+   "slug": "ARCHIVE 06 // THE FIRST MONTHS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 4.2,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.19,
+     "h": 3.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ussr41",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "germany",
+     "color": "#17141c",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "poland",
+     "color": "#17141c",
+     "op": 0.6,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      37.62,
+      55.75
+     ],
+     "text": "Moscow",
+     "at": 3.4,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      24,
+      53.5
+     ],
+     "b": [
+      30,
+      54.6
+     ],
+     "at": 0.2,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      25,
+      50.6
+     ],
+     "b": [
+      30.8,
+      49.6
+     ],
+     "at": 0.5,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      30.4,
+      54.8
+     ],
+     "b": [
+      36,
+      55.6
+     ],
+     "at": 3.4,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      27.6,
+      53.9
+     ],
+     "at": 1.2
+    },
+    {
+     "p": [
+      30.5,
+      50.4
+     ],
+     "at": 1.9
+    },
+    {
+     "p": [
+      32,
+      54.8
+     ],
+     "at": 2.5
+    }
+   ],
+   "rings": [
+    {
+     "c": [
+      27.6,
+      53.9
+     ],
+     "r": 1.2,
+     "at": 1.4
+    },
+    {
+     "c": [
+      31.2,
+      50.2
+     ],
+     "r": 1.6,
+     "at": 2.1
+    }
+   ],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "MILLIONS CAPTURED",
+     "at": 1.2,
+     "size": 48,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 34.69,
+   "slug": "ARCHIVE 07 // THE GATES OF MOSCOW",
+   "lts": [
+    [
+     "December 1941",
+     "AT THE EDGE OF MOSCOW",
+     0.3,
+     3.63
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.6
+    ]
+   ],
+   "type": "convoy",
+   "n": 3,
+   "tank": "#5a6260",
+   "ground": "#c4ccd8",
+   "fires": false,
+   "town": true,
+   "snow": true,
+   "troops": [
+    {
+     "who": "wehr",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "smug",
+       "yaw": 0.3
+      },
+      {
+       "t": 1.4,
+       "dur": 0.6,
+       "pose": "point",
+       "expr": "smug",
+       "yaw": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 38.42,
+   "slug": "ARCHIVE 08 // WINTER",
+   "lts": [
+    [
+     "Winter",
+     "FROZEN ENGINES, NO WARM CLOTHING",
+     0.8,
+     5.0
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#5a6260",
+   "ground": "#c4ccd8",
+   "fires": false,
+   "town": false,
+   "snow": true,
+   "troops": [
+    {
+     "who": "wehr",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "weary",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "wehr",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "sad",
+       "yaw": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 43.76,
+   "slug": "ARCHIVE 09 // THE COUNTERATTACK",
+   "lts": [
+    [
+     "Fresh troops",
+     "FROM SIBERIA",
+     0.4,
+     4.01
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.6
+    ]
+   ],
+   "type": "convoy",
+   "n": 4,
+   "tank": "#dfe4ea",
+   "ground": "#c4ccd8",
+   "fires": true,
+   "town": false,
+   "snow": true,
+   "troops": [
+    {
+     "who": "sovWinter",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    },
+    {
+     "who": "sovWinter",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 47.87,
+   "slug": "ARCHIVE 10 // BERLIN",
+   "lts": [
+    [
+     "The quick victory",
+     "IS GONE",
+     0.2,
+     2.03
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "hitler",
+   "flag": "reich",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "facepalm",
+     "expr": "angry",
+     "pitch": 0.4,
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#5a3a34"
+  },
+  {
+   "s": 50.0,
+   "type": "map",
+   "sheet": "nordic",
+   "f": [
+    30,
+    53.4
+   ],
+   "h": 4.6,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 11 // THE COST",
+   "keys": [
+    {
+     "t": 0,
+     "h": 4.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.1,
+     "h": 4.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ussr41",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "germany",
+     "color": "#17141c",
+     "op": 0.6,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      37.62,
+      55.75
+     ],
+     "text": "Moscow",
+     "at": 0.4,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      13.4,
+      52.5
+     ],
+     "text": "Berlin",
+     "at": 0.7,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      36,
+      54.6
+     ],
+     "b": [
+      16,
+      52.8
+     ],
+     "at": 2.2,
+     "dur": 1.8,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "1941 \u2013 1945",
+     "at": 0.4,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Over 25 million Soviet dead",
+     "at": 3.0
+    }
+   ]
+  }
+ ]
+}

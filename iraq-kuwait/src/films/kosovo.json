@@ -1,0 +1,805 @@
+{
+ "id": "kosovo",
+ "len": 60.76,
+ "music": {
+  "hit": 33.05,
+  "beat": 22.51
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    20.6,
+    43.6
+   ],
+   "h": 1.4,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1999",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.49,
+     "h": 1.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "serbia",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "montenegro",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "kosovo",
+     "color": "#f2c23a",
+     "op": 0.45,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      20.46,
+      44.8
+     ],
+     "text": "Belgrade",
+     "at": 0.9,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      21.16,
+      42.66
+     ],
+     "text": "Pristina",
+     "at": 1.3,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      17.0,
+      42.0
+     ],
+     "b": [
+      20.2,
+      44.6
+     ],
+     "at": 3.65,
+     "dur": 1.2,
+     "lift": 0.14
+    },
+    {
+     "a": [
+      17.4,
+      41.2
+     ],
+     "b": [
+      21,
+      42.5
+     ],
+     "at": 3.95,
+     "dur": 1.2,
+     "lift": 0.14
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      20.46,
+      44.8
+     ],
+     "at": 5.05
+    },
+    {
+     "p": [
+      21.16,
+      42.66
+     ],
+     "at": 5.45
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "24 MARCH 1999",
+     "at": 0.5,
+     "size": 56,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 6.49,
+   "slug": "ARCHIVE 02 // THE ALLIANCE",
+   "lts": [
+    [
+     "NATO",
+     "FIRST ATTACK ON A SOVEREIGN COUNTRY",
+     0.4,
+     3.86
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 4,
+   "style": "jet",
+   "plane": "#7a8290",
+   "ground": "#4a4e44"
+  },
+  {
+   "s": 10.45,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    20.8,
+    42.9
+   ],
+   "h": 0.8,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 03 // THE PROVINCE",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.1,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.27,
+     "h": 0.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "serbia",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "kosovo",
+     "color": "#f2c23a",
+     "op": 0.5,
+     "at": 0.4
+    },
+    {
+     "c": "albania",
+     "color": "#e07a2a",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      21.16,
+      42.66
+     ],
+     "text": "Pristina",
+     "at": 0.6,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "KOSOVO",
+     "at": 0.5,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Mostly ethnic Albanians",
+     "at": 3.65
+    }
+   ]
+  },
+  {
+   "s": 16.72,
+   "slug": "ARCHIVE 04 // BELGRADE",
+   "lts": [
+    [
+     "Slobodan Milosevic",
+     "LEADER OF SERBIA",
+     0.6,
+     4.8
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "wide",
+     3.0
+    ]
+   ],
+   "type": "podium",
+   "who": "milosevic",
+   "flag": "yugoslavia",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "KOSOVO",
+    "NO SELF-RULE"
+   ],
+   "screenAt": 3.2,
+   "wall": "#4a2a2a"
+  },
+  {
+   "s": 22.43,
+   "slug": "ARCHIVE 05 // THE REBELS",
+   "lts": [
+    [
+     "Albanian rebels",
+     "ATTACK SERBIAN POLICE",
+     0.2,
+     2.78
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a5238",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "kla",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "kla",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 25.31,
+   "slug": "ARCHIVE 06 // THE CRACKDOWN",
+   "lts": [
+    [
+     "The crackdown",
+     "WHOLE VILLAGES",
+     0.2,
+     2.14
+    ],
+    [
+     "After Bosnia",
+     "FEAR OF ANOTHER MASSACRE",
+     2.29,
+     5.66
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#4a5a6a",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "serbPolice",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "serbPolice",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 31.07,
+   "slug": "ARCHIVE 07 // THE PEACE TALKS",
+   "lts": [
+    [
+     "Rambouillet",
+     "THE TALKS FAIL",
+     0.1,
+     1.8
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "angry",
+      "talk": true,
+      "wag": 7,
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "facepalm",
+      "expr": "weary",
+      "pitch": 0.4,
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "france"
+  },
+  {
+   "s": 32.97,
+   "slug": "ARCHIVE 08 // THE DECISION",
+   "lts": [
+    [
+     "Bill Clinton",
+     "US PRESIDENT",
+     0.8,
+     5.0
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.8
+    ]
+   ],
+   "type": "podium",
+   "who": "clinton",
+   "flag": "nato",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "NO UN APPROVAL",
+    "NATO BOMBS"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 38.24,
+   "slug": "ARCHIVE 09 // THE EXPULSION",
+   "lts": [
+    [
+     "Over 800,000",
+     "DRIVEN FROM KOSOVO",
+     0.5,
+     4.7
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a5238",
+   "fires": true,
+   "town": false,
+   "troops": [
+    {
+     "who": "refugee",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "cypriot",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "sad",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 43.47,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    20.6,
+    43.9
+   ],
+   "h": 1.2,
+   "wash": "blood",
+   "slug": "ARCHIVE 10 // THE BOMBS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.87,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "serbia",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "kosovo",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      20.46,
+      44.8
+     ],
+     "text": "Chinese embassy",
+     "at": 4.2,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      21.16,
+      42.66
+     ],
+     "at": 0.5
+    },
+    {
+     "p": [
+      21.9,
+      43.3
+     ],
+     "at": 1.0
+    },
+    {
+     "p": [
+      19.85,
+      45.25
+     ],
+     "at": 1.6
+    },
+    {
+     "p": [
+      20.46,
+      44.8
+     ],
+     "at": 4.0
+    },
+    {
+     "p": [
+      20.46,
+      44.8
+     ],
+     "at": 4.5
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "500 CIVILIANS KILLED",
+     "at": 1.6,
+     "size": 44,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 50.34,
+   "slug": "ARCHIVE 11 // BELGRADE",
+   "lts": [
+    [
+     "After 78 days",
+     "MILOSEVIC PULLS OUT",
+     0.3,
+     3.4
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "milosevic",
+   "flag": "yugoslavia",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "facepalm",
+     "expr": "weary",
+     "pitch": 0.4,
+     "yaw": 0.35
+    },
+    {
+     "t": 1.8,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "sad",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a2a2a"
+  },
+  {
+   "s": 53.84,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    20.8,
+    42.8
+   ],
+   "h": 1.2,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 12 // INDEPENDENCE",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.92,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "serbia",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "kosovo",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#3f5fd0",
+     "turn": 1.0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      21.16,
+      42.66
+     ],
+     "text": "Pristina",
+     "at": 0.4,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "17 FEBRUARY 2008",
+     "at": 0.4,
+     "size": 48,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Not accepted by Serbia",
+     "at": 4.09
+    }
+   ]
+  }
+ ]
+}

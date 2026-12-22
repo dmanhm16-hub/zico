@@ -1,0 +1,831 @@
+{
+ "id": "bangladesh",
+ "len": 61.75,
+ "music": {
+  "hit": 43.91,
+  "beat": 30.65
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    88.5,
+    24.2
+   ],
+   "h": 1.3,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1971",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.76,
+     "h": 1.3,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "bangladesh",
+     "color": "#3f9a5a",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      90.4,
+      23.8
+     ],
+     "text": "Dhaka",
+     "at": 0.9,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      90.4,
+      23.8
+     ],
+     "at": 5.17
+    },
+    {
+     "p": [
+      90.5,
+      23.7
+     ],
+     "at": 5.77
+    },
+    {
+     "p": [
+      90.3,
+      23.95
+     ],
+     "at": 6.27
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "25 MARCH 1971",
+     "at": 0.5,
+     "size": 56,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.76,
+   "slug": "ARCHIVE 02 // THE CRACKDOWN",
+   "lts": [
+    [
+     "The Pakistani army",
+     "FIRING ON ITS OWN CITIZENS",
+     0.2,
+     2.64
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#6a6a42",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "pakSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "pakSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 10.5,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    81.2,
+    27.0
+   ],
+   "h": 3.8,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 03 // TWO PIECES",
+   "keys": [
+    {
+     "t": 0,
+     "h": 4.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.29,
+     "h": 3.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "pakistan",
+     "color": "#f2c23a",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "bangladesh",
+     "color": "#3f9a5a",
+     "op": 0.5,
+     "at": 0.5
+    },
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.25,
+     "at": 1.2
+    }
+   ],
+   "pins": [],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       74.3,
+       30.6
+      ],
+      [
+       88.6,
+       25.2
+      ]
+     ],
+     "at": 2.4,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 5
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1330,
+      270
+     ],
+     "text": "ONE COUNTRY",
+     "at": 0.3,
+     "size": 46,
+     "rot": -4
+    },
+    {
+     "p": [
+      71.0,
+      30.4
+     ],
+     "text": "WEST",
+     "at": 0.5,
+     "size": 36
+    },
+    {
+     "p": [
+      90.4,
+      23.4
+     ],
+     "text": "EAST",
+     "at": 0.9,
+     "size": 36
+    },
+    {
+     "p": [
+      81,
+      28.6
+     ],
+     "text": "1,000 MILES",
+     "at": 2.8,
+     "size": 34,
+     "red": true
+    }
+   ]
+  },
+  {
+   "s": 16.79,
+   "slug": "ARCHIVE 04 // THE IMBALANCE",
+   "lts": [
+    [
+     "The East",
+     "HAD MORE PEOPLE",
+     0.1,
+     1.65
+    ],
+    [
+     "The West",
+     "HAD THE POWER",
+     1.8,
+     3.52
+    ]
+   ],
+   "cams": [
+    [
+     "closeR",
+     0
+    ],
+    [
+     "closeL",
+     1.8
+    ]
+   ],
+   "type": "duo",
+   "L": "yahya",
+   "R": "bengali",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.3
+    },
+    {
+     "t": 1.8,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    },
+    {
+     "t": 1.8,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "pakistan",
+   "flagR": "bangladesh",
+   "wallL": "#2a5a3c",
+   "wallR": "#5a4a3a"
+  },
+  {
+   "s": 20.41,
+   "slug": "ARCHIVE 05 // THE ELECTION",
+   "lts": [
+    [
+     "Sheikh Mujibur Rahman",
+     "LEADER OF THE EAST",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "wide",
+     2.4
+    ]
+   ],
+   "type": "podium",
+   "who": "mujib",
+   "flag": "bangladesh",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 0.8,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "happy",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    },
+    {
+     "t": 3.2,
+     "dur": 0.6,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 5.0,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "1970 ELECTION",
+    "MUJIB WINS"
+   ],
+   "screenAt": 2.4
+  },
+  {
+   "s": 26.67,
+   "slug": "ARCHIVE 06 // ISLAMABAD",
+   "lts": [
+    [
+     "General Yahya Khan",
+     "REFUSES TO HAND OVER POWER",
+     0.3,
+     3.8
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.0
+    ]
+   ],
+   "type": "office",
+   "who": "yahya",
+   "flag": "pakistan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#3a5a44"
+  },
+  {
+   "s": 30.57,
+   "slug": "ARCHIVE 07 // THE VICTIMS",
+   "lts": [
+    [
+     "Hundreds of thousands",
+     "KILLED - THE NUMBER IS DEBATED",
+     1.89,
+     6.05
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.2
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a5a3c",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "bengali",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "spread",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "bengali",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 36.72,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    89.4,
+    24.2
+   ],
+   "h": 1.5,
+   "wash": "blood",
+   "slug": "ARCHIVE 08 // THE REFUGEES",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.7,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 2.94,
+     "h": 1.5,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "bangladesh",
+     "color": "#3f9a5a",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "indiaF",
+     "color": "#e07a2a",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      88.36,
+      22.57
+     ],
+     "text": "Calcutta",
+     "at": 0.6,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      89.9,
+      23.6
+     ],
+     "b": [
+      88.4,
+      22.9
+     ],
+     "at": 0.4,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      89.4,
+      25.2
+     ],
+     "b": [
+      88.0,
+      25.4
+     ],
+     "at": 0.7,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      91.2,
+      24.0
+     ],
+     "b": [
+      91.9,
+      23.5
+     ],
+     "at": 0.9,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "10 MILLION FLEE",
+     "at": 0.4,
+     "size": 50,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 39.66,
+   "slug": "ARCHIVE 09 // NEW DELHI",
+   "lts": [
+    [
+     "Indira Gandhi",
+     "PRIME MINISTER OF INDIA",
+     0.3,
+     4.07
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "side",
+     2.2
+    ]
+   ],
+   "type": "office",
+   "who": "indira",
+   "flag": "india",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    },
+    {
+     "t": 2.0,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a4a3a"
+  },
+  {
+   "s": 43.83,
+   "slug": "ARCHIVE 10 // THE AIR RAIDS",
+   "lts": [
+    [
+     "3 December 1971",
+     "PAKISTAN BOMBS INDIAN AIRFIELDS",
+     0.3,
+     2.9
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 3,
+   "style": "jet",
+   "plane": "#8a8a72",
+   "ground": "#5a5a42"
+  },
+  {
+   "s": 46.83,
+   "slug": "ARCHIVE 11 // THE INVASION",
+   "lts": [
+    [
+     "The Indian army",
+     "ADVANCES",
+     0.2,
+     4.35
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 5,
+   "tank": "#6a6a48",
+   "ground": "#4a5a3c",
+   "fires": true,
+   "town": true
+  },
+  {
+   "s": 51.28,
+   "slug": "ARCHIVE 12 // DHAKA",
+   "lts": [
+    [
+     "16 December 1971",
+     "PAKISTAN SURRENDERS",
+     0.4,
+     3.65
+    ],
+    [
+     "93,000",
+     "TAKEN PRISONER",
+     3.8,
+     6.7
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     3.4
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "indSoldier",
+    "pakSoldier",
+    "d3"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "facepalm",
+      "expr": "sad",
+      "pitch": 0.4,
+      "yaw": 0.35
+     },
+     {
+      "t": 2.6,
+      "dur": 0.6,
+      "pose": "hold",
+      "expr": "weary",
+      "yaw": 0.6
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "india",
+   "wall": "#5a4a3a"
+  },
+  {
+   "s": 58.08,
+   "type": "map",
+   "sheet": "india",
+   "f": [
+    90.2,
+    23.9
+   ],
+   "h": 1.1,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 13 // A NEW COUNTRY",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.67,
+     "h": 1.1,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "bangladesh",
+     "color": "#3f9a5a",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#3f9a5a",
+     "turn": 0.6
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      90.4,
+      23.8
+     ],
+     "text": "Dhaka",
+     "at": 0.4,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "BANGLADESH",
+     "at": 0.7,
+     "size": 56,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

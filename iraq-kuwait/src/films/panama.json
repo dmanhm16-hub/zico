@@ -1,0 +1,745 @@
+{
+ "id": "panama",
+ "len": 59.64,
+ "music": {
+  "hit": 34.84,
+  "beat": 42.27
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "cuba",
+   "f": [
+    -80,
+    9.0
+   ],
+   "h": 1.1,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1989",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.11,
+     "h": 1.1,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "panama",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "costarica",
+     "color": "#f2c23a",
+     "op": 0.15,
+     "at": 0
+    },
+    {
+     "c": "colombia",
+     "color": "#f2c23a",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      -79.52,
+      8.98
+     ],
+     "text": "Panama City",
+     "at": 0.9,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      -79.6,
+      10.6
+     ],
+     "b": [
+      -79.6,
+      9.2
+     ],
+     "at": 4.35,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      -78.2,
+      10.2
+     ],
+     "b": [
+      -79.3,
+      9.1
+     ],
+     "at": 4.65,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      -79.52,
+      8.98
+     ],
+     "at": 5.65
+    },
+    {
+     "p": [
+      -79.6,
+      9.05
+     ],
+     "at": 6.15
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "20 DECEMBER 1989",
+     "at": 0.5,
+     "size": 52,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.11,
+   "slug": "ARCHIVE 02 // THE TARGET",
+   "lts": [
+    [
+     "Manuel Noriega",
+     "RULER OF PANAMA",
+     0.8,
+     3.95
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.0
+    ]
+   ],
+   "type": "office",
+   "who": "noriega",
+   "flag": "panama",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "smug",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a5a4a"
+  },
+  {
+   "s": 11.16,
+   "slug": "ARCHIVE 03 // THE PARTNER",
+   "lts": [
+    [
+     "Noriega",
+     "WORKED WITH THE CIA",
+     0.3,
+     3.51
+    ],
+    [
+     "Drug smugglers",
+     "MADE HIM RICH",
+     3.66,
+     6.69
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ],
+    [
+     "closeR",
+     3.36
+    ]
+   ],
+   "type": "duo",
+   "L": "ciaman",
+   "R": "noriega",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 3.36,
+     "dur": 0.6,
+     "pose": "cheer",
+     "expr": "smug",
+     "wag": 5.0,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "usa",
+   "flagR": "panama"
+  },
+  {
+   "s": 17.95,
+   "slug": "ARCHIVE 04 // 1988",
+   "lts": [
+    [
+     "US courts",
+     "CHARGE NORIEGA",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "d1",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "NORIEGA",
+    "DRUG TRAFFICKING"
+   ],
+   "screenAt": 1.4
+  },
+  {
+   "s": 22.93,
+   "slug": "ARCHIVE 05 // THE ELECTION",
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "noriega",
+   "flag": "panama",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.35
+    },
+    {
+     "t": 2.8,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "1989 ELECTION",
+    "CANCELLED"
+   ],
+   "screenAt": 1.2
+  },
+  {
+   "s": 26.53,
+   "slug": "ARCHIVE 06 // PANAMA CITY",
+   "lts": [
+    [
+     "The winners",
+     "BEATEN IN THE STREET",
+     0.2,
+     3.52
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "bengali",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "spread",
+       "expr": "shocked",
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "grenSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "talk": true,
+       "yaw": 0.4,
+       "wag": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 30.15,
+   "slug": "ARCHIVE 07 // 16 DECEMBER 1989",
+   "lts": [
+    [
+     "The checkpoint",
+     "A US MARINE IS SHOT DEAD",
+     0.4,
+     4.51
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "grenSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "grenSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 34.76,
+   "slug": "ARCHIVE 08 // THE INVASION",
+   "lts": [
+    [
+     "George Bush",
+     "SENDS OVER 20,000 TROOPS",
+     0.3,
+     4.34
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 3,
+   "style": "cargo",
+   "plane": "#6a7266",
+   "chutes": 8,
+   "ground": "#4a5a44"
+  },
+  {
+   "s": 39.2,
+   "slug": "ARCHIVE 09 // THE HIDING PLACE",
+   "lts": [
+    [
+     "The Vatican's embassy",
+     "NORIEGA HIDES INSIDE",
+     0.3,
+     2.89
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "noriegaT",
+   "flag": "vatican",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "suspicious",
+     "yaw": 0.3
+    },
+    {
+     "t": 1.2,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "shocked",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#6a6048",
+   "guest": "nuncio",
+   "guestBeats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "weary",
+     "yaw": 0.4
+    }
+   ]
+  },
+  {
+   "s": 42.19,
+   "slug": "ARCHIVE 10 // THE SIEGE",
+   "lts": [
+    [
+     "Rock music",
+     "DAY AND NIGHT",
+     0.3,
+     4.25
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "ranger",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 9.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "ranger",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 10.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 46.54,
+   "slug": "ARCHIVE 11 // THE SURRENDER",
+   "lts": [
+    [
+     "3 January 1990",
+     "NORIEGA GIVES UP",
+     0.1,
+     2.21
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "noriegaT",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "sad",
+       "pitch": 0.2,
+       "yaw": 0.2
+      }
+     ]
+    },
+    {
+     "who": "ranger",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "smug",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 48.85,
+   "slug": "ARCHIVE 12 // THE COST",
+   "lts": [
+    [
+     "The dead",
+     "23 US TROOPS, HUNDREDS OF PANAMANIANS",
+     0.3,
+     4.44
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "refugee",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "bengali",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 53.39,
+   "type": "map",
+   "sheet": "cuba",
+   "f": [
+    -79.8,
+    9.05
+   ],
+   "h": 0.6,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 13 // WHAT CAME NEXT",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.25,
+     "h": 0.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "panama",
+     "color": "#3f5fd0",
+     "op": 0.45,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      -79.7,
+      9.1
+     ],
+     "text": "Panama Canal",
+     "at": 2.57,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "1999",
+     "at": 1.97,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Panama takes the canal",
+     "at": 2.87
+    }
+   ]
+  }
+ ]
+}

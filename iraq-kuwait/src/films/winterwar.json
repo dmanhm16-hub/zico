@@ -1,0 +1,827 @@
+{
+ "id": "winterwar",
+ "len": 61.81,
+ "music": {
+  "hit": 27.33,
+  "beat": 17.85
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "nordic",
+   "f": [
+    27.5,
+    61.0
+   ],
+   "h": 1.7,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1939",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.7,
+     "h": 1.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "finland",
+     "color": "#f4f1ea",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      24.94,
+      60.17
+     ],
+     "text": "Helsinki",
+     "at": 1.0,
+     "up": 60,
+     "size": 26
+    },
+    {
+     "p": [
+      30.3,
+      59.94
+     ],
+     "text": "Leningrad",
+     "at": 1.4,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      28.6,
+      59.5
+     ],
+     "b": [
+      25.3,
+      60.1
+     ],
+     "at": 3.46,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      24.94,
+      60.17
+     ],
+     "at": 4.46
+    },
+    {
+     "p": [
+      25.1,
+      60.25
+     ],
+     "at": 4.86
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "30 NOVEMBER 1939",
+     "at": 0.5,
+     "size": 52,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 5.7,
+   "slug": "ARCHIVE 02 // MOSCOW",
+   "lts": [
+    [
+     "Joseph Stalin",
+     "SOVIET DICTATOR",
+     0.3,
+     2.61
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "stalin",
+   "flag": "ussr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 0.8,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a2a2a"
+  },
+  {
+   "s": 8.41,
+   "type": "map",
+   "sheet": "nordic",
+   "f": [
+    29.4,
+    60.6
+   ],
+   "h": 0.85,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 03 // THE BORDER",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.67,
+     "h": 0.85,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "finland",
+     "color": "#f4f1ea",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "karelia",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      30.3,
+      59.94
+     ],
+     "text": "Leningrad",
+     "at": 0.3,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       29.9,
+       60.17
+      ],
+      [
+       30.2,
+       60.4
+      ],
+      [
+       30.5,
+       60.65
+      ]
+     ],
+     "at": 1.2,
+     "dur": 0.9,
+     "color": "#f2c23a",
+     "w": 4
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "20 MILES",
+     "at": 1.6,
+     "size": 62,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "from the Finnish border",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "s": 14.08,
+   "slug": "ARCHIVE 04 // THE DEMAND",
+   "lts": [
+    [
+     "The offer",
+     "A LAND SWAP",
+     0.2,
+     1.84
+    ],
+    [
+     "Finland",
+     "SAYS NO",
+     1.99,
+     3.59
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "stalin",
+   "R": "mannerheim",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    },
+    {
+     "t": 1.99,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "suspicious",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.99,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "angry",
+     "yaw": 0.5
+    }
+   ],
+   "flagL": "ussr",
+   "flagR": "finland",
+   "wallL": "#5a2a2a",
+   "wallR": "#3a4a6a"
+  },
+  {
+   "s": 17.77,
+   "slug": "ARCHIVE 05 // ON PAPER",
+   "lts": [
+    [
+     "The Soviet Union",
+     "NEARLY 500,000 MEN",
+     0.3,
+     3.45
+    ],
+    [
+     "Thousands of tanks",
+     "FINLAND HAD A FEW DOZEN",
+     3.6,
+     7.8
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "high",
+     3.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 6,
+   "tank": "#5e6a48",
+   "ground": "#c4ccd8",
+   "fires": false,
+   "town": false,
+   "snow": true
+  },
+  {
+   "s": 27.25,
+   "slug": "ARCHIVE 06 // THE FOREST",
+   "lts": [
+    [
+     "The Finns",
+     "SNOW, FORESTS AND SKIS",
+     0.3,
+     3.01
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#c4ccd8",
+   "fires": false,
+   "town": false,
+   "snow": true,
+   "troops": [
+    {
+     "who": "finn",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "smug",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "finn",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 30.36,
+   "slug": "ARCHIVE 07 // THE ROADS",
+   "lts": [
+    [
+     "Soviet columns",
+     "CUT INTO PIECES",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.0
+    ]
+   ],
+   "type": "convoy",
+   "n": 3,
+   "tank": "#5e6a48",
+   "ground": "#c4ccd8",
+   "fires": true,
+   "town": false,
+   "snow": true,
+   "troops": [
+    {
+     "who": "sovSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "shocked",
+       "yaw": 0.3
+      },
+      {
+       "t": 1.6,
+       "dur": 0.6,
+       "pose": "spread",
+       "expr": "shocked",
+       "yaw": 0.6
+      }
+     ]
+    },
+    {
+     "who": "sovSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "weary",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 35.17,
+   "slug": "ARCHIVE 08 // THE WEAPON",
+   "lts": [
+    [
+     "Petrol bombs",
+     "AGAINST TANKS",
+     0.3,
+     3.05
+    ],
+    [
+     "Molotov cocktails",
+     "NAMED AFTER THE SOVIET MINISTER",
+     3.2,
+     7.4
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.6
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#5e6a48",
+   "ground": "#c4ccd8",
+   "fires": true,
+   "town": false,
+   "snow": true,
+   "troops": [
+    {
+     "who": "finn",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      },
+      {
+       "t": 3.4,
+       "dur": 0.6,
+       "pose": "cheer",
+       "expr": "smug",
+       "wag": 5.0,
+       "yaw": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 42.98,
+   "type": "map",
+   "sheet": "nordic",
+   "f": [
+    29.2,
+    60.8
+   ],
+   "h": 1.2,
+   "wash": "blood",
+   "slug": "ARCHIVE 09 // THE BREAKTHROUGH",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.43,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "finland",
+     "color": "#f4f1ea",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "karelia",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0.0,
+     "to": "#e0262e",
+     "turn": 4.24
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      28.75,
+      60.71
+     ],
+     "text": "Vyborg",
+     "at": 0.4,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      30.6,
+      60.1
+     ],
+     "b": [
+      29.3,
+      60.5
+     ],
+     "at": 0.6,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      30.9,
+      60.4
+     ],
+     "b": [
+      29.6,
+      60.75
+     ],
+     "at": 1.0,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "FEBRUARY 1940",
+     "at": 0.3,
+     "size": 52,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "The line breaks",
+     "at": 4.24
+    }
+   ]
+  },
+  {
+   "s": 49.41,
+   "slug": "ARCHIVE 10 // THE PEACE",
+   "lts": [
+    [
+     "March 1940",
+     "PEACE TREATY",
+     0.2,
+     2.55
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "weary",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "sad",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "sad",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "finland",
+   "wall": "#3a4a6a"
+  },
+  {
+   "s": 52.06,
+   "type": "map",
+   "sheet": "nordic",
+   "f": [
+    27,
+    61.6
+   ],
+   "h": 2.3,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 11 // THE PRICE",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.26,
+     "h": 2.3,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "finland",
+     "color": "#f4f1ea",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "karelia",
+     "color": "#e0262e",
+     "op": 0.6,
+     "at": 0.4
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      24.94,
+      60.17
+     ],
+     "text": "Helsinki",
+     "at": 0.3,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "A TENTH LOST",
+     "at": 0.5,
+     "size": 54,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "But still independent",
+     "at": 2.08
+    }
+   ]
+  },
+  {
+   "s": 56.32,
+   "slug": "ARCHIVE 12 // BERLIN",
+   "lts": [
+    [
+     "Adolf Hitler",
+     "WATCHING CLOSELY",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.4
+    ]
+   ],
+   "type": "office",
+   "who": "hitler",
+   "flag": "reich",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "smug",
+     "yaw": 0.6
+    },
+    {
+     "t": 3.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#5a3a34"
+  }
+ ]
+}

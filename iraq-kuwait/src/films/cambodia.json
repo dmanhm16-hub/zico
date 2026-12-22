@@ -1,0 +1,797 @@
+{
+ "id": "cambodia",
+ "len": 60.4,
+ "music": {
+  "hit": 32.27,
+  "beat": 27.24
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    105.4,
+    12.4
+   ],
+   "h": 1.25,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1978",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.51,
+     "h": 1.25,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "cambodia",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "vietnam",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      104.92,
+      11.56
+     ],
+     "text": "Phnom Penh",
+     "at": 0.9,
+     "up": 60,
+     "size": 26
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      107.2,
+      13.4
+     ],
+     "b": [
+      105.8,
+      12.8
+     ],
+     "at": 2.72,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      106.4,
+      11.3
+     ],
+     "b": [
+      105.3,
+      11.6
+     ],
+     "at": 3.12,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      105.2,
+      10.5
+     ],
+     "b": [
+      104.6,
+      11.0
+     ],
+     "at": 3.52,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      106.0,
+      11.8
+     ],
+     "at": 4.52
+    },
+    {
+     "p": [
+      106.1,
+      12.9
+     ],
+     "at": 4.92
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "DECEMBER 1978",
+     "at": 0.5,
+     "size": 56,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.51,
+   "slug": "ARCHIVE 02 // DEMOCRATIC KAMPUCHEA",
+   "lts": [
+    [
+     "Pol Pot",
+     "LEADER OF THE KHMER ROUGE",
+     1.0,
+     5.2
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.8
+    ]
+   ],
+   "type": "office",
+   "who": "polpot",
+   "flag": "kampuchea",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.2,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a2a24"
+  },
+  {
+   "s": 13.42,
+   "slug": "ARCHIVE 03 // THE FIELDS",
+   "lts": [
+    [
+     "The cities",
+     "EMPTIED BY FORCE",
+     0.3,
+     3.94
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.6
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#5a5a3c",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "villager",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "weary",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "krouge",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "talk": true,
+       "yaw": 0.4,
+       "wag": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 17.46,
+   "slug": "ARCHIVE 04 // THE KILLING FIELDS",
+   "lts": [
+    [
+     "1.5 to 2 million dead",
+     "MURDER, HUNGER, DISEASE",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#3e3a30",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "villager",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "villager",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 23.41,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    105.2,
+    10.9
+   ],
+   "h": 0.75,
+   "wash": "blood",
+   "slug": "ARCHIVE 05 // THE RAIDS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.78,
+     "h": 0.75,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "cambodia",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "vietnam",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      104.9,
+      10.5
+     ],
+     "text": "Ba Chuc",
+     "at": 4.43,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      104.6,
+      11.1
+     ],
+     "b": [
+      104.88,
+      10.6
+     ],
+     "at": 1.0,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      105.8,
+      11.7
+     ],
+     "b": [
+      106.4,
+      11.3
+     ],
+     "at": 1.4,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      104.9,
+      10.5
+     ],
+     "at": 4.23
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "BORDER RAIDS",
+     "at": 0.4,
+     "size": 50,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Over 3,000 villagers killed",
+     "at": 5.43
+    }
+   ]
+  },
+  {
+   "s": 32.19,
+   "slug": "ARCHIVE 06 // THE INVASION",
+   "lts": [
+    [
+     "Vietnam",
+     "FULL INVASION",
+     0.2,
+     2.36
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 6,
+   "tank": "#566a44",
+   "ground": "#3e4a32",
+   "fires": true,
+   "town": false
+  },
+  {
+   "s": 34.65,
+   "slug": "ARCHIVE 07 // PHNOM PENH",
+   "lts": [
+    [
+     "7 January 1979",
+     "PHNOM PENH FALLS",
+     0.2,
+     1.94
+    ],
+    [
+     "Pol Pot",
+     "FLEES INTO THE JUNGLE",
+     2.09,
+     4.36
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#566a44",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "vnSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "vnSoldier",
+     "p": [
+      2.5,
+      0,
+      1.2
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 39.11,
+   "slug": "ARCHIVE 08 // THE BACKER",
+   "lts": [
+    [
+     "The killing fields",
+     "WERE OVER",
+     0.1,
+     1.75
+    ],
+    [
+     "China",
+     "HAD BACKED POL POT",
+     1.9,
+     3.85
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "closeR",
+     1.9
+    ]
+   ],
+   "type": "duo",
+   "L": "polpot",
+   "R": "deng",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.9,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "kampuchea",
+   "flagR": "china",
+   "wallL": "#5a2a24",
+   "wallR": "#6a2a24"
+  },
+  {
+   "s": 43.06,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    106,
+    21.6
+   ],
+   "h": 1.4,
+   "wash": "blood",
+   "slug": "ARCHIVE 09 // CHINA ATTACKS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.7,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.33,
+     "h": 1.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "vietnam",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "chinaE",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      105.85,
+      21.03
+     ],
+     "text": "Hanoi",
+     "at": 0.4,
+     "up": 60,
+     "size": 26,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      106.9,
+      22.9
+     ],
+     "b": [
+      106.6,
+      21.9
+     ],
+     "at": 0.6,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      104.2,
+      23.2
+     ],
+     "b": [
+      104.1,
+      22.4
+     ],
+     "at": 0.8,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      107.8,
+      22.2
+     ],
+     "b": [
+      107.3,
+      21.4
+     ],
+     "at": 1.0,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      106.7,
+      21.9
+     ],
+     "at": 1.9
+    },
+    {
+     "p": [
+      104.0,
+      22.5
+     ],
+     "at": 2.3
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      1300,
+      320
+     ],
+     "text": "FEBRUARY 1979",
+     "at": 0.4,
+     "size": 52,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      1300,
+      410
+     ],
+     "text": "Tens of thousands dead",
+     "at": 4.88
+    }
+   ]
+  },
+  {
+   "s": 50.39,
+   "slug": "ARCHIVE 10 // THE OCCUPATION",
+   "lts": [
+    [
+     "Vietnamese troops",
+     "STAY FOR TEN YEARS",
+     0.3,
+     3.32
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#566a44",
+   "ground": "#3e4a32",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "vnSoldier",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 53.81,
+   "slug": "ARCHIVE 11 // THE SEAT",
+   "lts": [
+    [
+     "The United Nations",
+     "NEW YORK",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.8
+    ]
+   ],
+   "type": "podium",
+   "who": "d3",
+   "flag": "un",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "yaw": 0.4,
+     "wag": 7
+    },
+    {
+     "t": 2.6,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "CAMBODIA'S SEAT",
+    "STILL POL POT'S SIDE"
+   ],
+   "screenAt": 0.8
+  }
+ ]
+}
