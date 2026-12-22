@@ -168,7 +168,7 @@ export const LowerThird: React.FC<{ title: string; slug: string; u: number; at: 
 };
 /** a small archive slug in the corner (reel and date), as on documentary footage */
 export const Slug: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", right: 120, top: 164, font: `700 25px ${TYPE}`, letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
+  <div style={{ position: "absolute", right: 120, top: 164, font: `700 25px ${TYPE}`, letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 0 5px #000, 0 0 12px #000, 0 2px 14px #000" }}>{text}</div>
 );
 /** a country name printed on the map in tracked serif capitals */
 const MapName: React.FC<{ text: string; p: V3; w: number; color?: string }> = ({ text, p, w, color = "#4a2a2c" }) => (

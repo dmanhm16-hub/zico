@@ -14,7 +14,7 @@ const IRAN = "#2f4a36", US = "#23407e";
 const BESIDE = { p: [0.41, 1.45, 0.05] as [number, number, number], w: 0.6, yaw: 0.15 };
 const STAGE_R = { p: [1.0, 1.35, 0.3] as [number, number, number], w: 1.1 };
 const DESERT: [number, number] = [55.9, 33.07], NIMITZ: [number, number] = [59.2, 24.6];
-const MARRAKESH: [number, number] = [-8.0, 31.6], NASSAU: [number, number] = [-77.3, 25.0], MEXICO: [number, number] = [-99.1, 19.4], ALGIERS: [number, number] = [3.06, 36.75];
+const MARRAKESH: [number, number] = [-8.0, 31.6], NASSAU: [number, number] = [-77.3, 25.0], ALGIERS: [number, number] = [3.06, 36.75];
 const ISFAHAN: [number, number] = [51.67, 32.65], SHIRAZ: [number, number] = [52.53, 29.6], TABRIZ: [number, number] = [46.29, 38.07], MASHHAD: [number, number] = [59.6, 36.3];
 
 export const HOSTAGE_CRISIS: Episode = {
@@ -42,7 +42,7 @@ export const HOSTAGE_CRISIS: Episode = {
     { a: c[1], type: "duo", slug: "ARCHIVE 02 // INSIDE THE EMBASSY",
       p: {
         L: { who: "protester3", wall: IRAN, light: "#ffb080", beats: B("point angry yaw=0.45", [0.4, "point angry talk wag"]) },
-        R: { who: "blind2", wall: US, flag: "usa", beats: B("cheer sad yaw=0.45", [1.0, "cheer weary"]) },
+        R: { who: "blind2", wall: US, flag: "usa", beats: B("cheer weary yaw=0.45", [1.0, "cheer weary"]) },
         cams: [[0, "two"]],
       } },
     // "They planned to stay for a few days. It lasted four hundred and forty-four."
@@ -50,7 +50,7 @@ export const HOSTAGE_CRISIS: Episode = {
       p: { a: { who: "protester", beats: B("hips smug yaw=0.3", [0.5, "hold smug talk"], [r(3, 2, 0.7), "spread shocked dur=0.5"]) }, wall: "#3a2a26", stamp: { text: "444 DAYS", at: r(3, 2, 0.6), ...STAGE_R }, cams: [[0, "wide"]] } },
     // "How did a student protest help bring down an American president?"
     { a: c[4], type: "stage", slug: "ARCHIVE 03 // THE QUESTION",
-      p: { a: { who: "carter", beats: B("idle weary yaw=0.3", [0.6, "spread shocked"], [2.2, "hold suspicious"]) }, wall: "#1c2436", light: "#c8d8ff", glyph: { ch: "?", at: 0.3 }, cams: [[0, "wide"], [2.1, "wide"]] } },
+      p: { a: { who: "carter", beats: B("idle weary yaw=0.3", [0.6, "spread shocked"], [2.2, "hold suspicious"]) }, wall: "#1c2436", light: "#c8d8ff", glyph: { ch: "?", at: 0.3 }, cams: [[0, "wide"]] } },
 
     // ---------------------------------------------------------------- the Shah
     // "It began with a sick man."
@@ -67,8 +67,8 @@ export const HOSTAGE_CRISIS: Episode = {
       } },
     // "He moved from country to country,"
     { a: c[7], type: "map", p: {
-      sheet: "world", center: [-22, 34], look: [-22, 33], from: { h: 19, back: 19.5, side: 0.8, fov: 37, roll: 3 }, to: { h: 18, back: 18.6, side: 0, fov: 36, roll: 1 },
-      routes: [{ a: PLACE.tehran, b: PLACE.aswan, at: 0.0, dur: 0.35, lift: 0.1 }, { a: PLACE.aswan, b: MARRAKESH, at: 0.35, dur: 0.35, lift: 0.12 }, { a: MARRAKESH, b: NASSAU, at: 0.7, dur: 0.45, lift: 0.14 }, { a: NASSAU, b: MEXICO, at: 1.1, dur: 0.3, lift: 0.1 }],
+      sheet: "world", center: [-14, 33], look: [-14, 32], from: { h: 23.5, back: 24, side: 0.8, fov: 37, roll: 3 }, to: { h: 22.5, back: 23, side: 0, fov: 36, roll: 1 },
+      routes: [{ a: PLACE.tehran, b: PLACE.aswan, at: 0.0, dur: 0.35, lift: 0.1 }, { a: PLACE.aswan, b: MARRAKESH, at: 0.35, dur: 0.35, lift: 0.12 }, { a: MARRAKESH, b: NASSAU, at: 0.7, dur: 0.45, lift: 0.14 }],
       pins: [{ p: PLACE.tehran, text: "Tehran", at: 0 }, { p: PLACE.aswan, text: "Egypt", at: 0.3, color: INK }, { p: MARRAKESH, text: "Morocco", at: 0.65, color: INK }, { p: NASSAU, text: "Bahamas", at: 1.1, color: INK }],
       slug: "ARCHIVE 05 // COUNTRY TO COUNTRY" } },
     // "and he was dying of cancer."
@@ -137,9 +137,9 @@ export const HOSTAGE_CRISIS: Episode = {
         wall: "#3a3230", light: "#e8d8c0",
         people: [
           { who: "protester3", x: -2.5, beats: B("hips angry", [0.7, "point angry talk"], [3.2, "cheer angry wag"]) },
-          { who: "blind1", x: -1.2, z: 0.15, beats: B("idle sad", [1.6, "idle weary pitch=0.3"]) },
-          { who: "blind2", x: 0.0, beats: B("idle weary", [2.2, "idle sad pitch=0.3"]) },
-          { who: "blind3", x: 1.2, z: 0.15, beats: B("idle sad", [2.9, "idle weary"]) },
+          { who: "blind1", x: -1.2, z: 0.15, beats: B("idle weary", [1.6, "idle weary pitch=0.3"]) },
+          { who: "blind2", x: 0.0, beats: B("idle weary", [2.2, "idle weary pitch=0.3"]) },
+          { who: "blind3", x: 1.2, z: 0.15, beats: B("idle weary", [2.9, "idle weary"]) },
           { who: "protester", x: 2.5, flip: true, beats: B("idle angry", [1.1, "point angry talk wag"]) },
         ],
         cams: [[0, "push"], [r(18, 17), "low"]],
@@ -202,7 +202,7 @@ export const HOSTAGE_CRISIS: Episode = {
         cams: [[0, "wide"], [2.7, "push"]],
       } },
     { a: c[27], type: "stage", slug: "ARCHIVE 17 // NOVEMBER 1979",
-      p: { a: { who: "blind1", beats: B("idle sad yaw=0.2 pitch=0.3", [0.7, "idle weary pitch=0.4"]) }, wall: "#1c1a22", light: "#b8c8ff", cams: [[0, "wide"]] } },
+      p: { a: { who: "blind1", beats: B("idle weary yaw=0.2 pitch=0.3", [0.7, "idle weary pitch=0.4"]) }, wall: "#1c1a22", light: "#b8c8ff", cams: [[0, "wide"]] } },
 
     // ---------------------------------------------------------------- the Canadian caper
     // "But not everyone had been caught. Six Americans had slipped away, and were hiding with Canadian diplomats."
@@ -290,7 +290,7 @@ export const HOSTAGE_CRISIS: Episode = {
       lts: [{ title: "27 July 1980", slug: "THE SHAH DIES IN CAIRO", at: 0.3, out: r(42, 41, 0.4) }],
       p: {
         L: { who: "sadat", wall: "#3a3228", flag: "far", light: "#f0d8a0", beats: B("idle sad yaw=0.45", [0.9, "hold sad talk"], [3.0, "idle weary pitch=0.3"]) },
-        R: { who: "blind1", wall: "#1c1a22", light: "#9fb4ff", beats: B("idle weary yaw=0.45", [r(42, 41, 2.6), "idle sad pitch=0.3"]) },
+        R: { who: "blind1", wall: "#1c1a22", light: "#9fb4ff", beats: B("idle weary yaw=0.45", [r(42, 41, 2.6), "idle weary pitch=0.3"]) },
         cams: [[0, "closeL"], [r(42, 41, 2.55), "closeR"]],
       } },
     // "Then, in September, Iraq invaded Iran,"
