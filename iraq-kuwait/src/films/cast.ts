@@ -105,8 +105,8 @@ export const CAST_FILMS: Record<string, Record<string, unknown>> = {
   powers: { hair: "none", hat: "helmet", hatColor: "#e4e4e0", outfit: { type: "uniform", color: "#8a9078", accent: "#4a5038", plain: true } },
   powersSuit: { hair: "short", hairColor: "#1c1816", outfit: { type: "suit", color: "#34343c", accent: "#6a6a70" } },
   // China and India 1962
-  nehru: { hair: "sides", hairColor: "#e0dcd4", hat: "cap", hatColor: "#f4f1ea", outfit: { type: "suit", color: "#4a4038", accent: "#c8202e", plain: true } },
-  dalai: { hair: "short", hairColor: "#1c1816", glasses: true, outfit: { type: "robe", color: "#8a2a24", accent: "#d99a2a", plain: true } },
+  nehru: { hair: "sides", hairColor: "#e0dcd4", hat: "topi", hatColor: "#f4f1ea", outfit: { type: "suit", color: "#4a4038", accent: "#c8202e", plain: true } },
+  dalai: { hair: "buzz", hairColor: "#3a322e", glasses: true, outfit: { type: "robe", color: "#8a2a24", accent: "#d99a2a", plain: true } },
   indSoldier: { hair: "none", hat: "helmet", hatColor: "#6a6a48", outfit: { type: "uniform", color: "#7a7450", accent: "#2a2a24" } },
   pla: { hair: "none", hat: "cap", hatColor: "#5a6a42", outfit: { type: "uniform", color: "#647048", accent: "#c8201c" } },
   // The Middle East 1967 and 1973
