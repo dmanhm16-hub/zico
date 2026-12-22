@@ -88,9 +88,57 @@ const rig = (P: Record<string, Preset>, cams: CamCut[], len: number) => {
 };
 /** tall films: the bottom third darkens a little so the titles read over a busy picture */
 const Foot: React.FC = () => <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, transparent 58%, rgba(4,2,8,.5) 74%, rgba(4,2,8,.72) 100%)" }} />;
+/** ...and a soft shadow behind the archive line at the top */
+const Head: React.FC = () => <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 420, background: "linear-gradient(to bottom, rgba(4,2,8,.72) 0%, rgba(4,2,8,.55) 50%, transparent 100%)" }} />;
+/** tall films outdoors: the sky fills half the picture, so a painted backdrop gives it a moon, stars and lit clouds (ember: a glow of fire on the horizon) */
+const skyTex = (ember: boolean) =>
+  canvasTex(`tallsky${ember}`, 2048, 1024, (g, w, h) => {
+    const rnd = (n: number) => ((Math.sin(n * 127.1) * 43758.5453) % 1 + 1) % 1;
+    const gr = g.createLinearGradient(0, 0, 0, h);
+    gr.addColorStop(0, "#070a1c");
+    gr.addColorStop(0.55, "#121a3e");
+    gr.addColorStop(0.86, ember ? "#4a2636" : "#26366c");
+    gr.addColorStop(1, ember ? "#a04a26" : "#3c5090");
+    g.fillStyle = gr;
+    g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 260; i++) {
+      g.fillStyle = `rgba(226,234,255,${0.25 + 0.6 * rnd(i + 0.3)})`;
+      g.beginPath();
+      g.arc(rnd(i) * w, rnd(i + 0.7) * h * 0.8, 0.9 + 1.7 * rnd(i + 0.1), 0, 7);
+      g.fill();
+    }
+    for (let i = 0; i < 26; i++) {
+      const x = rnd(i + 5) * w, y = h * (0.42 + 0.46 * rnd(i + 9)), s = 60 + 90 * rnd(i + 2);
+      for (let k = -2; k <= 2; k++) {
+        const c = g.createRadialGradient(x + k * s * 0.8, y, 0, x + k * s * 0.8, y, s);
+        c.addColorStop(0, ember ? "rgba(120,66,74,.30)" : "rgba(84,104,170,.30)");
+        c.addColorStop(1, "rgba(0,0,0,0)");
+        g.fillStyle = c;
+        g.save();
+        g.translate(0, y * 0.72);
+        g.scale(1, 0.28);
+        g.fillRect(x + (k * 0.8 - 1) * s, y - s, 2 * s, 2 * s);
+        g.restore();
+      }
+    }
+  });
+const NightSky: React.FC<{ ember: boolean; moon: number; u: number }> = ({ ember, moon, u }) =>
+  FR.tall ? (
+    <group position={[0, 0, -30]}>
+      <mesh position={[u * 0.06, 17, 0]} userData={{ outline: false }}>
+        <planeGeometry args={[76, 38]} />
+        <meshBasicMaterial map={skyTex(ember)} toneMapped={false} fog={false} />
+      </mesh>
+      <mesh position={[moon, 11.5, 0.5]} userData={{ outline: false }}>
+        <circleGeometry args={[1.15, 40]} />
+        <meshBasicMaterial color="#e8ecff" toneMapped={false} fog={false} />
+      </mesh>
+    </group>
+  ) : null;
 const lower = (sp: Base, u: number) => (
   <>
     {FR.tall ? <Foot /> : null}
+    {FR.tall ? <Head /> : null}
     {sp.slug ? <Slug text={sp.slug} /> : null}
     {(sp.lts ?? []).map(([a, b, i, o], j) => (
       <LowerThird key={j} title={a} slug={b} u={u} at={i} out={o} />
@@ -203,7 +251,7 @@ const DUO_T: Record<string, Preset> = {
   overR: { keys: [{ f: 0, pos: [1.9, 1.5, 3.1], look: [-0.45, 1.4, 0], fov: 42, roll: -4 }, { f: 1, pos: [1.6, 1.5, 2.8], look: [-0.5, 1.42, 0], fov: 40, roll: -2 }], focus: HLT, blur: 1.8 },
 };
 const duoShot = (sp: DuoSpec, u: number, t: number, reg: Reg, len: number): Sh => {
-  const pl = FR.tall ? LT3 : L, pr = FR.tall ? RT3 : R, fx = FR.tall ? 1.02 : 2.2, fy = FR.tall ? 3.15 : 2.9;
+  const pl = FR.tall ? LT3 : L, pr = FR.tall ? RT3 : R, fx = FR.tall ? 0.8 : 2.2, fy = FR.tall ? 3.15 : 2.9;
   const r = rig(FR.tall ? DUO_T : DUO, sp.cams ?? [["arc", 0]], len)(u);
   const cam = handheld(r.cam, t, 0.005, hits(sp), u);
   const sh = sp.stamp ? [sp.stamp.at] : [];
@@ -219,8 +267,12 @@ const duoShot = (sp: DuoSpec, u: number, t: number, reg: Reg, len: number): Sh =
         <M g={boxG(7, 6, 0.2)} c={sp.wallL ?? "#23407e"} tex="plaster" p={[-3.5, 3, -1.8]} />
         <M g={boxG(7, 6, 0.2)} c={sp.wallR ?? "#8a2420"} tex="plaster" p={[3.5, 3, -1.81]} />
         <M g={boxG(0.12, 6, 0.26)} c="#0c0a12" p={[0, 3, -1.75]} />
-        <WallFlag tex={flag(sp.flagL)} p={[-fx, fy, -1.66]} roll={FR.tall ? 0.02 : 0.05} />
-        <WallFlag tex={flag(sp.flagR)} p={[fx, fy, -1.66]} roll={FR.tall ? -0.02 : -0.05} />
+        <group position={[-fx, fy, -1.66]} scale={FR.tall ? 0.73 : 1}>
+          <WallFlag tex={flag(sp.flagL)} p={[0, 0, 0]} roll={FR.tall ? 0.02 : 0.05} />
+        </group>
+        <group position={[fx, fy, -1.66]} scale={FR.tall ? 0.73 : 1}>
+          <WallFlag tex={flag(sp.flagR)} p={[0, 0, 0]} roll={FR.tall ? -0.02 : -0.05} />
+        </group>
         <pointLight position={[-1.6, 3.4, 1.2]} color="#9fb8ff" intensity={16} distance={7} decay={2} />
         <pointLight position={[1.6, 3.4, 1.2]} color="#ff9a70" intensity={16} distance={7} decay={2} />
         <Shafts from={[-1.5, 5, -0.7]} to={[-1.3, 0.1, -0.9]} w={2.2} color="#8fb0ff" op={0.09} n={3} />
@@ -389,6 +441,7 @@ const convoyShot = (sp: ConvoySpec, u: number, t: number, reg: Reg, len: number)
     blur: r.blur,
     scene: (
       <>
+        <NightSky ember={(sp.fires ?? true) && !sp.snow} moon={3.2} u={u} />
         <M g={boxG(60, 0.1, 60)} c={g} tex="stone" p={[0, -0.05, -10]} />
         <M g={boxG(2.6, 0.02, 60)} c="#26262a" p={[0, 0.005, -10]} />
         {Array.from({ length: 14 }, (_, i) => (
@@ -527,6 +580,7 @@ const fleetShot = (sp: FleetSpec, u: number, t: number, _reg: Reg, len: number):
     blur: r.blur,
     scene: (
       <>
+        <NightSky ember={fires} moon={-4.5} u={u} />
         <M g={boxG(70, 0.1, 60)} c={sea ? "#1f3c5e" : (sp.ground ?? "#4a4a44")} tex={sea ? undefined : "stone"} p={[0, -0.05, -14]} />
         {sea
           ? Array.from({ length: 46 }, (_, i) => {
@@ -561,7 +615,7 @@ const fleetShot = (sp: FleetSpec, u: number, t: number, _reg: Reg, len: number):
             ))
           : null}
         {Array.from({ length: sp.chutes ?? 0 }, (_, i) => {
-          const x = ((i * 1.73) % 6) - 3, z = -0.4 - ((i * 2.3) % 5), y = 2.2 + ((i * 0.77) % 1.5) - u * 0.22;
+          const x = ((i * 1.73) % 6) - 3, z = -0.4 - ((i * 2.3) % 5), y = FR.tall ? 2.3 + ((i * 0.77) % 1.8) - u * 0.13 : 2.2 + ((i * 0.77) % 1.5) - u * 0.22;
           return (
             <group key={i} position={[x + 0.08 * Math.sin(u + i), y, z]} rotation={[0, 0, 0.1 * Math.sin(u * 1.2 + i)]} scale={0.8}>
               <mesh geometry={sphG(0.42, 16)} scale={[1, 0.55, 1]} castShadow>
@@ -573,7 +627,7 @@ const fleetShot = (sp: FleetSpec, u: number, t: number, _reg: Reg, len: number):
             </group>
           );
         })}
-        <mesh geometry={sphG(0.55, 20)} material={coreMat("#e8ecff", 1.0)} position={[-6.5, 6.4, -17]} userData={{ outline: false }} />
+        {FR.tall ? null : <mesh geometry={sphG(0.55, 20)} material={coreMat("#e8ecff", 1.0)} position={[-6.5, 6.4, -17]} userData={{ outline: false }} />}
         <pointLight position={[-2.5, 4.5, 4]} color="#a9bcff" intensity={34} distance={16} decay={2} />
         <pointLight position={[3, 1.5, 4]} color="#ffb070" intensity={9} distance={10} decay={2} />
         {sp.stamp ? <Stamp text={sp.stamp.text} p={[0.6, 1.5, 1.6]} w={1.7} k={(u - sp.stamp.at) / 0.25} roll={-0.08} /> : null}

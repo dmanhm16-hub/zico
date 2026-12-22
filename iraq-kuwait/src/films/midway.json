@@ -1,0 +1,690 @@
+{
+ "id": "midway",
+ "len": 61.75,
+ "tall": true,
+ "music": {
+  "hit": 46.22,
+  "beat": 26.39
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "pacific",
+   "f": [
+    182,
+    27.5
+   ],
+   "h": 2.6,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1942",
+   "keys": [
+    {
+     "t": 0,
+     "h": 4.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.38,
+     "h": 2.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "hawaii",
+     "color": "#3f5fd0",
+     "op": 0.6,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      182.63,
+      28.2
+     ],
+     "text": "Midway",
+     "at": 0.9,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      165,
+      33
+     ],
+     "b": [
+      180,
+      29
+     ],
+     "at": 1.4,
+     "dur": 1.4,
+     "lift": 0.12
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "4 JUNE 1942",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.38,
+   "type": "map",
+   "sheet": "pacific",
+   "f": [
+    168,
+    22
+   ],
+   "h": 10.5,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 02 // SIX MONTHS LATER",
+   "keys": [
+    {
+     "t": 0,
+     "h": 12.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.71,
+     "h": 10.5,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "philippines",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0.6
+    },
+    {
+     "c": "indonesia",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0.9
+    },
+    {
+     "c": "malaysia",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 1.1
+    },
+    {
+     "c": "hawaii",
+     "color": "#3f5fd0",
+     "op": 0.7,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      202.05,
+      21.35
+     ],
+     "text": "Pearl Harbor",
+     "at": 0.5,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [
+    {
+     "c": [
+      145,
+      15
+     ],
+     "r": 32,
+     "at": 1.0
+    }
+   ],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "JAPAN IS WINNING",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 12.09,
+   "slug": "ARCHIVE 03 // THE PLAN",
+   "lts": [
+    [
+     "Admiral Yamamoto",
+     "WANTS ONE FINAL BATTLE",
+     0.3,
+     4.11
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "yamamoto",
+   "flag": "japan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#3a4a5a"
+  },
+  {
+   "s": 16.3,
+   "type": "map",
+   "sheet": "pacific",
+   "f": [
+    183,
+    27
+   ],
+   "h": 3.6,
+   "wash": "blood",
+   "slug": "ARCHIVE 04 // THE TRAP",
+   "keys": [
+    {
+     "t": 0,
+     "h": 4.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.55,
+     "h": 3.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "hawaii",
+     "color": "#3f5fd0",
+     "op": 0.6,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      182.63,
+      28.2
+     ],
+     "text": "Midway",
+     "at": 0.5,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      202.05,
+      21.35
+     ],
+     "text": "US fleet",
+     "at": 2.8,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      166,
+      32
+     ],
+     "b": [
+      182.63,
+      28.2
+     ],
+     "at": 0.8,
+     "dur": 1.2,
+     "lift": 0.12
+    },
+    {
+     "a": [
+      200.5,
+      22.5
+     ],
+     "b": [
+      185,
+      28
+     ],
+     "at": 3.2,
+     "dur": 1.2,
+     "lift": 0.12
+    }
+   ],
+   "blasts": [],
+   "rings": [
+    {
+     "c": [
+      180.5,
+      29.2
+     ],
+     "r": 2.4,
+     "at": 4.2
+    }
+   ],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "AN AMBUSH",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 22.85,
+   "slug": "ARCHIVE 05 // THE CODE",
+   "lts": [
+    [
+     "Codebreakers",
+     "READ JAPAN'S MESSAGES",
+     0.3,
+     3.59
+    ],
+    [
+     "But where?",
+     "THE TARGET IS A CODE NAME",
+     3.74,
+     6.71
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "high",
+     3.54
+    ]
+   ],
+   "type": "office",
+   "who": "codebreaker",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.2,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "happy",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a5a5a",
+   "guest": "navy",
+   "guestBeats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.4
+    }
+   ]
+  },
+  {
+   "s": 29.66,
+   "slug": "ARCHIVE 06 // THE TRICK",
+   "lts": [
+    [
+     "The false report",
+     "A TEST FOR JAPAN",
+     0.4,
+     4.6
+    ],
+    [
+     "Japan repeats it",
+     "TARGET FOUND",
+     5.31,
+     8.55
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     4.31
+    ]
+   ],
+   "type": "podium",
+   "who": "codebreaker",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    },
+    {
+     "t": 4.31,
+     "dur": 0.6,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 5.0,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "MIDWAY",
+    "SHORT OF WATER"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 38.31,
+   "slug": "ARCHIVE 07 // PEARL HARBOR",
+   "lts": [
+    [
+     "Admiral Nimitz",
+     "KNOWS WHERE TO WAIT",
+     0.2,
+     2.58
+    ]
+   ],
+   "cams": [
+    [
+     "close",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "nimitz",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#4a5a6a"
+  },
+  {
+   "s": 40.99,
+   "slug": "ARCHIVE 08 // THE MORNING",
+   "lts": [
+    [
+     "The first attack",
+     "SHOT DOWN IN WAVES",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "sea",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 3,
+   "carrier": true,
+   "planes": 4,
+   "style": "prop",
+   "plane": "#5a6a7a"
+  },
+  {
+   "s": 46.14,
+   "slug": "ARCHIVE 09 // FROM ABOVE",
+   "lts": [
+    [
+     "Dive bombers",
+     "HIGH ABOVE",
+     0.2,
+     4.32
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 3,
+   "carrier": true,
+   "planes": 6,
+   "style": "prop",
+   "plane": "#4a5a7a"
+  },
+  {
+   "s": 50.56,
+   "slug": "ARCHIVE 10 // THE HIT",
+   "lts": [
+    [
+     "Three carriers",
+     "ON FIRE IN MINUTES",
+     0.2,
+     3.07
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 3,
+   "carrier": true,
+   "planes": 3,
+   "style": "prop",
+   "plane": "#4a5a7a",
+   "fires": true
+  },
+  {
+   "s": 53.73,
+   "slug": "ARCHIVE 11 // THE RESULT",
+   "lts": [
+    [
+     "The score",
+     "4 CARRIERS TO 1",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     3.0
+    ]
+   ],
+   "type": "podium",
+   "who": "nimitz",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "happy",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "JAPAN 4 - USA 1",
+    "CARRIERS LOST"
+   ],
+   "screenAt": 1.0
+  },
+  {
+   "s": 58.51,
+   "type": "map",
+   "sheet": "pacific",
+   "f": [
+    168,
+    22
+   ],
+   "h": 11.8,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 12 // THE PACIFIC",
+   "keys": [
+    {
+     "t": 0,
+     "h": 11.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.24,
+     "h": 11.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      182.63,
+      28.2
+     ],
+     "text": "Midway",
+     "at": 0.3,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      182.63,
+      28.2
+     ],
+     "b": [
+      166,
+      12
+     ],
+     "at": 0.6,
+     "dur": 1.0,
+     "lift": 0.1
+    },
+    {
+     "a": [
+      170,
+      2
+     ],
+     "b": [
+      150,
+      14
+     ],
+     "at": 0.8,
+     "dur": 1.0,
+     "lift": 0.1
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "THE TIDE TURNS",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

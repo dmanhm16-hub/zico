@@ -1,0 +1,795 @@
+{
+ "id": "russojap",
+ "len": 60.08,
+ "tall": true,
+ "music": {
+  "hit": 46.1,
+  "beat": 26.25
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    124.8,
+    38.2
+   ],
+   "h": 1.2,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1904",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.2,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.75,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "nkorea",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "skorea",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "manchuria",
+     "color": "#3f9a5a",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      121.26,
+      38.81
+     ],
+     "text": "Port Arthur",
+     "at": 0.8,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      128.6,
+      34.4
+     ],
+     "b": [
+      121.5,
+      38.6
+     ],
+     "at": 2.33,
+     "dur": 1.3,
+     "lift": 0.14
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      121.26,
+      38.81
+     ],
+     "at": 5.03
+    },
+    {
+     "p": [
+      121.3,
+      38.7
+     ],
+     "at": 5.53
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "8 FEBRUARY 1904",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.75,
+   "slug": "ARCHIVE 02 // THE RIVALS",
+   "lts": [
+    [
+     "Both want",
+     "KOREA AND MANCHURIA",
+     0.3,
+     4.42
+    ],
+    [
+     "Japan's deal",
+     "YOU TAKE ONE, WE TAKE ONE",
+     4.57,
+     8.77
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ],
+    [
+     "closeR",
+     3.97
+    ]
+   ],
+   "type": "duo",
+   "L": "tsar",
+   "R": "jpEnvoy",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    },
+    {
+     "t": 3.97,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 3.97,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "russia",
+   "flagR": "japan"
+  },
+  {
+   "s": 16.94,
+   "slug": "ARCHIVE 03 // THE TSAR",
+   "lts": [
+    [
+     "Tsar Nicholas",
+     "KEEPS JAPAN WAITING",
+     0.2,
+     3.29
+    ],
+    [
+     "Saint Petersburg",
+     "SURE OF ITS STRENGTH",
+     3.44,
+     7.64
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "side",
+     2.04
+    ],
+    [
+     "close",
+     6.55
+    ]
+   ],
+   "type": "office",
+   "who": "tsar",
+   "flag": "russia",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "bored",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.04,
+     "dur": 0.6,
+     "pose": "cheer",
+     "expr": "smug",
+     "wag": 4.0,
+     "yaw": 0.6
+    },
+    {
+     "t": 6.55,
+     "dur": 0.6,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#5a4a5a"
+  },
+  {
+   "s": 26.17,
+   "type": "map",
+   "sheet": "eurasia",
+   "f": [
+    80,
+    54
+   ],
+   "h": 14.5,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 04 // THE PROBLEM",
+   "keys": [
+    {
+     "t": 0,
+     "h": 16,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.18,
+     "h": 14.5,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "russiaF",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      37.6,
+      55.75
+     ],
+     "text": "Moscow",
+     "at": 0.4,
+     "up": 60,
+     "size": 30
+    },
+    {
+     "p": [
+      121.26,
+      38.81
+     ],
+     "text": "Port Arthur",
+     "at": 1.0,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       37.6,
+       55.75
+      ],
+      [
+       55,
+       55
+      ],
+      [
+       73.4,
+       55
+      ],
+      [
+       92.9,
+       56
+      ],
+      [
+       104.3,
+       52.3
+      ],
+      [
+       113.5,
+       52
+      ],
+      [
+       124.3,
+       45.6
+      ],
+      [
+       121.26,
+       38.81
+      ]
+     ],
+     "at": 0.8,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 4
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "ONE RAILWAY LINE",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 31.35,
+   "slug": "ARCHIVE 05 // THE SIEGE",
+   "lts": [
+    [
+     "Port Arthur",
+     "FALLS AFTER A LONG SIEGE",
+     0.2,
+     2.79
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#5a5444",
+   "fires": true,
+   "town": false,
+   "troops": [
+    {
+     "who": "jpSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "jpSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 34.24,
+   "type": "map",
+   "sheet": "world",
+   "f": [
+    62,
+    18
+   ],
+   "h": 31,
+   "wash": "night",
+   "slug": "ARCHIVE 06 // THE LONG WAY",
+   "keys": [
+    {
+     "t": 0,
+     "h": 34,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.53,
+     "h": 31,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [],
+   "pins": [
+    {
+     "p": [
+      22,
+      57.5
+     ],
+     "text": "Baltic Sea",
+     "at": 0.4,
+     "up": 60,
+     "size": 30
+    },
+    {
+     "p": [
+      129.4,
+      34.3
+     ],
+     "text": "Tsushima",
+     "at": 2.0,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       21,
+       56.5
+      ],
+      [
+       3,
+       53
+      ],
+      [
+       -6,
+       48
+      ],
+      [
+       -12,
+       36
+      ],
+      [
+       -19,
+       14
+      ],
+      [
+       -6,
+       2
+      ],
+      [
+       9,
+       -20
+      ],
+      [
+       18,
+       -36
+      ],
+      [
+       35,
+       -32
+      ],
+      [
+       49,
+       -14
+      ],
+      [
+       70,
+       0
+      ],
+      [
+       95,
+       5
+      ],
+      [
+       104,
+       2
+      ],
+      [
+       110,
+       12
+      ],
+      [
+       121,
+       22
+      ],
+      [
+       127,
+       32
+      ]
+     ],
+     "at": 0.6,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 4
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "HALFWAY AROUND",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Seven months at sea",
+     "at": 3.87,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 39.77,
+   "slug": "ARCHIVE 07 // MAY 1905",
+   "lts": [
+    [
+     "Admiral Togo",
+     "WAITS NEAR TSUSHIMA",
+     0.8,
+     5.0
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     3.0
+    ]
+   ],
+   "type": "office",
+   "who": "togo",
+   "flag": "japan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#3a4a5a"
+  },
+  {
+   "s": 46.02,
+   "slug": "ARCHIVE 08 // THE BATTLE",
+   "lts": [
+    [
+     "Tsushima",
+     "A FLEET GONE IN TWO DAYS",
+     0.2,
+     3.59
+    ]
+   ],
+   "cams": [
+    [
+     "sea",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 4,
+   "fires": true,
+   "ship": "#5a5a5e"
+  },
+  {
+   "s": 49.71,
+   "slug": "ARCHIVE 09 // 1905",
+   "lts": [
+    [
+     "Russia",
+     "PEACE ABROAD, REVOLT AT HOME",
+     0.3,
+     3.39
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true,
+   "snow": true,
+   "troops": [
+    {
+     "who": "ruWorker",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "angry",
+       "wag": 7.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "ruSailor",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 53.2,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    128.6,
+    38.6
+   ],
+   "h": 3.4,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 10 // THE SHOCK",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.88,
+     "h": 3.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 0
+    },
+    {
+     "c": "skorea",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 1.6
+    },
+    {
+     "c": "nkorea",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 1.6
+    },
+    {
+     "c": "manchuria",
+     "color": "#f2c23a",
+     "op": 0.25,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      139.7,
+      35.7
+     ],
+     "text": "Tokyo",
+     "at": 0.6,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "A NEW POWER",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Asia had beaten Europe",
+     "at": 3.4,
+     "size": 40
+    }
+   ]
+  }
+ ]
+}

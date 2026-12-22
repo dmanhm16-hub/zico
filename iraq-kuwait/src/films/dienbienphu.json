@@ -316,7 +316,7 @@
      ]
     },
     {
-     "who": "vietminh",
+     "who": "giap",
      "p": [
       1.1,
       0,
@@ -325,8 +325,8 @@
      "beats": [
       {
        "t": -1,
-       "pose": "hold",
-       "expr": "weary",
+       "pose": "point",
+       "expr": "stare",
        "yaw": 0.4
       }
      ]
