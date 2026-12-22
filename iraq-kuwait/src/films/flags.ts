@@ -120,6 +120,13 @@ export const FLAGS: Record<string, () => ReturnType<typeof canvasTex>> = {
     g.arc(w / 2, h / 2, 44, 0, Math.PI * 2);
     g.fill();
   }),
+  // Egypt 1958-1972 (United Arab Republic)
+  egypt67: mk("egy67", (g, w, h) => {
+    bands(g, w, h, ["#c8201c", "#fbfbf7", "#1a1a1a"]);
+    g.fillStyle = "#1d7a3a";
+    star(g, w * 0.34, h / 2, 50);
+    star(g, w * 0.66, h / 2, 50);
+  }),
   israel: mk("isr", (g, w, h) => {
     g.fillStyle = "#fbfbf7";
     g.fillRect(0, 0, w, h);
