@@ -20,7 +20,8 @@ import { flag } from "./flags";
 
 export type Act = { who: string; beats: Beat[]; h?: number; flip?: boolean };
 export type CamCuts = [number, string][];
-export type StampP = { text: string; at: number; p?: V3; w?: number; yaw?: number; roll?: number };
+/** out: the stamp is gone from this time on (before a cut that would crop it) */
+export type StampP = { text: string; at: number; out?: number; p?: V3; w?: number; yaw?: number; roll?: number };
 export type SceneOut = { cam: Cam; mood: typeof NOIR; focus: V3; blur: number; scene: React.ReactNode; hits: number[] };
 type Pose = { pos: V3; look: V3; fov: number; roll: number };
 type Preset = { k: Pose[]; focus: V3 | ((u: number) => V3); blur: number };
@@ -121,7 +122,7 @@ export const stage = (p: StageP) => (u: number, t: number, reg: Reg, dur: number
           </>
         ) : null}
         <Cutout sprite={A.sprite} p={[-0.3, 0, 0]} h={p.a.h ?? 2.0} cam={s.cam.pos} lit flip={p.a.flip} squash={A.squash} tilt={A.tilt} hop={A.hop} />
-        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? [0.75, 1.15, 0.7]} w={p.stamp.w ?? 1.0} k={(u - p.stamp.at) / 0.25} yaw={p.stamp.yaw ?? -0.15} roll={p.stamp.roll ?? -0.1} /> : null}
+        {p.stamp && !(p.stamp.out !== undefined && u >= p.stamp.out) ? <Stamp text={p.stamp.text} p={p.stamp.p ?? [0.75, 1.15, 0.7]} w={p.stamp.w ?? 1.0} k={(u - p.stamp.at) / 0.25} yaw={p.stamp.yaw ?? -0.15} roll={p.stamp.roll ?? -0.1} /> : null}
       </>
     ),
   };
@@ -527,7 +528,7 @@ export const crowd = (p: CrowdP) => (u: number, t: number, reg: Reg, dur: number
             <Window p={[0, 0, 0]} w={1.0} h={1.4} />
           </group>
         ))}
-        {p.banner ? <Board text={p.banner} p={[0, 3.05, -2.35]} w={3.2} h={0.7} bg="#efe6cf" fg="#b3141a" /> : null}
+        {p.banner ? <Board text={p.banner} p={[0, 2.74, -2.35]} w={3.2} h={0.62} bg="#efe6cf" fg="#b3141a" /> : null}
         <pointLight position={[-1.5, 3.6, 1.8]} color={light} intensity={20} distance={9} decay={2} castShadow />
         <pointLight position={[2.5, 2.6, 1.0]} color="#7f9cff" intensity={8} distance={7} decay={2} />
         <Shafts from={[-1.2, 5.4, -1.2]} to={[-0.8, 0.1, -1.4]} w={3.4} color={light} op={0.08} n={3} />

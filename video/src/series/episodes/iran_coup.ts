@@ -129,7 +129,7 @@ export const IRAN_COUP: Episode = {
       lts: [{ title: "Spring 1951", slug: "IRAN TAKES ITS OIL", at: 0.4, out: 5.4 }],
       p: {
         acts: [
-          { who: "driver3", beats: B("idle neutral yaw=0.3", [1.4, "cheer happy wag"]) },
+          { who: "driver", beats: B("idle neutral yaw=0.3", [1.4, "cheer happy wag"]) },
           { who: "mosaddegh", beats: B("hips neutral", [0.6, "point neutral talk"], [r(18, 17, 0.2), "cheer happy"]) },
           { who: "cleric", beats: B("idle neutral yaw=-0.3", [1.9, "hold smug nod"]) },
         ],
@@ -149,13 +149,13 @@ export const IRAN_COUP: Episode = {
       routes: [{ a: [58.6, 24.9], b: PLACE.hormuz, at: 0.6, dur: 0.8, lift: 0.04 }, { a: PLACE.hormuz, b: [50.2, 28.6], at: 1.4, dur: 1.2, lift: 0.04 }],
       rings: [{ p: PLACE.abadan, r: 0.35, at: r(21, 20, 0.5), color: "#e0262e" }],
       pins: [{ p: PLACE.abadan, text: "Abadan", at: 0.4 }, { p: PLACE.hormuz, text: "Royal Navy", at: 1.2, color: INK }],
-      strips: [{ text: "OIL BOYCOTT", xy: [1420, 720], at: r(21, 20, 0.9), size: 52, bg: RED }],
+      strips: [{ text: "OIL BOYCOTT", xy: [560, 740], at: r(21, 20, 0.9), size: 52, bg: RED }],
       slug: "ARCHIVE 15 // THE BLOCKADE" } },
     // "Abadan fell silent, and Iran's income collapsed."
     { a: c[22], type: "chart", slug: "ARCHIVE 16 // IRAN'S OIL OUTPUT",
       p: {
         a: { who: "worker", beats: B("idle shocked yaw=0.5", [0.6, "spread shocked dur=0.5"], [2.0, "facepalm weary pitch=0.4"]) },
-        title: "OIL OUTPUT // IRAN", points: [[0, 0.85], [0.5, 0.47], [1, 0.1]], draw: [0.3, 2.3], labels: ["1950", "1952"], color: "#b3141a", barrels: true, wall: "#2a241c",
+        title: "OIL OUTPUT // IRAN", points: [[0, 0.74], [0.5, 0.41], [1, 0.08]], draw: [0.3, 2.3], labels: ["1950", "1952"], color: "#b3141a", barrels: true, wall: "#2a241c",
         cams: [[0, "wide"]],
       } },
     // "London considered an invasion, but Washington said no."
@@ -177,7 +177,7 @@ export const IRAN_COUP: Episode = {
       } },
     // "So London turned to the Americans."
     { a: c[25], type: "map", p: {
-      sheet: "world", center: [-28, 44], look: [-28, 43], from: { h: 15, back: 15.8, side: 1.0, fov: 36, roll: 3 }, to: { h: 14, back: 14.7, side: 0, fov: 35, roll: 1 },
+      sheet: "world", center: [-38, 45], look: [-38, 44], from: { h: 18, back: 18.9, side: 1.0, fov: 36, roll: 3 }, to: { h: 17, back: 17.8, side: 0, fov: 35, roll: 1 },
       routes: [{ a: PLACE.london, b: PLACE.washington, at: 0.2, dur: 1.2, lift: 0.14 }],
       pins: [{ p: PLACE.london, text: "London", at: 0.1 }, { p: PLACE.washington, text: "Washington", at: 1.2 }],
       slug: "ARCHIVE 19 // ACROSS THE ATLANTIC" } },
@@ -211,7 +211,7 @@ export const IRAN_COUP: Episode = {
       lts: [{ title: "Operation Ajax", slug: "APPROVED JUNE 1953", at: r(30, 29, 0.5), out: 4.6 }],
       p: {
         acts: [
-          { who: "driver3", beats: B("idle neutral yaw=0.3", [0.4, "hold smug nod"]) },
+          { who: "envoy", beats: B("idle neutral yaw=0.3", [0.4, "hold smug nod"]) },
           { who: "eisenhower", beats: B("hips neutral", [0.7, "hold neutral nod"], [2.0, "point neutral talk"]) },
           { who: "diplomatUS", beats: B("idle suspicious yaw=-0.3", [1.0, "hold smug nod"]) },
         ],
@@ -271,7 +271,7 @@ export const IRAN_COUP: Episode = {
       slug: "ARCHIVE 28 // 16 AUGUST 1953" } },
     // "The coup had failed. Roosevelt was told to come home. He stayed."
     { a: c[39], type: "stage", slug: "ARCHIVE 29 // GO HOME",
-      p: { a: { who: "kermit", beats: B("facepalm weary yaw=0.3 pitch=0.3", [1.6, "hold suspicious"], [r(40, 39, -0.1), "hips smug"]) }, wall: "#1c2436", light: "#ffe0b0", stamp: { text: "FAILED", at: 0.8, p: [1.0, 1.35, 0.3], w: 1.1 }, cams: [[0, "wide"], [r(40, 39, -0.15), "close"]] } },
+      p: { a: { who: "kermit", beats: B("facepalm weary yaw=0.3 pitch=0.3", [1.6, "hold suspicious"], [r(40, 39, -0.1), "hips smug"]) }, wall: "#1c2436", light: "#ffe0b0", stamp: { text: "FAILED", at: 0.8, out: r(40, 39, -0.15), p: [1.0, 1.35, 0.3], w: 1.1 }, cams: [[0, "wide"], [r(40, 39, -0.15), "close"]] } },
 
     // ---------------------------------------------------------------- 19 August
     // "On August 19th, crowds filled the streets of Tehran. Some had been paid. Others feared chaos, or truly supported the king."
@@ -294,8 +294,8 @@ export const IRAN_COUP: Episode = {
       p: {
         L: { who: "officer", at: [50.2, 33.4], beats: B("hips angry yaw=0.6", [0.5, "point angry talk wag"]) },
         slabs: [{ k: "iran", color: "#5f9a6a" }, { k: "iraq", color: "#c8a878", h: 0.03 }],
-        tanks: { from: [54.6, 31.0], to: [52.0, 32.6], t0: 0.5, t1: 3.8, n: 3 },
-        cams: [[0, "two"], [1.6, "tanks"]],
+        tanks: { from: [55.4, 31.2], to: [52.2, 32.4], t0: 0.2, t1: 3.8, n: 3 },
+        cams: [[0, "heroL"], [1.5, "high"]],
       } },
     // "After hours of fighting, it fell. As many as three hundred people were killed."
     { a: c[44], type: "office", slug: "ARCHIVE 32 // THE HOUSE FALLS",
@@ -327,7 +327,7 @@ export const IRAN_COUP: Episode = {
     // "Mosaddegh was sentenced to three years in prison, then kept under house arrest until his death in 1967."
     { a: c[48], type: "stage", slug: "ARCHIVE 35 // THE TRIAL",
       lts: [{ title: "The trial", slug: "SENTENCED 21 DECEMBER 1953", at: 0.3, out: 2.4 }, { title: "House arrest", slug: "UNTIL HIS DEATH IN 1967", at: r(49, 48, 0.3), out: 6.6 }],
-      p: { a: { who: "mosaddegh", beats: B("hips angry yaw=0.3", [0.5, "point angry talk"], [r(49, 48, 0.2), "idle weary pitch=0.3"], [4.8, "idle sad pitch=0.4"]) }, wall: "#2a2a30", light: "#dfe6ff", stamp: { text: "GUILTY", at: 1.3, p: [1.0, 1.35, 0.3], w: 1.1 }, cams: [[0, "wide"], [r(49, 48), "close"]] } },
+      p: { a: { who: "mosaddegh", beats: B("hips angry yaw=0.3", [0.5, "point angry talk"], [r(49, 48, 0.2), "idle weary pitch=0.3"], [4.8, "idle sad pitch=0.4"]) }, wall: "#2a2a30", light: "#dfe6ff", stamp: { text: "GUILTY", at: 1.3, out: r(49, 48), p: [1.0, 1.35, 0.3], w: 1.1 }, cams: [[0, "wide"], [r(49, 48), "close"]] } },
     // "In 1954, a new oil deal was signed. The British lost their monopoly, and American companies took forty percent."
     { a: c[50], type: "hall", slug: "ARCHIVE 36 // THE CONSORTIUM, 1954",
       lts: [{ title: "The new deal", slug: "40% US // 40% BRITISH // 20% OTHERS", at: 0.5, out: 6.4 }],
@@ -356,7 +356,7 @@ export const IRAN_COUP: Episode = {
     { a: c[54], type: "duo", slug: "ARCHIVE 38 // THE ARGUMENT",
       p: {
         L: { who: "envoy", wall: US, flag: "usa", beats: B("hold neutral yaw=0.45", [0.8, "point neutral talk"], [3.2, "hold suspicious"]) },
-        R: { who: "driver3", wall: IRAN, flag: "iranShah", light: "#ffd0a0", beats: B("idle suspicious yaw=0.45", [2.0, "hold neutral nod"], [3.4, "point angry talk wag"]) },
+        R: { who: "driver", wall: IRAN, flag: "iranShah", light: "#ffd0a0", beats: B("idle suspicious yaw=0.45", [2.0, "hold neutral nod"], [3.4, "point angry talk wag"]) },
         cams: [[0, "arc"], [3.0, "closeR"]],
       } },
     // "But in 1979, when students stormed the American embassy in Tehran, many said they were stopping another 1953."
