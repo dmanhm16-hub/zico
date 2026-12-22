@@ -1,0 +1,673 @@
+{
+ "id": "hiroshima",
+ "len": 65.78,
+ "tall": true,
+ "music": {
+  "hit": 39.42,
+  "beat": 17.24
+ },
+ "shots": [
+  {
+   "s": 0,
+   "slug": "ARCHIVE 01 // HIROSHIMA",
+   "lts": [
+    [
+     "6 August 1945",
+     "ONE PLANE, ONE BOMB",
+     0.5,
+     4.7
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 1,
+   "style": "cargo",
+   "plane": "#c8ccd2",
+   "ground": "#4a5a4a"
+  },
+  {
+   "s": 7.4,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    134.0,
+    35.4
+   ],
+   "h": 2.0,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 02 // SUMMER 1945",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.06,
+     "h": 2.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      139.7,
+      35.7
+     ],
+     "text": "Tokyo",
+     "at": 0.5,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      139.7,
+      35.7
+     ],
+     "at": 4.96
+    },
+    {
+     "p": [
+      135.5,
+      34.7
+     ],
+     "at": 5.56
+    },
+    {
+     "p": [
+      136.9,
+      35.2
+     ],
+     "at": 6.16
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "JAPAN IS LOSING",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 14.46,
+   "slug": "ARCHIVE 03 // THE ARMY",
+   "lts": [
+    [
+     "The army",
+     "READY TO FIGHT TO THE END",
+     0.3,
+     2.6
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#5a5a48",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "jpSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "jpSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 17.16,
+   "slug": "ARCHIVE 04 // THE OTHER PLAN",
+   "lts": [
+    [
+     "An invasion?",
+     "HUGE LOSSES ON BOTH SIDES",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "sea",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 4
+  },
+  {
+   "s": 22.84,
+   "slug": "ARCHIVE 05 // WASHINGTON",
+   "lts": [
+    [
+     "Harry Truman",
+     "HAS A SECRET WEAPON",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.8
+    ]
+   ],
+   "type": "office",
+   "who": "truman",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a5a6a"
+  },
+  {
+   "s": 27.98,
+   "slug": "ARCHIVE 06 // THE RIVAL",
+   "lts": [
+    [
+     "Or a message?",
+     "TO JOSEPH STALIN",
+     0.3,
+     3.9
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "truman",
+   "R": "stalin",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "usa",
+   "flagR": "ussr"
+  },
+  {
+   "s": 31.98,
+   "slug": "ARCHIVE 07 // THE DEMAND",
+   "lts": [
+    [
+     "The Allies",
+     "WARN JAPAN",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "truman",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "JULY 1945",
+    "SURRENDER, OR ELSE"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 36.92,
+   "slug": "ARCHIVE 08 // TOKYO",
+   "lts": [
+    [
+     "Tokyo",
+     "NO CLEAR ANSWER",
+     0.1,
+     2.32
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "jpOfficer",
+    "hirohito",
+    "jpEnvoy"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "angry",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "idle",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "facepalm",
+      "expr": "weary",
+      "pitch": 0.4,
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "japan",
+   "wall": "#4a3a34"
+  },
+  {
+   "s": 39.34,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    132.6,
+    34.3
+   ],
+   "h": 0.8,
+   "wash": "blood",
+   "slug": "ARCHIVE 09 // THE BOMB",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.2,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.04,
+     "h": 0.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      132.45,
+      34.4
+     ],
+     "text": "Hiroshima",
+     "at": 0.2,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      132.45,
+      34.4
+     ],
+     "at": 0.8
+    },
+    {
+     "p": [
+      132.45,
+      34.4
+     ],
+     "at": 1.05
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "70,000 DEAD AT ONCE",
+     "at": 1.2,
+     "size": 64,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Tens of thousands more by December",
+     "at": 3.8,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 46.38,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    128.2,
+    39.2
+   ],
+   "h": 2.6,
+   "wash": "blood",
+   "slug": "ARCHIVE 10 // THREE DAYS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.69,
+     "h": 2.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "japan",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "manchuria",
+     "color": "#f2c23a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      129.87,
+      32.75
+     ],
+     "text": "Nagasaki",
+     "at": 4.89,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      124,
+      50.0
+     ],
+     "b": [
+      124.5,
+      45.5
+     ],
+     "at": 0.4,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      134.5,
+      47.5
+     ],
+     "b": [
+      128.5,
+      45.5
+     ],
+     "at": 0.7,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      129.87,
+      32.75
+     ],
+     "at": 5.49
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "THE SOVIETS ATTACK",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 54.07,
+   "slug": "ARCHIVE 11 // THE BROADCAST",
+   "lts": [
+    [
+     "Emperor Hirohito",
+     "SPEAKS ON THE RADIO",
+     0.4,
+     3.53
+    ],
+    [
+     "15 August 1945",
+     "THE WAR IS OVER",
+     3.68,
+     5.98
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.8
+    ]
+   ],
+   "type": "office",
+   "who": "hirohito",
+   "flag": "japan",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "sad",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.6,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "weary",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a4a3a"
+  },
+  {
+   "s": 60.15,
+   "slug": "ARCHIVE 12 // THE QUESTION",
+   "lts": [
+    [
+     "The bomb, or the Soviets?",
+     "HISTORIANS STILL ARGUE",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "jpWoman",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "sad",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "jpMan",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

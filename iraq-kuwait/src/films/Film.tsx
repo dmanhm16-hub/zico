@@ -48,6 +48,7 @@ import prague from "./prague.json";
 import tonkin from "./tonkin.json";
 import iraniraq from "./iraniraq.json";
 import georgia from "./georgia.json";
+import hiroshima from "./hiroshima.json";
 import china79 from "./china79.json";
 import saigon75 from "./saigon75.json";
 import dienbienphu from "./dienbienphu.json";
@@ -84,6 +85,7 @@ export const FILMS: Record<string, FilmDef> = {
   tonkin: tonkin as unknown as FilmDef,
   iraniraq: iraniraq as unknown as FilmDef,
   georgia: georgia as unknown as FilmDef,
+  hiroshima: hiroshima as unknown as FilmDef,
   china79: china79 as unknown as FilmDef,
   saigon75: saigon75 as unknown as FilmDef,
   dienbienphu: dienbienphu as unknown as FilmDef,
