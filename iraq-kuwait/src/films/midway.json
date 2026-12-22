@@ -16,7 +16,7 @@
     27.5
    ],
    "h": 2.6,
-   "wash": "night",
+   "wash": "ocean",
    "slug": "ARCHIVE 01 // 1942",
    "keys": [
     {
@@ -95,22 +95,22 @@
    "type": "map",
    "sheet": "pacific",
    "f": [
-    168,
-    22
+    172,
+    14
    ],
-   "h": 10.5,
-   "wash": "charcoal",
+   "h": 10.4,
+   "wash": "ocean",
    "slug": "ARCHIVE 02 // SIX MONTHS LATER",
    "keys": [
     {
      "t": 0,
-     "h": 12.5,
+     "h": 11.0,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 4.71,
-     "h": 10.5,
+     "h": 10.4,
      "dx": 0.03,
      "roll": -1
     }
@@ -153,7 +153,7 @@
       202.05,
       21.35
      ],
-     "text": "Pearl Harbor",
+     "text": "Hawaii",
      "at": 0.5,
      "up": 60,
      "size": 30
@@ -233,7 +233,7 @@
     27
    ],
    "h": 3.6,
-   "wash": "blood",
+   "wash": "ocean",
    "slug": "ARCHIVE 04 // THE TRAP",
    "keys": [
     {
@@ -592,8 +592,8 @@
     }
    ],
    "screen": [
-    "JAPAN 4 - USA 1",
-    "CARRIERS LOST"
+    "CARRIERS LOST",
+    "JAPAN 4, USA 1"
    ],
    "screenAt": 1.0
   },
@@ -602,22 +602,22 @@
    "type": "map",
    "sheet": "pacific",
    "f": [
-    168,
-    22
+    170,
+    14
    ],
-   "h": 11.8,
-   "wash": "charcoal",
+   "h": 10.8,
+   "wash": "ocean",
    "slug": "ARCHIVE 12 // THE PACIFIC",
    "keys": [
     {
      "t": 0,
-     "h": 11.0,
+     "h": 10.0,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 3.24,
-     "h": 11.8,
+     "h": 10.8,
      "dx": 0.03,
      "roll": -1
     }

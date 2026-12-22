@@ -1,0 +1,804 @@
+{
+ "id": "france40",
+ "len": 63.97,
+ "tall": true,
+ "music": {
+  "hit": 29.51,
+  "beat": 21.0
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    6.0,
+    49.2
+   ],
+   "h": 1.6,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1940",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.2,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.26,
+     "h": 1.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "germany39",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "france",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "belgium",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "netherlands",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      2.35,
+      48.86
+     ],
+     "text": "Paris",
+     "at": 0.8,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      8.0,
+      51.3
+     ],
+     "b": [
+      5.0,
+      51.5
+     ],
+     "at": 2.38,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      8.0,
+      50.4
+     ],
+     "b": [
+      4.95,
+      49.7
+     ],
+     "at": 2.78,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "10 MAY 1940",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.26,
+   "slug": "ARCHIVE 02 // THE GIANT",
+   "lts": [
+    [
+     "France",
+     "ONE OF THE BIGGEST ARMIES",
+     0.3,
+     2.93
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 3,
+   "tank": "#5a6a50",
+   "ground": "#5a6044",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "frHelmet",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "smug",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "frHelmet",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 10.29,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    5.6,
+    49.6
+   ],
+   "h": 1.2,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 03 // THE WALL",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.35,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 10.63,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "germany39",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "france",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "belgium",
+     "color": "#f2c23a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "luxembourg",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "netherlands",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [],
+   "routes": [
+    {
+     "a": [
+      2.6,
+      50.0
+     ],
+     "b": [
+      4.5,
+      50.9
+     ],
+     "at": 6.09,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      3.2,
+      49.6
+     ],
+     "b": [
+      4.7,
+      50.6
+     ],
+     "at": 6.49,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [
+    {
+     "pts": [
+      [
+       6.2,
+       49.45
+      ],
+      [
+       6.8,
+       49.2
+      ],
+      [
+       7.4,
+       49.1
+      ],
+      [
+       8.1,
+       48.95
+      ],
+      [
+       7.9,
+       48.5
+      ],
+      [
+       7.6,
+       47.8
+      ]
+     ],
+     "at": 0.4,
+     "dur": 0.9,
+     "color": "#f4f1ea",
+     "w": 8
+    }
+   ],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "THE MAGINOT LINE",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Best troops go to Belgium",
+     "at": 7.09,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 20.92,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    4.0,
+    50.0
+   ],
+   "h": 1.1,
+   "wash": "blood",
+   "slug": "ARCHIVE 04 // THE GAP",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.3,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 13.66,
+     "h": 1.1,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "germany39",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "france",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "belgium",
+     "color": "#f2c23a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "luxembourg",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      5.4,
+      50.0
+     ],
+     "text": "The Ardennes",
+     "at": 2.32,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      1.6,
+      50.15
+     ],
+     "text": "The sea",
+     "at": 9.59,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      6.6,
+      50.3
+     ],
+     "b": [
+      4.95,
+      49.7
+     ],
+     "at": 1.92,
+     "dur": 1.4,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      4.95,
+      49.7
+     ],
+     "b": [
+      1.6,
+      50.15
+     ],
+     "at": 8.59,
+     "dur": 1.6,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "A TRAP",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4,
+     "red": true
+    }
+   ]
+  },
+  {
+   "s": 34.58,
+   "slug": "ARCHIVE 05 // THE RESCUE",
+   "lts": [
+    [
+     "Dunkirk",
+     "OVER 300,000 MEN ESCAPE",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "sea",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 4,
+   "planes": 2,
+   "style": "prop",
+   "plane": "#5a605a",
+   "ship": "#7a7468"
+  },
+  {
+   "s": 40.55,
+   "slug": "ARCHIVE 06 // PARIS",
+   "lts": [
+    [
+     "June 1940",
+     "PARIS FALLS",
+     0.1,
+     1.7
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#5a605a",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "wehr",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "smug",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "wehr",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 42.35,
+   "slug": "ARCHIVE 07 // THE CARRIAGE",
+   "lts": [
+    [
+     "The armistice",
+     "IN THE SAME RAILWAY CARRIAGE",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "petain",
+    "wehr",
+    "hitler"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "weary",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "smug",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "none",
+   "wall": "#5a4030"
+  },
+  {
+   "s": 49.17,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    2.6,
+    46.8
+   ],
+   "h": 1.75,
+   "wash": "blood",
+   "slug": "ARCHIVE 08 // THE OCCUPATION",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.9,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.29,
+     "h": 1.75,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "france",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "axisfr",
+     "color": "#3f5fd0",
+     "op": 0.0,
+     "at": 0.0,
+     "to": "#e0262e",
+     "turn": 0.4
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      2.35,
+      48.86
+     ],
+     "text": "Paris",
+     "at": 0.5,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      3.43,
+      46.13
+     ],
+     "text": "Vichy",
+     "at": 3.48,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "CUT IN TWO",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 55.46,
+   "slug": "ARCHIVE 09 // THE VOICE",
+   "lts": [
+    [
+     "Charles de Gaulle",
+     "CALLS FROM LONDON",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.4
+    ]
+   ],
+   "type": "podium",
+   "who": "degaulle",
+   "flag": "france",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "LONDON",
+    "FIGHT ON"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 60.41,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    0.5,
+    51.5
+   ],
+   "h": 2.6,
+   "wash": "night",
+   "slug": "ARCHIVE 10 // BRITAIN",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.56,
+     "h": 2.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "uk",
+     "color": "#3f5fd0",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "france",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "germany39",
+     "color": "#e0262e",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "belgium",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "netherlands",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      -0.12,
+      51.5
+     ],
+     "text": "London",
+     "at": 0.3,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "ALONE",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "With its empire",
+     "at": 1.2,
+     "size": 40
+    }
+   ]
+  }
+ ]
+}

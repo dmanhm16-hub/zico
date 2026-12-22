@@ -36,22 +36,22 @@
    "type": "map",
    "sheet": "eastasia",
    "f": [
-    134.0,
+    134.8,
     35.4
    ],
-   "h": 2.0,
+   "h": 2.2,
    "wash": "charcoal",
    "slug": "ARCHIVE 02 // SUMMER 1945",
    "keys": [
     {
      "t": 0,
-     "h": 2.6,
+     "h": 2.7,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 7.06,
-     "h": 2.0,
+     "h": 2.2,
      "dx": 0.03,
      "roll": -1
     }

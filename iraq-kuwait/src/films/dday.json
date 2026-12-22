@@ -1,0 +1,706 @@
+{
+ "id": "dday",
+ "len": 62.9,
+ "tall": true,
+ "music": {
+  "hit": 43.49,
+  "beat": 20.82
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    -0.4,
+    50.0
+   ],
+   "h": 0.95,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1944",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.45,
+     "h": 0.95,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "uk",
+     "color": "#3f5fd0",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "france",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "belgium",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      -0.7,
+      49.35
+     ],
+     "text": "Normandy",
+     "at": 0.9,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      -1.3,
+      50.7
+     ],
+     "b": [
+      -1.1,
+      49.45
+     ],
+     "at": 3.57,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      -0.8,
+      50.75
+     ],
+     "b": [
+      -0.6,
+      49.4
+     ],
+     "at": 3.87,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      0.2,
+      50.75
+     ],
+     "b": [
+      -0.3,
+      49.35
+     ],
+     "at": 4.17,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "6 JUNE 1944",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 8.45,
+   "slug": "ARCHIVE 02 // FOUR YEARS",
+   "lts": [
+    [
+     "Stalin",
+     "WANTS A SECOND FRONT",
+     3.14,
+     7.34
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ],
+    [
+     "closeL",
+     2.94
+    ]
+   ],
+   "type": "duo",
+   "L": "stalin",
+   "R": "churchill",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "weary",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "ussr",
+   "flagR": "uk"
+  },
+  {
+   "s": 15.94,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    0.6,
+    50.3
+   ],
+   "h": 0.95,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 03 // THE CHANNEL",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.2,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.8,
+     "h": 0.95,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "uk",
+     "color": "#3f5fd0",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "france",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "belgium",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      1.86,
+      50.95
+     ],
+     "text": "Calais",
+     "at": 0.4,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      1.35,
+      51.1
+     ],
+     "b": [
+      1.86,
+      50.95
+     ],
+     "at": 0.8,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "THE SHORT WAY",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Hitler waits here",
+     "at": 3.0,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 20.74,
+   "slug": "ARCHIVE 04 // THE TRICK",
+   "lts": [
+    [
+     "The fake army",
+     "RUBBER TANKS, FALSE RADIO",
+     0.4,
+     4.6
+    ],
+    [
+     "The real target",
+     "NORMANDY",
+     7.43,
+     9.4
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.0
+    ]
+   ],
+   "type": "convoy",
+   "n": 3,
+   "tank": "#7a8a5a",
+   "ground": "#4a5a3c",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "tommy",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "smug",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "gi",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 30.24,
+   "slug": "ARCHIVE 05 // THE GAMBLE",
+   "lts": [
+    [
+     "General Eisenhower",
+     "WAITS FOR THE STORM TO PASS",
+     0.4,
+     4.6
+    ],
+    [
+     "The decision",
+     "GO",
+     5.07,
+     7.28
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     3.6
+    ]
+   ],
+   "type": "office",
+   "who": "ikeGen",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "weary",
+     "yaw": 0.35
+    },
+    {
+     "t": 3.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a5a5a",
+   "ring": [
+    [
+     0.4,
+     1.8
+    ]
+   ]
+  },
+  {
+   "s": 37.62,
+   "slug": "ARCHIVE 06 // THE LANDINGS",
+   "lts": [
+    [
+     "Over 150,000 men",
+     "ON THE FIRST DAY",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "ships": 4,
+   "planes": 3,
+   "style": "cargo",
+   "plane": "#6a7266",
+   "chutes": 8
+  },
+  {
+   "s": 43.41,
+   "slug": "ARCHIVE 07 // THE BEACH",
+   "lts": [
+    [
+     "Omaha Beach",
+     "ALMOST A DISASTER",
+     0.2,
+     3.66
+    ],
+    [
+     "By night",
+     "ALL 5 BEACHES HELD",
+     3.81,
+     6.5
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#8a7e62",
+   "fires": true,
+   "town": false,
+   "troops": [
+    {
+     "who": "gi",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "spread",
+       "expr": "shocked",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "gi",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 50.01,
+   "slug": "ARCHIVE 08 // THE WRONG BEACH",
+   "lts": [
+    [
+     "Hitler",
+     "STILL WAITS AT CALAIS",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "close",
+     2.6
+    ]
+   ],
+   "type": "office",
+   "who": "hitler",
+   "flag": "reich",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "suspicious",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.6,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#4a3a34"
+  },
+  {
+   "s": 55.9,
+   "slug": "ARCHIVE 09 // PARIS",
+   "lts": [
+    [
+     "August 1944",
+     "PARIS IS FREE",
+     0.1,
+     1.92
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "berliner",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "frSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 6.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 57.92,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    9.5,
+    50.6
+   ],
+   "h": 2.7,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 10 // THE END",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.98,
+     "h": 2.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "france",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "uk",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "belgium",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "netherlands",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "germany39",
+     "color": "#e0262e",
+     "op": 0.55,
+     "at": 0
+    },
+    {
+     "c": "poland",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      13.4,
+      52.52
+     ],
+     "text": "Berlin",
+     "at": 0.5,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      -0.5,
+      49.2
+     ],
+     "b": [
+      8.5,
+      50.8
+     ],
+     "at": 0.7,
+     "dur": 1.2,
+     "lift": 0.1
+    },
+    {
+     "a": [
+      23,
+      52.3
+     ],
+     "b": [
+      14.2,
+      52.5
+     ],
+     "at": 0.9,
+     "dur": 1.2,
+     "lift": 0.1
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "MAY 1945",
+     "at": 1.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

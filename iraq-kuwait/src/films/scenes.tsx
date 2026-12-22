@@ -55,7 +55,7 @@ export type MapSpec = Base & {
   f: LL;
   h: number;
   keys?: { t: number; f?: LL; h?: number; dx?: number; back?: number; fov?: number; roll?: number }[];
-  wash?: "blood" | "charcoal" | "night";
+  wash?: "blood" | "charcoal" | "night" | "ocean";
   fills?: { c: string; color: string; op?: number; at?: number; to?: string; turn?: number }[];
   borders?: { c: string; at?: number; dur?: number; color?: string; w?: number }[];
   lines?: { pts: LL[]; at?: number; dur?: number; color?: string; w?: number; close?: boolean }[];
@@ -348,7 +348,7 @@ const PODIUM: Record<string, Preset> = {
 const SCRT: V3 = [0, 3.62, -2.28];
 const PODIUM_T: Record<string, Preset> = {
   wide: { keys: [{ f: 0, pos: [0.7, 1.25, 6.5], look: [0, 2.0, -0.8], fov: 46, roll: 2 }, { f: 1, pos: [0.3, 1.3, 5.6], look: [0, 2.02, -0.8], fov: 46, roll: 0 }], focus: [0, 1.6, -0.1], blur: 1.0 },
-  low: { keys: [{ f: 0, pos: [-0.9, 0.9, 3.2], look: [0, 1.72, -0.1], fov: 41, roll: -6 }, { f: 1, pos: [-0.6, 0.95, 2.75], look: [0, 1.72, -0.1], fov: 39, roll: -3 }], focus: SH, blur: 1.6 },
+  low: { keys: [{ f: 0, pos: [-0.45, 0.95, 3.6], look: [0, 1.95, -0.1], fov: 46, roll: -5 }, { f: 1, pos: [-0.25, 1.0, 3.15], look: [0, 1.95, -0.1], fov: 45, roll: -2.5 }], focus: SH, blur: 1.6 },
   close: { keys: [{ f: 0, pos: [0.55, 1.5, 2.8], look: [0, 1.62, -0.1], fov: 40, roll: 2 }, { f: 1, pos: [0.4, 1.52, 2.4], look: [0, 1.64, -0.1], fov: 39, roll: 1 }], focus: SH, blur: 1.7 },
   screen: { keys: [{ f: 0, pos: [-0.8, 1.5, 4.6], look: [0, 2.75, SCRT[2]], fov: 42, roll: 3 }, { f: 1, pos: [-0.4, 1.55, 3.9], look: [0, 2.85, SCRT[2]], fov: 41, roll: 1 }], focus: [0, 3.4, SCRT[2]], blur: 1.2 },
 };
@@ -704,9 +704,9 @@ export const mapShot = (sp: MapSpec, u: number, t: number, len: number): MapShot
   return {
     sheet: s,
     cam,
-    wash: wash === "blood" ? "#8a2620" : wash === "night" ? "#24304a" : "#3a3634",
+    wash: wash === "blood" ? "#8a2620" : wash === "ocean" ? "#4a74a8" : wash === "night" ? "#24304a" : "#3a3634",
     washK: wash === "charcoal" ? 0.7 : 0.82,
-    filter: wash === "charcoal" ? CHARCOAL : BLOOD,
+    filter: wash === "charcoal" ? CHARCOAL : wash === "ocean" ? "grayscale(0.4) contrast(1.05) brightness(2.6)" : BLOOD,
     svg: (P) => (
       <>
         {(sp.fills ?? []).map((fl, i) => {
