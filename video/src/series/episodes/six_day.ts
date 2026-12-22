@@ -46,7 +46,7 @@ export const SIX_DAY: Episode = {
       p: {
         L: { who: "sovietPaper", wall: "#8a2420", flag: "ussr", beats: B("hold neutral yaw=0.45", [0.4, "hold smug talk wag=6"]) },
         R: { who: "nasser", wall: "#5a1a20", flag: "uar", light: "#ffd0a0", beats: B("idle neutral yaw=0.45", [1.2, "spread shocked dur=0.5"], [3.0, "hips angry"]) },
-        stamp: { text: "FALSE", at: 3.2, p: [1.15, 1.08, 0.75], w: 0.7, yaw: -0.15 },
+        stamp: { text: "FALSE", at: 3.2, p: [1.85, 1.22, 0.1], w: 0.65, yaw: -0.2 },
         cams: [[0, "arc"], [2.2, "closeR"]],
       } },
     // 5  "In May, Egypt's president, Nasser, sent troops into the Sinai, had UN peacekeepers withdrawn,"

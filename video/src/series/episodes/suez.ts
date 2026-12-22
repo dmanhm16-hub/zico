@@ -113,7 +113,7 @@ export const SUEZ: Episode = {
       p: {
         L: { who: "eisenhower", wall: "#23407e", flag: "usa", beats: B("hips angry yaw=0.45", [r(19, 18, 0.1), "point angry talk wag stomp lean=-0.06"]) },
         R: { who: "soviet", wall: "#8a2420", flag: "ussr", beats: B("hips angry yaw=0.45", [r(19, 18, 0.6), "point angry talk wag stomp lean=-0.06"]) },
-        stamp: { text: "WITHDRAW", at: r(19, 18, 1.8), p: [1.15, 1.08, 0.75], w: 0.7, yaw: -0.15 },
+        stamp: { text: "WITHDRAW", at: r(19, 18, 1.8), p: [1.85, 1.22, 0.1], w: 0.65, yaw: -0.2 },
         cams: [[0, "arc"], [r(19, 18), "closeL"], [r(19, 18, 1.2), "closeR"]],
       } },
     // 13 "and by the spring, they were all gone."
