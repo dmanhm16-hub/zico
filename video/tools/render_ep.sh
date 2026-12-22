@@ -29,5 +29,5 @@ got=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_
 ffmpeg -v error -y -i "$dir/full_540.mp4" -i "public/ep/$id/mix.wav" \
   -vf "scale=1920:1080:flags=lanczos,unsharp=5:5:0.6" -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p \
   -af "loudnorm=I=-14:TP=-1:LRA=11,aresample=48000" -c:a aac -b:a 192k -map 0:v -map 1:a -shortest -movflags +faststart "out/$name.mp4"
-ffmpeg -v error -y -i "out/$name.mp4" -vf "fps=2,scale=320:-1,tile=10x13" -frames:v 1 "$dir/contact.jpg"
+ffmpeg -v error -y -i "out/$name.mp4" -vf "fps=2,scale=320:-1,tile=10x13" "$dir/contact%d.jpg"  # one sheet per 65 s
 ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of compact "out/$name.mp4"

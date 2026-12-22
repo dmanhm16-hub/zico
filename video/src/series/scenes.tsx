@@ -297,7 +297,7 @@ export const hall = (p: HallP) => (u: number, t: number, reg: Reg, dur: number):
         <DeskLamp p={[-2.2, 0.7, 0.2]} yaw={0.3} power={6} />
         <DeskLamp p={[2.2, 0.7, 0.2]} yaw={2.8} power={6} />
         <pointLight position={[0, 2.2, 2.6]} color="#ffd2a0" intensity={8} distance={6} decay={2} />
-        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? [0.9, 0.5, 0.9]} w={p.stamp.w ?? 1.35} k={(u - p.stamp.at) / 0.25} roll={p.stamp.roll ?? -0.06} /> : null}
+        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? [0.45, 0.55, 0.9]} w={p.stamp.w ?? 1.1} k={(u - p.stamp.at) / 0.25} roll={p.stamp.roll ?? -0.06} /> : null}
       </>
     ),
   };

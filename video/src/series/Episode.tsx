@@ -78,8 +78,9 @@ export const EpisodeFilm: React.FC<{ ep: Episode }> = ({ ep }) => {
               <Redraw ver={live.ver} done={live.done} />
             </View>
             <Slug text={sd.slug} />
-            {(sd.lts ?? []).map((l, j) => (
-              <LowerThird key={j} title={l.title} slug={l.slug} u={u} at={l.at} out={l.out} />
+            {(sd.lts ?? []).map((l, j, all) => (
+              // the old line is gone before the next one types on
+              <LowerThird key={j} title={l.title} slug={l.slug} u={u} at={l.at} out={Math.min(l.out, all[j + 1] ? all[j + 1].at - 0.3 : Infinity)} />
             ))}
           </>
         ) : sd.type === "map" ? (

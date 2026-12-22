@@ -58,7 +58,7 @@ d2 = lp(saw(hz(38), N) + saw(hz(38) * 1.004, N, 0.3), 180) * 0.35
 drone = (d1 + d2) * (0.8 + 0.2 * np.sin(2 * np.pi * t_all / 7.5)) * drone_amp
 L += drone; R += drone
 for j, (a, b) in enumerate(zip(bounds, bounds[1:])):
-    notes = PROG[j] if j < len(PROG) - 1 and b < LEN else PROG[-1]
+    notes = PROG[j % (len(PROG) - 1)] if b < LEN else PROG[-1]  # long films go round the progression again
     n = int((b - a + 1.2) * SR)
     e = env_ar(n, 1.2, 1.6)
     pl = np.zeros(n); pr = np.zeros(n)
