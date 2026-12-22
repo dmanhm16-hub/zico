@@ -249,7 +249,7 @@
     }
    ],
    "screen": [
-    "THE COALITION",
+    "COALITION",
     "30+ COUNTRIES"
    ],
    "screenAt": 1.4
@@ -289,22 +289,22 @@
    "type": "map",
    "sheet": "gulf",
    "f": [
-    39.8,
+    38.4,
     32.4
    ],
-   "h": 1.7,
+   "h": 1.75,
    "wash": "blood",
    "slug": "ARCHIVE 06 // THE BAIT",
    "keys": [
     {
      "t": 0,
-     "h": 1.9,
+     "h": 1.95,
      "dx": -0.12,
      "roll": -4
     },
     {
      "t": 7.9,
-     "h": 1.7,
+     "h": 1.75,
      "dx": 0.03,
      "roll": -1
     }

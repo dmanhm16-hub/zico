@@ -268,10 +268,10 @@ const duoShot = (sp: DuoSpec, u: number, t: number, reg: Reg, len: number): Sh =
         <M g={boxG(7, 6, 0.2)} c={sp.wallR ?? "#8a2420"} tex="plaster" p={[3.5, 3, -1.81]} />
         <M g={boxG(0.12, 6, 0.26)} c="#0c0a12" p={[0, 3, -1.75]} />
         <group position={[-fx, fy, -1.66]} scale={FR.tall ? 0.73 : 1}>
-          <WallFlag tex={flag(sp.flagL)} p={[0, 0, 0]} roll={FR.tall ? 0.02 : 0.05} />
+          {FR.tall && sp.flagL === "none" ? null : <WallFlag tex={flag(sp.flagL)} p={[0, 0, 0]} roll={FR.tall ? 0.02 : 0.05} />}
         </group>
         <group position={[fx, fy, -1.66]} scale={FR.tall ? 0.73 : 1}>
-          <WallFlag tex={flag(sp.flagR)} p={[0, 0, 0]} roll={FR.tall ? -0.02 : -0.05} />
+          {FR.tall && sp.flagR === "none" ? null : <WallFlag tex={flag(sp.flagR)} p={[0, 0, 0]} roll={FR.tall ? -0.02 : -0.05} />}
         </group>
         <pointLight position={[-1.6, 3.4, 1.2]} color="#9fb8ff" intensity={16} distance={7} decay={2} />
         <pointLight position={[1.6, 3.4, 1.2]} color="#ff9a70" intensity={16} distance={7} decay={2} />
@@ -328,7 +328,7 @@ const hallShot = (sp: HallSpec, u: number, t: number, reg: Reg, len: number): Sh
         ) : (
           <WallFlag tex={flag(sp.flag)} p={[0, FR.tall ? 3.35 : 3.1, -2.26]} />
         )}
-        <pointLight position={[0, 3.2, -1.2]} color="#5f8fe0" intensity={9} distance={7} decay={2} />
+        <pointLight position={[0, 3.2, FR.tall ? 0.1 : -1.2]} color="#5f8fe0" intensity={FR.tall ? 11 : 9} distance={7} decay={2} />
         <Shafts from={[0, 5.2, -1.6]} to={[0, 0.4, -1.3]} w={4.6} color="#8fb0ff" op={0.07} n={3} />
         {sp.who.map((w, i) => (
           <Cutout key={w + i} sprite={acts[i].sprite} p={[xs[i], back(i) ? 0.22 : 0.05, back(i) ? -1.05 : -0.6]} h={2.0} cam={cam.pos} lit shadow={false} squash={acts[i].squash} tilt={acts[i].tilt} hop={acts[i].hop} />
