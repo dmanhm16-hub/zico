@@ -1,0 +1,835 @@
+{
+ "id": "desertstorm",
+ "len": 59.77,
+ "tall": true,
+ "music": {
+  "hit": 42.85,
+  "beat": 21.84
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    45.0,
+    32.0
+   ],
+   "h": 1.3,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1991",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.38,
+     "h": 1.3,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "kuwait",
+     "color": "#f2c23a",
+     "op": 0.6,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      44.37,
+      33.31
+     ],
+     "text": "Baghdad",
+     "at": 0.8,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      46.5,
+      27.4
+     ],
+     "b": [
+      44.5,
+      33.1
+     ],
+     "at": 3.54,
+     "dur": 1.4,
+     "lift": 0.12
+    },
+    {
+     "a": [
+      43,
+      28.6
+     ],
+     "b": [
+      44.2,
+      33.1
+     ],
+     "at": 3.94,
+     "dur": 1.4,
+     "lift": 0.12
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      44.37,
+      33.31
+     ],
+     "at": 5.34
+    },
+    {
+     "p": [
+      44.5,
+      33.4
+     ],
+     "at": 5.84
+    },
+    {
+     "p": [
+      44.2,
+      33.2
+     ],
+     "at": 6.34
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "17 JANUARY 1991",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.38,
+   "slug": "ARCHIVE 02 // FIVE MONTHS EARLIER",
+   "lts": [
+    [
+     "Saddam Hussein",
+     "TOOK KUWAIT",
+     0.3,
+     3.6
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "leader",
+   "flag": "iraq",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ]
+  },
+  {
+   "s": 11.08,
+   "slug": "ARCHIVE 03 // NEW YORK",
+   "lts": [
+    [
+     "The deadline",
+     "15 JANUARY 1991",
+     0.4,
+     2.77
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "stare",
+      "talk": true,
+      "wag": 7,
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "point",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "un"
+  },
+  {
+   "s": 13.95,
+   "slug": "ARCHIVE 04 // THE ALLIANCE",
+   "lts": [
+    [
+     "George Bush",
+     "700,000 TROOPS",
+     0.6,
+     4.8
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     3.0
+    ]
+   ],
+   "type": "podium",
+   "who": "bushsr",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "THE COALITION",
+    "30+ COUNTRIES"
+   ],
+   "screenAt": 1.4
+  },
+  {
+   "s": 21.76,
+   "slug": "ARCHIVE 05 // THE AIR WAR",
+   "lts": [
+    [
+     "Saddam",
+     "DID NOT MOVE",
+     0.1,
+     2.09
+    ],
+    [
+     "Five weeks",
+     "OF BOMBS",
+     2.24,
+     4.76
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 5,
+   "style": "jet",
+   "plane": "#6a7078",
+   "ground": "#8a7550"
+  },
+  {
+   "s": 26.62,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    39.8,
+    32.4
+   ],
+   "h": 1.7,
+   "wash": "blood",
+   "slug": "ARCHIVE 06 // THE BAIT",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.9,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.9,
+     "h": 1.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.55,
+     "at": 0
+    },
+    {
+     "c": "jordan",
+     "color": "#f2c23a",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      34.78,
+      32.08
+     ],
+     "text": "Tel Aviv",
+     "at": 1.0,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      41.2,
+      33.2
+     ],
+     "b": [
+      34.9,
+      32.1
+     ],
+     "at": 0.6,
+     "dur": 1.4,
+     "lift": 0.3
+    },
+    {
+     "a": [
+      41.0,
+      33.8
+     ],
+     "b": [
+      35.0,
+      32.7
+     ],
+     "at": 1.2,
+     "dur": 1.4,
+     "lift": 0.3
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      34.78,
+      32.08
+     ],
+     "at": 2.0
+    },
+    {
+     "p": [
+      35.0,
+      32.8
+     ],
+     "at": 2.6
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "MISSILES AT ISRAEL",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Israel holds back",
+     "at": 5.87,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 34.52,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    46.2,
+    29.9
+   ],
+   "h": 1.2,
+   "wash": "blood",
+   "slug": "ARCHIVE 07 // THE GROUND WAR",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.35,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.25,
+     "h": 1.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "kuwait",
+     "color": "#f2c23a",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "saudi",
+     "color": "#3f9a5a",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      47.98,
+      29.37
+     ],
+     "text": "Kuwait City",
+     "at": 0.4,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      48.2,
+      28.2
+     ],
+     "b": [
+      48.0,
+      29.1
+     ],
+     "at": 0.6,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      44.2,
+      28.9
+     ],
+     "b": [
+      46.6,
+      30.7
+     ],
+     "at": 3.62,
+     "dur": 1.8,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      43.4,
+      29.4
+     ],
+     "b": [
+      46.0,
+      31.0
+     ],
+     "at": 4.02,
+     "dur": 1.8,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "THE LEFT HOOK",
+     "at": 3.02,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 42.77,
+   "slug": "ARCHIVE 08 // THE DESERT",
+   "lts": [
+    [
+     "100 hours",
+     "AND IT IS OVER",
+     0.1,
+     1.93
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.0
+    ]
+   ],
+   "type": "convoy",
+   "n": 4,
+   "tank": "#a8946a",
+   "ground": "#9a8458",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "usSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "usSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 44.8,
+   "slug": "ARCHIVE 09 // THE OIL WELLS",
+   "lts": [
+    [
+     "Kuwait",
+     "FREE, BUT ON FIRE",
+     0.3,
+     3.35
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#9a8458",
+   "fires": true,
+   "town": false,
+   "troops": [
+    {
+     "who": "kuwaiti",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 4.0,
+       "yaw": 0.35
+      },
+      {
+       "t": 2.4,
+       "dur": 0.6,
+       "pose": "idle",
+       "expr": "shocked",
+       "yaw": 0.6
+      }
+     ]
+    },
+    {
+     "who": "kuwaiti",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 48.25,
+   "slug": "ARCHIVE 10 // THE DECISION",
+   "lts": [
+    [
+     "Bush stops",
+     "NOT ON TO BAGHDAD",
+     0.3,
+     2.92
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ]
+   ],
+   "type": "office",
+   "who": "bushsr",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    }
+   ],
+   "wall": "#4a5a7a"
+  },
+  {
+   "s": 51.27,
+   "slug": "ARCHIVE 11 // THE UPRISING",
+   "lts": [
+    [
+     "Saddam",
+     "STAYS, AND CRUSHES THE REVOLT",
+     0.3,
+     4.39
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#7a7450",
+   "ground": "#8a7550",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "iraqRebel",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      },
+      {
+       "t": 2.4,
+       "dur": 0.6,
+       "pose": "cheer",
+       "expr": "shocked",
+       "yaw": 0.6
+      }
+     ]
+    },
+    {
+     "who": "iraqSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 55.76,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    45.0,
+    31.8
+   ],
+   "h": 1.6,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 12 // TWELVE YEARS LATER",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.01,
+     "h": 1.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      44.37,
+      33.31
+     ],
+     "text": "Baghdad",
+     "at": 0.4,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      47.98,
+      29.37
+     ],
+     "b": [
+      44.6,
+      33.0
+     ],
+     "at": 0.6,
+     "dur": 1.2,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "2003",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

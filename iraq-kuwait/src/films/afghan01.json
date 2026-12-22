@@ -1,0 +1,789 @@
+{
+ "id": "afghan01",
+ "len": 61.65,
+ "tall": true,
+ "music": {
+  "hit": 37.6,
+  "beat": 26.57
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "afghan",
+   "f": [
+    67.2,
+    33.8
+   ],
+   "h": 1.7,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 2001",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.9,
+     "h": 1.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "afghanistan",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.2,
+     "at": 0
+    },
+    {
+     "c": "iran",
+     "color": "#f2c23a",
+     "op": 0.15,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      69.17,
+      34.53
+     ],
+     "text": "Kabul",
+     "at": 0.9,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      65.7,
+      31.6
+     ],
+     "text": "Kandahar",
+     "at": 1.3,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      66.0,
+      25.5
+     ],
+     "b": [
+      65.8,
+      31.3
+     ],
+     "at": 2.57,
+     "dur": 1.2,
+     "lift": 0.12
+    },
+    {
+     "a": [
+      68.5,
+      25.6
+     ],
+     "b": [
+      69.0,
+      34.2
+     ],
+     "at": 2.87,
+     "dur": 1.2,
+     "lift": 0.12
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      65.7,
+      31.6
+     ],
+     "at": 3.97
+    },
+    {
+     "p": [
+      69.17,
+      34.53
+     ],
+     "at": 4.37
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "7 OCTOBER 2001",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 5.9,
+   "slug": "ARCHIVE 02 // WASHINGTON",
+   "lts": [
+    [
+     "26 days earlier",
+     "THE ATTACKS ON AMERICA",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "bush",
+   "flag": "usa",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "sad",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.4,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "11 SEPTEMBER",
+    "NEARLY 3,000 KILLED"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 13.21,
+   "slug": "ARCHIVE 03 // AFGHANISTAN",
+   "lts": [
+    [
+     "Osama bin Laden",
+     "A GUEST OF THE TALIBAN",
+     1.0,
+     5.2
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#6a5f4a",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "binladen",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hips",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "talib",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 19.52,
+   "slug": "ARCHIVE 04 // THE DEMAND",
+   "lts": [
+    [
+     "George W. Bush",
+     "HAND HIM OVER",
+     0.3,
+     4.5
+    ],
+    [
+     "The Taliban",
+     "REFUSE",
+     5.51,
+     6.87
+    ]
+   ],
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "closeR",
+     4.51
+    ]
+   ],
+   "type": "duo",
+   "L": "bush",
+   "R": "talib",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 9.0,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 4.51,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "usa",
+   "flagR": "none",
+   "wallR": "#5a4a3a"
+  },
+  {
+   "s": 26.49,
+   "slug": "ARCHIVE 05 // THE NEW ALLIES",
+   "lts": [
+    [
+     "Special forces",
+     "JOIN THE NORTHERN ALLIANCE",
+     3.03,
+     6.05
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#7a6a4c",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "ranger",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "nalliance",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 32.64,
+   "slug": "ARCHIVE 06 // THE AIR WAR",
+   "lts": [
+    [
+     "From the ground",
+     "THEY CALL IN THE PLANES",
+     0.2,
+     4.4
+    ]
+   ],
+   "cams": [
+    [
+     "above",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 3,
+   "style": "jet",
+   "plane": "#7a8290",
+   "ground": "#7a6a4c"
+  },
+  {
+   "s": 37.52,
+   "type": "map",
+   "sheet": "afghan",
+   "f": [
+    67.0,
+    33.6
+   ],
+   "h": 1.5,
+   "wash": "blood",
+   "slug": "ARCHIVE 07 // FIVE WEEKS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.7,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.89,
+     "h": 1.5,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "afghanistan",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#3f5fd0",
+     "turn": 3.57
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      69.17,
+      34.53
+     ],
+     "text": "Kabul",
+     "at": 0.3,
+     "up": 60,
+     "size": 30
+    },
+    {
+     "p": [
+      65.7,
+      31.6
+     ],
+     "text": "Kandahar",
+     "at": 2.77,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      69.3,
+      35.8
+     ],
+     "b": [
+      69.17,
+      34.53
+     ],
+     "at": 0.3,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      69.17,
+      34.53
+     ],
+     "b": [
+      66.0,
+      31.9
+     ],
+     "at": 2.17,
+     "dur": 1.4,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "KABUL FALLS",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 43.41,
+   "type": "map",
+   "sheet": "afghan",
+   "f": [
+    70.4,
+    34.1
+   ],
+   "h": 0.6,
+   "wash": "night",
+   "slug": "ARCHIVE 08 // THE MOUNTAINS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.85,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.93,
+     "h": 0.6,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "afghanistan",
+     "color": "#3f5fd0",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      70.2,
+      34.1
+     ],
+     "text": "Tora Bora",
+     "at": 0.3,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      70.2,
+      34.1
+     ],
+     "b": [
+      71.2,
+      33.7
+     ],
+     "at": 1.6,
+     "dur": 1.4,
+     "lift": 0.2
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "HE GETS AWAY",
+     "at": 1.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 47.34,
+   "type": "map",
+   "sheet": "afghan",
+   "f": [
+    72.4,
+    34.0
+   ],
+   "h": 0.7,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 09 // PAKISTAN",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.66,
+     "h": 0.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "pakistan",
+     "color": "#3f9a5a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "afghanistan",
+     "color": "#3f5fd0",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      73.24,
+      34.17
+     ],
+     "text": "Abbottabad",
+     "at": 0.4,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      73.24,
+      34.17
+     ],
+     "at": 1.0
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "MAY 2011",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 52.0,
+   "slug": "ARCHIVE 10 // THE LONG WAR",
+   "lts": [
+    [
+     "The war",
+     "20 YEARS",
+     0.3,
+     2.03
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#a8946a",
+   "ground": "#7a6a4c",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "usSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "weary",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "usSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "weary",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 54.13,
+   "slug": "ARCHIVE 11 // THE EXIT",
+   "lts": [
+    [
+     "August 2021",
+     "THE LAST TROOPS LEAVE",
+     0.3,
+     3.95
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 1,
+   "style": "cargo",
+   "plane": "#8a9098",
+   "ground": "#6a5f4a"
+  },
+  {
+   "s": 58.18,
+   "slug": "ARCHIVE 12 // KABUL",
+   "lts": [
+    [
+     "The Taliban",
+     "BACK IN POWER",
+     0.3,
+     3.37
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "talib",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 4.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "talib",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "smug",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -713,7 +713,7 @@ export const mapShot = (sp: MapSpec, u: number, t: number, len: number): MapShot
     cam,
     wash: wash === "blood" ? "#8a2620" : wash === "ocean" ? "#4a74a8" : wash === "night" ? "#24304a" : "#3a3634",
     washK: wash === "charcoal" ? 0.7 : 0.82,
-    filter: wash === "charcoal" ? CHARCOAL : wash === "ocean" ? "grayscale(0.4) contrast(1.05) brightness(2.6)" : BLOOD,
+    filter: wash === "charcoal" ? CHARCOAL : wash === "ocean" ? `grayscale(0.4) contrast(1.05) brightness(${sp.sheet === "world" ? 1.35 : 2.6})` : BLOOD,
     svg: (P) => (
       <>
         {(sp.fills ?? []).map((fl, i) => {

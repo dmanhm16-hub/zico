@@ -1,0 +1,768 @@
+{
+ "id": "israel48",
+ "len": 68.78,
+ "tall": true,
+ "music": {
+  "hit": 56.39,
+  "beat": 34.8
+ },
+ "shots": [
+  {
+   "s": 0,
+   "slug": "ARCHIVE 01 // TEL AVIV",
+   "lts": [
+    [
+     "David Ben-Gurion",
+     "DECLARES ISRAEL",
+     3.43,
+     7.5
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     4.43
+    ]
+   ],
+   "type": "podium",
+   "who": "bengurion",
+   "flag": "israel",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 3.03,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "happy",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "14 MAY 1948",
+    "A NEW STATE"
+   ],
+   "screenAt": 0.5
+  },
+  {
+   "s": 7.6,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    35.0,
+    32.0
+   ],
+   "h": 1.25,
+   "wash": "blood",
+   "slug": "ARCHIVE 02 // THE INVASION",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.09,
+     "h": 1.25,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "egypt",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "jordan",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "syria",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    },
+    {
+     "c": "lebanon",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      34.78,
+      32.08
+     ],
+     "text": "Tel Aviv",
+     "at": 0.3,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      33.0,
+      30.8
+     ],
+     "b": [
+      34.5,
+      31.4
+     ],
+     "at": 0.6,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      36.6,
+      32.0
+     ],
+     "b": [
+      35.5,
+      31.9
+     ],
+     "at": 0.8,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      36.3,
+      33.2
+     ],
+     "b": [
+      35.6,
+      32.8
+     ],
+     "at": 1.0,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "THE NEXT DAY",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 11.69,
+   "slug": "ARCHIVE 03 // ONE LAND, TWO PEOPLES",
+   "lts": [
+    [
+     "Palestine",
+     "CLAIMED BY JEWS AND ARABS",
+     0.4,
+     4.6
+    ],
+    [
+     "After the Holocaust",
+     "SURVIVORS SEEK A HOME",
+     6.8,
+     10.37
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ],
+    [
+     "closeL",
+     6.6
+    ]
+   ],
+   "type": "duo",
+   "L": "survivor",
+   "R": "palM",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "weary",
+     "yaw": 0.35
+    },
+    {
+     "t": 6.6,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "sad",
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "none",
+   "flagR": "none",
+   "wallR": "#5a4a3a"
+  },
+  {
+   "s": 22.16,
+   "slug": "ARCHIVE 04 // NEW YORK",
+   "lts": [
+    [
+     "United Nations, 1947",
+     "A PLAN FOR TWO STATES",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "cheer",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "cheer",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "suspicious",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "un"
+  },
+  {
+   "s": 28.08,
+   "slug": "ARCHIVE 05 // THE ANSWER",
+   "lts": [
+    [
+     "Jewish leaders",
+     "SAY YES",
+     0.1,
+     1.95
+    ],
+    [
+     "Arab leaders",
+     "SAY NO",
+     2.1,
+     6.3
+    ]
+   ],
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "closeR",
+     1.9
+    ]
+   ],
+   "type": "duo",
+   "L": "bengurion",
+   "R": "abdullah",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 4.0,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.9,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "flagL": "israel",
+   "flagR": "jordan",
+   "wallR": "#5a4a3a"
+  },
+  {
+   "s": 34.72,
+   "slug": "ARCHIVE 06 // THE CIVIL WAR",
+   "lts": [
+    [
+     "The fighting",
+     "STARTS BEFORE THE BRITISH LEAVE",
+     0.2,
+     3.27
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#7a6a4c",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "haganah",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "haganah",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 38.09,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    37.0,
+    32.4
+   ],
+   "h": 2.2,
+   "wash": "blood",
+   "slug": "ARCHIVE 07 // THE NEIGHBOURS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 10.09,
+     "h": 2.2,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "egypt",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0.6
+    },
+    {
+     "c": "jordan",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0.9
+    },
+    {
+     "c": "syria",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 1.2
+    },
+    {
+     "c": "iraq",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 1.5
+    },
+    {
+     "c": "lebanon",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 1.8
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      31.24,
+      30.05
+     ],
+     "text": "Cairo",
+     "at": 0.6,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      35.93,
+      31.95
+     ],
+     "text": "Amman",
+     "at": 0.9,
+     "up": 30,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      36.3,
+      33.5
+     ],
+     "text": "Damascus",
+     "at": 1.2,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "FIVE ARMIES",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "But no common plan",
+     "at": 4.76,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 48.18,
+   "type": "map",
+   "sheet": "gulf",
+   "f": [
+    35.0,
+    31.4
+   ],
+   "h": 0.9,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 08 // THE NEW LINES",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.13,
+     "h": 0.9,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "israel",
+     "color": "#3f5fd0",
+     "op": 0.55,
+     "at": 0
+    },
+    {
+     "c": "westbank",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0.0,
+     "to": "#f2c23a",
+     "turn": 4.77
+    },
+    {
+     "c": "gaza",
+     "color": "#3f9a5a",
+     "op": 0.4,
+     "at": 0.0,
+     "to": "#3f9a5a",
+     "turn": 6.17
+    },
+    {
+     "c": "jordan",
+     "color": "#f2c23a",
+     "op": 0.25,
+     "at": 0
+    },
+    {
+     "c": "egypt",
+     "color": "#3f9a5a",
+     "op": 0.2,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      35.25,
+      32.0
+     ],
+     "text": "West Bank",
+     "at": 4.87,
+     "up": 60,
+     "size": 30
+    },
+    {
+     "p": [
+      34.4,
+      31.42
+     ],
+     "text": "Gaza",
+     "at": 6.17,
+     "up": 30,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "1949",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "More land than the UN plan",
+     "at": 1.8,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 56.31,
+   "slug": "ARCHIVE 09 // THE PALESTINIANS",
+   "lts": [
+    [
+     "About 700,000",
+     "FLED, OR DRIVEN OUT",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#7a6a4c",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "refugee",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "palM",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 61.67,
+   "slug": "ARCHIVE 10 // TWO NAMES",
+   "lts": [
+    [
+     "Israelis say",
+     "THE WAR OF INDEPENDENCE",
+     0.2,
+     2.98
+    ],
+    [
+     "Palestinians say",
+     "THE NAKBA",
+     3.13,
+     7.01
+    ]
+   ],
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "closeR",
+     2.93
+    ]
+   ],
+   "type": "duo",
+   "L": "haganah",
+   "R": "palM",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 4.0,
+     "yaw": 0.35
+    },
+    {
+     "t": 2.93,
+     "dur": 0.6,
+     "pose": "idle",
+     "expr": "weary",
+     "yaw": 0.6
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "sad",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "israel",
+   "flagR": "none",
+   "wallR": "#5a4a3a"
+  }
+ ]
+}

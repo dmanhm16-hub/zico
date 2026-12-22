@@ -1,0 +1,813 @@
+{
+ "id": "bosnia",
+ "len": 67.45,
+ "tall": true,
+ "music": {
+  "hit": 41.08,
+  "beat": 20.74
+ },
+ "shots": [
+  {
+   "s": 0,
+   "slug": "ARCHIVE 01 // 1992",
+   "lts": [
+    [
+     "April 1992",
+     "SARAJEVO",
+     0.3,
+     3.88
+    ],
+    [
+     "A peace march",
+     "UNDER FIRE",
+     4.03,
+     6.54
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "sarajevoW",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "spread",
+       "expr": "shocked",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "sarajevoM",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "spread",
+       "expr": "shocked",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 6.64,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    18.0,
+    44.2
+   ],
+   "h": 2.0,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 02 // FALLING APART",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.16,
+     "h": 2.0,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "slovenia",
+     "color": "#3f9a5a",
+     "op": 0.4,
+     "at": 0.2
+    },
+    {
+     "c": "croatia",
+     "color": "#e07a2a",
+     "op": 0.4,
+     "at": 0.4
+    },
+    {
+     "c": "bosnia",
+     "color": "#f2c23a",
+     "op": 0.55,
+     "at": 0.6
+    },
+    {
+     "c": "serbia",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0.2
+    },
+    {
+     "c": "montenegro",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0.2
+    },
+    {
+     "c": "kosovo",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0.2
+    },
+    {
+     "c": "macedonia",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0.8
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      18.41,
+      43.86
+     ],
+     "text": "Sarajevo",
+     "at": 0.8,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "YUGOSLAVIA",
+     "at": 0.2,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Muslims, Serbs and Croats",
+     "at": 2.83,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 13.8,
+   "slug": "ARCHIVE 03 // THE VOTE",
+   "lts": [
+    [
+     "Bosnia",
+     "MOST SERBS REFUSE TO VOTE",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.8
+    ]
+   ],
+   "type": "podium",
+   "who": "izet",
+   "flag": "bosnia92",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "THE VOTE",
+    "LEAVE YUGOSLAVIA"
+   ],
+   "screenAt": 1.0
+  },
+  {
+   "s": 20.66,
+   "slug": "ARCHIVE 04 // THE PLAN",
+   "lts": [
+    [
+     "Radovan Karadzic",
+     "LEADS THE BOSNIAN SERBS",
+     0.4,
+     3.25
+    ],
+    [
+     "Slobodan Milosevic",
+     "BACKS HIM",
+     3.4,
+     7.6
+    ]
+   ],
+   "cams": [
+    [
+     "closeL",
+     0
+    ],
+    [
+     "closeR",
+     3.0
+    ]
+   ],
+   "type": "duo",
+   "L": "karadzic",
+   "R": "milosevic",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "srpska",
+   "flagR": "yugoslavia",
+   "wallL": "#5a2a2a"
+  },
+  {
+   "s": 28.86,
+   "slug": "ARCHIVE 05 // THE EXPULSIONS",
+   "lts": [
+    [
+     "Driven out",
+     "OR KILLED",
+     0.3,
+     3.47
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.6
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a5240",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "refugee",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "sarajevoM",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "sad",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 32.43,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    18.41,
+    43.95
+   ],
+   "h": 0.45,
+   "wash": "blood",
+   "slug": "ARCHIVE 06 // THE SIEGE",
+   "keys": [
+    {
+     "t": 0,
+     "h": 0.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.53,
+     "h": 0.45,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "bosnia",
+     "color": "#f2c23a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      18.41,
+      43.86
+     ],
+     "text": "Sarajevo",
+     "at": 0.3,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [
+    {
+     "p": [
+      18.45,
+      43.9
+     ],
+     "at": 1.4
+    },
+    {
+     "p": [
+      18.36,
+      43.84
+     ],
+     "at": 2.0
+    },
+    {
+     "p": [
+      18.41,
+      43.86
+     ],
+     "at": 2.6
+    }
+   ],
+   "rings": [
+    {
+     "c": [
+      18.41,
+      43.86
+     ],
+     "r": 0.3,
+     "at": 0.5
+    }
+   ],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "ALMOST 4 YEARS",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 36.96,
+   "slug": "ARCHIVE 07 // THE BLUE HELMETS",
+   "lts": [
+    [
+     "UN peacekeepers",
+     "LITTLE POWER TO FIGHT",
+     0.3,
+     3.94
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 1,
+   "tank": "#e4e4e0",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "unSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "weary",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "unSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 41.0,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    19.0,
+    44.1
+   ],
+   "h": 0.7,
+   "wash": "blood",
+   "slug": "ARCHIVE 08 // SREBRENICA",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 8.82,
+     "h": 0.7,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "bosnia",
+     "color": "#f2c23a",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "serbia",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      19.3,
+      44.1
+     ],
+     "text": "Srebrenica",
+     "at": 1.2,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      18.41,
+      43.86
+     ],
+     "text": "Sarajevo",
+     "at": 0.5,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      19.55,
+      44.25
+     ],
+     "b": [
+      19.3,
+      44.1
+     ],
+     "at": 2.2,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      19.3,
+      43.75
+     ],
+     "b": [
+      19.3,
+      44.1
+     ],
+     "at": 2.6,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "JULY 1995",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "A UN safe area",
+     "at": 4.08,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 49.82,
+   "slug": "ARCHIVE 09 // THE CRIME",
+   "lts": [
+    [
+     "About 8,000",
+     "MEN AND BOYS MURDERED",
+     0.3,
+     3.83
+    ],
+    [
+     "The courts",
+     "GENOCIDE",
+     3.98,
+     6.64
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#3a4238",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "refugee",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "sarajevoW",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 56.56,
+   "slug": "ARCHIVE 10 // THE AIR STRIKES",
+   "lts": [
+    [
+     "NATO",
+     "BOMBS THE SERB FORCES",
+     0.3,
+     4.48
+    ]
+   ],
+   "cams": [
+    [
+     "air",
+     0
+    ]
+   ],
+   "type": "fleet",
+   "sea": false,
+   "planes": 4,
+   "style": "jet",
+   "plane": "#7a8290",
+   "ground": "#4a5240"
+  },
+  {
+   "s": 61.14,
+   "slug": "ARCHIVE 11 // NOVEMBER 1995",
+   "lts": [
+    [
+     "Dayton, Ohio",
+     "PEACE ON PAPER",
+     0.3,
+     2.84
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "izet",
+    "clinton",
+    "milosevic"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "weary",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "usa"
+  },
+  {
+   "s": 64.08,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    18.0,
+    44.1
+   ],
+   "h": 1.45,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 12 // BOSNIA",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.3,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.37,
+     "h": 1.45,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "bosnia",
+     "color": "#f2c23a",
+     "op": 0.45,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      18.41,
+      43.86
+     ],
+     "text": "Sarajevo",
+     "at": 0.3,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "100,000 DEAD",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

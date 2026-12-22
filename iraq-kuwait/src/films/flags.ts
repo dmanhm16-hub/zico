@@ -1,6 +1,6 @@
 // Flag textures for the film sets (drawn on a canvas, cached by key).
 import { canvasTex } from "../inkbeat/core/kit";
-import { usaTex, ussrTex } from "../gulf/Film";
+import { usaTex } from "../gulf/Film";
 import { flagTex } from "../gulf/Look";
 
 type G = CanvasRenderingContext2D;
@@ -24,7 +24,36 @@ const mk = (id: string, draw: (g: G, w: number, h: number) => void) => () => can
 export const FLAGS: Record<string, () => ReturnType<typeof canvasTex>> = {
   iraq: flagTex,
   usa: usaTex,
-  ussr: ussrTex,
+  ussr: mk("ussr2", (g, w, h) => {
+    const gold = "#f2c23a", red = "#c8201c";
+    g.fillStyle = red;
+    g.fillRect(0, 0, w, h);
+    // the star: gold with a red heart
+    g.fillStyle = gold;
+    star(g, 170, 66, 34);
+    g.fillStyle = red;
+    star(g, 170, 66, 18);
+    // the sickle: a crescent blade open to the left, with a short handle
+    g.fillStyle = gold;
+    g.beginPath();
+    g.arc(166, 166, 62, -Math.PI * 0.42, Math.PI * 0.8);
+    g.arc(154, 160, 55, Math.PI * 0.74, -Math.PI * 0.36, true);
+    g.fill();
+    g.lineCap = "round";
+    g.strokeStyle = gold;
+    g.lineWidth = 15;
+    g.beginPath();
+    g.moveTo(121, 203);
+    g.lineTo(102, 222);
+    g.stroke();
+    // the hammer across it
+    g.save();
+    g.translate(168, 168);
+    g.rotate(-Math.PI / 4);
+    g.fillRect(-7, -40, 14, 108);
+    g.fillRect(-32, -58, 58, 27);
+    g.restore();
+  }),
   argentina: mk("arg", (g, w, h) => {
     bands(g, w, h, ["#74acdf", "#fbfbf7", "#74acdf"]);
     g.fillStyle = "#f6b40e";
