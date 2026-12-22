@@ -52,6 +52,7 @@ const DRAW: Record<string, (g: G, w: number, h: number) => void> = {
     }
   },
   // Islamic Republic of Iran (from 1980): green, white, red, a red emblem in the middle
+  iran79: (g, w, h) => bands(g, w, h, ["#239f40", "#fbfbf7", "#da0000"]), // the plain tricolour of 1979, before the July 1980 emblem
   iranIR: (g, w, h) => {
     bands(g, w, h, ["#239f40", "#fbfbf7", "#da0000"]);
     g.strokeStyle = "#da0000";
@@ -192,6 +193,34 @@ const DRAW: Record<string, (g: G, w: number, h: number) => void> = {
     g.fillStyle = "#fbfbf7";
     g.fillRect(w * 0.22, h * 0.7, w * 0.56, 10);
     g.fillRect(w * 0.7, h * 0.66, 8, 26);
+  },
+  // Canada: red, white, red with a plain maple leaf shape
+  canada: (g, w, h) => {
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#d52b1e";
+    g.fillRect(0, 0, w / 4, h);
+    g.fillRect((w * 3) / 4, 0, w / 4, h);
+    const half: [number, number][] = [[0, -130], [28, -78], [62, -96], [50, -22], [88, -58], [98, -34], [136, -42], [118, -2], [140, 14], [74, 66], [82, 90], [8, 80], [10, 140]];
+    g.beginPath();
+    half.forEach(([x, y], i) => (i ? g.lineTo(w / 2 + x, h / 2 + y) : g.moveTo(w / 2 + x, h / 2 + y)));
+    [...half].reverse().forEach(([x, y]) => g.lineTo(w / 2 - x, h / 2 + y));
+    g.closePath();
+    g.fill();
+  },
+  // Algeria: green and white halves, a red crescent and star
+  algeria: (g, w, h) => {
+    g.fillStyle = "#006233";
+    g.fillRect(0, 0, w / 2, h);
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(w / 2, 0, w / 2, h);
+    g.fillStyle = "#d21034";
+    g.beginPath();
+    g.arc(w / 2, h / 2, 105, 0.62, Math.PI * 2 - 0.62);
+    g.arc(w / 2 + 34, h / 2, 82, Math.PI * 2 - 0.72, 0.72, true);
+    g.closePath();
+    g.fill();
+    star(g, w / 2 + 52, h / 2, 44, 17, Math.PI);
   },
   un: (g, w, h) => {
     g.fillStyle = "#5b92e5";
