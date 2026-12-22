@@ -30,7 +30,7 @@ export type MapP = {
   tags?: { text: string; xy: [number, number]; at: number; size?: number; inv?: boolean }[];
   slug: string;
 };
-export const mapShot = (m: MapP) => (u: number, t: number, dur: number): Shot => {
+export const mapShot = (m: MapP, tall = false) => (u: number, t: number, dur: number): Shot => {
   const S = m.sheet === "world" ? WORLD : GULF;
   const f = at(S, m.center[0], m.center[1]);
   const lk = m.look ? at(S, m.look[0], m.look[1]) : f;
@@ -95,7 +95,7 @@ export const mapShot = (m: MapP) => (u: number, t: number, dur: number): Shot =>
         {(m.tags ?? []).map((x, i) => (
           <Tag key={i} x={x.xy[0]} y={x.xy[1]} text={x.text} k={(u - x.at) / 0.3} size={x.size ?? 30} inv={x.inv} />
         ))}
-        <Slug text={m.slug} />
+        <Slug text={m.slug} tall={tall} />
       </>
     ),
   };

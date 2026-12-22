@@ -30,6 +30,19 @@ const crescent = (g: G, x: number, y: number, r: number, bg: string, fg = "#fbfb
 };
 
 const DRAW: Record<string, (g: G, w: number, h: number) => void> = {
+  // Ottoman Empire 1844-1922: red, a white crescent and star
+  ottoman: (g, w, h) => {
+    g.fillStyle = "#c8102e";
+    g.fillRect(0, 0, w, h);
+    crescent(g, w * 0.4, h / 2, h * 0.27, "#c8102e");
+    g.fillStyle = "#fbfbf7";
+    star(g, w * 0.62, h / 2, h * 0.13, h * 0.055, Math.PI);
+  },
+  // the plain red banner of the 1917 revolution (the Soviet state flag came later)
+  red: (g, w, h) => {
+    g.fillStyle = "#b3141a";
+    g.fillRect(0, 0, w, h);
+  },
   // Iraq 1963-1991: red, white, black, three green stars
   iraq: (g, w, h) => {
     bands(g, w, h, ["#d8262c", "#fbfbf7", "#1a1a1e"]);

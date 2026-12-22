@@ -88,10 +88,18 @@ const STAGE: Record<string, Preset> = {
   two: { k: [P([0.3, 0.95, 5.8], [0.55, 1.3, -0.1], 31, 2), P([0.6, 1.0, 5.1], [0.55, 1.32, -0.1], 30, 0)], focus: [0.5, 1.35, -0.1], blur: 1.3 },
   closeR: { k: [P([0.55, 1.0, 3.0], [1.5, 1.5, -0.2], 28, 7), P([0.75, 1.05, 2.6], [1.5, 1.52, -0.2], 27, 4)], focus: [1.5, 1.45, -0.2], blur: 2.6 },
 };
+const STAGE9 = (ax: number, bx: number): Record<string, Preset> => ({
+  wide: { k: [P([ax - 1.3, 0.9, 6.2], [ax, 1.45, 0], 42, 4), P([ax - 0.3, 0.95, 5.4], [ax, 1.5, 0], 41, 1)], focus: [ax, 1.4, 0], blur: 1.4 },
+  close: { k: [P([ax + 0.7, 1.1, 3.8], [ax, 1.35, 0], 40, -5), P([ax + 0.45, 1.15, 3.3], [ax, 1.38, 0], 38, -3)], focus: [ax, 1.45, 0], blur: 2.0 },
+  low: { k: [P([ax - 0.9, 0.4, 4.6], [ax, 1.5, 0], 42, 6), P([ax - 0.6, 0.45, 4.0], [ax, 1.5, 0], 40, 3)], focus: [ax, 1.4, 0], blur: 1.8 },
+  two: { k: [P([0.3, 1.0, 6.7], [0, 1.4, -0.1], 42, 2), P([0.1, 1.05, 6.0], [0, 1.4, -0.1], 41, 0)], focus: [0, 1.35, -0.1], blur: 1.2 },
+  closeR: { k: [P([bx - 0.7, 1.1, 3.6], [bx, 1.35, -0.2], 40, 5), P([bx - 0.45, 1.15, 3.1], [bx, 1.38, -0.2], 38, 3)], focus: [bx, 1.45, -0.2], blur: 2.0 },
+});
 export type StageP = { a: Act; b?: Act; wall?: string; floor?: string; light?: string; glyph?: { ch: string; at: number; sink?: [number, number]; color?: string }; stamp?: StampP; cams?: CamCuts };
-export const stage = (p: StageP) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
+export const stage = (p: StageP, tall = false) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
   const hits = p.stamp ? [p.stamp.at + 0.05] : [];
-  const s = shoot(STAGE, p.cams ?? [[0, "wide"]], u, dur, t, 0.005, hits.map((h) => [h, 0.012] as [number, number]));
+  const ax = tall ? (p.b ? -0.55 : 0) : -0.3, bx = tall ? 0.62 : 1.5;
+  const s = shoot(tall ? STAGE9(ax, bx) : STAGE, p.cams ?? [[0, "wide"]], u, dur, t, 0.005, hits.map((h) => [h, 0.012] as [number, number]));
   const A = act(reg, p.a, u, t, 1, hits);
   const Bc = p.b ? act(reg, p.b, u, t, 5, hits) : null;
   const g = p.glyph;
@@ -111,18 +119,19 @@ export const stage = (p: StageP) => (u: number, t: number, reg: Reg, dur: number
         <Shafts from={[-0.3, 5.2, -0.8]} to={[-0.3, 0.1, -1.0]} w={2.6} color={light} op={0.1} n={3} />
         {g && !p.b ? (
           <>
-            <pointLight position={[1.5, 1.6, -0.6]} color={g.color ?? "#f2c23a"} intensity={gk * 5} distance={4} decay={2} />
-            <Glyph ch={g.ch} p={[1.5, mix(1.55, 0.95, sink) + 0.05 * Math.sin(u * 2.2), -1.0]} h={2.3} k={gk} color={g.color} rot={mix(-0.1, 0.32, sink) + 0.05 * Math.sin(u * 1.6)} />
+            {/* 9:16: the glyph hangs above the head instead of beside it */}
+            <pointLight position={tall ? [0, 2.9, -0.6] : [1.5, 1.6, -0.6]} color={g.color ?? "#f2c23a"} intensity={gk * 5} distance={4} decay={2} />
+            <Glyph ch={g.ch} p={[tall ? 0 : 1.5, (tall ? mix(3.0, 2.7, sink) : mix(1.55, 0.95, sink)) + 0.05 * Math.sin(u * 2.2), -1.0]} h={tall ? 1.6 : 2.3} k={gk} color={g.color} rot={mix(-0.1, 0.32, sink) + 0.05 * Math.sin(u * 1.6)} />
           </>
         ) : null}
         {Bc ? (
           <>
             <pointLight position={[1.9, 2.2, 1.4]} color="#9fb4ff" intensity={8} distance={5} decay={2} />
-            <Cutout sprite={Bc.sprite} p={[1.5, 0, -0.2]} h={p.b!.h ?? 2.0} cam={s.cam.pos} lit flip squash={Bc.squash} tilt={-Bc.tilt} hop={Bc.hop} />
+            <Cutout sprite={Bc.sprite} p={[bx, 0, -0.2]} h={p.b!.h ?? 2.0} cam={s.cam.pos} lit flip squash={Bc.squash} tilt={-Bc.tilt} hop={Bc.hop} />
           </>
         ) : null}
-        <Cutout sprite={A.sprite} p={[-0.3, 0, 0]} h={p.a.h ?? 2.0} cam={s.cam.pos} lit flip={p.a.flip} squash={A.squash} tilt={A.tilt} hop={A.hop} />
-        {p.stamp && !(p.stamp.out !== undefined && u >= p.stamp.out) ? <Stamp text={p.stamp.text} p={p.stamp.p ?? [0.75, 1.15, 0.7]} w={p.stamp.w ?? 1.0} k={(u - p.stamp.at) / 0.25} yaw={p.stamp.yaw ?? -0.15} roll={p.stamp.roll ?? -0.1} /> : null}
+        <Cutout sprite={A.sprite} p={[ax, 0, 0]} h={p.a.h ?? 2.0} cam={s.cam.pos} lit flip={p.a.flip} squash={A.squash} tilt={A.tilt} hop={A.hop} />
+        {p.stamp && !(p.stamp.out !== undefined && u >= p.stamp.out) ? <Stamp text={p.stamp.text} p={p.stamp.p ?? (tall ? [0, 0.5, 0.8] : [0.75, 1.15, 0.7])} w={p.stamp.w ?? 1.0} k={(u - p.stamp.at) / 0.25} yaw={p.stamp.yaw ?? -0.15} roll={p.stamp.roll ?? -0.1} /> : null}
       </>
     ),
   };
@@ -143,11 +152,19 @@ const OFFICE: Record<string, Preset> = {
   down: { k: [P([-2.5, 2.35, 3.7], [-0.1, 1.5, -0.3], 32, 5), P([-2.0, 2.15, 3.2], [-0.05, 1.5, -0.35], 30, 2)], focus: [-0.4, 1.0, 0.3], blur: 2.2 },
   room: { k: [P([0.2, 0.95, 5.9], [0.75, 1.3, -0.3], 30, -3), P([0.7, 1.0, 5.3], [0.8, 1.32, -0.3], 29, -1)], focus: [0.6, 1.4, -0.2], blur: 1.3 },
 };
+const OFFICE9: Record<string, Preset> = {
+  wide: { k: [P([-0.8, 1.2, 6.2], [0, 1.6, -0.5], 42, 3), P([-0.3, 1.15, 5.4], [0, 1.6, -0.5], 41, 1)], focus: [0, 1.5, -0.5], blur: 1.2 },
+  ots: { k: [P([1.4, 1.1, 3.4], [0, 1.6, -0.7], 40, -5), P([1.1, 1.15, 2.9], [0, 1.62, -0.7], 38, -3)], focus: HEAD_O, blur: 2.0 },
+  otsL: { k: [P([-1.4, 1.1, 3.4], [0, 1.6, -0.7], 40, 5), P([-1.1, 1.15, 2.9], [0, 1.62, -0.7], 38, 3)], focus: HEAD_O, blur: 2.0 },
+  low: { k: [P([-0.6, 0.95, 3.2], HEAD_O, 40, -5), P([-0.3, 1.0, 2.7], HEAD_O, 38, -2)], focus: HEAD_O, blur: 1.8 },
+  push: { k: [P([-0.4, 1.3, 6.0], [0, 1.6, -0.6], 42, 2), P([-0.15, 1.35, 4.3], [0, 1.6, -0.6], 40, 0)], focus: [0, 1.5, -0.6], blur: 1.2 },
+  crane: { k: [P([0.3, 1.5, 4.4], [0, 1.6, -0.5], 41, 2), P([0.7, 3.4, 6.6], [0, 1.3, -0.4], 40, 0)], focus: [0, 1.4, -0.6], blur: 1.2 },
+};
 export type Visitor = Act & { side: "L" | "R"; enter?: number };
 export type OfficeP = { a: Act; flag: string; wall?: string; visitors?: Visitor[]; bills?: [number, number]; cash?: [number, number]; phone?: [number, number][]; stamp?: StampP; papers?: boolean; tv?: string; cams?: CamCuts };
-export const office = (p: OfficeP) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
+export const office = (p: OfficeP, tall = false) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
   const hits = [...(p.stamp ? [p.stamp.at + 0.05] : [])];
-  const s = shoot(OFFICE, p.cams ?? [[0, "wide"]], u, dur, t, 0.005, hits.map((h) => [h, 0.014] as [number, number]));
+  const s = shoot(tall ? OFFICE9 : OFFICE, p.cams ?? [[0, "wide"]], u, dur, t, 0.005, hits.map((h) => [h, 0.014] as [number, number]));
   const A = act(reg, p.a, u, t, 1, hits);
   const ring = (p.phone ?? []).reduce((a, [s0, e0]) => Math.max(a, cl((u - s0) * 8) * cl((e0 - u) * 8)), 0);
   const nb = p.bills ? Math.floor(ease((u - p.bills[0]) / (p.bills[1] - p.bills[0])) * 14) : 0;
@@ -161,8 +178,8 @@ export const office = (p: OfficeP) => (u: number, t: number, reg: Reg, dur: numb
         <M g={boxG(12, 5, 0.2)} c={p.wall ?? "#8a7a62"} tex="plaster" p={[0, 2.5, -1.6]} />
         <M g={boxG(0.2, 5, 8)} c="#7a6c58" tex="plaster" p={[3.3, 2.5, 0]} />
         <M g={boxG(0.2, 5, 8)} c="#6a5c4c" tex="plaster" p={[-3.9, 2.5, 0]} />
-        <mesh position={[-0.2, 2.0, -1.48]} receiveShadow userData={{ outline: false }}>
-          <planeGeometry args={[3.4, 2.0]} />
+        <mesh position={tall ? [0, 3.1, -1.48] : [-0.2, 2.0, -1.48]} receiveShadow userData={{ outline: false }}>
+          <planeGeometry args={tall ? [2.5, 1.45] : [3.4, 2.0]} />
           <meshLambertMaterial map={flag(p.flag)} />
         </mesh>
         <group position={[3.18, 2.1, -0.35]} rotation={[0, -Math.PI / 2, 0]}>
@@ -192,12 +209,13 @@ export const office = (p: OfficeP) => (u: number, t: number, reg: Reg, dur: numb
         <Cutout sprite={A.sprite} p={LP} h={p.a.h ?? 2.3} cam={s.cam.pos} shadow={false} lit squash={A.squash} tilt={A.tilt} hop={A.hop} />
         {(p.visitors ?? []).map((v, i) => {
           const V = act(reg, v, u, t, 3 + i, hits);
-          let x = v.side === "L" ? -1.85 : 1.9;
+          const near = tall ? 0.95 : 1.85;
+          let x = v.side === "L" ? -near : tall ? near : 1.9;
           let step = 0;
           if (v.enter !== undefined) {
             if (u < v.enter - 0.05) return null;
             const w = ease((u - v.enter) / 0.7);
-            x = v.side === "L" ? mix(-4.0, -1.85, w) : mix(3.9, 1.85, w);
+            x = v.side === "L" ? mix(-4.0, -near, w) : mix(3.9, near, w);
             step = w > 0 && w < 1 ? 0.05 * Math.abs(Math.sin((u - v.enter) * Math.PI * 4.2)) : 0;
           }
           const z = v.side === "L" ? 0.55 : 0.75;
@@ -208,7 +226,7 @@ export const office = (p: OfficeP) => (u: number, t: number, reg: Reg, dur: numb
             </React.Fragment>
           );
         })}
-        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? [-0.55, 1.62, 0.55]} w={p.stamp.w ?? 0.9} k={(u - p.stamp.at) / 0.22} yaw={p.stamp.yaw ?? 0.35} roll={p.stamp.roll ?? -0.1} /> : null}
+        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? (tall ? [0, 0.55, 0.95] : [-0.55, 1.62, 0.55])} w={p.stamp.w ?? (tall ? 1.3 : 0.9)} k={(u - p.stamp.at) / 0.22} yaw={p.stamp.yaw ?? (tall ? 0 : 0.35)} roll={p.stamp.roll ?? -0.1} /> : null}
         {p.stamp ? <pointLight position={[1.0, 1.9, 1.3]} color="#ff5040" intensity={u > p.stamp.at ? 5 : 0} distance={4} decay={2} /> : null}
       </>
     ),
@@ -225,11 +243,20 @@ const DUO: Record<string, Preset> = {
   closeR: { k: [P([0.35, 0.7, 2.7], HR, 29, 6), P([0.75, 0.82, 2.25], HR, 27, 3)], focus: HR, blur: 2.0 },
   crane: { k: [P([0.3, 1.2, 4.2], [0, 1.25, 0], 30, 1), P([0.2, 2.5, 6.4], [0, 1.1, 0], 30, 0)], focus: [0, 1.3, 0], blur: 1.4 },
 };
+const DX9 = 0.68, HL9: V3 = [-DX9, 1.4, 0], HR9: V3 = [DX9, 1.4, 0];
+const DUO9: Record<string, Preset> = {
+  arc: { k: [P([-2.6, 1.4, 5.2], [0, 1.45, 0], 43, 4), P([-1.2, 1.15, 6.0], [0, 1.45, 0], 42, 2), P([0.4, 1.0, 6.1], [0, 1.45, 0], 41, 0)], focus: [0, 1.35, 0], blur: 1.3 },
+  two: { k: [P([0, 0.8, 6.3], [0, 1.45, 0], 42, -2), P([0.3, 0.85, 5.7], [0, 1.45, 0], 41, 0)], focus: [0, 1.35, 0], blur: 1.2 },
+  closeL: { k: [P([-0.05, 0.85, 3.5], HL9, 40, -5), P([-0.35, 0.95, 3.0], HL9, 38, -2)], focus: HL9, blur: 1.8 },
+  closeR: { k: [P([0.05, 0.85, 3.5], HR9, 40, 5), P([0.35, 0.95, 3.0], HR9, 38, 2)], focus: HR9, blur: 1.8 },
+  crane: { k: [P([0.3, 1.2, 5.2], [0, 1.45, 0], 41, 1), P([0.2, 2.6, 7.2], [0, 1.3, 0], 40, 0)], focus: [0, 1.3, 0], blur: 1.2 },
+};
 export type Side = Act & { wall: string; flag?: string; light?: string };
 export type DuoP = { L: Side; R: Side; stamp?: StampP; cams?: CamCuts };
-export const duo = (p: DuoP) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
+export const duo = (p: DuoP, tall = false) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
   const hits = p.stamp ? [p.stamp.at + 0.05] : [];
-  const s = shoot(DUO, p.cams ?? [[0, "arc"]], u, dur, t, 0.005, hits.map((h) => [h, 0.012] as [number, number]));
+  const s = shoot(tall ? DUO9 : DUO, p.cams ?? [[0, "arc"]], u, dur, t, 0.005, hits.map((h) => [h, 0.012] as [number, number]));
+  const dx = tall ? DX9 : 1.3, fx = tall ? 1.04 : 2.2, fy = tall ? 3.1 : 2.9;
   const A = act(reg, p.L, u, t, 5, hits), Bc = act(reg, p.R, u, t, 6, hits);
   return {
     ...s,
@@ -241,15 +268,15 @@ export const duo = (p: DuoP) => (u: number, t: number, reg: Reg, dur: number): S
         <M g={boxG(7, 6, 0.2)} c={p.L.wall} tex="plaster" p={[-3.5, 3, -1.8]} />
         <M g={boxG(7, 6, 0.2)} c={p.R.wall} tex="plaster" p={[3.5, 3, -1.81]} />
         <M g={boxG(0.12, 6, 0.26)} c="#0c0a12" p={[0, 3, -1.75]} />
-        {p.L.flag ? <WallFlag tex={flag(p.L.flag)} p={[-2.2, 2.9, -1.66]} roll={0.05} /> : null}
-        {p.R.flag ? <WallFlag tex={flag(p.R.flag)} p={[2.2, 2.9, -1.66]} roll={-0.05} /> : null}
+        {p.L.flag ? <WallFlag tex={flag(p.L.flag)} p={[-fx, fy, -1.66]} roll={tall ? 0 : 0.05} /> : null}
+        {p.R.flag ? <WallFlag tex={flag(p.R.flag)} p={[fx, fy, -1.66]} roll={tall ? 0 : -0.05} /> : null}
         <pointLight position={[-1.6, 3.4, 1.2]} color={p.L.light ?? "#9fb8ff"} intensity={16} distance={7} decay={2} />
         <pointLight position={[1.6, 3.4, 1.2]} color={p.R.light ?? "#ff9a70"} intensity={16} distance={7} decay={2} />
         <Shafts from={[-1.5, 5, -0.7]} to={[-1.3, 0.1, -0.9]} w={2.2} color={p.L.light ?? "#8fb0ff"} op={0.09} n={3} />
         <Shafts from={[1.5, 5, -0.7]} to={[1.3, 0.1, -0.9]} w={2.2} color={p.R.light ?? "#ff9a70"} op={0.09} n={3} />
-        <Cutout sprite={A.sprite} p={[-1.3, 0, 0]} h={p.L.h ?? 1.9} cam={s.cam.pos} lit squash={A.squash} tilt={A.tilt} hop={A.hop} />
-        <Cutout sprite={Bc.sprite} p={[1.3, 0, 0]} h={p.R.h ?? 1.9} cam={s.cam.pos} lit flip squash={Bc.squash} tilt={-Bc.tilt} hop={Bc.hop} />
-        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? [0, 0.9, 0.9]} w={p.stamp.w ?? 1.3} k={(u - p.stamp.at) / 0.25} yaw={p.stamp.yaw ?? 0} roll={p.stamp.roll ?? -0.08} /> : null}
+        <Cutout sprite={A.sprite} p={[-dx, 0, 0]} h={p.L.h ?? 1.9} cam={s.cam.pos} lit squash={A.squash} tilt={A.tilt} hop={A.hop} />
+        <Cutout sprite={Bc.sprite} p={[dx, 0, 0]} h={p.R.h ?? 1.9} cam={s.cam.pos} lit flip squash={Bc.squash} tilt={-Bc.tilt} hop={Bc.hop} />
+        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? (tall ? [0, 0.5, 0.9] : [0, 0.9, 0.9])} w={p.stamp.w ?? 1.3} k={(u - p.stamp.at) / 0.25} yaw={p.stamp.yaw ?? 0} roll={p.stamp.roll ?? -0.08} /> : null}
       </>
     ),
   };
@@ -263,10 +290,17 @@ const HALL: Record<string, Preset> = {
   wide: { k: [P([-0.6, 1.5, 6.6], [0, 1.3, -0.6], 31, 2), P([0.2, 1.4, 5.8], [0, 1.3, -0.6], 30, 0)], focus: [0, 1.3, -0.6], blur: 1.2 },
   close: { k: [P([0.35, 1.25, 2.2], [0, 1.62, -0.6], 29, -5), P([0.2, 1.3, 1.9], [0, 1.65, -0.6], 27, -3)], focus: [0, 1.6, -0.6], blur: 2.4 },
 };
+// 9:16: the middle delegate stands behind and above the other two
+const HALL9: Record<string, Preset> = {
+  wide: { k: [P([-0.5, 1.5, 6.9], [0, 1.6, -0.6], 41, 2), P([0.2, 1.45, 6.0], [0, 1.6, -0.6], 40, 0)], focus: [0, 1.5, -0.6], blur: 1.2 },
+  low: { k: [P([0.35, 0.6, 5.4], [0, 1.5, -0.5], 42, -4), P([0.1, 0.65, 4.6], [0, 1.5, -0.5], 41, -1)], focus: [0, 1.4, -0.6], blur: 1.4 },
+  close: { k: [P([0.35, 1.6, 3.1], [0, 1.9, -1.2], 38, -4), P([0.2, 1.65, 2.7], [0, 1.92, -1.2], 36, -2)], focus: [0, 1.9, -1.2], blur: 1.8 },
+};
+const SEATS9: V3[] = [[-0.74, 0.05, -0.6], [0, 0.55, -1.3], [0.74, 0.05, -0.6]];
 export type HallP = { acts: [Act, Act, Act]; wall?: string; flag?: string; emblem?: string; desk?: string; stamp?: StampP; cams?: CamCuts };
-export const hall = (p: HallP) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
+export const hall = (p: HallP, tall = false) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
   const hits = p.stamp ? [p.stamp.at + 0.03] : [];
-  const s = shoot(HALL, p.cams ?? [[0, "wide"]], u, dur, t, 0.006, hits.map((h) => [h, 0.014] as [number, number]));
+  const s = shoot(tall ? HALL9 : HALL, p.cams ?? [[0, "wide"]], u, dur, t, 0.006, hits.map((h) => [h, 0.014] as [number, number]));
   const acts = p.acts.map((a, i) => act(reg, a, u, t + i, 2 + i, hits));
   const em = p.emblem ?? "#4f7fd0";
   return {
@@ -281,24 +315,24 @@ export const hall = (p: HallP) => (u: number, t: number, reg: Reg, dur: number):
           <M key={x} g={cylG(0.22, 0.24, 6, 20)} c="#8f8a80" p={[x, 3, -2.0]} />
         ))}
         {p.flag ? (
-          <mesh position={[0, 3.25, -2.28]} userData={{ outline: false }}>
+          <mesh position={[0, tall ? 3.75 : 3.25, -2.28]} userData={{ outline: false }}>
             <planeGeometry args={[2.4, 1.4]} />
             <meshLambertMaterial map={flag(p.flag)} />
           </mesh>
         ) : (
-          <mesh geometry={sphG(0.8, 28)} material={coreMat(em, 0.9)} position={[0, 3.2, -2.3]} scale={[1, 1, 0.1]} userData={{ outline: false }} />
+          <mesh geometry={sphG(0.8, 28)} material={coreMat(em, 0.9)} position={[0, tall ? 3.75 : 3.2, -2.3]} scale={[1, 1, 0.1]} userData={{ outline: false }} />
         )}
         <pointLight position={[0, 3.2, -1.4]} color={em} intensity={9} distance={7} decay={2} />
         <Shafts from={[0, 5.2, -1.6]} to={[0, 0.4, -1.3]} w={4.6} color="#8fb0ff" op={0.07} n={3} />
         {p.acts.map((a, i) => (
-          <Cutout key={i} sprite={acts[i].sprite} p={[(i - 1) * 1.5, 0.05, -0.6]} h={a.h ?? 2.0} cam={s.cam.pos} lit shadow={false} flip={a.flip ?? i === 2} squash={acts[i].squash} tilt={i === 2 ? -acts[i].tilt : acts[i].tilt} hop={acts[i].hop} />
+          <Cutout key={i} sprite={acts[i].sprite} p={tall ? SEATS9[i] : [(i - 1) * 1.5, 0.05, -0.6]} h={a.h ?? 2.0} cam={s.cam.pos} lit shadow={false} flip={a.flip ?? i === 2} squash={acts[i].squash} tilt={i === 2 ? -acts[i].tilt : acts[i].tilt} hop={acts[i].hop} />
         ))}
         <M g={boxG(5.2, 0.62, 0.7)} c={p.desk ?? "#3a2a22"} tex="wood" p={[0, 0.31, 0.15]} />
         <M g={boxG(5.4, 0.08, 0.9)} c="#4a3426" tex="wood" p={[0, 0.66, 0.15]} />
-        <DeskLamp p={[-2.2, 0.7, 0.2]} yaw={0.3} power={6} />
-        <DeskLamp p={[2.2, 0.7, 0.2]} yaw={2.8} power={6} />
+        <DeskLamp p={[tall ? -1.3 : -2.2, 0.7, 0.2]} yaw={0.3} power={6} />
+        <DeskLamp p={[tall ? 1.3 : 2.2, 0.7, 0.2]} yaw={2.8} power={6} />
         <pointLight position={[0, 2.2, 2.6]} color="#ffd2a0" intensity={8} distance={6} decay={2} />
-        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? [0.45, 0.55, 0.9]} w={p.stamp.w ?? 1.1} k={(u - p.stamp.at) / 0.25} roll={p.stamp.roll ?? -0.06} /> : null}
+        {p.stamp ? <Stamp text={p.stamp.text} p={p.stamp.p ?? (tall ? [0, 0.36, 0.9] : [0.45, 0.55, 0.9])} w={p.stamp.w ?? 1.1} k={(u - p.stamp.at) / 0.25} roll={p.stamp.roll ?? -0.06} /> : null}
       </>
     ),
   };
@@ -511,9 +545,15 @@ const CROWD: Record<string, Preset> = {
   high: { k: [P([0.2, 3.6, 6.8], [0, 0.9, -0.5], 32, 0), P([-0.2, 3.1, 5.8], [0, 0.9, -0.5], 31, 1)], focus: [0, 0.9, -0.4], blur: 1.2 },
   pump: { k: [P([2.4, 1.0, 3.2], [1.7, 1.3, -0.8], 30, -5), P([2.1, 1.05, 2.8], [1.7, 1.35, -0.8], 29, -3)], focus: [1.7, 1.3, -0.8], blur: 2.2 },
 };
+// 9:16: keep the people within x = -1 .. 1 and use z for a second row
+const CROWD9: Record<string, Preset> = {
+  wide: { k: [P([-0.5, 1.3, 7.2], [0, 1.6, -0.5], 41, 2), P([0.3, 1.25, 6.2], [0, 1.6, -0.5], 40, 0)], focus: [0, 1.3, -0.3], blur: 1.2 },
+  low: { k: [P([-1.0, 0.45, 5.2], [0, 1.6, -0.4], 42, 6), P([-0.6, 0.5, 4.5], [0, 1.6, -0.4], 41, 3)], focus: [0, 1.4, -0.2], blur: 1.5 },
+  push: { k: [P([0.4, 1.5, 6.6], [0, 1.6, -0.5], 41, -2), P([0.15, 1.45, 4.6], [0, 1.55, -0.4], 40, 0)], focus: [0, 1.4, -0.3], blur: 1.3 },
+};
 export type CrowdP = { people: (Act & { x: number; z?: number })[]; banner?: string; wall?: string; light?: string; pump?: { x: number; sign: string }; fire?: boolean; cams?: CamCuts };
-export const crowd = (p: CrowdP) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
-  const s = shoot(CROWD, p.cams ?? [[0, "wide"]], u, dur, t, 0.006);
+export const crowd = (p: CrowdP, tall = false) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
+  const s = shoot(tall ? CROWD9 : CROWD, p.cams ?? [[0, "wide"]], u, dur, t, 0.006);
   const light = p.light ?? "#ffb070";
   return {
     ...s,
@@ -523,12 +563,12 @@ export const crowd = (p: CrowdP) => (u: number, t: number, reg: Reg, dur: number
       <>
         <M g={boxG(18, 0.1, 12)} c="#3a3438" tex="stone" p={[0, -0.05, 0]} />
         <M g={boxG(18, 7, 0.2)} c={p.wall ?? "#4a3a36"} tex="plaster" p={[0, 3.5, -2.6]} />
-        {[-4.5, -2.2, 2.2, 4.5].map((x) => (
-          <group key={x} position={[x, 2.9, -2.45]}>
+        {(tall ? [-1.15, 1.15] : [-4.5, -2.2, 2.2, 4.5]).map((x) => (
+          <group key={x} position={[x, tall ? 4.3 : 2.9, -2.45]}>
             <Window p={[0, 0, 0]} w={1.0} h={1.4} />
           </group>
         ))}
-        {p.banner ? <Board text={p.banner} p={[0, 2.74, -2.35]} w={3.2} h={0.62} bg="#efe6cf" fg="#b3141a" /> : null}
+        {p.banner ? <Board text={p.banner} p={[0, tall ? 3.05 : 2.74, -2.35]} w={tall ? 2.7 : 3.2} h={0.62} bg="#efe6cf" fg="#b3141a" /> : null}
         <pointLight position={[-1.5, 3.6, 1.8]} color={light} intensity={20} distance={9} decay={2} castShadow />
         <pointLight position={[2.5, 2.6, 1.0]} color="#7f9cff" intensity={8} distance={7} decay={2} />
         <Shafts from={[-1.2, 5.4, -1.2]} to={[-0.8, 0.1, -1.4]} w={3.4} color={light} op={0.08} n={3} />

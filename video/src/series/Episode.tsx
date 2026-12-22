@@ -26,9 +26,10 @@ export type ShotDef =
   | (CharBase & { type: "table"; p: TableP })
   | (CharBase & { type: "crowd"; p: CrowdP })
   | { a: number; type: "map"; p: MapP };
-export type Episode = { id: string; title: string; len: number; cast: Record<string, Record<string, unknown>>; shots: ShotDef[] };
+/** tall: 1080x1920 with its own cameras and no letterbox (episode 8 on); map strips and tags are then placed in that frame */
+export type Episode = { tall?: boolean; id: string; title: string; len: number; cast: Record<string, Record<string, unknown>>; shots: ShotDef[] };
 
-const BUILD: Record<string, (p: never) => (u: number, t: number, reg: Reg, dur: number) => SceneOut> = {
+const BUILD: Record<string, (p: never, tall?: boolean) => (u: number, t: number, reg: Reg, dur: number) => SceneOut> = {
   stage: stage as never,
   office: office as never,
   duo: duo as never,
@@ -42,13 +43,14 @@ const ease = (x: number) => {
   return t * t * (3 - 2 * t);
 };
 
-const Credit: React.FC = () => (
-  <div style={{ position: "absolute", right: 120, bottom: 140, font: '700 18px "Courier New", Courier, monospace', letterSpacing: "0.08em", color: "rgba(243,236,220,.55)", textShadow: "0 2px 8px rgba(0,0,0,.9)" }}>
+const Credit: React.FC<{ tall?: boolean }> = ({ tall }) => (
+  <div style={{ position: "absolute", ...(tall ? { left: 70, bottom: 380 } : { right: 120, bottom: 140 }), font: '700 18px "Courier New", Courier, monospace', letterSpacing: "0.08em", color: "rgba(243,236,220,.55)", textShadow: "0 2px 8px rgba(0,0,0,.9)" }}>
     {"Map imagery \u00A9 Esri, Maxar, Earthstar Geographics"}
   </div>
 );
 
 export const EpisodeFilm: React.FC<{ ep: Episode }> = ({ ep }) => {
+  const W = ep.tall ? 1080 : 1920, H = ep.tall ? 1920 : 1080;
   const fonts = useFonts();
   const sheets = useSheets([GULF, WORLD]);
   const f = useCurrentFrame();
@@ -62,7 +64,7 @@ export const EpisodeFilm: React.FC<{ ep: Episode }> = ({ ep }) => {
   Object.assign(CAST, ep.cast);
   const { sh, reg } = React.useMemo(() => {
     const reg: Reg = {};
-    const sh = sd.type === "map" ? null : BUILD[sd.type](sd.p as never)(u, t, reg, end - sd.a);
+    const sh = sd.type === "map" ? null : BUILD[sd.type](sd.p as never, ep.tall)(u, t, reg, end - sd.a);
     return { sh, reg };
   }, [f]);
   const live = useLiveSprites(reg);
@@ -73,25 +75,25 @@ export const EpisodeFilm: React.FC<{ ep: Episode }> = ({ ep }) => {
       <AbsoluteFill style={{ opacity: fade }}>
         {sd.type !== "map" && sh ? (
           <>
-            <View key={i} mood={sh.mood} cam={sh.cam} t={t} focus={sh.focus} blur={sh.blur} sky={false} width={1920} height={1080}>
+            <View key={i} mood={sh.mood} cam={sh.cam} t={t} focus={sh.focus} blur={sh.blur} sky={false} width={W} height={H}>
               {sh.scene}
               <Redraw ver={live.ver} done={live.done} />
             </View>
             {/* a chart's close-up fills the corner with its own caption, so the slug stays with the opening set-up */}
-            {sd.type === "chart" && u >= (sd.p.cams?.[1]?.[0] ?? Infinity) ? null : <Slug text={sd.slug} />}
+            {sd.type === "chart" && u >= (sd.p.cams?.[1]?.[0] ?? Infinity) ? null : <Slug text={sd.slug} tall={ep.tall} />}
             {(sd.lts ?? []).map((l, j, all) => (
               // the old line is gone before the next one types on
-              <LowerThird key={j} title={l.title} slug={l.slug} u={u} at={l.at} out={Math.min(l.out, all[j + 1] ? all[j + 1].at - 0.3 : Infinity)} />
+              <LowerThird key={j} title={l.title} slug={l.slug} tall={ep.tall} u={u} at={l.at} out={Math.min(l.out, all[j + 1] ? all[j + 1].at - 0.3 : Infinity)} />
             ))}
           </>
         ) : sd.type === "map" ? (
           <>
-            <MapFrame sh={mapShot(sd.p)(u, s, end - sd.a)} id={i} />
-            <Credit />
+            <MapFrame sh={mapShot(sd.p, ep.tall)(u, s, end - sd.a)} id={i} w={W} h={H} />
+            <Credit tall={ep.tall} />
           </>
         ) : null}
       </AbsoluteFill>
-      <Bars />
+      {ep.tall ? null : <Bars />}
     </AbsoluteFill>
   );
 };

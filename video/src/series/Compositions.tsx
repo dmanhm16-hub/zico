@@ -9,7 +9,7 @@ const Film: React.FC<{ id: string }> = ({ id }) => <EpisodeFilm ep={EPISODES.fin
 export const SeriesCompositions: React.FC = () => (
   <>
     {EPISODES.map((e) => (
-      <Composition key={e.id} id={`EP-${e.id.replace(/_/g, "-")}`} component={Film} durationInFrames={Math.round(e.len * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{ id: e.id }} />
+      <Composition key={e.id} id={`EP-${e.id.replace(/_/g, "-")}`} component={Film} durationInFrames={Math.round(e.len * FPS)} fps={FPS} width={e.tall ? 1080 : 1920} height={e.tall ? 1920 : 1080} defaultProps={{ id: e.id }} />
     ))}
   </>
 );

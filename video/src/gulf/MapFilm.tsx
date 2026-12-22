@@ -58,9 +58,9 @@ export const drift = (c: Cam, t: number, amp: number): Cam => {
   const n = (a: number, b: number, p: number) => Math.sin(t * a + p) * 0.6 + Math.sin(t * b + p * 1.7) * 0.4;
   return { ...c, look: [c.look[0] + n(0.9, 1.9, 1) * amp * d, c.look[1], c.look[2] + n(0.8, 2.1, 3) * amp * d], roll: (c.roll ?? 0) + n(0.6, 1.3, 5) * amp * 20 };
 };
-const setCam = (c: THREE.PerspectiveCamera, cam: Cam) => {
+const setCam = (c: THREE.PerspectiveCamera, cam: Cam, w = W, h = H) => {
   c.fov = cam.fov;
-  c.aspect = W / H;
+  c.aspect = w / h;
   c.near = 0.05;
   c.far = 500;
   c.position.set(...cam.pos);
@@ -70,21 +70,21 @@ const setCam = (c: THREE.PerspectiveCamera, cam: Cam) => {
   c.updateProjectionMatrix();
   c.updateMatrixWorld(true);
 };
-export const CamSet: React.FC<{ cam: Cam }> = ({ cam }) => {
+export const CamSet: React.FC<{ cam: Cam; w?: number; h?: number }> = ({ cam, w = W, h = H }) => {
   const { camera } = useThree();
-  setCam(camera as THREE.PerspectiveCamera, cam);
+  setCam(camera as THREE.PerspectiveCamera, cam, w, h);
   return null;
 };
 /** screen position (px) of a point on the terrain, and its distance scale (1 at the look point) */
-export const projector = (cam: Cam) => {
+export const projector = (cam: Cam, w = W, h = H) => {
   const c = new THREE.PerspectiveCamera();
-  setCam(c, cam);
+  setCam(c, cam, w, h);
   const d0 = new THREE.Vector3(...cam.pos).distanceTo(new THREE.Vector3(...cam.look));
   return (p: V3) => {
     const v = new THREE.Vector3(...p);
     const dist = v.distanceTo(c.position);
     v.project(c);
-    return { x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H, s: d0 / dist, ok: v.z < 1 };
+    return { x: (v.x * 0.5 + 0.5) * w, y: (-v.y * 0.5 + 0.5) * h, s: d0 / dist, ok: v.z < 1 };
   };
 };
 export type Proj = ReturnType<typeof projector>;
@@ -239,12 +239,12 @@ export const Words: React.FC<{ x: number; y: number; words: [string, number, boo
 
 // ------------------------------------------------------------------ the frame: graded terrain + drawn layers + type
 export type Shot = { sheet: Sheet; cam: Cam; wash: string; washK: number; filter: string; svg: (P: Proj) => React.ReactNode; html: (P: Proj) => React.ReactNode };
-export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
-  const P = projector(sh.cam);
+export const Frame: React.FC<{ sh: Shot; id: number; w?: number; h?: number }> = ({ sh, id, w = W, h = H }) => {
+  const P = projector(sh.cam, w, h);
   return (
     <AbsoluteFill style={{ background: "#050406" }}>
-      <ThreeCanvas key={id} width={W} height={H} flat style={{ position: "absolute", inset: 0, filter: sh.filter }}>
-        <CamSet cam={sh.cam} />
+      <ThreeCanvas key={id} width={w} height={h} flat style={{ position: "absolute", inset: 0, filter: sh.filter }}>
+        <CamSet cam={sh.cam} w={w} h={h} />
         {sh.sheet === GULF ? <Terrain s={WORLD} o={GULF} y={-0.02} /> : null}
         <Terrain s={sh.sheet} />
       </ThreeCanvas>
@@ -252,7 +252,7 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
       <AbsoluteFill style={{ background: sh.wash, mixBlendMode: "multiply", opacity: sh.washK }} />
       {/* tilt-shift: the far and near bands fall out of focus */}
       <AbsoluteFill style={{ backdropFilter: "blur(7px)", WebkitMaskImage: "linear-gradient(to bottom, #000 0%, #000 12%, transparent 34%, transparent 70%, #000 92%, #000 100%)", maskImage: "linear-gradient(to bottom, #000 0%, #000 12%, transparent 34%, transparent 70%, #000 92%, #000 100%)" }} />
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+      <svg width={w} height={h} style={{ position: "absolute", inset: 0 }}>
         <defs>
           <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
             <feGaussianBlur stdDeviation="7" />
@@ -268,8 +268,8 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
 export const Header: React.FC<{ text: string; k: number }> = ({ text, k }) => (
   <div style={{ position: "absolute", left: 120, top: 176, font: `italic 700 50px ${SERIF}`, color: IVORY, opacity: ease(k), letterSpacing: "0.02em", textShadow: "0 4px 22px rgba(0,0,0,.9)", transform: `translateY(${(1 - ease(k)) * -12}px)` }}>{text}</div>
 );
-export const Slug: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", right: 120, top: 164, font: '700 25px "Courier New", Courier, monospace', letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
+export const Slug: React.FC<{ text: string; tall?: boolean }> = ({ text, tall }) => (
+  <div style={{ position: "absolute", ...(tall ? { left: 70, top: 230, background: "rgba(8,6,10,.62)", padding: "7px 14px 5px" } : { right: 120, top: 164 }), font: '700 25px "Courier New", Courier, monospace', letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
 );
 export const CHARCOAL = "grayscale(0.9) contrast(1.35) brightness(1.05)";
 export const BLOOD = "grayscale(0.55) contrast(1.22) brightness(0.86)";

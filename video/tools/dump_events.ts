@@ -19,6 +19,6 @@ for (const ep of EPISODES) {
     if (p.glyph) pops.push(s.a + p.glyph.at);
     if (p.bills) for (let k = 0; k < 14; k++) bills.push(s.a + p.bills[0] + (k / 14) * (p.bills[1] - p.bills[0]) * 0.9 + 0.17);
   });
-  out[ep.id] = { len: ep.len, cuts, lts, stamps, pops, bills };
+  out[ep.id] = { len: ep.len, tall: !!ep.tall, cuts, lts, stamps, pops, bills };
 }
 console.log(JSON.stringify(out, null, 1));

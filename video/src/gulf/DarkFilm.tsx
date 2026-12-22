@@ -149,16 +149,17 @@ export const perform = (reg: Reg, who: string, beats: Beat[], u: number, t: numb
 const SERIF = 'Georgia, "Times New Roman", serif';
 const TYPE = '"Courier New", Courier, monospace';
 /** lower third: a thin rule that draws on, a serif title in tracked capitals, and a typewritten slug under it */
-export const LowerThird: React.FC<{ title: string; slug: string; u: number; at: number; out: number }> = ({ title, slug, u, at, out }) => {
+/** tall: the 9:16 placing, above the strip that phone apps cover with their own buttons and captions */
+export const LowerThird: React.FC<{ title: string; slug: string; u: number; at: number; out: number; tall?: boolean }> = ({ title, slug, u, at, out, tall }) => {
   const a = u - at;
   if (a < 0 || u > out + 0.3) return null;
   const fade = 1 - ease((u - out) / 0.3);
   const typed = slug.slice(0, Math.floor(cl((a - 0.45) / 0.9) * slug.length));
   const cursor = a > 0.45 && Math.floor(a * 3) % 2 === 0 && typed.length < slug.length;
   return (
-    <div style={{ position: "absolute", left: 120, bottom: 196, opacity: fade, textShadow: "0 3px 14px rgba(0,0,0,.85)" }}>
+    <div style={{ position: "absolute", ...(tall ? { left: 70, bottom: 430, width: 860 } : { left: 120, bottom: 196 }), opacity: fade, textShadow: "0 3px 14px rgba(0,0,0,.85)" }}>
       <div style={{ height: 3, width: 620 * ease(a / 0.45), background: "#d9b25a", marginBottom: 16 }} />
-      <div style={{ font: `700 50px ${SERIF}`, letterSpacing: "0.16em", color: "#f3ecdc", textTransform: "uppercase", opacity: ease((a - 0.15) / 0.4), transform: `translateY(${(1 - ease((a - 0.15) / 0.4)) * 14}px)` }}>{title}</div>
+      <div style={{ font: `700 ${tall ? 58 : 50}px ${SERIF}`, letterSpacing: tall ? "0.1em" : "0.16em", lineHeight: tall ? 1.12 : undefined, color: "#f3ecdc", textTransform: "uppercase", opacity: ease((a - 0.15) / 0.4), transform: `translateY(${(1 - ease((a - 0.15) / 0.4)) * 14}px)` }}>{title}</div>
       <div style={{ font: `700 32px ${TYPE}`, letterSpacing: "0.1em", color: "#d9b25a", marginTop: 10, height: 34 }}>
         {typed}
         {cursor ? "\u2588" : ""}
@@ -167,8 +168,8 @@ export const LowerThird: React.FC<{ title: string; slug: string; u: number; at: 
   );
 };
 /** a small archive slug in the corner (reel and date), as on documentary footage */
-export const Slug: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", right: 120, top: 164, font: `700 25px ${TYPE}`, letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 0 5px #000, 0 0 12px #000, 0 2px 14px #000" }}>{text}</div>
+export const Slug: React.FC<{ text: string; tall?: boolean }> = ({ text, tall }) => (
+  <div style={{ position: "absolute", ...(tall ? { left: 70, top: 230, background: "rgba(8,6,10,.62)", padding: "7px 14px 5px" } : { right: 120, top: 164 }), font: `700 25px ${TYPE}`, letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 0 5px #000, 0 0 12px #000, 0 2px 14px #000" }}>{text}</div>
 );
 /** a country name printed on the map in tracked serif capitals */
 const MapName: React.FC<{ text: string; p: V3; w: number; color?: string }> = ({ text, p, w, color = "#4a2a2c" }) => (
