@@ -61,10 +61,10 @@ export const QUINCY: Episode = {
     { a: c[11], type: "outdoor", slug: "ARCHIVE 07 // USS QUINCY",
       p: { set: "deck", flag: "usa",
         people: [
-          { who: "fdr", x: -0.62, z: 0, chair: true, beats: B("hold smug yaw=0.4", [0.5, "point smug talk wag=6"], [2.6, "hold smug nod"], [r(12, 11, 0.4), "point smug talk"]) },
-          { who: "ibnSaud", x: 0.72, z: -0.7, flip: true, beats: B("idle neutral yaw=0.4", [1.5, "spread shocked dur=0.4"], [2.3, "hold smug nod"], [r(12, 11, 0.7), "cheer smug talk"]) },
+          { who: "fdr", x: -0.56, z: 0, chair: true, beats: B("hold smug yaw=0.4", [0.5, "point smug talk wag=6"], [2.6, "hold smug nod"], [r(12, 11, 0.4), "point smug talk"]) },
+          { who: "ibnSaud", x: 0.6, z: -0.1, flip: true, beats: B("idle neutral yaw=0.4", [1.5, "spread shocked dur=0.4"], [2.3, "hold smug nod"], [r(12, 11, 0.7), "cheer smug talk"]) },
         ],
-        gift: { x: 0.5, z: 0.65, at: 1.35 },
+        gift: { x: 0.42, z: 0.85, at: 1.35 },
         plane: [r(12, 11, 0.1), r(12, 11, 2.6)], cams: [[0, "wide"], [r(12, 11, 0), "up"]] } },
     // "But on one question, they could not agree."
     { a: c[13], type: "duo", slug: "ARCHIVE 08 // ONE QUESTION",
@@ -117,7 +117,7 @@ export const QUINCY: Episode = {
     { a: c[24], type: "outdoor", slug: "ARCHIVE 16 // FEBRUARY 1945",
       p: { set: "deck", flag: "usa",
         people: [
-          { who: "fdr", x: -0.6, z: 0, chair: true, beats: B("idle smug yaw=0.4", [r(25, 24, -0.1), "point smug talk"], [r(25, 24, 1.2), "hold smug nod"]) },
+          { who: "fdr", x: -0.56, z: 0, chair: true, beats: B("idle smug yaw=0.4", [r(25, 24, -0.1), "point smug talk"], [r(25, 24, 1.2), "hold smug nod"]) },
           { who: "ibnSaud", x: 0.62, z: -0.1, flip: true, beats: B("idle smug yaw=0.4", [r(25, 24, 0.1), "hold smug nod"], [r(25, 24, 1.4), "hips smug"]) },
         ],
         cams: [[0, "push"]] } },

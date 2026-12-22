@@ -65,7 +65,7 @@ const Wheelchair: React.FC<{ p: V3; yaw?: number; k?: number }> = ({ p, yaw = 0.
   </group>
 );
 const Plane: React.FC<{ p: V3; t: number }> = ({ p, t }) => (
-  <group position={p} rotation={[0.28, -0.35, 0.06 + 0.02 * Math.sin(t * 2)]}>
+  <group position={p} rotation={[0.62, -0.35, 0.06 + 0.02 * Math.sin(t * 2)]}>
     <M g={cylG(0.26, 0.3, 2.3, 20)} c="#c4c8d0" r={[0, 0, Math.PI / 2]} />
     <M g={sphG(0.3, 20)} c="#c4c8d0" p={[1.15, 0, 0]} s={[1.3, 1, 1]} />
     <M g={cylG(0.06, 0.26, 0.9, 20)} c="#c4c8d0" p={[-1.58, 0.04, 0]} r={[0, 0, Math.PI / 2]} />
@@ -90,7 +90,8 @@ const Tent: React.FC<{ z: number }> = ({ z }) => {
     <group position={[0, 0, z]}>
       <mesh geometry={TRI} material={coreMat("#8a5a2c", 0.55)} position={[0, 0, -0.85]} userData={{ outline: false }} />
       {[-1, 1].map((s) => <M key={s} g={boxG(len, 0.05, 1.9)} c="#d8c8a4" tex="plaster" p={[(s * w) / 2, h / 2, 0]} r={[0, 0, -s * ang]} />)}
-      <M g={cylG(0.035, 0.035, 3.05, 10)} c="#4a3020" p={[0, 1.5, 0.96]} />
+      {/* only the top of the pole: a full one would stand in front of the face */}
+      <M g={cylG(0.035, 0.035, 0.45, 10)} c="#4a3020" p={[0, 2.85, 0.96]} />
       <M g={sphG(0.07, 12)} c="#d9b24a" p={[0, 3.06, 0.96]} />
       <M g={boxG(2.3, 0.03, 1.8)} c="#8a2226" p={[0, 0.02, 0.4]} />
       <pointLight position={[0, 1.7, -0.1]} color="#ffb060" intensity={9} distance={4} decay={2} />
@@ -118,7 +119,7 @@ const Derrick: React.FC<{ u: number; gush?: number }> = ({ u, gush }) => {
       {g > 0 ? (
         <>
           <M g={cylG(0.13, 0.17, 1, 14)} c="#0d0b10" p={[0, (g * 5.0) / 2, 0]} s={[1, g * 5.0, 1]} />
-          {Array.from({ length: 26 }, (_, i) => {
+          {Array.from({ length: 44 }, (_, i) => {
             const life = ((u * 0.9 + i * 0.137) % 1 + 1) % 1, dir = i * 2.399, r = 0.15 + life * (0.7 + 0.5 * ((i * 0.37) % 1));
             return <M key={i} g={sphG(0.14, 10)} c="#0d0b10" p={[Math.cos(dir) * r, 5.0 * g + 0.5 * Math.sin(life * Math.PI) - 1.6 * life * life, Math.sin(dir) * r * 0.6]} s={(1.15 - life * 0.6) * g} />;
           })}
@@ -196,7 +197,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
           </>
         ) : (
           <>
-            <M g={boxG(60, 0.1, 44)} c="#b98a54" tex="stone" p={[0, -0.05, -14]} />
+            <M g={boxG(60, 0.1, 44)} c="#b98a54" tex="plaster" p={[0, -0.05, -14]} />
             {([[-4.5, -9, 4.2], [4.2, -11, 5], [-0.5, -15, 7]] as V3[]).map(([x, z, r], i) => <M key={i} g={sphG(1, 32)} c="#9a6c40" p={[x, -0.3, z]} s={[r, 1.2, 2]} />)}
             <Derrick u={u} gush={p.gush} />
           </>
@@ -207,8 +208,8 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
         <pointLight position={[0, 3.6, -2.4]} color="#8fa6ff" intensity={8} distance={7} decay={2} />
         <Shafts from={[-1.2, 5.6, -1.6]} to={[-0.6, 0.1, -1.8]} w={2.6} color={warm} op={0.05} n={3} />
         {p.plane && pl > 0 && pl < 1 ? <Plane p={[mix(-5.2, 5.2, pl), 4.1 + 0.25 * pl, -4.5]} t={t} /> : null}
-        {(p.sheep ?? []).map((q, i) => <Sheep key={i} p={q} yaw={i % 2 ? Math.PI - 0.35 : -0.3} t={t} seed={i} />)}
-        {p.gift ? <Wheelchair p={[p.gift.x, 0, p.gift.z ?? 0.1]} yaw={-0.55} k={ease((u - p.gift.at) / 0.35) * (1 + 0.12 * Math.sin(Math.PI * cl((u - p.gift.at) / 0.5)))} /> : null}
+        {(p.sheep ?? []).map((q, i) => <Sheep key={i} p={q} yaw={i % 2 ? Math.PI + 0.35 : -0.35} t={t} seed={i} />)}
+        {p.gift ? <Wheelchair p={[p.gift.x, 0, p.gift.z ?? 0.1]} yaw={-0.55} k={0.66 * ease((u - p.gift.at) / 0.35) * (1 + 0.12 * Math.sin(Math.PI * cl((u - p.gift.at) / 0.5)))} /> : null}
         {p.people.map((m, i) => {
           const A = act(reg, m, u, t, 2 + i, hits);
           const z = m.z ?? 0;
@@ -216,7 +217,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
             <React.Fragment key={i}>
               {m.chair ? (
                 <>
-                  <Wheelchair p={[m.x, 0, z - 0.12]} yaw={m.flip ? -0.4 : 0.4} />
+                  <Wheelchair p={[m.x, 0, z - 0.12]} yaw={m.flip ? -0.4 : 0.4} k={0.9} />
                   {/* a dark blanket over the knees */}
                   <M g={boxG(0.74, 0.46, 0.34)} c="#27304e" tex="plaster" p={[m.x, 0.4, z + 0.24]} r={[-0.18, m.flip ? -0.25 : 0.25, 0]} />
                 </>
