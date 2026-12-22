@@ -77,7 +77,8 @@ export const EpisodeFilm: React.FC<{ ep: Episode }> = ({ ep }) => {
               {sh.scene}
               <Redraw ver={live.ver} done={live.done} />
             </View>
-            <Slug text={sd.slug} />
+            {/* a chart's close-up fills the corner with its own caption, so the slug stays with the opening set-up */}
+            {sd.type === "chart" && u >= (sd.p.cams?.[1]?.[0] ?? Infinity) ? null : <Slug text={sd.slug} />}
             {(sd.lts ?? []).map((l, j, all) => (
               // the old line is gone before the next one types on
               <LowerThird key={j} title={l.title} slug={l.slug} u={u} at={l.at} out={Math.min(l.out, all[j + 1] ? all[j + 1].at - 0.3 : Infinity)} />

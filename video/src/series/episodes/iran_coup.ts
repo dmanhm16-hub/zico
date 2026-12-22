@@ -30,7 +30,7 @@ export const IRAN_COUP: Episode = {
         stamp: { text: "OVERTHROWN", at: 4.2, ...BESIDE },
         cams: [[0, "push"], [3.4, "low"]],
       } },
-    { a: c[1], type: "duo", slug: "ARCHIVE 02 // LANGLEY -- LONDON",
+    { a: c[1], type: "duo", slug: "ARCHIVE 02 // LANGLEY \u2013 LONDON",
       p: {
         L: { who: "kermit", wall: US, flag: "usa", beats: B("hold smug yaw=0.45", [0.6, "hold smug talk nod"]) },
         R: { who: "diplomatUK", wall: UK, flag: "uk", beats: B("hips smug yaw=0.45", [1.2, "hold smug nod"]) },
@@ -159,7 +159,7 @@ export const IRAN_COUP: Episode = {
         cams: [[0, "wide"]],
       } },
     // "London considered an invasion, but Washington said no."
-    { a: c[23], type: "duo", slug: "ARCHIVE 17 // LONDON -- WASHINGTON",
+    { a: c[23], type: "duo", slug: "ARCHIVE 17 // LONDON \u2013 WASHINGTON",
       p: {
         L: { who: "eden", wall: UK, flag: "uk", beats: B("hips angry yaw=0.45", [0.3, "point angry talk wag"], [2.4, "idle weary"]) },
         R: { who: "diplomatUS", wall: US, flag: "usa", beats: B("idle suspicious yaw=0.45", [1.7, "point neutral talk"], [2.6, "hips neutral"]) },
@@ -343,7 +343,7 @@ export const IRAN_COUP: Episode = {
       } },
     // "The Shah ruled for another twenty-five years, with American weapons, and a feared secret police."
     { a: c[52], type: "office", slug: "ARCHIVE 37 // THE SHAH'S IRAN",
-      lts: [{ title: "The Shah's Iran", slug: "1953 -- 1979", at: 0.3, out: 2.2 }, { title: "SAVAK", slug: "SECRET POLICE, FOUNDED 1957", at: 3.7, out: 5.4 }],
+      lts: [{ title: "The Shah's Iran", slug: "1953 \u2013 1979", at: 0.3, out: 2.2 }, { title: "SAVAK", slug: "SECRET POLICE, FOUNDED 1957", at: 3.7, out: 5.4 }],
       p: {
         a: { who: "shah", beats: B("hips smug yaw=0.3", [0.7, "hold smug talk"], [r(53, 52, 0.2), "point smug talk"]) },
         visitors: [{ who: "officer", side: "R", enter: r(53, 52, 0.7), beats: B("hips suspicious yaw=0.4", [r(53, 52, 1.7), "point angry"]) }],

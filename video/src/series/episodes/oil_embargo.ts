@@ -72,7 +72,7 @@ export const OIL_EMBARGO: Episode = {
       slug: "ARCHIVE 05 // BAGHDAD, 1960" } },
     // "Iran, Iraq, Kuwait, Saudi Arabia and Venezuela founded OPEC."
     { a: c[8], type: "hall", slug: "ARCHIVE 05 // BAGHDAD, 1960",
-      lts: [{ title: "OPEC is founded", slug: "FIVE PRODUCERS -- SEPTEMBER 1960", at: 0.3, out: 4.2 }],
+      lts: [{ title: "OPEC is founded", slug: "FIVE PRODUCERS \u2013 SEPTEMBER 1960", at: 0.3, out: 4.2 }],
       p: {
         acts: [
           { who: "officer", beats: B("hips neutral yaw=0.3", [0.4, "hold smug nod"]) },
@@ -302,7 +302,7 @@ export const OIL_EMBARGO: Episode = {
     // ---------------------------------------------------------------- daily life
     // "In America, drivers sat for hours in lines that stretched around the block. Stations hung out signs: no gas."
     { a: c[43], type: "crowd", slug: "ARCHIVE 28 // AMERICA",
-      lts: [{ title: "Gas lines", slug: "WINTER 1973 -- 74", at: 0.4, out: 4.3 }],
+      lts: [{ title: "Gas lines", slug: "WINTER 1973 \u2013 74", at: 0.4, out: 4.3 }],
       p: {
         pump: { x: 2.2, sign: "NO GAS" }, wall: "#2a2a30",
         people: [
@@ -411,7 +411,7 @@ export const OIL_EMBARGO: Episode = {
     { a: c[59], type: "map", p: {
       sheet: "world", center: [19, 38], look: [22, 36], from: { h: 13.4, back: 14.0, side: -0.4, fov: 34, roll: -2 }, to: { h: 16, back: 16.8, side: 0.4, fov: 36, roll: 0 },
       rings: [{ p: [50.5, 26.5], r: 1.6, at: 0.3 }, { p: [50.5, 26.5], r: 2.4, at: 0.7 }],
-      strips: [{ text: "OCTOBER 1973 -- MARCH 1974", xy: [960, 320], at: 0.4, size: 46 }],
+      strips: [{ text: "OCTOBER 1973 \u2013 MARCH 1974", xy: [960, 320], at: 0.4, size: 46 }],
       slug: "ARCHIVE 40 // FIVE MONTHS" } },
     // "Oil was no longer just a fuel. It was power."
     { a: c[60], type: "duo", slug: "ARCHIVE 41 // THE LESSON",
