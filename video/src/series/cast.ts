@@ -65,6 +65,12 @@ export const PEOPLE: Record<string, Ch> = {
   rebel2: { hair: "none", hat: "ghutra", facial: "big", hairColor: "#2a2018", outfit: robe("#e0d6c0", "#8a6a3a") },
   rebel3: { hair: "none", hat: "ghutra", facial: "moustache", hairColor: "#4a3a2a", outfit: robe("#3a3a3e", "#c8322c") },
   italian: { hair: "sides", hairColor: "#c8c2b8", facial: "walrus", outfit: suit("#3a3a36", "#1f8a4c") },
+  ibnSaud: { hair: "none", hat: "ghutra", beard: true, facial: "big", hairColor: "#2a2220", outfit: robe("#5a4030", "#d9b24a") },
+  fdr: { hair: "side", hairColor: "#a8a29a", glasses: true, outfit: suit("#2c3a5e", "#c8322c") },
+  sailor: { hair: "short", hairColor: "#6a4a2a", hat: "cap", hatColor: "#f0ece4", outfit: uniform("#26365e", "#e8e4dc") },
+  sailor2: { hair: "side", hairColor: "#3a241a", hat: "cap", hatColor: "#f0ece4", outfit: uniform("#2e4270", "#e8e4dc") },
+  driller: { hair: "short", hairColor: "#8a5a2a", facial: "moustache", hat: "helmet", hatColor: "#c8a03a", outfit: { type: "hoodie", color: "#6a5a44", accent: "#e8e4dc" } },
+  driller2: { hair: "curly", hairColor: "#3a2a1a", hat: "helmet", hatColor: "#a8a8b0", outfit: { type: "hoodie", color: "#4a5a6a", accent: "#e8e4dc" } },
   // types
   officer: { hair: "short", hairColor: "#2a2420", facial: "moustache", hat: "cap", hatColor: "#3a4a3a", outfit: uniform("#4a5a3a") },
   officer2: { hair: "short", hairColor: "#4a3a2a", hat: "cap", hatColor: "#3a4a3a", outfit: uniform("#3f4f36") },

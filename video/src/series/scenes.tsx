@@ -23,20 +23,20 @@ export type CamCuts = [number, string][];
 /** out: the stamp is gone from this time on (before a cut that would crop it) */
 export type StampP = { text: string; at: number; out?: number; p?: V3; w?: number; yaw?: number; roll?: number };
 export type SceneOut = { cam: Cam; mood: typeof NOIR; focus: V3; blur: number; scene: React.ReactNode; hits: number[] };
-type Pose = { pos: V3; look: V3; fov: number; roll: number };
-type Preset = { k: Pose[]; focus: V3 | ((u: number) => V3); blur: number };
+export type Pose = { pos: V3; look: V3; fov: number; roll: number };
+export type Preset = { k: Pose[]; focus: V3 | ((u: number) => V3); blur: number };
 
-const cl = (x: number) => Math.max(0, Math.min(1, x));
-const ease = (x: number) => {
+export const cl = (x: number) => Math.max(0, Math.min(1, x));
+export const ease = (x: number) => {
   const t = cl(x);
   return t * t * (3 - 2 * t);
 };
-const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+export const mix = (a: number, b: number, k: number) => a + (b - a) * k;
 const mixV = (a: V3, b: V3, k: number): V3 => [mix(a[0], b[0], k), mix(a[1], b[1], k), mix(a[2], b[2], k)];
-const P = (pos: V3, look: V3, fov: number, roll: number): Pose => ({ pos, look, fov, roll });
+export const P = (pos: V3, look: V3, fov: number, roll: number): Pose => ({ pos, look, fov, roll });
 
 /** the camera of the cut that is on at u: its keys are spread evenly over the cut's length */
-const shoot = (presets: Record<string, Preset>, cams: CamCuts, u: number, dur: number, t: number, amp: number, hits: [number, number][] = []) => {
+export const shoot = (presets: Record<string, Preset>, cams: CamCuts, u: number, dur: number, t: number, amp: number, hits: [number, number][] = []) => {
   let i = 0;
   while (i < cams.length - 1 && u >= cams[i + 1][0]) i++;
   const t0 = cams[i][0], t1 = i + 1 < cams.length ? cams[i + 1][0] : dur;
@@ -49,7 +49,7 @@ const shoot = (presets: Record<string, Preset>, cams: CamCuts, u: number, dur: n
   const focus = typeof pr.focus === "function" ? pr.focus(u - t0) : pr.focus;
   return { cam: handheld(cam, t, amp, hits, u), focus, blur: pr.blur };
 };
-const act = (reg: Reg, a: Act, u: number, t: number, seed: number, hits: number[] = []) => perform(reg, a.who, a.beats, u, t + seed, seed, hits);
+export const act = (reg: Reg, a: Act, u: number, t: number, seed: number, hits: number[] = []) => perform(reg, a.who, a.beats, u, t + seed, seed, hits);
 
 /** a sign or banner: text painted on a board */
 const Board: React.FC<{ text: string; p: V3; w: number; h: number; bg?: string; fg?: string; yaw?: number; font?: string }> = ({ text, p, w, h, bg = "#efe6cf", fg = "#1a1416", yaw = 0, font = '800 120px "Poppins", sans-serif' }) => (

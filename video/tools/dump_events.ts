@@ -14,9 +14,10 @@ for (const ep of EPISODES) {
       return;
     }
     for (const l of s.lts ?? []) lts.push(s.a + l.at);
-    const p = s.p as { stamp?: { at: number }; glyph?: { at: number }; bills?: [number, number] };
+    const p = s.p as { stamp?: { at: number }; glyph?: { at: number }; bills?: [number, number]; gift?: { at: number } };
     if (p.stamp) stamps.push(s.a + p.stamp.at);
     if (p.glyph) pops.push(s.a + p.glyph.at);
+    if (p.gift) pops.push(s.a + p.gift.at);
     if (p.bills) for (let k = 0; k < 14; k++) bills.push(s.a + p.bills[0] + (k / 14) * (p.bills[1] - p.bills[0]) * 0.9 + 0.17);
   });
   out[ep.id] = { len: ep.len, tall: !!ep.tall, cuts, lts, stamps, pops, bills };

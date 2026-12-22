@@ -12,6 +12,8 @@ import { Frame as MapFrame, GULF, WORLD, useSheets } from "../gulf/MapFilm";
 import { mapShot } from "./maps";
 import type { MapP } from "./maps";
 import { chart, crowd, duo, hall, office, stage, table } from "./scenes";
+import { outdoor } from "./outdoor";
+import type { OutdoorP } from "./outdoor";
 import type { ChartP, CrowdP, DuoP, HallP, OfficeP, SceneOut, StageP, TableP } from "./scenes";
 
 export const FPS = 30;
@@ -25,6 +27,7 @@ export type ShotDef =
   | (CharBase & { type: "chart"; p: ChartP })
   | (CharBase & { type: "table"; p: TableP })
   | (CharBase & { type: "crowd"; p: CrowdP })
+  | (CharBase & { type: "outdoor"; p: OutdoorP })
   | { a: number; type: "map"; p: MapP };
 /** tall: 1080x1920 with its own cameras and no letterbox (episode 8 on); map strips and tags are then placed in that frame */
 export type Episode = { tall?: boolean; id: string; title: string; len: number; cast: Record<string, Record<string, unknown>>; shots: ShotDef[] };
@@ -37,6 +40,7 @@ const BUILD: Record<string, (p: never, tall?: boolean) => (u: number, t: number,
   chart: chart as never,
   table: table as never,
   crowd: crowd as never,
+  outdoor: outdoor as never,
 };
 const ease = (x: number) => {
   const t = Math.max(0, Math.min(1, x));
