@@ -1,0 +1,738 @@
+{
+ "id": "ussr91",
+ "len": 68.1,
+ "tall": true,
+ "music": {
+  "hit": 57.52,
+  "beat": 27.32
+ },
+ "shots": [
+  {
+   "s": 0,
+   "slug": "ARCHIVE 01 // 1991",
+   "lts": [
+    [
+     "19 August 1991",
+     "TANKS IN MOSCOW",
+     0.5,
+     4.7
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 5,
+   "tank": "#5a6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true
+  },
+  {
+   "s": 5.29,
+   "type": "map",
+   "sheet": "crimea",
+   "f": [
+    35.0,
+    48.4
+   ],
+   "h": 2.4,
+   "wash": "night",
+   "slug": "ARCHIVE 02 // CRIMEA",
+   "keys": [
+    {
+     "t": 0,
+     "h": 3.0,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.89,
+     "h": 2.4,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ussr",
+     "color": "#e0262e",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      37.6,
+      55.75
+     ],
+     "text": "Moscow",
+     "at": 0.4,
+     "up": 60,
+     "size": 30
+    },
+    {
+     "p": [
+      33.75,
+      44.4
+     ],
+     "text": "Gorbachev",
+     "at": 2.8,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "LOCKED UP",
+     "at": 2.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 13.18,
+   "slug": "ARCHIVE 03 // THE REFORMER",
+   "lts": [
+    [
+     "Mikhail Gorbachev",
+     "TRIED TO SAVE THE UNION",
+     0.4,
+     4.23
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "gorbachev",
+   "flag": "ussr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "OPENNESS",
+    "REFORM"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 17.51,
+   "slug": "ARCHIVE 04 // THE ANGER",
+   "lts": [
+    [
+     "The people",
+     "EMPTY SHOPS, OLD CRIMES",
+     0.4,
+     4.05
+    ],
+    [
+     "And",
+     "INDEPENDENCE",
+     4.2,
+     5.93
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "muscoviteW",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "talk": true,
+       "yaw": 0.3,
+       "wag": 7
+      }
+     ]
+    },
+    {
+     "who": "muscovite",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "weary",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 23.54,
+   "slug": "ARCHIVE 05 // THE COUP",
+   "lts": [
+    [
+     "A new treaty",
+     "MORE POWER TO THE REPUBLICS",
+     0.4,
+     4.6
+    ],
+    [
+     "The hardliners",
+     "STRIKE",
+     5.58,
+     7.92
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     3.78
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "yanayev",
+    "polit1",
+    "polit2"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "suspicious",
+      "yaw": 0.35
+     },
+     {
+      "t": 4.78,
+      "dur": 0.6,
+      "pose": "point",
+      "expr": "angry",
+      "talk": true,
+      "wag": 7,
+      "yaw": 0.6
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "angry",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "ussr",
+   "wall": "#5a3a34"
+  },
+  {
+   "s": 31.56,
+   "slug": "ARCHIVE 06 // THE RESISTANCE",
+   "lts": [
+    [
+     "Boris Yeltsin",
+     "ON TOP OF A TANK",
+     0.6,
+     4.8
+    ],
+    [
+     "The crowd",
+     "MOST SOLDIERS HOLD FIRE",
+     6.8,
+     10.36
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 2,
+   "tank": "#5a6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "yeltsin",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "talk": true,
+       "yaw": 0.3,
+       "wag": 7
+      }
+     ]
+    },
+    {
+     "who": "muscovite",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "angry",
+       "wag": 6.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 42.02,
+   "slug": "ARCHIVE 07 // THE RETURN",
+   "lts": [
+    [
+     "Three days",
+     "THE COUP COLLAPSES",
+     0.2,
+     2.28
+    ],
+    [
+     "But",
+     "SO DOES HIS POWER",
+     2.43,
+     4.51
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "high",
+     2.23
+    ]
+   ],
+   "type": "office",
+   "who": "gorbachev",
+   "flag": "ussr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "weary",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.33,
+     "dur": 0.6,
+     "pose": "facepalm",
+     "expr": "sad",
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a3a34"
+  },
+  {
+   "s": 46.63,
+   "type": "map",
+   "sheet": "eurasia",
+   "f": [
+    66,
+    46
+   ],
+   "h": 15,
+   "wash": "blood",
+   "slug": "ARCHIVE 08 // THE REPUBLICS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 16,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.68,
+     "h": 15,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "ussrAll",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "lithuania",
+     "color": "#3f5fd0",
+     "op": 0.7,
+     "at": 0.3
+    },
+    {
+     "c": "latvia",
+     "color": "#3f5fd0",
+     "op": 0.7,
+     "at": 0.5
+    },
+    {
+     "c": "estonia",
+     "color": "#3f5fd0",
+     "op": 0.7,
+     "at": 0.7
+    },
+    {
+     "c": "ukraine",
+     "color": "#f2c23a",
+     "op": 0.7,
+     "at": 1.0
+    },
+    {
+     "c": "belarus",
+     "color": "#3f9a5a",
+     "op": 0.7,
+     "at": 1.3
+    },
+    {
+     "c": "georgia",
+     "color": "#f4f1ea",
+     "op": 0.6,
+     "at": 1.5
+    },
+    {
+     "c": "kazakhAll",
+     "color": "#3f5fd0",
+     "op": 0.5,
+     "at": 1.7
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      37.6,
+      55.75
+     ],
+     "text": "Moscow",
+     "at": 0.2,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "ONE BY ONE",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 50.31,
+   "slug": "ARCHIVE 09 // DECEMBER 1991",
+   "lts": [
+    [
+     "Russia, Ukraine, Belarus",
+     "THE UNION IS FINISHED",
+     0.5,
+     4.7
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "yeltsin",
+    "d2",
+    "d3"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hold",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "none",
+   "wall": "#3a4a3a",
+   "sign": [
+    "THE USSR",
+    "IS OVER"
+   ]
+  },
+  {
+   "s": 57.44,
+   "slug": "ARCHIVE 10 // THE LAST DAY",
+   "lts": [
+    [
+     "The Kremlin",
+     "THE RED FLAG COMES DOWN",
+     0.6,
+     4.8
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     3.0
+    ]
+   ],
+   "type": "podium",
+   "who": "gorbachev",
+   "flag": "ussr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "idle",
+     "expr": "sad",
+     "yaw": 0.35
+    }
+   ],
+   "screen": [
+    "25 DECEMBER 1991",
+    "RESIGNED"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 64.14,
+   "type": "map",
+   "sheet": "eurasia",
+   "f": [
+    66,
+    46
+   ],
+   "h": 16.5,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 11 // THE END",
+   "keys": [
+    {
+     "t": 0,
+     "h": 15.5,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 3.96,
+     "h": 16.5,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "russiaAll",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "ukraine",
+     "color": "#f2c23a",
+     "op": 0.55,
+     "at": 0
+    },
+    {
+     "c": "belarus",
+     "color": "#3f9a5a",
+     "op": 0.55,
+     "at": 0
+    },
+    {
+     "c": "kazakhAll",
+     "color": "#3f5fd0",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "uzbekistan",
+     "color": "#3f9a5a",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "turkmenistan",
+     "color": "#e07a2a",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "tajikistan",
+     "color": "#f2c23a",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "kyrgyzstan",
+     "color": "#f4f1ea",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "georgia",
+     "color": "#f4f1ea",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "armenia",
+     "color": "#e07a2a",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "azerbaijan",
+     "color": "#3f5fd0",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "moldova",
+     "color": "#3f5fd0",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "lithuania",
+     "color": "#3f5fd0",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "latvia",
+     "color": "#e07a2a",
+     "op": 0.6,
+     "at": 0
+    },
+    {
+     "c": "estonia",
+     "color": "#f2c23a",
+     "op": 0.6,
+     "at": 0
+    }
+   ],
+   "pins": [],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "15 COUNTRIES",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

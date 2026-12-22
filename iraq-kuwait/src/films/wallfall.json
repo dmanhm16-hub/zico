@@ -1,0 +1,692 @@
+{
+ "id": "wallfall",
+ "len": 61.73,
+ "tall": true,
+ "music": {
+  "hit": 45.49,
+  "beat": 28.82
+ },
+ "shots": [
+  {
+   "s": 0,
+   "slug": "ARCHIVE 01 // 1989",
+   "lts": [
+    [
+     "The mistake",
+     "THAT OPENED THE WALL",
+     4.35,
+     8.44
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     4.15
+    ]
+   ],
+   "type": "podium",
+   "who": "schabowski",
+   "flag": "gdr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "weary",
+     "yaw": 0.35
+    },
+    {
+     "t": 3.75,
+     "dur": 0.6,
+     "pose": "hold",
+     "expr": "shocked",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "9 NOVEMBER 1989",
+    "LIVE ON TV"
+   ],
+   "screenAt": 0.5
+  },
+  {
+   "s": 8.54,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    17.0,
+    50.0
+   ],
+   "h": 2.3,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 02 // THE CRACKS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.8,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 9.52,
+     "h": 2.3,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "gdr",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "poland",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "czechoslovakia",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "hungary",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0.0,
+     "to": "#3f9a5a",
+     "turn": 4.85
+    },
+    {
+     "c": "frg",
+     "color": "#3f5fd0",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "austria",
+     "color": "#f2c23a",
+     "op": 0.3,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      13.4,
+      52.52
+     ],
+     "text": "Berlin",
+     "at": 0.5,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      13.2,
+      51.4
+     ],
+     "b": [
+      18.6,
+      47.4
+     ],
+     "at": 5.25,
+     "dur": 1.2,
+     "lift": 0.12
+    },
+    {
+     "a": [
+      18.4,
+      47.3
+     ],
+     "b": [
+      11.8,
+      48.5
+     ],
+     "at": 6.65,
+     "dur": 1.2,
+     "lift": 0.12
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "EASTERN EUROPE",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "Hungary opens its border",
+     "at": 4.95,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 18.06,
+   "slug": "ARCHIVE 03 // THE MARCHES",
+   "lts": [
+    [
+     "Leipzig",
+     "HUGE CROWDS, WEEK AFTER WEEK",
+     0.2,
+     3.96
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.4
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "berliner",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "angry",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "berlinW",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 6.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 22.12,
+   "slug": "ARCHIVE 04 // MOSCOW",
+   "lts": [
+    [
+     "Mikhail Gorbachev",
+     "NO TANKS THIS TIME",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "push",
+     0
+    ],
+    [
+     "close",
+     2.8
+    ]
+   ],
+   "type": "office",
+   "who": "gorbachev",
+   "flag": "ussr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "stare",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "wall": "#5a3a34"
+  },
+  {
+   "s": 28.74,
+   "slug": "ARCHIVE 05 // THE GOVERNMENT",
+   "lts": [
+    [
+     "East Berlin",
+     "EASES THE TRAVEL RULES",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "hall",
+   "who": [
+    "politburo",
+    "d2",
+    "polit2"
+   ],
+   "beats": [
+    [
+     {
+      "t": -1,
+      "pose": "facepalm",
+      "expr": "weary",
+      "pitch": 0.4,
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "stare",
+      "yaw": 0.35
+     }
+    ],
+    [
+     {
+      "t": -1,
+      "pose": "hips",
+      "expr": "suspicious",
+      "yaw": 0.35
+     }
+    ]
+   ],
+   "flag": "gdr",
+   "wall": "#5a4a4a"
+  },
+  {
+   "s": 33.59,
+   "slug": "ARCHIVE 06 // THE SPOKESMAN",
+   "lts": [
+    [
+     "Gunter Schabowski",
+     "MISSED THE DETAILS",
+     0.4,
+     4.4
+    ]
+   ],
+   "cams": [
+    [
+     "close",
+     0
+    ]
+   ],
+   "type": "podium",
+   "who": "schabowski",
+   "flag": "gdr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "weary",
+     "yaw": 0.35
+    },
+    {
+     "t": 2.4,
+     "dur": 0.6,
+     "pose": "hold",
+     "expr": "suspicious",
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "TRAVEL RULES",
+    "NEW"
+   ],
+   "screenAt": 0.6
+  },
+  {
+   "s": 38.09,
+   "slug": "ARCHIVE 07 // THE QUESTION",
+   "lts": [
+    [
+     "A reporter",
+     "WHEN DOES IT START?",
+     0.2,
+     2.41
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "reporter",
+     "p": [
+      1.5,
+      0,
+      2.4
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "talk": true,
+       "yaw": 0.3,
+       "wag": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 40.6,
+   "slug": "ARCHIVE 08 // THE ANSWER",
+   "lts": [
+    [
+     "The answer",
+     "AS FAR AS HE KNOWS...",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "low",
+     0
+    ],
+    [
+     "wide",
+     3.0
+    ]
+   ],
+   "type": "podium",
+   "who": "schabowski",
+   "flag": "gdr",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hold",
+     "expr": "suspicious",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.8,
+     "dur": 0.6,
+     "pose": "hold",
+     "expr": "shocked",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "TRAVEL",
+    "RIGHT AWAY"
+   ],
+   "screenAt": 3.0
+  },
+  {
+   "s": 45.41,
+   "slug": "ARCHIVE 09 // THE GATES",
+   "lts": [
+    [
+     "The wall",
+     "CROWDS AT THE GATES",
+     0.2,
+     1.95
+    ],
+    [
+     "The guards",
+     "NO ORDERS",
+     2.1,
+     5.71
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.6
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "berliner",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 7.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "eGuard89",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "spread",
+       "expr": "shocked",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 51.22,
+   "slug": "ARCHIVE 10 // THE PARTY",
+   "lts": [
+    [
+     "The night",
+     "DANCING AND HAMMERS",
+     0.2,
+     3.52
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": false,
+   "town": true,
+   "troops": [
+    {
+     "who": "berliner",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "berlinW",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 6.0,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 54.84,
+   "type": "map",
+   "sheet": "europe",
+   "f": [
+    10.8,
+    51.3
+   ],
+   "h": 1.8,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 11 // AFTER 28 YEARS",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.89,
+     "h": 1.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "frg",
+     "color": "#3f5fd0",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "gdr",
+     "color": "#e0262e",
+     "op": 0.45,
+     "at": 0.0,
+     "to": "#3f5fd0",
+     "turn": 4.1
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      13.4,
+      52.52
+     ],
+     "text": "Berlin",
+     "at": 0.3,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "ONE CITY",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "One Germany: 3 October 1990",
+     "at": 4.1,
+     "size": 40
+    }
+   ]
+  }
+ ]
+}
