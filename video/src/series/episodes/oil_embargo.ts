@@ -10,7 +10,7 @@ const T = TIMING.oil_embargo, c = T.c;
 const r = (i: number, s: number, d = 0) => +(c[i] - c[s] + d).toFixed(2);
 const RED = "#c1272d", BLUE = "#1c2a55", INK = "#0c0c10";
 // a stamp beside the face in the office close-up
-const BESIDE = { p: [0.45, 1.45, 0.05] as [number, number, number], w: 0.7, yaw: 0.15 };
+const BESIDE = { p: [0.41, 1.45, 0.05] as [number, number, number], w: 0.6, yaw: 0.15 };
 
 export const OIL_EMBARGO: Episode = {
   id: "oil_embargo",
@@ -97,7 +97,7 @@ export const OIL_EMBARGO: Episode = {
       lts: [{ title: "1970", slug: "AMERICAN OIL PRODUCTION PEAKS", at: r(11, 10, 0.4), out: r(12, 10, 0.2) }],
       p: {
         a: { who: "nixon", beats: B("hips smug yaw=0.5", [r(11, 10, 0.3), "point smug yaw=0.7 talk"], [r(12, 10, 0.1), "spread shocked dur=0.6"]) },
-        title: "US CRUDE OIL PRODUCTION", points: [[0, 0.46], [0.22, 0.58], [0.44, 0.6], [0.65, 0.66], [0.87, 0.85], [1, 0.81]], draw: [0.5, r(12, 10, 0.2)], labels: ["1950", "1973"], color: "#b3141a", barrels: true, wall: "#2a241c",
+        title: "US CRUDE OIL PRODUCTION", points: [[0, 0.46], [0.22, 0.58], [0.44, 0.6], [0.65, 0.66], [0.87, 0.85], [1, 0.81]], draw: [0.5, r(12, 10, -0.5)], labels: ["1950", "1973"], color: "#b3141a", barrels: true, wall: "#2a241c",
         cams: [[0, "wide"], [r(12, 10, -0.05), "low"]],
       } },
     // "Every year, the United States bought more foreign oil."
@@ -163,7 +163,7 @@ export const OIL_EMBARGO: Episode = {
       p: {
         a: { who: "meir", beats: B("idle shocked yaw=0.3", [0.8, "facepalm weary pitch=0.4"], [2.1, "point angry talk"]) },
         flag: "israel", wall: "#3a4456", phone: [[0.1, 1.2], [2.0, 3.0]],
-        cams: [[0, "push"], [1.9, "side"]],
+        cams: [[0, "wide"], [1.9, "side"]],
       } },
     // "The Soviet Union was flying arms to Egypt and Syria."
     { a: c[22], type: "duo", slug: "ARCHIVE 15 // MOSCOW -- DAMASCUS",
@@ -202,11 +202,11 @@ export const OIL_EMBARGO: Episode = {
     // ---------------------------------------------------------------- the oil weapon
     // "On October 16th, the Gulf producers raised the price of oil by seventy percent."
     { a: c[27], type: "chart", slug: "ARCHIVE 19 // 16 OCTOBER 1973",
-      lts: [{ title: "Up 70 percent", slug: "POSTED PRICE, 16 OCTOBER 1973", at: 1.6, out: 5.0 }],
+      lts: [{ title: "Up 70 percent", slug: "POSTED PRICE, 16 OCTOBER 1973", at: 0.3, out: 2.5 }],
       p: {
         a: { who: "sheikh2", beats: B("hips smug yaw=0.5", [0.6, "point smug yaw=0.7 talk"], [3.6, "cheer happy wag"]) },
-        title: "OIL // DOLLARS PER BARREL", points: [[0, 0.23], [0.3, 0.23], [0.6, 0.23], [0.72, 0.39], [1, 0.39]], draw: [0.8, 3.6], labels: ["$3", "$5"], color: "#b3141a", barrels: true, wall: "#2a241c",
-        cams: [[0, "wide"], [2.4, "board"]],
+        title: "OIL // DOLLARS PER BARREL", points: [[0, 0.23], [0.3, 0.23], [0.6, 0.23], [0.72, 0.39], [1, 0.39]], draw: [0.8, 4.2], labels: ["$3", "$5"], color: "#b3141a", barrels: true, wall: "#2a241c",
+        cams: [[0, "wide"], [2.8, "board"]],
       } },
     // "The next day, Arab ministers agreed to cut production by five percent, and to keep cutting, month after month,"
     { a: c[28], type: "hall", slug: "ARCHIVE 20 // KUWAIT CITY",
@@ -292,7 +292,7 @@ export const OIL_EMBARGO: Episode = {
       } },
     // "On January 1st, 1974, a barrel hit eleven dollars and sixty-five cents: almost four times the price before the war."
     { a: c[41], type: "chart", slug: "ARCHIVE 27 // THE PRICE OF A BARREL",
-      lts: [{ title: "1 January 1974", slug: "$11.65 A BARREL", at: 0.4, out: 5.6 }],
+      lts: [{ title: "1 January 1974", slug: "$11.65 A BARREL", at: 0.4, out: 2.5 }],
       p: {
         a: { who: "diplomatUS", beats: B("hips neutral yaw=0.5", [0.6, "point suspicious yaw=0.7 head=4"], [3.6, "spread shocked dur=0.6"], [r(42, 41, 0.4), "facepalm weary pitch=0.5 dur=0.9"]) },
         title: "OIL // DOLLARS PER BARREL", points: [[0, 0.23], [0.3, 0.23], [0.42, 0.39], [0.8, 0.39], [0.9, 0.89], [1, 0.89]], draw: [0.6, 4.6], labels: ["$3", "$11.65"], color: "#b3141a", barrels: true, wall: "#2a241c",

@@ -23,7 +23,7 @@ export const PEOPLE: Record<string, Ch> = {
   faisal: { hair: "none", hat: "ghutra", facial: "moustache", hairColor: "#3a3a3e", outfit: robe("#2a2620") },
   nixon: { hair: "side", hairColor: "#3a3026", outfit: suit("#2a3a5a", "#c8322c") },
   kissinger: { hair: "curly", hairColor: "#6a5a4a", glasses: true, outfit: suit("#33363f", "#3a5a9a") },
-  meir: { hair: "bun", hairColor: "#a8a29a", outfit: suit("#4a4654", "#8a8a9a") },
+  meir: { hair: "long", hairColor: "#a8a29a", outfit: suit("#4a4654", "#8a8a9a") },
   dutch: { hair: "side", hairColor: "#c9a45a", glasses: true, outfit: suit("#3a4a5a", "#e07a20") },
   eisenhower: { hair: "none", hairColor: "#d8d2c8", outfit: suit("#4a4a52", "#2a3f7a") },
   sovietPaper: { hair: "sides", hairColor: "#8a8a90", outfit: suit("#4a4650", "#a82020"), prop: "paper" },
