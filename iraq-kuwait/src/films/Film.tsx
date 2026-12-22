@@ -13,7 +13,9 @@ import { SHEETS, mapLower, mapShot, sceneShot } from "./scenes";
 import type { MapSpec, Spec } from "./scenes";
 import { CAST_FILMS } from "./cast";
 
-export type FilmDef = { id: string; len: number; shots: Spec[] };
+import { FR, setTall } from "../gulf/format";
+
+export type FilmDef = { id: string; len: number; tall?: boolean; shots: Spec[] };
 import falklands from "./falklands.json";
 import crimea from "./crimea.json";
 import cuba from "./cuba.json";
@@ -46,6 +48,9 @@ import prague from "./prague.json";
 import tonkin from "./tonkin.json";
 import iraniraq from "./iraniraq.json";
 import georgia from "./georgia.json";
+import china79 from "./china79.json";
+import saigon75 from "./saigon75.json";
+import dienbienphu from "./dienbienphu.json";
 export const FILMS: Record<string, FilmDef> = {
   falklands: falklands as unknown as FilmDef,
   crimea: crimea as unknown as FilmDef,
@@ -79,11 +84,15 @@ export const FILMS: Record<string, FilmDef> = {
   tonkin: tonkin as unknown as FilmDef,
   iraniraq: iraniraq as unknown as FilmDef,
   georgia: georgia as unknown as FilmDef,
+  china79: china79 as unknown as FilmDef,
+  saigon75: saigon75 as unknown as FilmDef,
+  dienbienphu: dienbienphu as unknown as FilmDef,
 };
 export const filmFrames = (id: string) => Math.round(FILMS[id].len * 30);
 
 export const FilmPlayer: React.FC<{ film: string }> = ({ film }) => {
   const def = FILMS[film];
+  setTall(def.tall ?? false);
   const fonts = useFonts();
   const sheetIds = Array.from(new Set(def.shots.filter((s): s is MapSpec => s.type === "map").map((s) => s.sheet)));
   const sheets = useSheets([WORLD, ...sheetIds.map((k) => SHEETS[k]).filter((s) => s && s !== WORLD)]);
@@ -106,7 +115,7 @@ export const FilmPlayer: React.FC<{ film: string }> = ({ film }) => {
     <AbsoluteFill style={{ background: "#000" }}>
       {sh ? (
         <>
-          <View key={i} mood={sh.mood} cam={sh.cam} t={t} focus={sh.focus} blur={sh.blur} sky={false} width={1920} height={1080}>
+          <View key={i} mood={sh.mood} cam={sh.cam} t={t} focus={sh.focus} blur={sh.blur} sky={false} width={FR.W} height={FR.H}>
             {sh.scene}
             <Redraw ver={live.ver} done={live.done} />
           </View>
@@ -118,7 +127,7 @@ export const FilmPlayer: React.FC<{ film: string }> = ({ film }) => {
           {mapLower(sp, u)}
         </>
       ) : null}
-      <Bars />
+      {def.tall ? null : <Bars />}
     </AbsoluteFill>
   );
 };

@@ -13,6 +13,7 @@ import * as THREE from "three";
 import { useFonts } from "../inkbeat/core/frame";
 import type { V3 } from "../inkbeat/types";
 import { Bars } from "./Dark";
+import { FR } from "./format";
 import { GEO } from "./mapdata";
 
 export const FPS = 30;
@@ -20,7 +21,6 @@ const T0 = 16.0667, T1 = 35.7;
 export const MAP_START = Math.round(T0 * FPS);
 export const MAP_FRAMES = Math.round(T1 * FPS) - MAP_START;
 export const CUTS = [T0, 20.3667, 22.5667, 26.2, T1];
-const W = 1920, H = 1080;
 
 const cl = (x: number) => Math.max(0, Math.min(1, x));
 const ease = (x: number) => {
@@ -62,7 +62,7 @@ export const drift = (c: Cam, t: number, amp: number): Cam => {
 };
 const setCam = (c: THREE.PerspectiveCamera, cam: Cam) => {
   c.fov = cam.fov;
-  c.aspect = W / H;
+  c.aspect = FR.W / FR.H;
   c.near = 0.05;
   c.far = 500;
   c.position.set(...cam.pos);
@@ -88,7 +88,7 @@ const projector = (cam: Cam) => {
     const dist = v.distanceTo(c.position);
     const depth = v.clone().sub(c.position).dot(dir);
     v.project(c);
-    return { x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H, s: d0 / dist, ok: v.z < 1, depth: depth / d0 };
+    return { x: (v.x * 0.5 + 0.5) * FR.W, y: (-v.y * 0.5 + 0.5) * FR.H, s: d0 / dist, ok: v.z < 1, depth: depth / d0 };
   };
 };
 export type Proj = ReturnType<typeof projector>;
@@ -263,7 +263,7 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
   const P = projector(sh.cam);
   return (
     <AbsoluteFill style={{ background: "#050406" }}>
-      <ThreeCanvas key={id} width={W} height={H} flat style={{ position: "absolute", inset: 0, filter: sh.filter }}>
+      <ThreeCanvas key={id} width={FR.W} height={FR.H} flat style={{ position: "absolute", inset: 0, filter: sh.filter }}>
         <CamSet cam={sh.cam} />
         {sh.sheet !== WORLD ? <Terrain s={WORLD} o={sh.sheet} y={-0.02} /> : null}
         <Terrain s={sh.sheet} />
@@ -272,7 +272,7 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
       <AbsoluteFill style={{ background: sh.wash, mixBlendMode: "multiply", opacity: sh.washK }} />
       {/* tilt-shift: the far and near bands fall out of focus */}
       <AbsoluteFill style={{ backdropFilter: "blur(7px)", WebkitMaskImage: "linear-gradient(to bottom, #000 0%, #000 12%, transparent 34%, transparent 70%, #000 92%, #000 100%)", maskImage: "linear-gradient(to bottom, #000 0%, #000 12%, transparent 34%, transparent 70%, #000 92%, #000 100%)" }} />
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+      <svg width={FR.W} height={FR.H} style={{ position: "absolute", inset: 0 }}>
         <defs>
           <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
             <feGaussianBlur stdDeviation="7" />
@@ -282,7 +282,7 @@ export const Frame: React.FC<{ sh: Shot; id: number }> = ({ sh, id }) => {
       </svg>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 78% 70% at 50% 52%, transparent 34%, rgba(4,2,6,.55) 74%, rgba(2,1,3,.93) 100%)" }} />
       {sh.html(P)}
-      <div style={{ position: "absolute", right: 120, bottom: 150, font: `400 17px ${SANS}`, letterSpacing: "0.04em", color: "rgba(244,241,234,.55)", textShadow: "0 1px 6px rgba(0,0,0,.9)" }}>{"Map imagery \u00A9 Esri, Maxar, Earthstar Geographics"}</div>
+      <div style={{ position: "absolute", ...(FR.tall ? { left: 0, right: 0, textAlign: "center" as const, bottom: 96 } : { right: 120, bottom: 150 }), font: `400 17px ${SANS}`, letterSpacing: "0.04em", color: "rgba(244,241,234,.55)", textShadow: "0 1px 6px rgba(0,0,0,.9)" }}>{"Map imagery \u00A9 Esri, Maxar, Earthstar Geographics"}</div>
     </AbsoluteFill>
   );
 };
@@ -290,7 +290,7 @@ export const Header: React.FC<{ text: string; k: number }> = ({ text, k }) => (
   <div style={{ position: "absolute", left: 120, top: 176, font: `italic 700 50px ${SERIF}`, color: IVORY, opacity: ease(k), letterSpacing: "0.02em", textShadow: "0 4px 22px rgba(0,0,0,.9)", transform: `translateY(${(1 - ease(k)) * -12}px)` }}>{text}</div>
 );
 export const MapSlug: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", right: 120, top: 164, font: '700 25px "Courier New", Courier, monospace', letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
+  <div style={{ position: "absolute", ...(FR.tall ? { left: 70, top: 170 } : { right: 120, top: 164 }), font: `700 ${FR.tall ? 30 : 25}px "Courier New", Courier, monospace`, letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
 );
 export const CHARCOAL = "grayscale(0.9) contrast(1.35) brightness(1.05)";
 export const BLOOD = "grayscale(0.55) contrast(1.22) brightness(0.86)";

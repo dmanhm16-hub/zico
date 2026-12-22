@@ -1,0 +1,874 @@
+{
+ "id": "china79",
+ "len": 63.16,
+ "tall": true,
+ "music": {
+  "hit": 38.74,
+  "beat": 18.75
+ },
+ "shots": [
+  {
+   "s": 0,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    105.4,
+    22.4
+   ],
+   "h": 1.3,
+   "wash": "night",
+   "slug": "ARCHIVE 01 // 1979",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.9,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 7.87,
+     "h": 1.3,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "chinaE",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "vietnam",
+     "color": "#f2c23a",
+     "op": 0.45,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      105.85,
+      21.03
+     ],
+     "text": "Hanoi",
+     "at": 0.9,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      107.0,
+      23.4
+     ],
+     "b": [
+      106.76,
+      21.85
+     ],
+     "at": 3.68,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      106.0,
+      24.0
+     ],
+     "b": [
+      106.26,
+      22.67
+     ],
+     "at": 4.08,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      103.6,
+      23.9
+     ],
+     "b": [
+      103.97,
+      22.49
+     ],
+     "at": 4.48,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "17 FEBRUARY 1979",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 7.87,
+   "slug": "ARCHIVE 02 // THE FRIENDSHIP",
+   "lts": [
+    [
+     "Old allies",
+     "CHINA HELPED VIETNAM",
+     0.3,
+     4.5
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "mao",
+   "R": "ho",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 5.0,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 5.0,
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "china",
+   "flagR": "nvietnam"
+  },
+  {
+   "s": 14.13,
+   "slug": "ARCHIVE 03 // THE SPLIT",
+   "lts": [
+    [
+     "A new friend",
+     "THE SOVIET UNION",
+     0.3,
+     4.44
+    ]
+   ],
+   "cams": [
+    [
+     "arc",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "brezhnev",
+   "R": "vnSoldier",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "cheer",
+     "expr": "happy",
+     "wag": 4.0,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "smug",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "ussr",
+   "flagR": "nvietnam",
+   "wallL": "#6a2420",
+   "wallR": "#5a4a2a"
+  },
+  {
+   "s": 18.67,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    105.6,
+    13.4
+   ],
+   "h": 1.8,
+   "wash": "blood",
+   "slug": "ARCHIVE 04 // THE TRIGGER",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.4,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 5.18,
+     "h": 1.8,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "vietnam",
+     "color": "#f2c23a",
+     "op": 0.45,
+     "at": 0
+    },
+    {
+     "c": "cambodia",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0.0,
+     "to": "#f2c23a",
+     "turn": 2.48
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      104.9,
+      11.56
+     ],
+     "text": "Phnom Penh",
+     "at": 0.4,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      106.7,
+      10.78
+     ],
+     "b": [
+      104.9,
+      11.56
+     ],
+     "at": 0.7,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      107.6,
+      13.8
+     ],
+     "b": [
+      105.3,
+      12.4
+     ],
+     "at": 1.0,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "CAMBODIA",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ],
+   "tags": [
+    {
+     "xy": [
+      540,
+      505
+     ],
+     "text": "The Khmer Rouge fall",
+     "at": 2.6,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "s": 23.85,
+   "slug": "ARCHIVE 05 // BEIJING",
+   "lts": [
+    [
+     "Deng Xiaoping",
+     "LEADER OF CHINA",
+     0.4,
+     4.6
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ],
+    [
+     "low",
+     2.6
+    ]
+   ],
+   "type": "podium",
+   "who": "deng",
+   "flag": "china",
+   "beats": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "stare",
+     "yaw": 0.35
+    },
+    {
+     "t": 1.0,
+     "dur": 0.6,
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.6
+    }
+   ],
+   "screen": [
+    "VIETNAM",
+    "MUST BE TAUGHT"
+   ],
+   "screenAt": 0.8
+  },
+  {
+   "s": 29.11,
+   "slug": "ARCHIVE 06 // THE WARNING",
+   "lts": [
+    [
+     "Washington",
+     "IS TOLD FIRST",
+     0.2,
+     2.99
+    ]
+   ],
+   "cams": [
+    [
+     "wide",
+     0
+    ]
+   ],
+   "type": "duo",
+   "L": "deng",
+   "R": "carter",
+   "beatsL": [
+    {
+     "t": -1,
+     "pose": "point",
+     "expr": "smug",
+     "talk": true,
+     "wag": 7,
+     "yaw": 0.35
+    }
+   ],
+   "beatsR": [
+    {
+     "t": -1,
+     "pose": "hips",
+     "expr": "shocked",
+     "yaw": 0.35
+    }
+   ],
+   "flagL": "china",
+   "flagR": "usa"
+  },
+  {
+   "s": 32.2,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    105.3,
+    22.3
+   ],
+   "h": 1.15,
+   "wash": "blood",
+   "slug": "ARCHIVE 07 // THE INVASION",
+   "keys": [
+    {
+     "t": 0,
+     "h": 1.3,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 6.46,
+     "h": 1.15,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "chinaE",
+     "color": "#e0262e",
+     "op": 0.4,
+     "at": 0
+    },
+    {
+     "c": "vietnam",
+     "color": "#f2c23a",
+     "op": 0.4,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      106.76,
+      21.85
+     ],
+     "text": "Lang Son",
+     "at": 2.08,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      106.26,
+      22.67
+     ],
+     "text": "Cao Bang",
+     "at": 2.88,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    },
+    {
+     "p": [
+      103.97,
+      22.49
+     ],
+     "text": "Lao Cai",
+     "at": 3.68,
+     "up": 60,
+     "size": 30,
+     "color": "#c1272d"
+    }
+   ],
+   "routes": [
+    {
+     "a": [
+      107.2,
+      22.7
+     ],
+     "b": [
+      106.76,
+      21.85
+     ],
+     "at": 0.3,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      106.3,
+      23.7
+     ],
+     "b": [
+      106.26,
+      22.67
+     ],
+     "at": 0.5,
+     "dur": 1.0,
+     "lift": 0.08
+    },
+    {
+     "a": [
+      103.7,
+      23.4
+     ],
+     "b": [
+      103.97,
+      22.49
+     ],
+     "at": 0.7,
+     "dur": 1.0,
+     "lift": 0.08
+    }
+   ],
+   "blasts": [
+    {
+     "p": [
+      106.76,
+      21.85
+     ],
+     "at": 2.6
+    },
+    {
+     "p": [
+      106.26,
+      22.67
+     ],
+     "at": 3.4
+    },
+    {
+     "p": [
+      103.97,
+      22.49
+     ],
+     "at": 4.2
+    }
+   ],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "OVER THE BORDER",
+     "at": 0.4,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "s": 38.66,
+   "slug": "ARCHIVE 08 // THE RESISTANCE",
+   "lts": [
+    [
+     "Local militias",
+     "FIGHT BACK HARD",
+     0.2,
+     4.24
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a5a3c",
+   "fires": true,
+   "town": false,
+   "troops": [
+    {
+     "who": "militia",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "vietminh",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 43.0,
+   "slug": "ARCHIVE 09 // THE WITHDRAWAL",
+   "lts": [
+    [
+     "China",
+     "DECLARES VICTORY, GOES HOME",
+     0.3,
+     4.21
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     1.8
+    ]
+   ],
+   "type": "convoy",
+   "n": 3,
+   "tank": "#5a6a42",
+   "ground": "#5a5a42",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "pla",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "cheer",
+       "expr": "happy",
+       "wag": 5.0,
+       "yaw": 0.35
+      }
+     ]
+    },
+    {
+     "who": "pla",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "weary",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 47.31,
+   "slug": "ARCHIVE 10 // THE COST",
+   "lts": [
+    [
+     "Ruined towns",
+     "AND TENS OF THOUSANDS DEAD",
+     0.3,
+     4.5
+    ],
+    [
+     "The numbers",
+     "STILL DISPUTED",
+     5.42,
+     8.17
+    ]
+   ],
+   "cams": [
+    [
+     "high",
+     0
+    ],
+    [
+     "troop",
+     2.0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a4a44",
+   "fires": true,
+   "town": true,
+   "troops": [
+    {
+     "who": "villager",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "idle",
+       "expr": "crying",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "vnSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "facepalm",
+       "expr": "sad",
+       "pitch": 0.4,
+       "yaw": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 55.58,
+   "slug": "ARCHIVE 11 // THE LONG FIGHT",
+   "lts": [
+    [
+     "The border",
+     "10 MORE YEARS OF SHOOTING",
+     0.3,
+     3.18
+    ]
+   ],
+   "cams": [
+    [
+     "troop",
+     0
+    ]
+   ],
+   "type": "convoy",
+   "n": 0,
+   "tank": "#5e6a48",
+   "ground": "#4a5a3c",
+   "fires": false,
+   "town": false,
+   "troops": [
+    {
+     "who": "vnSoldier",
+     "p": [
+      2.1,
+      0,
+      2.35
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "hold",
+       "expr": "stare",
+       "yaw": 0.3
+      }
+     ]
+    },
+    {
+     "who": "vnSoldier",
+     "p": [
+      1.1,
+      0,
+      0.95
+     ],
+     "beats": [
+      {
+       "t": -1,
+       "pose": "point",
+       "expr": "angry",
+       "yaw": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 58.86,
+   "type": "map",
+   "sheet": "eastasia",
+   "f": [
+    105.8,
+    15.6
+   ],
+   "h": 2.9,
+   "wash": "charcoal",
+   "slug": "ARCHIVE 12 // CAMBODIA",
+   "keys": [
+    {
+     "t": 0,
+     "h": 2.6,
+     "dx": -0.12,
+     "roll": -4
+    },
+    {
+     "t": 4.3,
+     "h": 2.9,
+     "dx": 0.03,
+     "roll": -1
+    }
+   ],
+   "fills": [
+    {
+     "c": "chinaE",
+     "color": "#e0262e",
+     "op": 0.35,
+     "at": 0
+    },
+    {
+     "c": "vietnam",
+     "color": "#f2c23a",
+     "op": 0.5,
+     "at": 0
+    },
+    {
+     "c": "cambodia",
+     "color": "#f2c23a",
+     "op": 0.35,
+     "at": 0
+    }
+   ],
+   "pins": [
+    {
+     "p": [
+      105.85,
+      21.03
+     ],
+     "text": "Hanoi",
+     "at": 0.4,
+     "up": 60,
+     "size": 30
+    }
+   ],
+   "routes": [],
+   "blasts": [],
+   "rings": [],
+   "lines": [],
+   "strips": [
+    {
+     "xy": [
+      540,
+      400
+     ],
+     "text": "UNTIL 1989",
+     "at": 0.3,
+     "size": 66,
+     "rot": -4
+    }
+   ]
+  }
+ ]
+}

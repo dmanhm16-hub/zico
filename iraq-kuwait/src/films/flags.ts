@@ -398,6 +398,102 @@ export const FLAGS: Record<string, () => ReturnType<typeof canvasTex>> = {
       g.stroke();
     }
   }),
+  // ---- the vertical films
+  none: mk("none", (g, w, h) => {
+    g.fillStyle = "#3a3640";
+    g.fillRect(0, 0, w, h);
+  }),
+  italy: mk("ita", (g, w, h) => {
+    bands(g, w, h, ["#2f8f4e", "#fbfbf7", "#c8202e"], true);
+    g.fillStyle = "#1f4fa0";
+    g.fillRect(w / 2 - 54, h / 2 - 66, 108, 104);
+    g.beginPath();
+    g.moveTo(w / 2 - 54, h / 2 + 37);
+    g.lineTo(w / 2 + 54, h / 2 + 37);
+    g.lineTo(w / 2, h / 2 + 88);
+    g.fill();
+    g.fillStyle = "#c8202e";
+    g.fillRect(w / 2 - 44, h / 2 - 56, 88, 94);
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(w / 2 - 11, h / 2 - 56, 22, 112);
+    g.fillRect(w / 2 - 44, h / 2 - 20, 88, 22);
+  }),
+  manchukuo: mk("mch", (g, w, h) => {
+    g.fillStyle = "#f2c23a";
+    g.fillRect(0, 0, w, h);
+    ["#c8202e", "#1f4fa0", "#fbfbf7", "#17141c"].forEach((c, i) => {
+      g.fillStyle = c;
+      g.fillRect(0, i * 50, w * 0.42, 51);
+    });
+  }),
+  roc: mk("roc", (g, w, h) => {
+    g.fillStyle = "#c8202e";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#1c2f8a";
+    g.fillRect(0, 0, w / 2, h / 2);
+    g.fillStyle = "#fbfbf7";
+    star(g, w / 4, h / 4, 78, 12, 0.6);
+    g.fillStyle = "#1c2f8a";
+    g.beginPath();
+    g.arc(w / 4, h / 4, 43, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#fbfbf7";
+    g.beginPath();
+    g.arc(w / 4, h / 4, 37, 0, Math.PI * 2);
+    g.fill();
+  }),
+  // the League had no agreed flag, so a plain name board stands in for one
+  league: mk("lea", (g, w, h) => {
+    g.fillStyle = "#e8e2d0";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#1f3a6a";
+    g.textAlign = "center";
+    g.font = "700 74px Georgia, serif";
+    g.fillText("LEAGUE", w / 2, 160);
+    g.font = "700 50px Georgia, serif";
+    g.fillText("OF NATIONS", w / 2, 250);
+    g.fillRect(150, 290, 300, 6);
+  }),
+  egypt48: mk("egy48", (g, w, h) => {
+    g.fillStyle = "#1f7a45";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#fbfbf7";
+    g.beginPath();
+    g.arc(w * 0.42, h / 2, 120, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#1f7a45";
+    g.beginPath();
+    g.arc(w * 0.42 + 42, h / 2, 100, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#fbfbf7";
+    star(g, w * 0.47, h / 2 - 52, 24);
+    star(g, w * 0.47, h / 2 + 56, 24);
+    star(g, w * 0.55, h / 2, 24);
+  }),
+  bosnia92: mk("bih", (g, w, h) => {
+    g.fillStyle = "#fbfbf7";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#1f3f9a";
+    g.beginPath();
+    g.moveTo(w / 2 - 95, 90);
+    g.lineTo(w / 2 + 95, 90);
+    g.lineTo(w / 2 + 95, 215);
+    g.quadraticCurveTo(w / 2 + 85, 290, w / 2, 325);
+    g.quadraticCurveTo(w / 2 - 85, 290, w / 2 - 95, 215);
+    g.fill();
+    g.save();
+    g.clip();
+    g.strokeStyle = "#f2c23a";
+    g.lineWidth = 26;
+    g.beginPath();
+    g.moveTo(w / 2 - 110, 80);
+    g.lineTo(w / 2 + 100, 330);
+    g.stroke();
+    g.restore();
+    g.fillStyle = "#f2c23a";
+    for (const [x, y] of [[-50, 175], [-20, 250], [55, 130], [50, 200], [0, 120]]) star(g, w / 2 + x, y, 17, 6, 0.4);
+  }),
+  srpska: mk("srp", (g, w, h) => bands(g, w, h, ["#c8202e", "#1f3f9a", "#fbfbf7"])),
   un: mk("un", (g, w, h) => {
     g.fillStyle = "#4b92db";
     g.fillRect(0, 0, w, h);

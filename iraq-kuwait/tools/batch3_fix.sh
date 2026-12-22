@@ -4,7 +4,7 @@
 cd "$(dirname "$0")/.."
 until grep -q "QUEUE DONE" out/queue.log; do sleep 10; done
 export BUILD=build_ck2
-rm -rf $BUILD; npx remotion bundle src/index.ts --out-dir=$BUILD --log=error || { echo "BUNDLE FAILED"; exit 1; }
+[ -f $BUILD/index.html ] || npx remotion bundle src/index.ts --out-dir=$BUILD --log=error || { echo "BUNDLE FAILED"; exit 1; }
 declare -A R
 R[grenada]="292-411 412-529 792-936 1509-1612"
 R[sinoindia]="269-404 405-541 769-890 891-1012 1013-1134 1135-1257"

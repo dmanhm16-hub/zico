@@ -19,7 +19,7 @@ import { CastSheet, FILMS, FilmPlayer, filmFrames } from "./films/Film";
 export const Root: React.FC = () => (
   <>
     {Object.keys(FILMS).map((id) => (
-      <Composition key={id} id={`F-${id}`} component={FilmPlayer} durationInFrames={filmFrames(id)} fps={30} width={1920} height={1080} defaultProps={{ film: id }} />
+      <Composition key={id} id={`F-${id}`} component={FilmPlayer} durationInFrames={filmFrames(id)} fps={30} width={FILMS[id].tall ? 1080 : 1920} height={FILMS[id].tall ? 1920 : 1080} defaultProps={{ film: id }} />
     ))}
     <Composition id="CastA" component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ from: 0 }} />
     <Composition id="CastB" component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ from: 7 }} />

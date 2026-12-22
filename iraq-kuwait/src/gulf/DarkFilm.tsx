@@ -4,6 +4,7 @@
 //   C 8.30-16.1  USA and USSR: an arc with a rack focus, a low close-up each, a crane back to both
 // Every set-up is a list of camera keys (position, aim, lens, roll); a little hand-held drift and impact shakes are
 // added on top. Cut-outs act by swapping drawings with a squash pop on each swap, plus breathing and leaning.
+import { FR } from "./format";
 import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
 import * as THREE from "three";
@@ -156,10 +157,10 @@ export const LowerThird: React.FC<{ title: string; slug: string; u: number; at: 
   const typed = slug.slice(0, Math.floor(cl((a - 0.45) / 0.9) * slug.length));
   const cursor = a > 0.45 && Math.floor(a * 3) % 2 === 0 && typed.length < slug.length;
   return (
-    <div style={{ position: "absolute", left: 120, bottom: 196, opacity: fade, textShadow: "0 3px 14px rgba(0,0,0,.85)" }}>
+    <div style={{ position: "absolute", ...(FR.tall ? { left: 70, right: 70, bottom: 410 } : { left: 120, bottom: 196 }), opacity: fade, textShadow: "0 3px 14px rgba(0,0,0,.85)" }}>
       <div style={{ height: 3, width: 620 * ease(a / 0.45), background: "#d9b25a", marginBottom: 16 }} />
-      <div style={{ font: `700 50px ${SERIF}`, letterSpacing: "0.16em", color: "#f3ecdc", textTransform: "uppercase", opacity: ease((a - 0.15) / 0.4), transform: `translateY(${(1 - ease((a - 0.15) / 0.4)) * 14}px)` }}>{title}</div>
-      <div style={{ font: `700 32px ${TYPE}`, letterSpacing: "0.1em", color: "#d9b25a", marginTop: 10, height: 34 }}>
+      <div style={{ font: `700 50px ${SERIF}`, letterSpacing: FR.tall ? "0.1em" : "0.16em", color: "#f3ecdc", textTransform: "uppercase", opacity: ease((a - 0.15) / 0.4), transform: `translateY(${(1 - ease((a - 0.15) / 0.4)) * 14}px)` }}>{title}</div>
+      <div style={{ font: `700 32px ${TYPE}`, letterSpacing: FR.tall ? "0.05em" : "0.1em", color: "#d9b25a", marginTop: 10, ...(FR.tall ? { minHeight: 34, fontSize: 36, lineHeight: 1.2 } : { height: 34 }) }}>
         {typed}
         {cursor ? "\u2588" : ""}
       </div>
@@ -168,7 +169,7 @@ export const LowerThird: React.FC<{ title: string; slug: string; u: number; at: 
 };
 /** a small archive slug in the corner (reel and date), as on documentary footage */
 export const Slug: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", right: 120, top: 164, font: `700 25px ${TYPE}`, letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
+  <div style={{ position: "absolute", ...(FR.tall ? { left: 70, top: 170 } : { right: 120, top: 164 }), font: `700 ${FR.tall ? 30 : 25}px ${TYPE}`, letterSpacing: "0.14em", color: "rgba(243,236,220,.7)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>{text}</div>
 );
 /** a country name printed on the map in tracked serif capitals */
 const MapName: React.FC<{ text: string; p: V3; w: number; color?: string }> = ({ text, p, w, color = "#4a2a2c" }) => (
