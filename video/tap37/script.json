@@ -1,18 +1,194 @@
 [
-{"s": "wish", "t": "Tí ước được cao thêm chút. Và, ông bụt hơi quá tay.", "fx": [["magic", 0.7]]},
-{"s": "wish2", "t": "3 mét.", "gap": 0.6, "fx": [["up", 0.4], ["boom", 0.8]]},
-{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn cao 3 mét?", "gap": 0.8, "fx": [["boom", 0.7]]},
-{"s": "fun", "t": "Lúc đầu rất vui. Úp rổ không cần nhảy. Đổi bóng đèn, không cần ghế.", "fx": [["thud", 0.4], ["win", 0.7]]},
-{"s": "door", "t": "Rồi, cửa nhà. Quạt trần. Xe buýt.", "gap": 0.6, "fx": [["thud", 0.3], ["thud", 0.6]]},
-{"s": "weight", "t": "Vấn đề là cân nặng. Cao gần gấp đôi, thì nặng không phải gấp đôi.", "fx": [["ding", 0.6]]},
-{"s": "weight2", "t": "Mà gấp khoảng 5 đến 6 lần. Tí nặng cỡ 340 ký.", "gap": 0.6, "fx": [["boom", 0.7]]},
-{"s": "bone", "t": "Trong khi xương chỉ chắc hơn khoảng 3 lần. Nên mỗi bước đi, đầu gối đều khóc.", "fx": [["crunch", 0.7]]},
-{"s": "heart", "t": "Tim thì phải bơm máu lên cao hơn nhiều. Như một cái máy bơm, cho nhà 3 tầng.", "gap": 0.6, "fx": [["heart", 0.3], ["heart", 0.5], ["heart", 0.7]]},
-{"s": "giraffe", "t": "Con hươu cao cổ làm được, nhờ huyết áp cao gấp khoảng 2 lần chúng ta.", "gap": 0.6, "fx": [["ding", 0.6]]},
-{"s": "wadlow", "t": "Người cao nhất từng được ghi nhận, là ông Robert Wadlow. 2 mét 72.", "fx": [["ding", 0.5]]},
-{"s": "wadlow2", "t": "Ông phải mang nẹp chân, và ít cảm giác ở bàn chân. Ông mất năm 22 tuổi, vì một vết phồng nhiễm trùng.", "gap": 0.6, "fx": [["sad", 0.7]]},
-{"s": "bill", "t": "Tí còn phải ăn gấp mấy lần. Mẹ nhìn nồi cơm, rồi nhìn Tí.", "fx": [["coin", 0.4], ["coin", 0.7]]},
-{"s": "fix", "t": "Nên chiều cao nào cũng có cái hay. Miễn là, lưng bạn thẳng.", "gap": 0.7, "fx": [["ding", 0.6]]},
-{"s": "end", "t": "Bụt ơi, trả con về như cũ. Không, không phải 3 phân!", "gap": 0.7, "fx": [["magic", 0.5], ["boom", 0.8]]},
-{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+ {
+  "s": "wish",
+  "t": "Tí ước được cao thêm chút. Và, ông bụt hơi quá tay.",
+  "fx": [
+   [
+    "magic",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "wish2",
+  "t": "Tí cao vọt lên, 3 mét.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "up",
+    0.4
+   ],
+   [
+    "boom",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "title",
+  "t": "Điều gì sẽ xảy ra, nếu bạn cao 3 mét?",
+  "gap": 0.8,
+  "fx": [
+   [
+    "boom",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "fun",
+  "t": "Lúc đầu rất vui. Úp rổ không cần nhảy. Đổi bóng đèn, không cần ghế.",
+  "fx": [
+   [
+    "thud",
+    0.4
+   ],
+   [
+    "win",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "door",
+  "t": "Rồi tới cửa nhà, cái quạt trần, và chiếc xe buýt.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "thud",
+    0.3
+   ],
+   [
+    "thud",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "weight",
+  "t": "Vấn đề là cân nặng. Cao gần gấp đôi, thì nặng không phải gấp đôi.",
+  "fx": [
+   [
+    "ding",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "weight2",
+  "t": "Mà gấp khoảng 5 đến 6 lần. Tí nặng cỡ 340 ký.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "boom",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "bone",
+  "t": "Trong khi xương chỉ chắc hơn khoảng 3 lần. Nên mỗi bước đi, đầu gối đều khóc.",
+  "fx": [
+   [
+    "crunch",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "heart",
+  "t": "Tim thì phải bơm máu lên cao hơn nhiều. Như một cái máy bơm, cho nhà 3 tầng.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "heart",
+    0.3
+   ],
+   [
+    "heart",
+    0.5
+   ],
+   [
+    "heart",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "giraffe",
+  "t": "Con hươu cao cổ làm được, nhờ huyết áp cao gấp khoảng 2 lần chúng ta.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "ding",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "wadlow",
+  "t": "Người cao nhất từng được ghi nhận, là ông Robert Wadlow. 2 mét 72.",
+  "fx": [
+   [
+    "ding",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "wadlow2",
+  "t": "Ông phải mang nẹp chân, và ít cảm giác ở bàn chân. Ông mất năm 22 tuổi, vì một vết phồng nhiễm trùng.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "sad",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "bill",
+  "t": "Tí còn phải ăn gấp mấy lần. Mẹ nhìn nồi cơm, rồi nhìn Tí.",
+  "fx": [
+   [
+    "coin",
+    0.4
+   ],
+   [
+    "coin",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "fix",
+  "t": "Nên chiều cao nào cũng có cái hay. Miễn là, lưng bạn thẳng.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "ding",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "end",
+  "t": "Bụt ơi, trả con về như cũ. Không, không phải 3 phân!",
+  "gap": 0.7,
+  "fx": [
+   [
+    "magic",
+    0.5
+   ],
+   [
+    "boom",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "sub",
+  "t": "À mà khoan. Bấm follow trước đã.",
+  "gap": 3.0
+ }
 ]
