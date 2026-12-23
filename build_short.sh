@@ -1,7 +1,7 @@
 #!/bin/bash
-# Usage: ./build_short.sh <cage|ladder|weight|conveyor|circle>   -> output/shorts/<name>.mp4
+# Usage: ./build_short.sh <name>   -> output/shorts/<name>.mp4
 set -e; cd "$(dirname "$0")"; L=$1; mkdir -p build output/shorts; export SC=${SC:-1.3333333333} FPS=${FPS:-60} CRF=${CRF:-24}
-BPM=$(grep -o 'bpm = [0-9]*' src/shorts/$L.js | grep -o '[0-9]*'); TOTAL=$((3600*FPS/BPM)); J=$(nproc); N=$((J*4))
+if [ -f src/shorts/$L.js ]; then BPM=$(grep -o 'bpm = [0-9]*' src/shorts/$L.js | grep -o '[0-9]*'); else BPM=$(node src/films/load.js $L bpm); fi; TOTAL=$((3600*FPS/BPM)); J=$(nproc); N=$((J*4))
 python3 src/music_short.py $L build/$L.wav
 seq 0 $((N-1)) | xargs -P "$J" -I{} bash -c 'i={}; node src/render_short.js '"$L"' $((i*'"$TOTAL/$N"')) $(((i+1)*'"$TOTAL/$N"')) build/'"$L"'_$(printf %02d $i).mp4'
 for i in $(seq -f %02g 0 $((N-1))); do echo "file '${L}_$i.mp4'"; done > build/$L.txt

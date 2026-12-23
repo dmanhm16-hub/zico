@@ -2,7 +2,8 @@
 import sys, synth
 name,out=sys.argv[1:3]
 from scores import SCORES
-C=SCORES[name]
+if name in SCORES: C=SCORES[name]
+else: import json,subprocess,os; C=json.loads(subprocess.check_output(['node',os.path.join(os.path.dirname(os.path.abspath(__file__)),'films/load.js'),name]))
 K=100/C['bpm']; B=.6*K; DUR=36*K; synth.setup(DUR,sum(map(ord,name)))
 from synth import *
 from synth import rng
