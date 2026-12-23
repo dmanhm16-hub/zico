@@ -182,7 +182,7 @@ SHOTS = [
   ("PO", "ええっ！ 局長、いくつなんですかあ！", "Hả! Trưởng bưu cục bao nhiêu tuổi vậy ạ!", {}),
  ]),
  ("epi_window", 1.4, 1.4, [
-  ("N", "さみしい鬼。くやしい鬼。なきむしの鬼。", "Con quỷ cô đơn. Con quỷ ấm ức. Con quỷ mít ướt.", {"say": "さみしいおに。くやしいおに。なきむしのおに。", "gap": .9}),
+  ("N", "さみしい鬼。くやしい鬼。なきむしの鬼。", "Con quỷ cô đơn. Con quỷ ấm ức. Con quỷ mít ướt.", {"say": "さみしい、オニ。くやしい、オニ。なきむしの、オニ。", "gap": .9}),
   ("N", "心の中の鬼を、追いだすのも、いいけれど。", "Đuổi những con quỷ trong lòng đi cũng tốt.", {"say": "心の中のおにを、おいだすのも、いいけれど。", "gap": .7}),
   ("N", "たまには、うちに入れて、あたたかいお茶でも、出してあげてください。", "Nhưng thỉnh thoảng hãy mời chúng vào nhà và rót cho một chén trà nóng.", {}),
  ]),
