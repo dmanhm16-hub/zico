@@ -24,7 +24,7 @@ Twenty-five hand-made films (`src/shorts/<name>.js`) on the same theme, each wit
 
 ## Story machine
 
-A hundred more films, each described by one short spec: opening scene, break, journey, ending, captions, sound cues.
+Two hundred more films, each described by one short spec: opening scene, break, journey, ending, captions, sound cues.
 
     ./prev.sh snooze couch       # contact sheet of stills -> build/prev/sheet.png
     ./queue_next.sh 20           # render the next 20 films that have no video yet; run again to continue
@@ -35,3 +35,5 @@ A hundred more films, each described by one short spec: opening scene, break, jo
 - `src/films/story.js`: turns a spec into a film. `sets.js`, `worlds.js`, `vehicles.js`, `finales.js`, `props.js`: the parts it uses
 
 One film takes about 3 minutes on 4 cores. Videos go to `output/shorts/` and are not stored in git.
+
+`mux_audio.sh` joins picture and score and keeps the encoded peak under -1 dBTP; `./fix_audio.sh name ...` redoes only the sound of finished films.
