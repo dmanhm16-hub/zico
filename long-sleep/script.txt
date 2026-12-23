@@ -77,6 +77,7 @@ N||12月28日。\n{眠らない実験}が、始まります|じゅうにがつ�
 N||{3日目}。吐き気と、\n{記憶の異変}が現れます|みっかめ。吐き気と、記憶の異変が現れます。|Ngày thứ 3: buồn nôn và trí nhớ bất thường.
 N||起きている時間が延びるほど、\nどんどん{怒りっぽく}なっていきました||Càng thức lâu, cậu càng dễ cáu gắt.
 @bg b4
+@fx
 N||睡眠研究者の{ウィリアム・デメント}が合流。\n眠らせないために、一緒に{バスケットボール}をしました||Nhà nghiên cứu giấc ngủ William Dement đến, chơi bóng rổ để giữ cậu tỉnh.
 @bg b6
 @fx day 10
@@ -112,7 +113,7 @@ Z|shock|ぜ、ぜったいに\n{マネしちゃダメ}なのだ！||T-tuyệt đ
 @bg a1
 Z|happy|でもボクは徹夜なんてしないのだ。\n毎日{6時間}は寝てるのだ！||Nhưng tớ có thức trắng đâu, ngày nào cũng ngủ 6 tiếng mà!
 @music
-M|scary|ふふ。この章は、\n{そういう人}のための話よ|ふふ。この第三章は、そういう人のための話よ。|Hì. Chương này chính là dành cho những người như thế.
+M|scary|ふふ。この第3章は、\n{そういう人}のための話よ|ふふ。この第三章は、そういう人のための話よ。|Hì. Chương này chính là dành cho những người như thế.
 @music tension
 @bg d1
 @fx groups

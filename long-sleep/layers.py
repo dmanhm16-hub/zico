@@ -4,11 +4,11 @@ from transformers import pipeline
 from PIL import Image
 src,dm=sys.argv[1:3];torch.set_num_threads(4);os.makedirs('build/bg',exist_ok=True)
 pipe=pipeline('depth-estimation',model=dm);W,H=2208,1262
-for f in sorted(glob.glob(src+'/[a-z][0-9][0-9].png')+glob.glob(src+'/[a-z][0-9].png')):
+for f in sorted(glob.glob(src+'/[a-z]*.jpg')):
     k=os.path.basename(f)[:-4]
-    if k[0]=='t'or os.path.exists(f'build/bg/{k}_2.webp'):continue
+    if os.path.exists(f'build/bg/{k}_2.webp'):continue
     im=Image.open(f).convert('RGB');d=np.array(pipe(im)['depth']).astype(np.float32);d=(d-d.min())/(d.max()-d.min()+1e-6)
-    a=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2BGR);b=cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4);b=np.clip(b*1.35-cv2.GaussianBlur(b,(0,0),1.6)*.35,0,255).astype(np.uint8)
+    a=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2BGR);a=cv2.fastNlMeansDenoisingColored(a,None,3.5,5,5,15);b=cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4);b=np.clip(b*1.4-cv2.GaussianBlur(b,(0,0),1.6)*.4,0,255).astype(np.uint8)
     d=cv2.resize(d,(W,H),interpolation=cv2.INTER_CUBIC);t1,t2=np.quantile(d,.45),np.quantile(d,.8)
     def mask(t):return cv2.GaussianBlur(np.clip((d-t)/.05+.5,0,1).astype(np.float32),(0,0),2.2)
     m1,m2=mask(t1),mask(t2)
