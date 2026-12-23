@@ -9,7 +9,8 @@ const srv=require('http').createServer((q,r)=>{let f=path.join(ROOT,decodeURI(q.
 (async()=>{const a=process.argv.slice(2);
  if(a[0]=='still'){const b=await chromium.launch(),s=await page(b);for(const t of a.slice(1))fs.writeFileSync(`build/still/${t.padStart(6,'0')}.jpg`,await s(+t,.95));await b.close();return srv.close()}
  if(a[0]=='thumb'){const b=await chromium.launch(),p=await page(b);await p.raw(async()=>{await needId(META.thumb.bg);thumb()});fs.writeFileSync('thumbnail.jpg',Buffer.from((await p.raw(()=>cv.toDataURL('image/jpeg',.92))).slice(23),'base64'));await b.close();return srv.close()}
- const f0=a[0]?Math.round(a[0]*tl.fps):0,f1=a[1]?Math.round(a[1]*tl.fps):N,K=4,PARTS=a[0]?4:24,t0=Date.now();let nxt=0;const Q=[...Array(PARTS).keys()];
+ const f0=a[0]?Math.round(a[0]*tl.fps):0,f1=a[1]?Math.round(a[1]*tl.fps):N,K=4,PARTS=a[0]?4:24,t0=Date.now();let nxt=0;const Q=process.env.ONLY?process.env.ONLY.split(',').map(Number):[...Array(PARTS).keys()]; // ONLY=10,19: chỉ xuất lại các đoạn này rồi ghép
+
  await Promise.all([...Array(K)].map(async()=>{const b=await chromium.launch(),s=await page(b);let k;while((k=Q.shift())!==undefined){const F=f0+Math.floor((f1-f0)*k/PARTS),E=f0+Math.floor((f1-f0)*(k+1)/PARTS),out=`build/part/${String(k).padStart(2,'0')}.mp4`;
    const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate',tl.fps,'-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','21','-maxrate','9M','-bufsize','18M','-threads','2','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',out],{stdio:['pipe','inherit','inherit']});
    for(let f=F;f<E;f++)if(!ff.stdin.write(await s(f/tl.fps)))await new Promise(r=>ff.stdin.once('drain',r));ff.stdin.end();await new Promise((r,j)=>ff.on('close',c=>c?j(c):r()));console.log('part',k,((Date.now()-t0)/1000).toFixed(0)+'s')}await b.close()}));srv.close();
