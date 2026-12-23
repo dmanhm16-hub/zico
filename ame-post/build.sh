@@ -3,7 +3,7 @@
 # voices -> timeline -> score/mix -> frames -> final mp4
 set -e; : "${WORK:?set WORK first}"; cd "$(dirname "$0")"; export EP=$(cd "${EP:-.}" && pwd); OUTD="$EP/output"; NAME=amefuri_yubinkyoku; [ "$EP" = "$PWD" ] || NAME=${NAME}_$(basename "$EP"); PY="$WORK/venv/bin/python"; mkdir -p "$OUTD"
 if [ ! -d "$WORK/voice" ] && [ -d "$EP/voice" ]; then mkdir -p "$WORK/voice"; for f in "$EP"/voice/*.flac; do ffmpeg -y -loglevel error -i "$f" "$WORK/voice/$(basename "${f%.flac}").wav"; done; fi   # released takes
-[ -d "$WORK/voice" ] || { $PY tts.py "$WORK" ami,amitaro,F1,F2,M1,M2; for i in 0 1 2 3; do $PY check_asr.py "$WORK" $i 4 > "$WORK/asr$i.log" & done; wait; ./retake.sh "$WORK"; $PY pick.py "$WORK"; }
+[ -d "$WORK/voice" ] || { $PY tts.py "$WORK" ami,amitaro,F1,F2,M1,M2; for i in 0 1 2 3; do $PY check_asr.py "$WORK" $i 4 > "$WORK/asr$i.log" & done; wait; $PY retake.py "$WORK" 0 1; }
 $PY timeline.py "$WORK"; $PY export.py "$WORK"; $PY music.py "$WORK"; $PY mix.py "$WORK"
 [ "$1" = "keep-frames" ] || rm -rf "$WORK/seg"
 render/all.sh; T="$EP/thumb.js"; [ -f "$T" ] || T=render/thumb.js; node "$T" "$OUTD/thumbnail.jpg"
