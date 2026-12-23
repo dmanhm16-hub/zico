@@ -9,6 +9,7 @@ import { QUINCY } from "./quincy";
 import { SHAH } from "./shah";
 import { SIX_DAY } from "./six_day";
 import { SUEZ } from "./suez";
+import { OSIRAK } from "./osirak";
 import { SYKES_PICOT } from "./sykes_picot";
 
-export const EPISODES: Episode[] = [IRAN_IRAQ, SUEZ, SIX_DAY, SHAH, OIL_EMBARGO, IRAN_COUP, HOSTAGE_CRISIS, SYKES_PICOT, QUINCY, CAMP_DAVID, FIVE_PERCENT];
+export const EPISODES: Episode[] = [IRAN_IRAQ, SUEZ, SIX_DAY, SHAH, OIL_EMBARGO, IRAN_COUP, HOSTAGE_CRISIS, SYKES_PICOT, QUINCY, CAMP_DAVID, FIVE_PERCENT, OSIRAK];

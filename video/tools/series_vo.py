@@ -25,6 +25,10 @@ NAMES = {
     "Anwar": ("\u02c8\u00e6nw\u0254\u02d0\u0279", "\u02c8\u0251\u02d0nw\u0251\u02d0\u0279"),
     "Calouste": ("k\u02c8\u00e6la\u028ast", "k\u0259l\u02c8u\u02d0st"),
     "Gulbenkian": ("\u0261\u028clb\u02c8", "\u0261\u028alb\u02c8"),
+    "Osirak": ("\u02c8\u0251\u02d0s\u025a\u0279\u02cc\u00e6k", "\u02c8o\u028as\u026a\u0279\u02cc\u00e6k"),
+    "Hussein": ("h\u02c8\u028csi\u02d0n", "hu\u02d0s\u02c8e\u026an"),
+    "Saddam": ("s\u02c8\u00e6d\u0259m", "s\u0259d\u02c8\u0251\u02d0m"),
+    "F-16s": ("s\u02c8\u026aksti\u02d0n z", "s\u026akst\u02c8i\u02d0nz"),
 }
 def say(text):
     names = [n for n in NAMES if n in text]

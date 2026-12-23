@@ -169,6 +169,82 @@ const Cases: React.FC<{ p: V3; k: number }> = ({ p, k }) => (
     <M g={boxG(0.2, 0.05, 0.05)} c="#2a1c16" p={[0.16, 0.78, 0]} />
   </group>
 );
+const flat = (pts: [number, number][]) => {
+  const g = new THREE.ExtrudeGeometry(new THREE.Shape(pts.map(([x, y]) => new THREE.Vector2(x, y))), { depth: 0.035, bevelEnabled: false });
+  g.translate(0, 0, -0.0175);
+  return g;
+};
+const WING = flat([[0.4, 0.1], [-0.22, 0.95], [-0.45, 0.95], [-0.5, 0.1], [-0.5, -0.1], [-0.45, -0.95], [-0.22, -0.95], [0.4, -0.1]]);
+const TAIL = flat([[-0.55, 0.08], [-0.85, 0.5], [-1.0, 0.5], [-0.95, 0], [-1.0, -0.5], [-0.85, -0.5], [-0.55, -0.08]]);
+const FIN = flat([[-0.35, 0.1], [-0.8, 0.62], [-1.0, 0.62], [-0.92, 0.1]]);
+/** a small single-engined fighter, nose along +x */
+const Jet: React.FC = () => (
+  <group>
+    <M g={cylG(0.13, 0.15, 1.35, 18)} c="#b7a27c" p={[-0.2, 0, 0]} r={[0, 0, -Math.PI / 2]} />
+    <M g={cylG(0.012, 0.13, 0.62, 18)} c="#cdbb96" p={[0.78, 0, 0]} r={[0, 0, -Math.PI / 2]} />
+    <M g={sphG(0.12, 16)} c="#6f9ac8" p={[0.4, 0.11, 0]} s={[1.9, 0.9, 0.8]} />
+    <M g={boxG(0.5, 0.13, 0.18)} c="#8a7756" p={[0.12, -0.16, 0]} />
+    <M g={WING} c="#a8936c" r={[Math.PI / 2, 0, 0]} side={THREE.DoubleSide} />
+    <M g={TAIL} c="#a8936c" r={[Math.PI / 2, 0, 0]} side={THREE.DoubleSide} />
+    <M g={FIN} c="#8a7756" side={THREE.DoubleSide} />
+    {[-0.97, 0.97].map((z) => <M key={z} g={cylG(0.03, 0.03, 0.7, 8)} c="#e8e4dc" p={[-0.22, 0, z]} r={[0, 0, Math.PI / 2]} />)}
+    {[-0.42, 0.42].map((z) => <M key={z} g={cylG(0.07, 0.07, 0.75, 12)} c="#4a5038" p={[-0.12, -0.13, z]} r={[0, 0, Math.PI / 2]} />)}
+    <mesh geometry={sphG(0.12, 12)} material={coreMat("#ffb050", 1.1)} position={[-0.95, 0, 0]} scale={[1.8, 1, 1]} userData={{ outline: false }} />
+  </group>
+);
+/** a flight in rows of four, flying from one point to another between two times */
+export type JetsP = { n: number; t: [number, number]; from: V3; to: V3; k?: number; bank?: number; gap?: number };
+const Jets: React.FC<{ j: JetsP; u: number }> = ({ j, u }) => {
+  const x = (u - j.t[0]) / (j.t[1] - j.t[0]);
+  if (x <= 0 || x >= 1) return null;
+  const d = new THREE.Vector3(j.to[0] - j.from[0], j.to[1] - j.from[1], j.to[2] - j.from[2]).normalize();
+  const e = new THREE.Euler().setFromQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(1, 0, 0), d));
+  const k = j.k ?? 0.6, gap = j.gap ?? 1;
+  return (
+    <group position={[mix(j.from[0], j.to[0], x), mix(j.from[1], j.to[1], x), mix(j.from[2], j.to[2], x)]} rotation={[e.x, e.y, e.z]}>
+      {Array.from({ length: j.n }, (_, i) => {
+        const row = Math.floor(i / 4), q = i % 4;
+        return (
+          <group key={i} position={[(-q * 1.25 - row * 0.55) * gap * k, (-q * 0.72 + row * 1.75) * gap * k + 0.03 * Math.sin(u * 3 + i * 1.7), -row * 0.4]} rotation={[j.bank ?? 0.75, 0, 0]} scale={k}>
+            <Jet />
+          </group>
+        );
+      })}
+    </group>
+  );
+};
+const DOME = new THREE.SphereGeometry(1.45, 36, 14, 0, Math.PI * 2, 0, Math.PI / 2);
+const RING = new THREE.SphereGeometry(1.45, 36, 8, 0, Math.PI * 2, Math.PI * 0.33, Math.PI * 0.17);
+/** a domed reactor hall with a stack; at `boom` the dome goes */
+const Reactor: React.FC<{ u: number; boom?: number; ruin?: boolean }> = ({ u, boom, ruin }) => {
+  const a = ruin ? 9 : boom === undefined ? -1 : u - boom, gone = a > 0.12;
+  const grow = ease(a / 0.35), fade = ruin ? 0 : cl(1 - (a - 0.35) / 0.8);
+  return (
+    <group position={[0, 0, -5.2]}>
+      <M g={boxG(4.6, 1.15, 2.4)} c="#b9aa8e" tex="plaster" p={[0, 0.57, 0]} />
+      {[-1.8, -1.1, 1.1, 1.8].map((x) => <mesh key={x} material={coreMat(gone ? "#ff7a30" : "#ffe0a0", gone ? 0.8 : 0.9)} position={[x, 0.68, 1.215]} userData={{ outline: false }}><planeGeometry args={[0.42, 0.34]} /></mesh>)}
+      <M g={cylG(1.5, 1.5, 1.3, 36)} c="#cfc4ac" tex="plaster" p={[0, 1.7, 0.1]} />
+      {gone ? <M g={RING} c="#6a5c50" p={[0, 2.35, 0.1]} side={THREE.DoubleSide} /> : <M g={DOME} c="#e2dac8" p={[0, 2.35, 0.1]} />}
+      <M g={cylG(0.15, 0.21, gone ? 2.0 : 4.6, 16)} c="#cfc4ac" p={[1.95, gone ? 1.0 : 2.3, -0.4]} r={[0, 0, gone ? -0.12 : 0]} />
+      {gone ? null : [3.6, 4.2].map((y) => <M key={y} g={cylG(0.18, 0.18, 0.22, 16)} c="#c8322c" p={[1.95, y, -0.4]} />)}
+      {a > 0 && fade > 0 ? (
+        <>
+          {[[0, 0, 1.5], [-0.8, -0.2, 0.95], [0.85, 0.15, 1.05], [0.1, 0.9, 1.0]].map(([x, y, r], i) => <mesh key={i} geometry={sphG(1, 20)} material={coreMat(i ? "#ff8a30" : "#ffe6a0", 1.15, fade)} position={[x, 3.0 + y, 0.7]} scale={r * grow * (1 + 0.25 * (1 - fade))} userData={{ outline: false }} />)}
+        </>
+      ) : null}
+      {gone ? (
+        <>
+          <pointLight position={[0, 3.2, 1.0]} color="#ff7a30" intensity={14 + 4 * Math.sin(u * 13) + 22 * fade} distance={9} decay={2} />
+          {Array.from({ length: 22 }, (_, i) => {
+            const life = (u * 0.22 + i * 0.137) % 1, up = ruin ? 1 : cl(a / 1.4), side = Math.sin(i * 2.4);
+            return <M key={i} g={sphG(0.42, 14)} c={["#2a2428", "#383034", "#1f1a20"][i % 3]} p={[side * (0.45 + life * 0.7) + life * 0.7, 2.7 + life * 3.6 * up, 0.1 + Math.cos(i * 1.9) * 0.4]} s={(0.55 + life * 1.1) * Math.min(1, 6 * (1 - life)) * Math.max(0.01, up)} />;
+          })}
+          {[-0.75, -0.2, 0.35, 0.85].map((x, i) => <mesh key={x} geometry={sphG(0.24, 12)} material={coreMat(i % 2 ? "#ffb040" : "#ff6a20", 1.0)} position={[x, 2.95 + 0.08 * Math.sin(u * 11 + i * 2), 0.9]} scale={[0.8, 1.5 + 0.3 * Math.sin(u * 9 + i), 0.5]} userData={{ outline: false }} />)}
+        </>
+      ) : null}
+    </group>
+  );
+};
 const sky = (k: "deck" | "desert" | "night" | "forest") => {
   const cols = { deck: ["#070a1e", "#1c2450", "#7a4450", "#d98a52"], desert: ["#120a1c", "#3a1f3a", "#9a4a38", "#e09a50"], forest: ["#141a3a", "#3a3f6a", "#a0604a", "#e8a860"], night: ["#04050f", "#0b1230", "#1a2650", "#33406a"] }[k];
   return canvasTex("sky" + k, 64, 512, (g, w, h) => {
@@ -192,6 +268,13 @@ export type OutdoorP = {
   /** an empty wheelchair that arrives as a gift */
   gift?: { x: number; z?: number; at: number };
   plane?: [number, number];
+  jets?: JetsP[];
+  /** deck only: a white pleasure yacht instead of a warship */
+  yacht?: boolean;
+  /** desert only: a domed reactor instead of the derrick; boom = when the bombs hit, "ruin" = already hit */
+  reactor?: { boom?: number; ruin?: boolean };
+  /** desert only: bare sand, no derrick */
+  bare?: boolean;
   gush?: number;
   flag?: string;
   stamp?: StampP;
@@ -199,7 +282,7 @@ export type OutdoorP = {
 };
 /** 9:16 only: people within x = -1 .. 1 */
 export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
-  const hits = p.stamp ? [p.stamp.at + 0.05] : [];
+  const hits = [...(p.stamp ? [p.stamp.at + 0.05] : []), ...(p.reactor?.boom !== undefined ? [p.reactor.boom + 0.05] : [])];
   const s = shoot(CAM9, p.cams ?? [[0, "wide"]], u, dur, t, p.set === "deck" ? 0.008 : 0.005, hits.map((h) => [h, 0.012] as [number, number]));
   const deck = p.set === "deck";
   const pl = p.plane ? cl((u - p.plane[0]) / (p.plane[1] - p.plane[0])) : 0;
@@ -224,7 +307,17 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
               </mesh>
             ))}
             <M g={boxG(5.6, 0.12, 11)} c="#7a5c40" tex="planks" p={[0, -0.06, 0]} />
-            {p.tent ? null : (
+            {p.yacht ? (
+              <>
+                <M g={boxG(3.3, 1.5, 1.6)} c="#f0ece2" p={[0, 0.75, -4.4]} />
+                <M g={boxG(2.4, 1.0, 1.3)} c="#e4dfd2" p={[0, 2.0, -4.5]} />
+                <M g={boxG(2.9, 0.1, 1.9)} c="#2a4a7a" p={[0, 2.58, -4.3]} />
+                <M g={boxG(2.9, 0.42, 0.04)} c="#1c2a44" p={[0, 0.95, -3.59]} />
+                <M g={boxG(2.0, 0.42, 0.04)} c="#1c2a44" p={[0, 2.1, -3.84]} />
+                <M g={cylG(0.04, 0.05, 1.6, 10)} c="#e4dfd2" p={[0, 3.4, -4.6]} />
+              </>
+            ) : null}
+            {p.tent || p.yacht ? null : (
               <>
                 {/* a gun turret, and the bridge tower with its flag */}
                 <M g={cylG(0.95, 1.05, 0.5, 28)} c="#5c6674" p={[0, 0.25, -3.6]} />
@@ -255,7 +348,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
           <>
             <M g={boxG(60, 0.1, 44)} c="#b98a54" tex="plaster" p={[0, -0.05, -14]} />
             {([[-4.5, -9, 4.2], [4.2, -11, 5], [-0.5, -15, 7]] as V3[]).map(([x, z, r], i) => <M key={i} g={sphG(1, 32)} c="#9a6c40" p={[x, -0.3, z]} s={[r, 1.2, 2]} />)}
-            <Derrick u={u} gush={p.gush} />
+            {p.reactor ? <Reactor u={u} boom={p.reactor.boom} ruin={p.reactor.ruin} /> : p.bare ? null : <Derrick u={u} gush={p.gush} />}
           </>
         )}
         {p.tent ? <Tent z={-1.0} /> : null}
@@ -264,6 +357,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
         <pointLight position={[0, 3.6, -2.4]} color="#8fa6ff" intensity={8} distance={7} decay={2} />
         {p.set === "forest" ? null : <Shafts from={[-1.2, 5.6, -1.6]} to={[-0.6, 0.1, -1.8]} w={2.6} color={warm} op={0.05} n={3} />}
         {p.plane && pl > 0 && pl < 1 ? <Plane p={[mix(-5.2, 5.2, pl), 4.1 + 0.25 * pl, -4.5]} t={t} /> : null}
+        {(p.jets ?? []).map((j, i) => <Jets key={i} j={j} u={u} />)}
         {(p.sheep ?? []).map((q, i) => <Sheep key={i} p={q} yaw={i % 2 ? Math.PI + 0.35 : -0.35} t={t} seed={i} />)}
         {p.gift ? <Wheelchair p={[p.gift.x, 0, p.gift.z ?? 0.1]} yaw={-0.55} k={0.66 * ease((u - p.gift.at) / 0.35) * (1 + 0.12 * Math.sin(Math.PI * cl((u - p.gift.at) / 0.5)))} /> : null}
         {p.cases && u > p.cases.at ? <Cases p={[p.cases.x, 0.5 * (1 - ease((u - p.cases.at) / 0.18)), p.cases.z ?? 0.6]} k={1.15} /> : null}

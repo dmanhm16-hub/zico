@@ -14,8 +14,9 @@ for (const ep of EPISODES) {
       return;
     }
     for (const l of s.lts ?? []) lts.push(s.a + l.at);
-    const p = s.p as { stamp?: { at: number }; glyph?: { at: number }; bills?: [number, number]; gift?: { at: number }; cases?: { at: number } };
+    const p = s.p as { stamp?: { at: number }; glyph?: { at: number }; bills?: [number, number]; gift?: { at: number }; cases?: { at: number }; reactor?: { boom?: number } };
     if (p.stamp) stamps.push(s.a + p.stamp.at);
+    if (p.reactor?.boom !== undefined) stamps.push(s.a + p.reactor.boom);
     if (p.glyph) pops.push(s.a + p.glyph.at);
     if (p.gift) pops.push(s.a + p.gift.at);
     if (p.cases) pops.push(s.a + p.cases.at);

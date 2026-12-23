@@ -86,6 +86,12 @@ export const PEOPLE: Record<string, Ch> = {
   usOil: { hair: "side", hairColor: "#8a5a2a", glasses: true, outfit: suit("#6a5a44", "#2a3f7a") },
   socal: { hair: "short", hairColor: "#c9a45a", facial: "moustache", hat: "cowboy", hatColor: "#8a6a42", outfit: suit("#8a6e4a", "#2a3f7a") },
   usOil2: { hair: "short", hairColor: "#c8c2b8", facial: "moustache", hat: "tophat", hatColor: "#3a2e26", outfit: suit("#5a4436", "#c8322c") },
+  husseinYacht: { hair: "short", hairColor: "#2a2420", facial: "moustache", glasses: true, outfit: { type: "hoodie", color: "#e4dccb", accent: "#2a4a7a" } },
+  pilot: { hair: "short", hairColor: "#3a2a1a", hat: "helmet", hatColor: "#e4e0d6", outfit: uniform("#5f6b45", "#3a3428") },
+  scientist: { hair: "sides", hairColor: "#3a3a3e", facial: "moustache", glasses: true, outfit: suit("#d8d4cc", "#3a5a4a") },
+  scientist2: { hair: "curly", hairColor: "#2a2420", outfit: suit("#cfcabf", "#7a2a2a"), prop: "paper" },
+  inspector: { hair: "side", hairColor: "#c9a45a", glasses: true, hat: "cap", hatColor: "#5b92e5", outfit: suit("#4a5a6a", "#5b92e5"), prop: "paper" },
+  historian: { hair: "curly", hairColor: "#a8a29a", glasses: true, outfit: suit("#6a4a34", "#3a5a4a"), prop: "paper" },
   // types
   officer: { hair: "short", hairColor: "#2a2420", facial: "moustache", hat: "cap", hatColor: "#3a4a3a", outfit: uniform("#4a5a3a") },
   officer2: { hair: "short", hairColor: "#4a3a2a", hat: "cap", hatColor: "#3a4a3a", outfit: uniform("#3f4f36") },
