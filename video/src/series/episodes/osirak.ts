@@ -36,7 +36,7 @@ export const OSIRAK: Episode = {
       p: { set: "desert", reactor: {}, people: [
         { who: "scientist", x: -0.6, z: 0.2, beats: B("hips smug yaw=0.3", [1.2, "point smug talk"]) },
         { who: "scientist2", x: 0.6, z: 0.1, flip: true, beats: B("hold neutral yaw=0.3", [1.6, "hold smug nod"]) },
-      ], cams: [[0, "push"]] } },
+      ], cams: [[0, "wide"]] } },
     // "Iraq said it was for research."
     { a: c[4], type: "stage", slug: "ARCHIVE 05 // THE OFFICIAL LINE",
       p: { a: { who: "scientist", beats: B("idle neutral", [0.25, "spread smug talk dur=0.5"], [1.2, "hips suspicious"]) }, wall: "#2c4a40", stamp: { text: "RESEARCH", at: 0.95, w: 1.4 }, cams: [[0, "wide"]] } },
@@ -51,11 +51,11 @@ export const OSIRAK: Episode = {
         jets: [{ n: 8, t: [1.6, 5.4], from: [-3.6, 2.6, -5.5], to: [5.6, 6.4, -5.5], k: 0.55 }], cams: [[0, "up"]] } },
     // "They flew low, over Jordan, over the Saudi desert, for a thousand kilometres."
     { a: c[7], type: "map", p: {
-      center: [39.9, 31.2], from: { h: 5.8, back: 3.8, side: -0.6, fov: 48, roll: -4 }, to: { h: 5.0, back: 3.2, side: 0.3, fov: 47, roll: 1 },
+      center: [39.3, 31.2], from: { h: 5.8, back: 3.8, side: -0.6, fov: 48, roll: -4 }, to: { h: 5.0, back: 3.2, side: 0.3, fov: 47, roll: 1 },
       fills: [{ pts: "jordan", color: "#d9a04a", op: 0.4, at: r(8, 7, 0) }, { pts: "saudi", color: "#3f8a5a", op: 0.35, at: r(8, 7, 0.9) }, { pts: "iraq", color: "#c1272d", op: 0.35, at: 0.2 }],
       routes: [{ a: ETZION, b: [38.6, 29.9], at: 0.5, dur: 1.6 }, { a: [38.6, 29.9], b: REACTOR, at: 2.1, dur: 2.2 }],
       pins: [{ p: ETZION, text: "Etzion", at: 0.2, up: 80, size: 38 }, { p: REACTOR, text: "Osirak", at: 0.4, up: 80, size: 42 }],
-      strips: [{ text: "JORDAN", p: [36.4, 31.1], at: r(8, 7, 0.2), size: 40 }, { text: "SAUDI ARABIA", p: [40.4, 28.3], at: r(8, 7, 1.2), size: 40 }, { text: "ABOUT 1,000 KM", xy: [540, 1400], at: r(8, 7, 2.5), size: 60, bg: "#f2c23a", fg: "#14100c" }],
+      strips: [{ text: "JORDAN", p: [37.6, 31.6], at: r(8, 7, 0.2), size: 40 }, { text: "SAUDI ARABIA", p: [40.4, 28.3], at: r(8, 7, 1.2), size: 40 }, { text: "ABOUT 1,000 KM", xy: [540, 1400], at: r(8, 7, 2.5), size: 60, bg: "#f2c23a", fg: "#14100c" }],
       tags: [{ text: "Approximate route", xy: [540, 1300], at: r(8, 7, 2.8), size: 28 }],
       slug: "ARCHIVE 08 // THE ROUTE" } },
     // "Below them, the story goes, was King Hussein of Jordan, on his yacht."
@@ -80,15 +80,15 @@ export const OSIRAK: Episode = {
       p: { set: "desert", reactor: { ruin: true }, people: [
         { who: "soldier", x: -0.55, z: 0.1, beats: B("idle sad head=6", [1.4, "facepalm sad"]) },
         { who: "scientist", x: 0.55, z: 0, flip: true, beats: B("idle shocked", [0.9, "idle sad head=8"]) },
-      ], cams: [[0, "push"]] } },
+      ], cams: [[0, "wide"]] } },
     // "The UN Security Council condemned the raid."
     { a: c[15], type: "hall", slug: "ARCHIVE 14 // NEW YORK",
       lts: [{ title: "Resolution 487", slug: "19 JUNE 1981", at: 0.2, out: 2.6 }],
       p: { acts: [
-        { who: "diplomatUK", beats: B("idle neutral yaw=0.3", [0.9, "point neutral"]) },
+        { who: "diplomatUK", beats: B("idle neutral yaw=0.3", [0.9, "hips angry nod"]) },
         { who: "soviet", beats: B("hips angry", [0.6, "point angry talk"]) },
-        { who: "diplomatFR", beats: B("idle neutral yaw=0.3", [1.2, "point angry"]) },
-      ], wall: "#2c3a4a", flag: "un", stamp: { text: "CONDEMNED", at: 1.5 }, cams: [[0, "wide"]] } },
+        { who: "diplomatFR", beats: B("idle neutral yaw=0.3", [1.2, "hold angry talk"]) },
+      ], wall: "#2c3a4a", emblem: "#4f7fd0", stamp: { text: "CONDEMNED", at: 1.5 }, cams: [[0, "wide"]] } },
     // "Every member voted yes, even America."
     { a: c[16], type: "stage", slug: "ARCHIVE 15 // THE VOTE",
       p: { a: { who: "diplomatUS", beats: B("idle suspicious", [1.5, "point neutral"], [2.2, "point weary nod"]) }, wall: "#1f2f4a", light: "#dfe6ff", glyph: { ch: "15-0", at: 0.4 }, cams: [[0, "wide"]] } },
@@ -116,7 +116,7 @@ export const OSIRAK: Episode = {
         { who: "scientist", beats: B("idle weary yaw=0.3", [2.2, "facepalm weary"]) },
         { who: "inspector", beats: B("hold neutral", [0.7, "hold suspicious talk"], [3.0, "point neutral talk"]) },
         { who: "officer", beats: B("hips angry yaw=0.3", [2.8, "idle weary head=5"]) },
-      ], wall: "#3a4a4a", flag: "un", stamp: { text: "DISMANTLED", at: 2.4 }, cams: [[0, "wide"]] } },
+      ], wall: "#3a4a4a", emblem: "#4f7fd0", stamp: { text: "DISMANTLED", at: 2.4 }, cams: [[0, "wide"]] } },
     // "The jets destroyed a building. The idea survived."
     { a: c[23], type: "outdoor", slug: "ARCHIVE 21 // AL TUWAITHA",
       p: { set: "desert", reactor: { ruin: true }, people: [{ who: "saddam", x: 0, z: 0, beats: B("hips neutral", [1.3, "hips suspicious head=4"], [2.4, "hips smug head=-4"]) }], cams: [[0, "wide"], [r(24, 23, 0), "close"]] } },

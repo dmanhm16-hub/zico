@@ -229,15 +229,20 @@ const Reactor: React.FC<{ u: number; boom?: number; ruin?: boolean }> = ({ u, bo
       {gone ? null : [3.6, 4.2].map((y) => <M key={y} g={cylG(0.18, 0.18, 0.22, 16)} c="#c8322c" p={[1.95, y, -0.4]} />)}
       {a > 0 && fade > 0 ? (
         <>
-          {[[0, 0, 1.5], [-0.8, -0.2, 0.95], [0.85, 0.15, 1.05], [0.1, 0.9, 1.0]].map(([x, y, r], i) => <mesh key={i} geometry={sphG(1, 20)} material={coreMat(i ? "#ff8a30" : "#ffe6a0", 1.15, fade)} position={[x, 3.0 + y, 0.7]} scale={r * grow * (1 + 0.25 * (1 - fade))} userData={{ outline: false }} />)}
+          {Array.from({ length: 16 }, (_, i) => {
+            // a cauliflower of fire: a hot middle, darker lobes outside, thrown outward and up as it burns off
+            const an = i * 2.399, q = i < 4 ? 0.35 : i < 10 ? 0.85 : 1.3, out = q * 1.2 * (0.35 + 0.65 * grow) * (1 + 0.6 * (1 - fade));
+            const r = [0.72, 0.6, 0.66, 0.55, 0.5, 0.58, 0.46][i % 7] * (i < 10 ? 1.25 : 0.95);
+            return <mesh key={i} geometry={sphG(1, 24)} material={coreMat(i < 4 ? "#ffc640" : i < 10 ? "#f07818" : "#b83a12", 0.85)} position={[Math.cos(an) * out, 3.0 + Math.abs(Math.sin(an)) * out * 0.95 + 1.0 * (1 - fade), 1.0 - q * 0.45]} scale={Math.max(0.01, r * grow * Math.sqrt(fade))} />;
+          })}
         </>
       ) : null}
       {gone ? (
         <>
           <pointLight position={[0, 3.2, 1.0]} color="#ff7a30" intensity={14 + 4 * Math.sin(u * 13) + 22 * fade} distance={9} decay={2} />
-          {Array.from({ length: 22 }, (_, i) => {
+          {Array.from({ length: 34 }, (_, i) => {
             const life = (u * 0.22 + i * 0.137) % 1, up = ruin ? 1 : cl(a / 1.4), side = Math.sin(i * 2.4);
-            return <M key={i} g={sphG(0.42, 14)} c={["#2a2428", "#383034", "#1f1a20"][i % 3]} p={[side * (0.45 + life * 0.7) + life * 0.7, 2.7 + life * 3.6 * up, 0.1 + Math.cos(i * 1.9) * 0.4]} s={(0.55 + life * 1.1) * Math.min(1, 6 * (1 - life)) * Math.max(0.01, up)} />;
+            return <mesh key={i} geometry={sphG(0.42, 18)} material={coreMat(life < 0.16 ? "#a8481e" : life < 0.32 ? "#5a3028" : ["#2e262c", "#3a3036", "#241e26"][i % 3], 0.9)} userData={{ outline: false }} position={[side * (0.45 + life * 0.7) + life * 0.7, 2.7 + life * 3.6 * up, 0.1 + Math.cos(i * 1.9) * 0.4]} scale={(0.55 + life * 1.1) * Math.min(1, 6 * (1 - life)) * Math.max(0.01, up)} />;
           })}
           {[-0.75, -0.2, 0.35, 0.85].map((x, i) => <mesh key={x} geometry={sphG(0.24, 12)} material={coreMat(i % 2 ? "#ffb040" : "#ff6a20", 1.0)} position={[x, 2.95 + 0.08 * Math.sin(u * 11 + i * 2), 0.9]} scale={[0.8, 1.5 + 0.3 * Math.sin(u * 9 + i), 0.5]} userData={{ outline: false }} />)}
         </>
