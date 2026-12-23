@@ -190,3 +190,4 @@ CAST = {
  "MI": ("ミケ", "F1", "Neutral", 1.0, 1.00, 4.0),
  "YU": ("ユウタ", "M1", "Surprise", 1.0, .98, 4.0),
 }
+CHAPTERS = [("village", "雨の日だけの郵便局"), ("office_wide", "ポコの、はじめての配達"), ("town_walk", "言葉は、あかりみたい"), ("last_letter", "宛名のない手紙"), ("haru_wait", "丘の上のハル"), ("fb_storm", "一年前の、嵐の日"), ("forest", "たぬきの子をさがして"), ("leaf_again", "葉っぱのかさ"), ("rainbow", "雨あがり"), ("epi_office", "エピローグ")]

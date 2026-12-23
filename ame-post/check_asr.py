@@ -1,4 +1,5 @@
 """Transcribe the voices back and print phonetic mismatches."""
+import os, sys; EP = os.environ.get("EP") or os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, EP)   # episode folder
 import os, sys, difflib, re, pyopenjtalk
 from faster_whisper import WhisperModel
 from story import SHOTS

@@ -1,4 +1,5 @@
 """Synthesize every line of story.py.  usage: tts.py <work_dir> <model,model,...> [line_id ...]"""
+import os, sys; EP = os.environ.get("EP") or os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, EP)   # episode folder
 import sys, os, json, zlib
 import numpy as np, torch
 if not hasattr(torch.jit, "script"):          # newest torch dropped TorchScript

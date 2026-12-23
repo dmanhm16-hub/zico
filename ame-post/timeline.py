@@ -1,4 +1,5 @@
 """Voices + story.py -> work/timeline.json (shot times, line times, lip-sync envelopes)."""
+import os, sys; EP = os.environ.get("EP") or os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, EP)   # episode folder
 import sys, json, numpy as np, soundfile as sf
 from story import SHOTS, CAST
 W = sys.argv[1]; FPS = 24; t = 0.0; out = []

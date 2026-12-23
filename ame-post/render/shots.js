@@ -111,4 +111,5 @@ S.credits = (x, t, d, s) => {
   x.fillStyle = '#142a38'; x.beginPath(); x.moveTo(-10, H + 10); x.lineTo(-10, 990); x.quadraticCurveTo(500, 930, 1100, 1040); x.lineTo(1200, H + 10); x.fill(); const w = t * 1.1; poko(x, { x: 600, y: 1000, s: .95, t, look: 1, walk: w, emo: 'happy', armR: 1.1 + .3 * Math.sin(t * 3), holdR: (g, p, q) => envelope(g, p, q, { s: .5, g: .8, gc: '255,220,150' }) }); human(x, { who: 'haru', x: 340, y: 990, s: .95, t, look: 1, walk: w + .3, emo: 'happy' });
   if (t > d - 1.8) tint(x, '#0b1030', seg(t, d - 1.8, d - .2));
 };
+S._h = { card, sparkle, pop, blurBG, flash };
 module.exports = S;

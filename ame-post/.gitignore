@@ -2,3 +2,6 @@ work/
 node_modules/
 __pycache__/
 output/amefuri_yubinkyoku_1080p.mp4
+output/*_1080p.mp4
+ep*/output/*_1080p.mp4
+work2/

@@ -1,13 +1,13 @@
 // node render.js frames <a> <b> <out.mp4>  |  node render.js still <out.png|jpg> <time> [scale]  |  node render.js sheet <out.jpg> t1,t2,...
 const fsy = require('fs'), path = require('path'), { spawn } = require('child_process');
-const L = require('./lib'), SH = require('./shots'); const { W, H, WORK, createCanvas, clamp, seg, finish, text } = L;
+const L = require('./lib'), SH = require(process.env.EP ? path.join(process.env.EP, 'shots.js') : './shots'); const { W, H, WORK, createCanvas, clamp, seg, finish, text } = L;
 const TL = JSON.parse(fsy.readFileSync(path.join(WORK, 'timeline.json'))), FPS = TL.fps, N = Math.round(TL.total * FPS);
 // shots that dissolve in from the previous one (sec); everything else is a hard cut
-const XF = { tree: 1, title: .8, office_wide: 1, past_door: .8, drop_letter: .8, office_rule: .5, town_walk: 1, tome: .5, mike: .5, windows: .8, last_letter: .8, office_back: .7, run_hill: .5, haru_wait: .8, fb_storm: 1.2, fb_leaf: .6, fb_bridge: .8, haru_after: 1.2, forest: .8, fading: .5, bridge_wind: .7, memory: .4, reveal: .9, letter_open: .7, rainbow: .7, epi_office: 1.2, epi_walk: 1, epi_window: 1.2, closing: 1.2, credits: 1.4 };
+const XF = SH.XF || { tree: 1, title: .8, office_wide: 1, past_door: .8, drop_letter: .8, office_rule: .5, town_walk: 1, tome: .5, mike: .5, windows: .8, last_letter: .8, office_back: .7, run_hill: .5, haru_wait: .8, fb_storm: 1.2, fb_leaf: .6, fb_bridge: .8, haru_after: 1.2, forest: .8, fading: .5, bridge_wind: .7, memory: .4, reveal: .9, letter_open: .7, rainbow: .7, epi_office: 1.2, epi_walk: 1, epi_window: 1.2, closing: 1.2, credits: 1.4 };
 const cv = createCanvas(W, H), cx = cv.getContext('2d'), cv2 = createCanvas(W, H), cx2 = cv2.getContext('2d');
 const env = (sh, t) => ({ L: sh.lines, m: who => { for (const l of sh.lines) if (l.who === who && t >= l.a && t < l.b) return l.env[Math.floor((t - l.a) * FPS)] || 0; return 0; } });
 const draw = (ctx, i, t) => { const sh = TL.shots[i]; ctx.save(); ctx.globalAlpha = 1; SH[sh.id](ctx, t, sh.d, env(sh, t)); ctx.restore(); };
-const COL = { N: '#2c3557', PO: '#7a3f22', KY: '#2f5f2c', HA: '#a22f3a', GE: '#27456f', TO: '#6a4386', MI: '#8a5316', YU: '#1f6147' };
+const COL = { N: '#2c3557', PO: '#7a3f22', KY: '#2f5f2c', HA: '#a22f3a', GE: '#27456f', TO: '#6a4386', MI: '#8a5316', YU: '#1f6147', SA: '#9c2f2c' };
 function wrap(ctx, s, max) { if (ctx.measureText(s).width <= max) return [s]; let best = null; for (let i = 1; i < s.length; i++) if ('、。！？　 '.includes(s[i - 1]) && !'、。！？'.includes(s[i])) { const d = Math.abs(ctx.measureText(s.slice(0, i)).width - ctx.measureText(s.slice(i)).width); if (!best || d < best[0]) best = [d, i]; } const i = best ? best[1] : Math.ceil(s.length / 2); return [s.slice(0, i).trim(), s.slice(i).trim()]; }
 function subs(ctx, sh, t) { for (const l of sh.lines) { const a = clamp((t - l.a + .08) / .12) * clamp((l.b + .3 - t) / .15); if (a <= 0) continue; ctx.font = '54px ZenB'; const R = wrap(ctx, l.ja, 1500); R.forEach((r, i) => text(ctx, r, W / 2, 1010 - (R.length - 1 - i) * 72, 54, 'ZenB', '#fffdf5', { stroke: COL[l.who], sw: 15, a })); return; } }
 function frame(n) {

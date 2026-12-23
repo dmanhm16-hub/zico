@@ -21,8 +21,16 @@ export WORK=$PWD/work     # nơi chứa model, font, file trung gian (~3 GB)
 
 Xem thử một khung hình: `node render/render.js still out.png 130`
 
+## Các tập
+| Tập | Thư mục | Dựng lại |
+|---|---|---|
+| 1. あめふり郵便局 (8:44) | thư mục gốc | `./build.sh` |
+| 2. サンタさんへ、ありがとう, tập Noel (8:15) | `ep2/` | `EP=ep2 WORK=$PWD/work2 ./build.sh` |
+
+Mỗi tập có `story.py` (thoại), `score.py` (nhạc), `sfx.py` (hiệu ứng), `shots.js` (từng cảnh), `voice/`, `output/`. Công cụ, nhân vật và bối cảnh dùng chung. Mỗi tập cần một thư mục `WORK` riêng: `voice/`, `seg/` và `timeline.json` không dùng chung được, còn `venv`, `models`, `fonts`, `node_modules` thì có thể tạo liên kết (`ln -s`) từ tập trước.
+
 ## Làm tập mới
-Sửa `story.py` (thoại) và thêm cảnh trong `render/shots.js`; nhân vật và bối cảnh dùng lại được.
+Chép `ep2/` thành `ep3/`, viết lại các file trên rồi chạy `EP=ep3 ./build.sh`.
 
 ## Giấy phép nguồn dùng trong phim
 - Giọng 小春音アミ / あみたろ: [あみたろの声素材工房](https://amitaro.net/), dùng thương mại được, bắt buộc ghi credit, không dùng cho nội dung 18+, tôn giáo hay chính trị.

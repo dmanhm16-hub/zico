@@ -59,6 +59,14 @@ const rain = (ctx, t, amt = 1, { slant = .12, a = .5, col = '215,232,255', len =
     ctx.strokeStyle = `rgba(${col},${al * a})`; ctx.lineWidth = w; ctx.stroke();
   }); ctx.restore();
 };
+// drifting snow, three depths; pure function of t like the rain
+const snow = (ctx, t, amt = 1, { wind = 18, a = .95, size = 1 } = {}) => {
+  if (amt <= 0) return; ctx.save(); ctx.fillStyle = '#fff';
+  [[120, 60, 2.4, .5], [80, 95, 4.2, .75], [34, 150, 8, .9]].forEach(([n, v, r, al], L) => { for (let i = 0; i < Math.floor(n * amt); i++) { const s = i * 3.7 + L * 777, k = hash(s) * 1200 + t * v * (.8 + .4 * hash(s + 1)), cyc = Math.floor(k / 1200), y = k % 1200 - 60, x = (((hash(s * 1.9 + 91.3 + cyc * 7.7) * 2200 + t * wind * (L + 1) * .6 + Math.sin(t * (.6 + hash(s)) + s) * 34) % 2200) + 2200) % 2200 - 140; ctx.globalAlpha = al * a * (.6 + .4 * hash(s + 5)); ctx.beginPath(); ctx.arc(x, y, r * size * (.6 + .7 * hash(s + 3)), 0, TAU); ctx.fill(); } }); ctx.restore();
+};
+const bulbs = (ctx, pts, t, sag = 30, n = 9, r = 7) => { // string of fairy lights through pts
+  const C = ['255,110,100', '255,214,110', '120,225,150', '130,190,255', '255,160,215']; let q = 0; ctx.save(); for (let i = 0; i < pts.length - 1; i++) { const [a, b] = [pts[i], pts[i + 1]]; ctx.beginPath(); for (let k = 0; k <= 12; k++) { const u = k / 12; ctx.lineTo(lerp(a[0], b[0], u), lerp(a[1], b[1], u) + Math.sin(u * Math.PI) * sag); } ctx.strokeStyle = '#26402f'; ctx.lineWidth = r * .45; ctx.stroke(); for (let k = 0; k < n; k++) { const u = (k + .5) / n, x = lerp(a[0], b[0], u), y = lerp(a[1], b[1], u) + Math.sin(u * Math.PI) * sag + r * .8, c = C[q++ % 5], on = .65 + .35 * Math.sin(t * 2.4 + q * 1.9); ctx.fillStyle = `rgb(${c})`; el(ctx, x, y, r * .8, r); ctx.fill(); glow(ctx, x, y, r * 6, .6 * on, c); } } ctx.restore();
+};
 const splashes = (ctx, t, n, x0, y0, w, h, a = .5, sc = 1) => {
   ctx.save(); for (let i = 0; i < n; i++) {
     const p = t * 1.9 + hash(i * 5.3) * 9, c = Math.floor(p), k = p - c, x = x0 + hash(i * 1.7 + c * 9.1) * w, y = y0 + hash(i * 2.9 + c * 4.3) * h;
@@ -79,4 +87,4 @@ const text = (ctx, s, x, y, size, font, fill, { stroke, sw = 8, align = 'center'
   ctx.save(); ctx.globalAlpha *= a; ctx.font = `${size}px ${font}`; ctx.textAlign = align; ctx.textBaseline = 'middle';
   if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = sw; ctx.lineJoin = 'round'; ctx.strokeText(s, x, y); } ctx.fillStyle = fill; ctx.fillText(s, x, y); ctx.restore();
 };
-module.exports = { W, H, TAU, WORK, createCanvas, clamp, lerp, ease, seg, back, hash, noise, cache, lin, el, rr, poly, fs, line, glow, tint, cam, clouds, rain, splashes, motes, finish, text };
+module.exports = { W, H, TAU, WORK, createCanvas, clamp, lerp, ease, seg, back, hash, noise, cache, lin, el, rr, poly, fs, line, glow, tint, cam, clouds, rain, snow, bulbs, splashes, motes, finish, text };
