@@ -199,7 +199,19 @@ function frame(t){now=t;let i=TL.scenes.findLastIndex(s=>t>=s.start);if(i<0)i=0;
  if(i&&q<1&&!['car','sub'].includes(TL.scenes[i].id)){const e=io(q);at(-e*VW,0,1,0,()=>scene(i-1,TL.scenes[i].start-.001+q*.0));at(VW-e*VW,0,1,0,()=>scene(i,t))}else scene(i,t);
  if(V)caption(t);
  const f=cl((TL.total-t)/.6);if(f<1){c.fillStyle=`rgba(0,0,0,${1-f})`;c.fillRect(VX,VY,VW,VH)}}
-(async()=>{const[,,m,a,b,o]=process.argv;if(m==='caps'){CAPS.forEach(p=>console.log(p[0].toFixed(2),p[2]));return}
+// TikTok cover: VERTICAL=1 node render.js cover out.png  (everything important sits in the central 3:4 area the profile grid shows)
+function cover(){now=1.3;c.setTransform(1,0,0,1,-VX,-VY);rays(960,900,'#5a2ca0','#6d3bbd',.1);
+ const g=c.createRadialGradient(960,900,100,960,900,900);g.addColorStop(0,'rgba(255,210,80,.55)');g.addColorStop(1,'rgba(255,210,80,0)');c.fillStyle=g;c.fillRect(300,-400,1400,2200);
+ for(const[x,y,k,q]of[[515,600,1.35,-.2],[1405,615,1.35,.2],[492,830,1.2,.15],[1428,850,1.2,-.15],[500,1040,1.3,-.1],[1425,1060,1.3,.1]])mini(x,y,k,{seed:x,shout:1,rot:q,col:'#c77dff'});
+ at(960,1550,2.4,0,()=>{c.beginPath();c.moveTo(-70,-130);c.quadraticCurveTo(-150,-100,-175,60);c.lineTo(175,60);c.quadraticCurveTo(150,-100,70,-130);c.closePath();fs_('#2ec4b6',10)});
+ at(960,985,2.3,-.04,()=>{face({eyes:'wide',mouth:'wave',bags:1,noblink:1});
+  for(const e of[-56,56])for(const[a,l]of[[.3,17],[1.0,13],[2.2,16],[2.9,15],[3.7,14],[5.6,16]]){const x=e+Math.cos(a)*34,y=4+Math.sin(a)*38,X=e+Math.cos(a+.18)*(36-l),Y=4+Math.sin(a+.18)*(38-l);line([[x,y],[(x+X)/2+3,(y+Y)/2-3],[X,Y]],'#ff3b4e',3.2)}});
+ for(const d of[-1,1]){for(const[k,l]of[[INK,124],['#2ec4b6',82]]){c.beginPath();c.moveTo(960+d*330,1750);c.quadraticCurveTo(960+d*450,1420,960+d*305,1225);fs_(null,l,k)}blob(960+d*305,1210,68,68,SKIN,18,40+d)}
+ at(960,105,1,-.03,()=>txt('KHÔNG NGỦ',0,0,166,'#fff',{st:40}));
+ at(960,290,1,-.03,()=>txt('11 NGÀY?',0,0,226,'#ffca3a',{st:50}));
+}
+(async()=>{const[,,m,a,b,o]=process.argv;if(m==='cover'){cover();fs.writeFileSync(a,cv.toBuffer('image/png'));return}
+ if(m==='caps'){CAPS.forEach(p=>console.log(p[0].toFixed(2),p[2]));return}
  if(m==='still'){frame(+a);fs.writeFileSync(b,cv.toBuffer('image/png'));return}
  if(m==='sheet'){ // contact sheet: node render.js sheet t1,t2,... out.png
   const ts=a.split(',').map(Number),n=v(4,9),w=v(640,270),h=v(360,480),sh=createCanvas(n*w,Math.ceil(ts.length/n)*h),x=sh.getContext('2d');ts.forEach((t,i)=>{frame(t);x.drawImage(cv,i%n*w,Math.floor(i/n)*h,w,h)});fs.writeFileSync(b,sh.toBuffer('image/png'));return}
