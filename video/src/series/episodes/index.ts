@@ -1,4 +1,5 @@
 import type { Episode } from "../Episode";
+import { CAMP_DAVID } from "./camp_david";
 import { HOSTAGE_CRISIS } from "./hostage_crisis";
 import { IRAN_COUP } from "./iran_coup";
 import { IRAN_IRAQ } from "./iran_iraq";
@@ -9,4 +10,4 @@ import { SIX_DAY } from "./six_day";
 import { SUEZ } from "./suez";
 import { SYKES_PICOT } from "./sykes_picot";
 
-export const EPISODES: Episode[] = [IRAN_IRAQ, SUEZ, SIX_DAY, SHAH, OIL_EMBARGO, IRAN_COUP, HOSTAGE_CRISIS, SYKES_PICOT, QUINCY];
+export const EPISODES: Episode[] = [IRAN_IRAQ, SUEZ, SIX_DAY, SHAH, OIL_EMBARGO, IRAN_COUP, HOSTAGE_CRISIS, SYKES_PICOT, QUINCY, CAMP_DAVID];

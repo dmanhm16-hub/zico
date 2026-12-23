@@ -112,8 +112,65 @@ const Derrick: React.FC<{ u: number; gush?: number }> = ({ u, gush }) => {
     </group>
   );
 };
-const sky = (k: "deck" | "desert" | "night") => {
-  const cols = { deck: ["#070a1e", "#1c2450", "#7a4450", "#d98a52"], desert: ["#120a1c", "#3a1f3a", "#9a4a38", "#e09a50"], night: ["#04050f", "#0b1230", "#1a2650", "#33406a"] }[k];
+const Pine: React.FC<{ p: V3; k: number; c: string }> = ({ p, k, c }) => (
+  <group position={p} scale={k}>
+    <M g={cylG(0.12, 0.18, 1.2, 10)} c="#3a2618" p={[0, 0.6, 0]} />
+    {[[0.95, 1.5, 1.7], [0.75, 1.4, 2.6], [0.5, 1.3, 3.5]].map(([r, h, y], i) => <M key={i} g={cylG(0.02, r, h, 12)} c={c} p={[0, y, 0]} />)}
+  </group>
+);
+/** a log cabin with a lit window either side of the door */
+const Cabin: React.FC<{ p: V3 }> = ({ p }) => {
+  const roof = Math.hypot(2.1, 1.25) + 0.12, ang = Math.atan2(1.25, 2.1);
+  return (
+    <group position={p}>
+      {Array.from({ length: 8 }, (_, i) => <M key={i} g={cylG(0.15, 0.15, 3.7, 12)} c={i % 2 ? "#6a4428" : "#75502f"} p={[0, 0.15 + i * 0.27, 0]} r={[0, 0, Math.PI / 2]} />)}
+      <M g={boxG(3.5, 2.2, 1.6)} c="#4a2f1c" p={[0, 1.1, -0.85]} />
+      {Array.from({ length: 4 }, (_, i) => <M key={i} g={cylG(0.14, 0.14, 3.0 - i * 0.82, 12)} c={i % 2 ? "#6a4428" : "#75502f"} p={[0, 2.3 + i * 0.25, 0]} r={[0, 0, Math.PI / 2]} />)}
+      <M g={boxG(1.4, 0.9, 1.2)} c="#4a2f1c" p={[0, 2.5, -0.75]} />
+      {[-1, 1].map((d) => <M key={d} g={boxG(roof, 0.12, 2.5)} c="#33241c" tex="planks" p={[d * 1.05, 2.2 + 0.68, -0.5]} r={[0, 0, -d * ang]} />)}
+      <M g={boxG(0.4, 1.3, 0.4)} c="#6a625c" p={[1.2, 3.1, -0.8]} />
+      <M g={boxG(0.72, 1.55, 0.08)} c="#3a2416" p={[0, 0.78, 0.16]} />
+      {[-1.12, 1.12].map((x) => (
+        <group key={x} position={[x, 1.25, 0.17]}>
+          <M g={boxG(0.86, 0.8, 0.05)} c="#2e1d12" />
+          <mesh material={coreMat("#ffc870", 1.0)} position={[0, 0, 0.035]} userData={{ outline: false }}><planeGeometry args={[0.7, 0.64]} /></mesh>
+          <M g={boxG(0.04, 0.66, 0.02)} c="#2e1d12" p={[0, 0, 0.045]} />
+          <M g={boxG(0.72, 0.04, 0.02)} c="#2e1d12" p={[0, 0, 0.045]} />
+        </group>
+      ))}
+      <pointLight position={[0, 1.6, 1.2]} color="#ffb060" intensity={9} distance={4.5} decay={2} />
+    </group>
+  );
+};
+const Heli: React.FC<{ p: V3; t: number }> = ({ p, t }) => (
+  <group position={p} rotation={[0.12, 0.5, 0.05 * Math.sin(t * 1.6)]}>
+    <M g={sphG(0.62, 24)} c="#2f5a46" s={[1.75, 1, 0.95]} />
+    <M g={sphG(0.45, 20)} c="#a8c4dc" p={[0.68, 0.1, 0]} s={[1.0, 0.85, 1.05]} />
+    <M g={cylG(0.08, 0.26, 1.9, 14)} c="#2f5a46" p={[-1.75, 0.18, 0]} r={[0, 0, Math.PI / 2]} />
+    <M g={boxG(0.3, 0.8, 0.06)} c="#e8e4dc" p={[-2.65, 0.45, 0]} r={[0, 0, 0.3]} />
+    <M g={boxG(1.5, 0.12, 0.02)} c="#e8e4dc" p={[-0.25, -0.02, 0.6]} />
+    <M g={cylG(0.05, 0.05, 0.35, 8)} c="#1e1c22" p={[0, 0.72, 0]} />
+    <group position={[0, 0.92, 0]} rotation={[0, t * 23, 0]}>
+      <M g={boxG(4.4, 0.03, 0.14)} c="#1e1c22" />
+      <M g={boxG(0.14, 0.03, 4.4)} c="#1e1c22" />
+    </group>
+    {[-0.42, 0.42].map((z) => <M key={z} g={cylG(0.03, 0.03, 1.8, 8)} c="#1e1c22" p={[0.1, -0.78, z]} r={[0, 0, Math.PI / 2]} />)}
+    <mesh geometry={sphG(0.08, 10)} material={coreMat("#ff5040", 1.0)} position={[-0.2, -0.62, 0.2]} userData={{ outline: false }} />
+  </group>
+);
+const Cases: React.FC<{ p: V3; k: number }> = ({ p, k }) => (
+  <group position={p} scale={k}>
+    {([[0, 0.24, 0, 0.62, 0.46, "#7a3a22"], [0.16, 0.6, -0.02, 0.44, 0.26, "#a8763a"]] as [number, number, number, number, number, string][]).map(([x, y, z, w, h, c], i) => (
+      <group key={i} position={[x, y, z]}>
+        <M g={boxG(w, h, 0.24)} c={c} />
+        {[-0.3, 0.3].map((q) => <M key={q} g={boxG(0.05, h + 0.02, 0.26)} c="#d9b24a" p={[q * w, 0, 0]} />)}
+      </group>
+    ))}
+    <M g={boxG(0.2, 0.05, 0.05)} c="#2a1c16" p={[0.16, 0.78, 0]} />
+  </group>
+);
+const sky = (k: "deck" | "desert" | "night" | "forest") => {
+  const cols = { deck: ["#070a1e", "#1c2450", "#7a4450", "#d98a52"], desert: ["#120a1c", "#3a1f3a", "#9a4a38", "#e09a50"], forest: ["#141a3a", "#3a3f6a", "#a0604a", "#e8a860"], night: ["#04050f", "#0b1230", "#1a2650", "#33406a"] }[k];
   return canvasTex("sky" + k, 64, 512, (g, w, h) => {
     const gr = g.createLinearGradient(0, 0, 0, h);
     cols.forEach((c, i) => gr.addColorStop([0, 0.4, 0.72, 0.9][i], c));
@@ -122,9 +179,14 @@ const sky = (k: "deck" | "desert" | "night") => {
   });
 };
 export type OutdoorP = {
-  set: "deck" | "desert";
+  set: "deck" | "desert" | "forest";
   night?: boolean;
-  people: (Act & { x: number; z?: number; chair?: boolean })[];
+  /** walk: [to x, from time, to time] */
+  people: (Act & { x: number; z?: number; chair?: boolean; walk?: [number, number, number] })[];
+  /** suitcases that land beside someone */
+  cases?: { x: number; z?: number; at: number };
+  /** a helicopter comes down behind the trees */
+  heli?: [number, number];
   tent?: boolean;
   sheep?: V3[];
   /** an empty wheelchair that arrives as a gift */
@@ -148,11 +210,11 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
     hits,
     scene: (
       <>
-        <mesh position={[0, 6.5, -22]} userData={{ outline: false }}>
+        <mesh position={[0, p.set === "forest" ? 10 : 6.5, -22]} scale={[1, p.set === "forest" ? 1.6 : 1, 1]} userData={{ outline: false }}>
           <planeGeometry args={[44, 22]} />
           <meshBasicMaterial map={sky(p.night ? "night" : p.set)} toneMapped={false} fog={false} />
         </mesh>
-        <mesh geometry={sphG(p.night ? 0.8 : 1.5, 28)} material={coreMat(p.night ? "#e6ecff" : "#ffb060", 0.95)} position={p.night ? [2.6, 8.2, -21] : [2.2, 0.9, -21]} scale={[1, 1, 0.05]} userData={{ outline: false }} />
+        <mesh geometry={sphG(p.night ? 0.8 : 1.5, 28)} material={coreMat(p.night ? "#e6ecff" : "#ffb060", 0.95)} position={p.set === "forest" ? (p.night ? [-1.6, 11.2, -21] : [2.2, -4, -21]) : p.night ? [2.6, 8.2, -21] : [2.2, 0.9, -21]} scale={[1, 1, 0.05]} userData={{ outline: false }} />
         {deck ? (
           <>
             <M g={boxG(60, 0.1, 40)} c="#16305a" p={[0, -1.4, -14]} />
@@ -179,6 +241,16 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
             {[-2.4, -1.2, 0, 1.2, 2.4].map((x) => <M key={x} g={cylG(0.03, 0.03, 0.95, 8)} c="#8a94a2" p={[x, 0.47, -2.05]} />)}
             {[0.5, 0.92].map((y) => <M key={y} g={cylG(0.018, 0.018, 5.4, 8)} c="#8a94a2" p={[0, y, -2.05]} r={[0, 0, Math.PI / 2]} />)}
           </>
+        ) : p.set === "forest" ? (
+          <>
+            <M g={boxG(60, 0.1, 44)} c="#3f4a2c" tex="plaster" p={[0, -0.05, -14]} />
+            <M g={boxG(1.5, 0.02, 9)} c="#8a6a48" tex="plaster" p={[0, 0.01, 0]} />
+            <Cabin p={[0, 0, -4.4]} />
+            {([[-2.9, -4.2, 1.25], [2.95, -4.5, 1.35], [-2.0, -7.5, 1.5], [2.1, -7.8, 1.6], [0.2, -8.6, 1.7], [-4.3, -6.5, 1.6], [4.4, -6.8, 1.6], [-3.4, -10, 2], [3.5, -10, 2]] as V3[]).map(([x, z, k], i) => (
+              <Pine key={i} p={[x, 0, z]} k={k} c={p.night ? ["#16302c", "#1b3a34"][i % 2] : ["#24452f", "#2c5238"][i % 2]} />
+            ))}
+            {p.heli && u > p.heli[0] ? <Heli p={[mix(3.4, 0.5, ease((u - p.heli[0]) / (p.heli[1] - p.heli[0]))), mix(6.0, 4.0, ease((u - p.heli[0]) / (p.heli[1] - p.heli[0]))) + 0.05 * Math.sin(t * 3), -4.0]} t={t} /> : null}
+          </>
         ) : (
           <>
             <M g={boxG(60, 0.1, 44)} c="#b98a54" tex="plaster" p={[0, -0.05, -14]} />
@@ -190,12 +262,16 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
         <pointLight position={[-1.5, 3.4, 2.0]} color={warm} intensity={20} distance={9} decay={2} castShadow />
         <pointLight position={[1.8, 2.4, 2.2]} color="#ffd8a8" intensity={9} distance={6} decay={2} />
         <pointLight position={[0, 3.6, -2.4]} color="#8fa6ff" intensity={8} distance={7} decay={2} />
-        <Shafts from={[-1.2, 5.6, -1.6]} to={[-0.6, 0.1, -1.8]} w={2.6} color={warm} op={0.05} n={3} />
+        {p.set === "forest" ? null : <Shafts from={[-1.2, 5.6, -1.6]} to={[-0.6, 0.1, -1.8]} w={2.6} color={warm} op={0.05} n={3} />}
         {p.plane && pl > 0 && pl < 1 ? <Plane p={[mix(-5.2, 5.2, pl), 4.1 + 0.25 * pl, -4.5]} t={t} /> : null}
         {(p.sheep ?? []).map((q, i) => <Sheep key={i} p={q} yaw={i % 2 ? Math.PI + 0.35 : -0.35} t={t} seed={i} />)}
         {p.gift ? <Wheelchair p={[p.gift.x, 0, p.gift.z ?? 0.1]} yaw={-0.55} k={0.66 * ease((u - p.gift.at) / 0.35) * (1 + 0.12 * Math.sin(Math.PI * cl((u - p.gift.at) / 0.5)))} /> : null}
-        {p.people.map((m, i) => {
-          const A = act(reg, m, u, t, 2 + i, hits);
+        {p.cases && u > p.cases.at ? <Cases p={[p.cases.x, 0.5 * (1 - ease((u - p.cases.at) / 0.18)), p.cases.z ?? 0.6]} k={1.15} /> : null}
+        {p.people.map((m0, i) => {
+          const A = act(reg, m0, u, t, 2 + i, hits);
+          const wk = m0.walk ? cl((u - m0.walk[1]) / (m0.walk[2] - m0.walk[1])) : 0;
+          const step = wk > 0 && wk < 1 ? Math.abs(Math.sin((u - m0.walk![1]) * 8)) * 0.05 * Math.min(1, 8 * wk, 8 * (1 - wk)) : 0;
+          const m = m0.walk ? { ...m0, x: mix(m0.x, m0.walk[0], ease(wk)) } : m0;
           const z = m.z ?? 0;
           return (
             <React.Fragment key={i}>
@@ -205,7 +281,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
                   <LapBlanket p={[m.x, 0, z]} yaw={m.flip ? -0.25 : 0.25} />
                 </>
               ) : null}
-              <Cutout sprite={A.sprite} p={[m.x, m.chair ? 0.14 : 0, z]} h={m.h ?? (m.chair ? 1.75 : 1.9)} cam={s.cam.pos} lit shadow={!m.chair} flip={m.flip} squash={A.squash} tilt={m.flip ? -A.tilt : A.tilt} hop={A.hop} />
+              <Cutout sprite={A.sprite} p={[m.x, m.chair ? 0.14 : 0, z]} h={m.h ?? (m.chair ? 1.75 : 1.9)} cam={s.cam.pos} lit shadow={!m.chair} flip={m.flip} squash={A.squash} tilt={m.flip ? -A.tilt : A.tilt} hop={A.hop + step} />
             </React.Fragment>
           );
         })}

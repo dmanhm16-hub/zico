@@ -185,6 +185,7 @@ function hand(side,hx,hy,o,pose,type){const id=++uid,g=geo(side,hx,hy,pose),[ty,
 const PROP={
   mic:(x,y)=>`<g transform="translate(${x} ${y}) rotate(-20)"><rect x="-6" y="-34" width="12" height="46" rx="5" fill="#3b3540" ${S(4)}/><circle cx="0" cy="-44" r="14" fill="#9aa0a8" ${S(5)}/></g>`,
   flag:(x,y)=>`<g transform="translate(${x} ${y})"><line x1="0" y1="20" x2="0" y2="-90" ${S(6)}/><path d="M0,-90 L60,-82 L60,-48 L0,-56Z" fill="#f2c23a" ${S(5)}/><circle cx="26" cy="-70" r="6" fill="#d9981a"/></g>`,
+  photo:(x,y)=>`<g transform="translate(${x-4} ${y}) rotate(6)"><rect x="-32" y="-60" width="64" height="72" rx="4" fill="#fbf8ee" ${S(5)}/><rect x="-24" y="-52" width="48" height="42" fill="#7a9ac0"/>${[[-13,"#a59a86"],[0,"#2a2420"],[13,"#8a847c"]].map(([q,c])=>`<circle cx="${q}" cy="-32" r="7" fill="#fff"/><path d="M${q-7},-33 a7,7 0 0 1 14,0Z" fill="${c}"/><rect x="${q-6}" y="-25" width="12" height="15" fill="#2a2e3c"/>`).join('')}<path d="M-18,2 q8,-9 14,0 t14,-1" fill="none" stroke="#2a3f7a" stroke-width="4" stroke-linecap="round"/></g>`,
   paper:(x,y)=>`<g transform="translate(${x-6} ${y}) rotate(8)"><rect x="-26" y="-56" width="52" height="66" rx="4" fill="#fbf3dc" ${S(5)}/><path d="M-14,-40 h28 M-14,-26 h22 M-14,-12 h26" stroke="${O}" stroke-width="4" opacity=".5" stroke-linecap="round"/></g>`};
 
 /* ---------- full character: origin at the feet, about 290 tall ---------- */

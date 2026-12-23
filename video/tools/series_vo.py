@@ -17,6 +17,25 @@ only = set(sys.argv[2:])
 k = Kokoro(kdir + "kokoro-v1.0.onnx", kdir + "voices-v1.0.bin")
 style = sum(k.get_voice_style(n) * float(w) for n, w in (p.split(":") for p in VOICE.split(",")))
 
+# names the voice reads wrongly: spelling -> (what it says, what it should say)
+NAMES = {
+    "Sadat": ("s\u02c8\u00e6d\u00e6t", "s\u0259d\u02c8\u0251\u02d0t"),
+    "Begin": ("b\u026a\u0261\u02c8\u026an", "b\u02c8e\u026a\u0261\u026an"),
+    "Menachem": ("m\u02c8\u025bn\u00e6\u0283\u0259m", "m\u0259n\u02c8\u0251\u02d0k\u0259m"),
+    "Anwar": ("\u02c8\u00e6nw\u0254\u02d0\u0279", "\u02c8\u0251\u02d0nw\u0251\u02d0\u0279"),
+}
+def say(text):
+    names = [n for n in NAMES if n in text]
+    if not names:
+        return k.create(text, voice=style, speed=1.0, lang="en-us")
+    ph = k.tokenizer.phonemize(text, "en-us")
+    for n in names:
+        bad, good = NAMES[n]
+        if bad not in ph:
+            print("name not found in", ph, file=sys.stderr)
+        ph = ph.replace(bad, good)
+    return k.create(ph, voice=style, speed=1.0, lang="en-us", is_phonemes=True)
+
 def clauses(path):
     out, para = [], False
     for line in open(path, encoding="utf-8"):
@@ -44,7 +63,7 @@ for path in sorted(glob.glob("series/scripts/*.txt")):
     buf = [np.zeros(int(LEAD * SR), np.float32)]
     t, starts, ends = LEAD, [], []
     for text, gap in cl:
-        a, _ = k.create(text.replace("\u00e8", "e"), voice=style, speed=1.0, lang="en-us")
+        a, _ = say(text.replace("\u00e8", "e"))
         a = a.astype(np.float32)
         idx = np.where(np.abs(a) > 0.01)[0]
         a = a[max(0, idx[0] - 240) : idx[-1] + 480]
