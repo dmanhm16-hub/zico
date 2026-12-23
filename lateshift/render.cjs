@@ -1,0 +1,4 @@
+// node render.cjs still <out dir> t1,t2,...   |   node render.cjs film <out dir> [workers]
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');const [,,mode,dir,a]=process.argv,FPS=30;fs.mkdirSync(dir,{recursive:true});
+(async()=>{const b=await chromium.launch(),n=mode=='film'?+(a||4):2,list=mode=='film'?[...Array(41*FPS).keys()].map(i=>[i,i/FPS]):a.split(',').map((t,i)=>[i,+t]);let k=0;
+await Promise.all([...Array(n)].map(async()=>{const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+path.resolve(__dirname,'index.html'));await p.evaluate(()=>film.init());while(k<list.length){const [i,t]=list[k++];const f=path.join(dir,String(i).padStart(5,'0')+'.jpg');try{const d=await p.evaluate(t=>film.grab(t),t);fs.writeFileSync(f,Buffer.from(d.slice(23),'base64'))}catch(e){console.log('ERR',t,e.message.slice(0,300))}}}));await b.close();console.log('done',list.length)})()
