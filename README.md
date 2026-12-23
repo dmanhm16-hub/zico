@@ -14,10 +14,24 @@ Vertical animated short: one worker leaves the wheel, takes the risk, finds free
 
 ## Shorts
 
-Five more on the same theme, each with its own score:
+Twenty-five hand-made films (`src/shorts/<name>.js`) on the same theme, each with its own score:
 
     ./build_short.sh cage        # or ladder, weight, conveyor, circle -> output/shorts/<name>.mp4
     node src/render_short.js cage still 1,12.8,28 build/st   # preview, scene time 0-36
 
 - `src/shorts/<name>.js`: one file per film. `src/shorts/common.js`: sky, land, crowd, captions
-- `src/synth.py`: instruments and mastering. `src/music_short.py`: the five scores and their sound cues
+- `src/synth.py`: instruments and mastering. `src/music_short.py`: scores and sound cues
+
+## Story machine
+
+A hundred more films, each described by one short spec: opening scene, break, journey, ending, captions, sound cues.
+
+    ./prev.sh snooze couch       # contact sheet of stills -> build/prev/sheet.png
+    ./queue_next.sh 20           # render the next 20 films that have no video yet; run again to continue
+    ./queue.sh snooze couch      # render these, one after another, from a snapshot of src
+    ./check.sh snooze couch      # format, loudness, black/frozen frames, contact sheet in build/check
+
+- `src/films/list/*.js`: the specs, by film name
+- `src/films/story.js`: turns a spec into a film. `sets.js`, `worlds.js`, `vehicles.js`, `finales.js`, `props.js`: the parts it uses
+
+One film takes about 3 minutes on 4 cores. Videos go to `output/shorts/` and are not stored in git.
