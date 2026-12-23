@@ -1,0 +1,55 @@
+"""Synthesize every line of story.py.  usage: tts.py <work_dir> <model,model,...> [line_id ...]"""
+import sys, os, json, zlib
+import numpy as np, torch
+if not hasattr(torch.jit, "script"):          # newest torch dropped TorchScript
+    torch.jit.script = lambda f=None, *a, **k: f
+import soundfile as sf
+import pyopenjtalk
+_rf = pyopenjtalk.run_frontend
+def _run_frontend(*a, **k):                   # pyopenjtalk-plus reports "！" where SBV2 expects "、"
+    r = _rf(*a, **k)
+    for p in r:
+        if p["pron"] == "！": p["pron"] = "、"
+    return r
+pyopenjtalk.run_frontend = _run_frontend
+from scipy.signal import resample_poly
+from fractions import Fraction
+from style_bert_vits2.nlp import bert_models
+from style_bert_vits2.constants import Languages
+from style_bert_vits2.tts_model import TTSModel
+from story import SHOTS, CAST
+
+work, models, only = sys.argv[1], sys.argv[2].split(","), set(sys.argv[3:])
+torch.set_num_threads(int(os.environ.get("THREADS", "2")))
+OUT = f"{work}/" + os.environ.get("OUT", "voice"); SEED = int(os.environ.get("SEED", "0"))
+os.makedirs(OUT, exist_ok=True)
+bert_models.load_model(Languages.JP, f"{work}/models/bert")
+bert_models.load_tokenizer(Languages.JP, f"{work}/models/bert")
+cache = {}
+for sid, _, _, lines in SHOTS:
+    for i, (who, ja, vi, o) in enumerate(lines):
+        lid = f"{sid}_{i}"
+        _, m, style, w, length, semi = CAST[who]
+        if m not in models or (only and lid not in only): continue
+        if m not in cache:
+            d = f"{work}/models/{m}"
+            cache[m] = TTSModel(model_path=__import__("pathlib").Path(f"{d}/m.safetensors"),
+                config_path=__import__("pathlib").Path(f"{d}/config.json"),
+                style_vec_path=__import__("pathlib").Path(f"{d}/style_vectors.npy"), device="cpu")
+        # raise pitch AND formants together by resampling; pre-stretch so tempo is unchanged
+        k = 2 ** (semi / 12)
+        np.random.seed(0); torch.manual_seed(o.get("seed", zlib.crc32(lid.encode()) % 1000) + SEED * 1000)
+        sr, a = cache[m].infer(o.get("say", ja), language=Languages.JP, speaker_id=0,
+            style=o.get("st", style), style_weight=o.get("sw", w),
+            length=length * k / o.get("sp", 1.0), noise=.6, noise_w=.7, sdp_ratio=.2,
+            split_interval=.35, line_split=False)
+        a = a.astype(np.float32); a /= max(1e-6, np.abs(a).max())
+        fr = Fraction(1 / k).limit_denominator(60)
+        if semi: a = resample_poly(a, fr.numerator, fr.denominator)
+        # trim silence
+        env = np.abs(a) > .012; idx = np.where(env)[0]
+        a = a[max(0, idx[0] - sr // 50): idx[-1] + sr // 12]
+        rms = np.sqrt((a[np.abs(a) > .03] ** 2).mean()); a = a * (.13 / rms)
+        pk = np.abs(a).max();  a = np.tanh(a) if pk > .9 else a
+        sf.write(f"{OUT}/{lid}.wav", a, sr)
+        print(lid, who, round(len(a) / sr, 2), flush=True)
