@@ -63,7 +63,7 @@ SHOTS = [
  ]),
  ("mike", 1.4, .6, [
   ("PO", "ミケさん！ 古い男びなさまを、見ませんでしたか？", "Chị Mike ơi! Chị có thấy búp bê hoàng tử cũ nào không?", {"say": "ミケさん！ 古いおびなさまを、見ませんでしたか？", "gap": .6}),
-  ("MI", "人形なら、港の、赤い船に、いるニャ。漁師の、守り神だニャ。", "Búp bê thì có một con trên chiếc thuyền đỏ ở cảng đấy, meo. Thần hộ mệnh của ngư dân, meo.", {"say": "人形なら、港の、赤いふねに、いるニャ。りょうしの、まもりがみだニャ。"}),
+  ("MI", "人形なら、港の、赤い船に、いるニャ。漁師の、守り神だニャ。", "Búp bê thì có một con trên chiếc thuyền đỏ ở cảng đấy, meo. Thần hộ mệnh của ngư dân, meo.", {"say": "人形なら、みなとの、赤いふねに、いるニャ。りょうしの、まもりがみだニャ。"}),
  ]),
  ("redboat", .8, .6, [
   ("HA", "赤い船って、もしかして、ゲンさんの船じゃない？", "Thuyền đỏ, chẳng lẽ là thuyền của bác Gen?", {"gap": .5}),

@@ -1,0 +1,21 @@
+# Ambience levels and sound cues of episode 7, run by mix.py
+LV = dict(village=.8, title=.5, hina=.45, alone=.45, wish=.45, letter=.4, princess=.4, ladies=.4, rule=.5, boat=.5, mochi=.45, rapids=.6, after=.45, mike=.5, redboat=.45, calm=.3, fb_flood=.7, fb_gone=.5, address=.3, sea=.45, hand=.4, gen=.5, gen_joke=.45, meet=.4, scold=.4, thanks=.3, shore=.28, dilemma=.28, farewell=.25, hurry=.3, truck=.12, epi_window=.25, closing=.4)
+IN = {"hina", "alone", "wish", "letter", "princess", "ladies", "rule", "fb_flood"}; DUCK = .62
+exec(open(os.path.join(os.path.dirname(EP), "sfxkit.py")).read())
+bed(dict(boat=1, mochi=1, rapids=3.2, after=1.1, mike=.9, redboat=1, calm=.8, address=.8, fb_flood=1.5, fb_gone=1.6), 350, 1900, .011)
+bed(dict(sea=1.3, hand=1.1, gen=.7, gen_joke=.6, meet=.8, scold=.6, thanks=.6, shore=.8, dilemma=.6, farewell=.6, hurry=.5), 140, 700, .012)
+bed(dict(still=.7, epi_office=.3, credits=.4), 220, 900, .008)
+def splash(): t = tt(.7); return filt(rng.standard_normal(len(t)), [400, 3800], "band") * np.exp(-t * 6) * np.minimum(1, t * 40)
+def shamisen(n=69): t = tt(.6); f = 440 * 2 ** ((n - 69) / 12); return sum(np.sin(2 * np.pi * f * k * t) / k * np.exp(-t * (6 + 3 * k)) for k in range(1, 8)) * .5
+P(chime(UP, .14, 2.6), t0("village", .8), .3); P(chime([86, 90, 93, 98], .16, 2), ln("village", 1, 2.4), .25); titlefx(); P(splash(), t0("title", 1.6), .14)
+P(chime([81, 86, 90], .12, 1.8), t0("hina", .5), .25); P(pop(), ln("hina", 1, -.2), .22); P(chime([78, 74, 71], .2, 2), ln("alone", 0, .3), .18); P(drop(1500), ln("alone", 1, .2), .35); P(chime(UP, .1, 2.6), ln("alone", 1, 2.4), .4); P(paper(), ln("wish", 1, .8), .3)
+P(shamisen(74), ln("letter", 1, -.5), .3); P(shamisen(81), ln("letter", 1, -.35), .3); P(pop(), ln("letter", 2, -.1), .35); P(shamisen(74), ln("princess", 0, -.3), .22); P(shamisen(79), ln("princess", 2, -.3), .25); [P(pop(), ln("ladies", 0, -.1 + i * .16), .2, (-.4, 0, .4)[i]) for i in range(3)]; P(chime([74, 81], .1, 1), ln("rule", 2, -.2), .15)
+P(splash(), t0("boat", .3), .3); [P(splash(), t0(s, d), .09, .4) for s in ("boat", "mochi", "mike", "redboat", "address") for d in (1.6, 4.2, 6.8)]; P(paper(), ln("mochi", 1, -.3), .2); P(shamisen(74), ln("mochi", 3, -.6), .22)
+[P(splash(), t0("rapids", .2 + i * .42), .3 + .1 * (i % 2), .4 * (-1) ** i) for i in range(12)]; P(whoosh(1.2, (300, 2200)), t0("rapids", 0), .3); P(drop(1200), t0("after", .6), .25); P(drop(1500), t0("after", 1.0), .2); P(shamisen(70), ln("after", 1, -.3), .25); P(chime([90, 93], .08, 1), ln("mike", 1, -.2), .2); P(pop(), ln("redboat", 0, -.15), .2)
+P(whoosh(1.4, (200, 900)), t0("fb_flood", 0), .3); [P(splash(), t0("fb_flood", 1 + i * 1.7), .2, .3 * (-1) ** i) for i in range(6)]; P(whoosh(.5, (300, 1500)), ln("fb_flood", 1, 2.2), .28); P(chime([81, 78, 74, 69], .3, 3), ln("fb_gone", 0, 1), .25)
+P(whoosh(2.2, (200, 1200)), t0("sea", .1), .25); P(chime([74, 81, 86, 90], .2, 3), t0("sea", .5), .3); P(heart(), ln("hand", 1, .6), .28); P(chime([81, 86, 90], .12, 1.8), le("hand", 1, 0), .25); [P(pop(), ln("gen_joke", 2, -.1), .3)]
+P(chime(UP, .18, 3), t0("meet", .4), .3); P(heart(), le("meet", 0, .3), .3); P(heart(), le("meet", 0, 1.0), .3); P(shamisen(81), ln("scold", 0, -.2), .3); P(chime(UP + [102], .12, 3.2), le("thanks", 1, .15), .4); P(chime([81, 86, 90], .16, 2.4), ln("dilemma", 2, -.4), .24)
+P(whoosh(.4, (400, 2000)), ln("hurry", 1, -.3), .25); steps(ln("hurry", 1, .2), end("hurry"), .2, .25, True); d = end("truck") - t0("truck"); P(engine(d), t0("truck"), .1); P(engine(max(.5, end("hurry") - ln("hurry", 1))), ln("hurry", 1), .08); P(chime(UP + [102], .1, 3), ln("truck", 2, -.2), .35)
+P(chime([86, 90, 93, 98], .16, 3), ln("still", 1, 1.2), .35); P(slide(.5), t0("home", .1), .35, -.4); P(chime([81, 85, 88, 93], .14, 2.6), ln("home", 1, -.3), .3); P(pop(), ln("couple", 2, -.1), .25); P(chime(UP + [102], .08, 2.6), t0("festival", .3), .4); P(clack(), t0("festival", .2), .2); P(clack(), t0("festival", .45), .2)
+P(pop(), le("closer", 0, .1), .25); P(chime([93, 98, 102], .08, 1.4), le("closer", 0, .3), .28); [P(pop(), t0("epi_office", .3 + i * .604), .2, .3 * (-1) ** i) for i in range(8)]; P(slide(.45), ln("epi_window", 0, 1.2), .3, .1); P(chime([81, 85, 88, 93], .14, 2.4), ln("epi_window", 2, .6), .35)
+P(bell(), le("closing", 0, .3), .35); P(chime(UP + [102], .07, 2.2), ln("closing", 1, .1), .5)

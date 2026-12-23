@@ -1,0 +1,23 @@
+# Ambience levels and sound cues of episode 5, run by mix.py
+LV = dict(village=.9, run_oni=1, title=.5, office_mask=.55, knock=.7, faint=.5, wake=.5, donta=.5, lights=.3, explain=.45, letter=.5, yuta_wait=.55, table=.5, split=.5, door=.9, shrink=.8, come_in=.6, kotatsu=.4, ehomaki=.35, silent=.4, mama_door=.4, beans=.45, two_oni=.4, station=.95, papa_run=1, papa_talk=.9, papa_home=.5, confess=.5, wait=.45, oni_uchi=.3, cry=.25, papa_sorry=.25, carry=.18, gift=.1, epi_window=.25, closing=.35)
+IN = {"office_mask", "faint", "wake", "explain", "letter", "yuta_wait", "table", "split", "kotatsu", "ehomaki", "silent", "mama_door", "beans", "two_oni", "papa_home", "confess", "wait", "oni_uchi", "cry", "papa_sorry", "carry", "epi_window"}; DUCK = .62
+exec(open(os.path.join(os.path.dirname(EP), "sfxkit.py")).read())
+bed(dict(lights=.5, way_home=.5, kaachan=.7, closing=.3, credits=.3), 170, 620, .0085)
+def thud(): t = tt(.35); return np.sin(2 * np.pi * (70 - 60 * t) * t) * np.exp(-t * 13) + filt(rng.standard_normal(len(t)), 500) * np.exp(-t * 30) * .5
+def munch(): t = tt(.12); return filt(rng.standard_normal(len(t)), [500, 2400], "band") * np.exp(-t * 34)
+P(chime([86, 90, 93], .25, 2.4), t0("village", 1), .3); beans(ln("village", 1, .5), 2.6, .12); beans(ln("village", 2, .3), .9, .1)
+steps(t0("run_oni"), end("run_oni"), .17, .3, True); beans(t0("run_oni", .2), end("run_oni") - t0("run_oni") - .6, .07, 18); titlefx(); beans(t0("title", 5.2), .9, .14)
+for a, b in (("office_mask", 0), ("office_mask", 1)): beans(ln(a, b, .2), max(.6, le(a, b) - ln(a, b)), .06, 18)
+P(door(), t0("knock", .7), .45); P(pop(), ln("knock", 1, -.15), .3); P(thud(), t0("faint", .55), .7, -.3); P(chime([74, 78, 74, 78], .16, .6), t0("faint", .8), .16, -.3)
+P(pop(), ln("wake", 1, -.15), .2); P(thud(), le("wake", 2, .45), .7, -.3); P(pop(), ln("donta", 0, .5), .3); P(chime([81, 86, 90], .16, 2), ln("lights", 2, .4), .25); [P(heart(), ln("explain", 0, 1.4 + i * 1.1), .22) for i in range(3)]
+P(chime(UP), ln("letter", 0, 2.2), .38, .2); P(paper(), ln("letter", 1, -.3), .35, .2); steps(le("split", 1, .1), ln("split", 2, -.1), .2, .3, False); P(door(), ln("split", 2, -.5), .3, .5); steps(le("split", 2, .7), end("split"), .3, .16, False)
+P(slide(.5), t0("door", 1), .4, .1); steps(t0("door", .1), t0("door", .9), .3, .2, True); P(pop(), ln("door", 2, -.1), .25); P(pop(), ln("shrink", 1, -.1), .2); [P(drop(1300), ln("shrink", 1, .3 + i * .8), .14) for i in range(3)]; P(chime([81, 86, 90, 93], .1, 1.8), ln("shrink", 2, -.05), .25)
+P(slide(.4), ln("come_in", 3, -.4), .25, -.4); steps(ln("come_in", 3), ln("come_in", 3, 2.6), .38, .16, False); P(chime([74, 78, 81, 86, 90], .15, 2.6), ln("come_in", 3, 1.2), .3); P(whoosh(.5, (300, 1200)), t0("kotatsu", .3), .2)
+P(chime([86, 93], .08, .8), ln("ehomaki", 0, 1.4), .28, .4); [P(munch(), t0("silent", .5 + i * .31), .3, .3 * (-1) ** i) for i in range(14)]; P(chime([90, 93, 98], .07, 1), ln("silent", 1, -.1), .25); P(knock(), ln("mama_door", 0, -.6), .3, -.5); P(knock(), ln("mama_door", 0, -.42), .3, -.5)
+beans(ln("beans", 0, 1), .6, .05, 14); P(pop(), le("two_oni", 0, .2), .35); steps(t0("station", .4), t0("station", 1.8), .18, .3, True); P(paper(), ln("station", 2, -.4), .35); steps(t0("papa_run"), end("papa_talk"), .19, .24, True)
+P(slide(.35), t0("papa_home", .1), .45, -.5); P(pop(), t0("papa_home", .5), .35, -.3); P(chime([81, 78, 74], .18, 1.6), t0("confess", .1), .2); P(whoosh(.3, (500, 2500)), t0("oni_uchi", 0), .3)
+for a, o, d in (("oni_uchi", .4, 1.8), ("oni_uchi", None, 2.6)): beans(t0(a, o) if o is not None else ln(a, 2, .3), d, .11, 20)
+P(chime(UP + [102], .09, 2.8), le("oni_uchi", 0, .25), .45); beans(t0("cry", .2), end("cry") - t0("cry") - .4, .055, 14); [P(heart(), ln("papa_sorry", 1, -.4 + i * 1.1), .3) for i in range(2)]
+P(whoosh(1.4, (300, 1600)), ln("carry", 1, -.3), .28); P(chime([86, 90, 93, 98], .1, 2), ln("carry", 1, 1), .3); P(pop(), le("carry", 3, -.3), .2); P(paper(), t0("gift", .4), .3); steps(t0("way_home"), end("way_home"), .45, .1, True); P(chime(UP, .14, 2.8), t0("way_home", .6), .3); steps(ln("kaachan", 1, -.3), end("kaachan"), .2, .2, False); P(chime([74, 81, 86, 90], .14, 2.6), le("kaachan", 1, .1), .35)
+[P(clack(), ln("epi_office", 1, .1 + i * .36), .14, -.3) for i in range(12)]; P(pop(), ln("epi_office", 2, -.1), .3); [P(pop(), ln("epi_window", 0, i * 1.15), .22, (-.4, 0, .4)[i]) for i in range(3)]; P(chime([81, 85, 88, 93], .14, 2.4), ln("epi_window", 2, 2.4), .35)
+P(bell(), le("closing", 0, .3), .35); P(chime(UP + [102], .07, 2.2), ln("closing", 1, .1), .5); beans(ln("closing", 1, .5), 1.4, .1)

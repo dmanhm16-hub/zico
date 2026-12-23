@@ -1,0 +1,17 @@
+# Ambience levels and sound cues of episode 4, run by mix.py
+LV = dict(village=1, tree=.9, title=.5, drawer=.6, fb_mother=.9, fb_why=.8, ask=.45, go=.55, carry=1, home=.6, home2=.55, father=.6, photo=.5, street=1, busstop=.9, letter1=.4, letter2=.35, letter3=.35, letter4=.3, run=.9, back_home=.6, sleeve=.45, notes=.35, last_note=.3, cry=.3, wear=.4, obi=.35, furisode=.25, thanks=.25, photo2=.15, mem2=.3, stop=.12)
+IN = {"drawer", "ask", "go", "home", "home2", "father", "photo", "back_home", "sleeve", "notes", "last_note", "cry", "wear", "obi", "furisode", "thanks", "photo2", "letter1", "letter2", "letter3", "letter4"}; DUCK = .62
+exec(open(os.path.join(os.path.dirname(EP), "sfxkit.py")).read())
+bed(dict(off=.4, walk=.6, closing=.4, credits=.3, mem1=.2), 170, 620, .0085)
+P(chime([86, 90, 93], .25, 2.4), t0("village", 1), .3); P(chime([74, 78, 81, 86]), ln("village", 1, 2.4), .3); titlefx()
+[P(drop(900 + 180 * (i % 3)), t0("drawer", .3 + i * .55), .26, .5) for i in range(9)]; P(whoosh(.5, (300, 1400)), ln("drawer", 1, -.2), .2)
+P(slide(.5), t0("go", .3), .4, .4); P(chime(UP), t0("go", .8), .4, .3); P(paper(), ln("go", 1, -.4), .35); steps(t0("carry"), end("carry"), .28, .2, True); P(chime([81, 86, 90], .14, 1.8), ln("carry", 0, 2), .22)
+P(slide(.4), t0("home", .2), .25, -.3); steps(ln("home2", 1, -.1), end("home2"), .3, .3, False); P(door(), end("home2", -.5), .45, -.5)
+steps(t0("street"), end("street"), .4, .14, True); steps(t0("busstop", .2), t0("busstop", 1.2), .2, .26, True); P(paper(), ln("busstop", 3, .2), .3); P(paper(), t0("letter1", .4), .45); P(chime([81, 85, 88, 93], .14, 2.4), t0("letter1", .6), .32)
+P(chime([86, 90, 93, 98], .12, 2.2), t0("mem1", .2), .3); [P(splash(), t0("mem2", .3 + i * .75), .22, .2 * (-1) ** i) for i in range(6)]; [P(heart(), ln("mem3", 0, .5 + i * 1.1), .32) for i in range(4)]; [P(tickk(1900), t0("mem4", .5 + i * .5), .045, .3) for i in range(16)]
+P(drop(760), le("letter4", 0, 1.45), .5); steps(ln("run", 1, -.3), end("run"), .19, .3, True); P(slide(.45), t0("back_home", .1), .4, -.4); steps(t0("back_home", .1), t0("back_home", .9), .18, .26, False)
+[P(paper(), ln("sleeve", 0, .4 + i * .13), .1 + .05 * rng.random(), rng.uniform(-.1, .6)) for i in range(24)]; [P(paper(), ln("notes", i, -.3), .32, (-.4, .4, 0)[i]) for i in range(3)]; P(paper(), t0("last_note", .1), .35)
+[P(filt(rng.standard_normal(int(.35 * SR)), [500, 2600], "band") * np.sin(np.pi * tt(.35) / .35), t0("obi", .5 + i * 1.3), .13, .3 * (-1) ** i) for i in range(5)]; P(chime(UP + [102], .1, 3), t0("furisode", 1.6), .42); [P(heart(), ln("thanks", 0, -.8 + i * 1.1), .3) for i in range(3)]
+P(chime([86, 90, 93], .2, 2.6), le("photo2", 1, .2), .35); [P(drop(1000 + 150 * (i % 3)), t0("stop", .5 + i * .8), .16, rng.uniform(-.5, .5)) for i in range(6)]; P(chime(UP, .12, 2.6), ln("stop", 1, .8), .42); P(slide(.4), t0("off", .1), .2); [P(bird(), t0("off", 1 + i * 2), .03, (-.5, .4)[i % 2]) for i in range(3)]
+steps(t0("walk"), end("walk"), .55, .1, True); [P(bird(), t0("walk", 1 + i * 2.4), .035, (-.5, .4)[i % 2]) for i in range(4)]; P(snore(), t0("epi_office", .2), .1, -.4); P(slide(.5), t0("epi_office", .5), .3, .4)
+[P(paper(), t0("epi_window", .6 + i * 1.1), .2, -.5 + i * .33) for i in range(4)]; P(chime([81, 85, 88, 93], .14, 2.4), le("epi_window", 2, -.4), .35); P(bell(), le("closing", 0, .3), .35); P(chime(UP + [102], .07, 2.2), ln("closing", 1, .1), .5)

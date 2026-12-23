@@ -11,7 +11,7 @@ SHOTS = [
  ("title", 6.5, 0, []),
  ("office_busy", 1.2, .5, [
   ("PO", "局長！ 手紙が、山みたいです！ これ、ぜんぶ、年賀状ですか？", "Trưởng bưu cục! Thư chất như núi! Tất cả là thiệp năm mới ạ?", {}),
-  ("KY", "いいや。年賀状は、人の郵便局が、はこぶ。", "Không. Thiệp năm mới do bưu điện của con người chuyển.", {}),
+  ("KY", "いいや。年賀状は、人の郵便局が、はこぶ。", "Không. Thiệp năm mới do bưu điện của con người chuyển.", {"say": "いいや。ねんがじょうは、ひとの郵便局が、はこぶ。"}),
   ("KY", "うちに来るのは、年賀状に、書けなかった、ひとことのほうだ。", "Đến chỗ ta là câu mà người ta không dám viết lên thiệp.", {"gap": .7}),
   ("KY", "ふわあ……。ねむい。年をこす前に、ねむってしまいそうだ……。", "Oáp... Buồn ngủ quá. Chắc ta ngủ mất trước khi sang năm mới...", {"say": "ふわあ。ねむい。としをこす前に、ねむってしまいそうだ。", "sp": .9}),
  ]),
@@ -67,7 +67,7 @@ SHOTS = [
   ("PO", "ええーっ！ すれちがいだあ！", "Hảaa! Đi lướt qua nhau mất rồi!", {}),
  ]),
  ("gen_door", 1.4, .5, [
-  ("N", "そのころ、港の町では。", "Trong lúc đó, ở thị trấn cảng.", {"gap": .7}),
+  ("N", "そのころ、港の町では。", "Trong lúc đó, ở thị trấn cảng.", {"say": "そのころ、みなとの町では。", "gap": .7}),
   ("KI", "ごめんください。あの、トメちゃん、いますか？", "Xin lỗi. Cho hỏi Tome có nhà không ạ?", {}),
   ("GE", "トメなら、いねえよ。夕方、とびだしていった。", "Tome không có nhà. Chiều nay bà ấy lao ra khỏi cửa rồi.", {"gap": .6}),
   ("GE", "キヨに会いに、峠をこえるんだとよ。", "Bảo là vượt đèo đi gặp Kiyo đấy.", {"say": "キヨに会いに、とうげをこえるんだとよ。", "gap": .8}),

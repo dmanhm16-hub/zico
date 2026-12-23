@@ -1,0 +1,22 @@
+# Cue sheet of episode 6, run by music.py
+jobs = [
+ P("01_open", .6, end("title") - .2, 88, "theme", [("mel",0,.8),("arp",24,.55),("off",45,.6),("pad",49,.5),("mel",73,.5,0,(.4,1)),("bell",10,.4),("bass",32,.6,0,(.5,1))], 0, .72, .8, 1.4),
+ P("02_choco", at("office_pink", None, .3), end("office_pink") - .1, 112, "play", [("mel",73,.65),("off",45,.95),("mel",12,.45),("arp",24,.4)], -2, .5, .2, .6),
+ P("03_tick", line("tick", 1) - .2, end("oremo") + .3, 60, "play", [("mel",10,.6),("off",45,.45),("mel",71,.4,-1,(.5,1))], -4, .42, .4, 1),
+ P("04_shop", at("shop", None, .3), end("shop") + .2, 84, "b", [("mel",24,.65),("off",45,.6),("mel",10,.4)], 0, .48, .6, 1.2),
+ P("05_setsu", line("setsu", 2) - .3, end("hands") + .5, 62, "minor", [("mel",0,.7),("pad",49,.5),("count",42,.4,0,(.4,1))], 0, .5, .8, 1.6),
+ P("06_cannot", at("cannot", None, .6), end("cannot") + .3, 58, "minor", [("bell",10,.6),("pad",49,.5)], 0, .44, .6, 1),
+ P("07_fb", at("fb_tower", None, .2), line("fb_tower", 2) - .3, 72, "b", [("mel",10,.75),("pad",49,.5),("arp",24,.5)], 0, .56, .8, .8),
+ P("08_laugh", at("fb_laugh", None, .4), end("fb_years") + .3, 76, "theme", [("mel",10,.75),("mel",73,.5,0,(.3,1)),("arp",24,.55),("pad",49,.5),("bass",32,.4,0,(.4,1))], -2, .56, .8, 1.4),
+ P("09_half", at("half", None, .6), line("half", 2) - .2, 88, "play", [("mel",24,.55),("off",45,.6)], -2, .42, .4, .6),
+ P("10_regret", line("half", 3) - .4, end("regret") + .4, 56, "minor", [("mel",0,.75),("pad",49,.6),("count",42,.5,0,(.3,1))], 0, .56, .8, 1.4),
+ P("11_search", at("search", None, .1), end("run2") + .3, 138, "minor", [("ost",48,.8),("bass",32,.8),("mel",60,.55),("ost",45,.5)], 0, .6, .4, 1.2),
+ P("12_tower", at("tower", None, .8), end("comes") + .4, 60, "b", [("mel",10,.7),("pad",49,.55),("mel",0,.55,0,(.4,1))], 0, .52, 1, 1.4),
+ P("13_bells", line("strike", 0) + 1.6, end("umbrella") + .6, 68, "full", [("mel",48,.9),("pad",48,.7),("arp",46,.85),("bass",42,.8),("mel3",60,.5,0,(.25,1)),("mel",73,.5,0,(.4,1)),("bell",14,.4),("pad",52,.45,0,(.2,.8))], 0, .86, 1, 2),
+ P("14_walk", at("walk_home", None, .3), end("walk_home") + .4, 84, "theme", [("mel",24,.7),("off",45,.6),("pad",49,.5),("mel",73,.45,0,(.4,1))], 0, .52, .6, 1.4),
+ P("15_forget", at("forget", None, .6), end("tomorrow") + .4, 62, "full", [("mel",0,.8),("pad",49,.6),("arp",0,.45),("count",42,.5,0,(.4,1)),("mel",48,.5,0,(.6,1))], 0, .62, .8, 1.6),
+ P("16_day", at("tower_day", None, .2), end("everyday") + .4, 88, "theme", [("mel",73,.75),("arp",46,.7),("off",24,.6),("pad",49,.5),("bass",32,.6),("bell",9,.35)], 0, .64, .5, 1.4),
+ P("17_office", at("epi_office", None, .2), end("epi_office"), 108, "play", [("mel",71,.65,-1),("off",45,.9),("mel",12,.45)], -2, .46, .2, .8),
+ P("18_window", at("epi_window", None, .4), end("closing") - 1.6, 64, "theme", [("mel",0,.8),("arp",0,.5),("pad",49,.55,0,(.35,1)),("mel",10,.5,0,(.6,1))], 0, .6, .8, 2),
+ P("19_credits", end("closing") - 1.6, TL["total"] - .1, 100, "full", [("mel",73,.75),("mel",48,.65),("arp",46,.8),("off",24,.8),("off",45,.5),("bass",32,.8),("bell",10,.4),("pad",49,.5)], 0, 1.0, .3, 2.5),
+]
