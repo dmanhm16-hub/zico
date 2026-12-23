@@ -14,3 +14,11 @@ Video hoạt hình giải thích 1920x1080, 30fps, dựng hoàn toàn bằng cod
 - `bia-tiktok.png`: ảnh bìa 1080x1920 (`VERTICAL=1 node render.js cover bia-tiktok.png`)
 - `voice/`: lời đọc đang dùng trong video (`VOICE_DIR=voice ./build.sh` để dựng lại y hệt). Giọng: VieNeu-TTS v3 Turbo, "Mạnh Dũng" (Apache 2.0)
 - Font: Baloo 2, Patrick Hand (SIL OFL)
+
+## Tập 3 đến 52 (chỉ bản dọc)
+
+- `lib.js`: kho đồ vật, nhân vật nội tạng và mẫu cảnh dùng chung; `sfx_auto.py`: âm thanh ghi ngay trong kịch bản (`fx`) và nhạc nền riêng từng tập.
+- `tools/kichban.py`: đổi kịch bản dạng chữ thành `tapNN/script.json`. `tools/xem.py out.png tapNN …`: bảng hình để duyệt nhanh.
+- `TTS_PY=… PY=… python3 tools/xuong.py tapNN …`: đọc giọng, chọn lượt tốt nhất, trộn âm, xuất `tapNN/tapNN.mp4` và `tapNN/bia.png`. `tapNN:5,9` chỉ đọc lại câu 5 và 9.
+- Giọng đọc lưu dạng `.ogg` cho nhẹ; đổi lại sang `.wav` (cùng tên) trước khi trộn lại.
+- Tiêu đề, mô tả, hashtag, nguồn: `TIEU-DE.md`.

@@ -1,0 +1,17 @@
+[
+{"s":"cold","t":"Trời lạnh 10 độ. Tí đứng trước cửa nhà tắm.","fx":[["wind",0]]},
+{"s":"decide","t":"Và đưa ra một quyết định lịch sử.","gap":0.6,"fx":[["thud",0.7],["win",0.9]]},
+{"s":"title","t":"Điều gì sẽ xảy ra, nếu bạn không tắm suốt 1 năm?","gap":0.8},
+{"s":"sweat","t":"Bạn biết không? Mồ hôi vốn gần như không có mùi.","fx":[["ding",0.6]]},
+{"s":"germs","t":"Nhưng vi khuẩn trên da ăn mồ hôi, rồi thải ra mùi. Rất nhiều mùi.","gap":0.5,"fx":[["crunch",0.25],["squeak",0.5],["boing",0.85]]},
+{"s":"class","t":"Sau 1 tuần, bạn bè bắt đầu ngồi xa Tí. Rất xa.","gap":0.7,"fx":[["squeak",0.5],["squeak",0.6],["whoosh",0.85]]},
+{"s":"hair","t":"Sau 1 tháng, tóc Tí bóng tới mức chiên được trứng.","gap":0.6,"fx":[["wind",0.6],["ding",0.9]]},
+{"s":"skin","t":"Vài tháng sau, da chết tích lại thành từng mảng nâu, như đeo áo giáp.","gap":0.5,"fx":[["crunch",0.3],["crunch",0.5],["thud",0.85]]},
+{"s":"town","t":"Nấm và vi khuẩn mở luôn khu dân cư, ở nách, ở bẹn, và ở kẽ chân.","gap":0.5,"fx":[["pop",0.4],["pop",0.55],["pop",0.7],["win",0.9]]},
+{"s":"cut","t":"Lúc này, một vết xước nhỏ cũng dễ bị nhiễm trùng hơn.","gap":0.7,"fx":[["zap",0.35],["buzz",0.75]]},
+{"s":"doc","t":"Nhưng có một bác sĩ người Mỹ đã không tắm suốt 5 năm.","fx":[["pop",0.4],["boing",0.85]]},
+{"s":"doc2","t":"Có điều, ông ấy vẫn rửa tay bằng xà phòng mỗi ngày.","gap":0.5,"fx":[["splash",0.5],["ding",0.85]]},
+{"s":"much","t":"Ngược lại, tắm quá lâu bằng nước nóng thì da lại khô và ngứa.","gap":0.5,"fx":[["splash",0.2],["crunch",0.8]]},
+{"s":"fix","t":"Nên cứ tắm vừa đủ thôi. Nhưng nhớ là, phải tắm.","gap":0.7,"fx":[["splash",0.2],["thud",0.8]]},
+{"s":"sub","t":"À mà khoan. Bấm follow trước đã.","gap":3.0}
+]

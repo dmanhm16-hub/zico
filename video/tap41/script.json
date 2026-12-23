@@ -1,0 +1,19 @@
+[
+{"s": "buy", "t": "Tí mua một tờ vé số giá 10 nghìn.", "fx": [["coin", 0.5]]},
+{"s": "odds", "t": "Cơ hội trúng giải lớn nhất là 1 trên gần 29 triệu.", "gap": 0.6, "fx": [["tick", 0.4], ["boing", 0.9]]},
+{"s": "win", "t": "Và Tí trúng thật!", "gap": 0.6, "fx": [["win", 0.5]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn trúng số 100 tỷ đồng?", "gap": 0.8, "fx": [["win", 0.8]]},
+{"s": "tax", "t": "Đầu tiên, bạn phải đóng thuế 10 phần trăm. Tạm biệt gần 10 tỷ.", "fx": [["alarm", 0.2], ["coin", 0.8]]},
+{"s": "fam", "t": "Ngay hôm sau, Tí có thêm 200 người họ hàng.", "gap": 0.6, "fx": [["pop", 0.3], ["pop", 0.4], ["pop", 0.5], ["pop", 0.6], ["boing", 0.85]]},
+{"s": "fam2", "t": "Có người tự nhận là ông nội của Tí. Ông ấy mới 30 tuổi.", "gap": 0.5, "fx": [["laugh", 0.7]]},
+{"s": "buyall", "t": "Tí mua siêu xe, mua biệt thự, mua luôn quán mì tôm dưới nhà.", "fx": [["horn", 0.35], ["coin", 0.6], ["thud", 0.85]]},
+{"s": "happy", "t": "Tháng đầu, Tí vui như bay. Rồi cảm giác đó giảm dần.", "gap": 0.5, "fx": [["up", 0.3], ["down", 0.75]]},
+{"s": "adapt", "t": "Vì não người rất giỏi làm quen. Siêu xe cũng thành xe đi chợ.", "gap": 0.6, "fx": [["sad", 0.5]]},
+{"s": "study", "t": "Nhưng tiền vẫn giúp ích thật. Một nghiên cứu ở Thụy Điển cho thấy.", "fx": [["ding", 0.8]]},
+{"s": "study2", "t": "Nhiều năm sau, người trúng giải lớn vẫn hài lòng với cuộc sống hơn.", "gap": 0.5, "fx": [["win", 0.7]]},
+{"s": "bank", "t": "Nếu gửi 90 tỷ vào ngân hàng, với lãi 5 phần trăm một năm.", "fx": [["coin", 0.4], ["coin", 0.8]]},
+{"s": "bank2", "t": "Mỗi tháng Tí nhận 375 triệu, chỉ để nằm thở.", "gap": 0.7, "fx": [["win", 0.6]]},
+{"s": "real", "t": "Còn thực tế thì sao? Hầu hết mọi người chỉ trúng cái nịt.", "gap": 0.6, "fx": [["down", 0.7]]},
+{"s": "end", "t": "Nên hãy coi vé số là trò vui, đừng coi là kế hoạch.", "gap": 0.7, "fx": [["ding", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

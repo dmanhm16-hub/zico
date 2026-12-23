@@ -1,0 +1,18 @@
+[
+{"s":"call","t":"3 giờ chiều. Tí nghe thấy một tiếng gọi.","fx":[["magic",0.5]]},
+{"s":"call2","t":"Đó là tiếng gọi của trà sữa.","gap":0.6,"fx":[["magic",0.3],["boing",0.8]]},
+{"s":"title","t":"Nhưng điều gì sẽ xảy ra, nếu bạn uống trà sữa mỗi ngày?","gap":0.8,"fx":[["slurp",1]]},
+{"s":"party","t":"Ngụm đầu tiên, đường ùa vào máu, và não Tí mở tiệc.","gap":0.5,"fx":[["slurp",0.05],["win",0.7]]},
+{"s":"sugar","t":"Một ly trà sữa đường đen có thể chứa tới 92 gam đường.","fx":[["up",0.2],["buzz",0.75]]},
+{"s":"cans","t":"Nhiều gấp 3 lần một lon nước ngọt bình thường.","gap":0.6,"fx":[["thud",0.4],["thud",0.5],["thud",0.6]]},
+{"s":"liver","t":"Đường dư thì đi đâu? Gan của Tí biến nó thành mỡ, rồi cất vào kho.","gap":0.5,"fx":[["pop",0.3],["pop",0.5],["pop",0.7],["thud",0.95]]},
+{"s":"teeth","t":"Còn vi khuẩn trong miệng thì được ăn buffet miễn phí.","fx":[["win",0.4]]},
+{"s":"teeth2","t":"Chúng ăn đường, thải ra axit, và khoan lỗ trên răng Tí.","gap":0.6,"fx":[["buzz",0.6],["crunch",0.75],["crunch",0.88]]},
+{"s":"night","say":"Buổi tối, ca phê in trong trà rủ Tí thức tới 2 giờ sáng.","t":"Buổi tối, caffeine trong trà rủ Tí thức tới 2 giờ sáng.","gap":0.6,"fx":[["tick",0.2],["tick",0.4],["tick",0.6],["boing",0.8]]},
+{"s":"money","t":"Mỗi ly 50 nghìn, uống cả năm là hơn 18 triệu đồng.","fx":[["coin",0.1],["coin",0.5],["win",0.75]]},
+{"s":"bike","t":"Tí vừa uống hết gần một chiếc xe máy.","gap":0.9,"fx":[["slurp",0.45],["fall",0.9]]},
+{"s":"heart","t":"Uống nhiều đồ ngọt lâu dài còn làm tăng nguy cơ béo phì, tiểu đường, và bệnh tim.","gap":0.5,"fx":[["buzz",0.55],["buzz",0.7],["heart",0.88]]},
+{"s":"breakup","t":"Không cần chia tay đâu. Chỉ cần hẹn hò ít lại.","fx":[["sad",0.05],["ding",0.7]]},
+{"s":"fix","t":"Ly nhỏ thôi, ít đường thôi, và lâu lâu một lần thôi.","gap":0.7,"fx":[["pop",0.05],["pop",0.35],["pop",0.65]]},
+{"s":"sub","t":"À mà khoan. Bấm follow trước đã.","gap":3.0}
+]

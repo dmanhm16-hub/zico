@@ -184,7 +184,7 @@ sub(t,T,k){room(()=>{const u=t-k[0][0],d=k[0][1],ck=d*.85,done=u>ck,sl=u>ck+1.3;
  const pr=done&&u<ck+.15?.9:1;at(960,250,pop((u-d*.35)/.35)*pr,0,()=>{box(-330,-90,660,180,50,done?'#8d99ae':'#ff1f3d',12);txt(done?'ĐÃ FOLLOW':'FOLLOW',done?-30:0,10,done?86:104,'#fff',{st:0});if(done)line([[245,5],[265,28],[300,-24]],'#fff',15)});
  const m=io((u-d*.5)/(d*.3));if(u>d*.4&&!sl)at(lerp(1700,1130,m),lerp(900,290,m),1.5*pr,0,()=>{c.beginPath();c.moveTo(0,0);c.lineTo(0,80);c.lineTo(20,62);c.lineTo(34,94);c.lineTo(50,86);c.lineTo(36,56);c.lineTo(62,54);c.closePath();fs_('#fff',7)})})}};
 // Later episodes bring their own scenes.js, evaluated here so it can use every drawing helper above.
-const X=EP==='.'?{}:eval(fs.readFileSync(EP+'/scenes.js','utf8'));Object.assign(SC,X.SC||{});
+const X=EP==='.'?{}:eval(fs.readFileSync('lib.js','utf8')+';\n'+fs.readFileSync(EP+'/scenes.js','utf8'));Object.assign(SC,X.SC||{});
 function scene(i,t){const s=TL.scenes[i],k=s.lines.map(l=>[l[0]-s.start,l[1]]);c.save();c.beginPath();c.rect(VX,VY,VW,VH);c.clip();SC[s.id](t-s.start,s.end-s.start,k);c.restore()}
 // burned-in captions (vertical only): each narration line split into short chunks, timed by length
 const NUM=X.NUM||[['một nghìn chín trăm sáu mươi tư','1964'],['hai mươi tư giờ','24 giờ'],['bốn mươi tám giờ','48 giờ'],['bảy mươi hai giờ','72 giờ'],['mười bảy tuổi','17 tuổi'],['mười một ngày','11 ngày'],['ba giờ sáng','3 giờ sáng']];
@@ -216,6 +216,6 @@ function cover(){now=1.3;c.setTransform(1,0,0,1,-VX,-VY);rays(960,900,'#5a2ca0',
  if(m==='caps'){CAPS.forEach(p=>console.log(p[0].toFixed(2),p[2]));return}
  if(m==='still'){frame(+a);fs.writeFileSync(b,cv.toBuffer('image/png'));return}
  if(m==='sheet'){ // contact sheet: node render.js sheet t1,t2,... out.png
-  const ts=a.split(',').map(Number),n=v(4,9),w=v(640,270),h=v(360,480),sh=createCanvas(n*w,Math.ceil(ts.length/n)*h),x=sh.getContext('2d');ts.forEach((t,i)=>{frame(t);x.drawImage(cv,i%n*w,Math.floor(i/n)*h,w,h)});fs.writeFileSync(b,sh.toBuffer('image/png'));return}
+  const ts=a.split(',').map(Number),n=+process.env.COLS||v(4,9),w=v(640,270),h=v(360,480),sh=createCanvas(n*w,Math.ceil(ts.length/n)*h),x=sh.getContext('2d');ts.forEach((t,i)=>{frame(t);x.drawImage(cv,i%n*w,Math.floor(i/n)*h,w,h)});fs.writeFileSync(b,sh.toBuffer('image/png'));return}
  const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s',`${VW}x${VH}`,'-r',''+FPS,'-i','-','-c:v','libx264','-threads','1','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',o],{stdio:['pipe','inherit','inherit']});
  for(let n=+a;n<+b;n++){frame(n/FPS);if(!ff.stdin.write(Buffer.from(cv.data())))await once(ff.stdin,'drain')}ff.stdin.end();const[code]=await once(ff,'close');process.exit(code)})();

@@ -1,0 +1,19 @@
+[
+{"s": "bed", "t": "7 giờ sáng. Tí mở điện thoại, chỉ xem 1 phút thôi.", "fx": [["pop", 0.6]]},
+{"s": "later", "t": "Khi Tí ngẩng lên, trời đã tối rồi.", "gap": 0.6, "fx": [["tick", 0.2], ["tick", 0.4], ["tick", 0.6], ["thud", 0.9]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn lướt điện thoại 10 tiếng một ngày?", "gap": 0.8, "fx": [["buzz", 0.6]]},
+{"s": "eye", "t": "Đầu tiên là đôi mắt. Mải nhìn màn hình, Tí quên cả chớp mắt."},
+{"s": "eye2", "t": "Mắt khô như sa mạc, vừa cay, vừa mờ.", "gap": 0.5, "fx": [["wind", 0.3], ["crunch", 0.7]]},
+{"s": "neck", "t": "Tiếp theo là cái cổ. Bình thường, đầu bạn nặng khoảng 5 ký.", "fx": [["down", 0.2]]},
+{"s": "neck2", "t": "Nhưng khi cúi gập 60 độ, cổ phải chịu lực tương đương 27 ký.", "gap": 0.6, "fx": [["thud", 0.5], ["thud", 0.7], ["thud", 0.9]]},
+{"s": "neck3", "t": "Giống như cõng một em bé 8 tuổi. Suốt 10 tiếng.", "gap": 0.5, "fx": [["boing", 0.8]]},
+{"s": "brain", "t": "Còn não thì nghiện cảm giác, biết đâu video sau sẽ hay hơn.", "gap": 0.5, "fx": [["coin", 0.2], ["coin", 0.4], ["coin", 0.6], ["coin", 0.8]]},
+{"s": "algo", "t": "Và luôn có video sau. Thuật toán không bao giờ hết hàng.", "gap": 0.6, "fx": [["laugh", 0.7]]},
+{"s": "sleep", "t": "Đêm xuống, ánh sáng xanh và mớ video làm Tí khó ngủ hơn.", "fx": [["tick", 0.3], ["buzz", 0.7]]},
+{"s": "math", "t": "Giờ làm phép tính nhé. 10 tiếng một ngày, nhân với một năm.", "fx": [["tick", 0.2], ["tick", 0.5], ["thud", 0.9]]},
+{"s": "math2", "t": "Là 152 ngày. Tí đã lướt hết 5 tháng cuộc đời.", "gap": 0.8, "fx": [["boom", 0.5]]},
+{"s": "fix", "t": "Cứ mỗi 20 phút, hãy nhìn ra xa 20 giây.", "fx": [["ding", 0.3], ["ding", 0.8]]},
+{"s": "fix2", "t": "Và để điện thoại ở phòng khác khi đi ngủ.", "gap": 0.6, "fx": [["pop", 0.3], ["ding", 0.8]]},
+{"s": "end", "t": "Bây giờ thì đặt điện thoại xuống đi.", "gap": 0.7, "fx": [["boing", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

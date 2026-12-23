@@ -40,7 +40,7 @@ for s in scenes[1:]: add(fx,whoosh,s["start"]-.1,.35)
 mute=[]
 h=lambda n:440*2**((n-69)/12); ch=[[60,64,67,72],[57,60,64,69],[53,57,60,65],[55,59,62,67]]; e=60/104/2
 pat=[0,2,1,3,2,1,3,2]; mel=[76,None,79,None,76,74,None,72, 72,None,76,None,74,None,69,None, 69,None,72,None,77,76,None,72, 74,None,71,None,74,None,None,None]
-exec(open("sfx.py").read())
+import os; exec(open("sfx.py" if os.path.exists("sfx.py") else os.path.join(os.path.dirname(os.path.abspath(__file__)),"sfx_auto.py")).read())
 # ---- music: plucked I-vi-IV-V with bass and shaker
 def pluck(fr,s=.7):
     x=T(s); return (np.sin(2*np.pi*fr*x)+.45*np.sin(4*np.pi*fr*x)*np.exp(-6*x)+.2*np.sin(6*np.pi*fr*x)*np.exp(-12*x))*np.exp(-6*x)*np.minimum(1,x*400)

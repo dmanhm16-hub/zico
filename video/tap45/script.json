@@ -1,0 +1,18 @@
+[
+{"s": "space", "t": "Tí đang trôi trong vũ trụ. Phía trước là một cái lỗ đen thui.", "fx": [["wind", 0.0]]},
+{"s": "sign", "t": "Có biển cấm vào. Và Tí thì không biết đọc biển báo.", "gap": 0.6, "fx": [["alarm", 0.3], ["boing", 0.85]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn rơi vào hố đen?", "gap": 0.8, "fx": [["rumble", 0.7]]},
+{"s": "light", "t": "Hố đen có lực hút mạnh tới mức, ánh sáng cũng không thoát ra được.", "fx": [["zap", 0.5]]},
+{"s": "small", "t": "Nếu nó nhỏ, chân Tí bị hút mạnh hơn đầu Tí rất nhiều.", "gap": 0.5, "fx": [["down", 0.6]]},
+{"s": "spag", "t": "Kết quả là Tí bị kéo dài ra, thành một sợi mì.", "gap": 0.7, "fx": [["up", 0.3], ["boing", 0.85]]},
+{"s": "sci", "t": "Không đùa đâu. Các nhà khoa học gọi đó là hiệu ứng mì Ý hóa.", "gap": 0.6, "fx": [["ding", 0.5]]},
+{"s": "big", "t": "Nhưng ở giữa dải Ngân Hà, có một hố đen nặng bằng 4 triệu Mặt Trời.", "fx": [["rumble", 0.3]]},
+{"s": "big2", "t": "Nó to tới mức, Tí đi qua ranh giới mà chẳng thấy gì.", "gap": 0.5, "fx": [["whoosh", 0.5], ["ding", 0.9]]},
+{"s": "friend", "t": "Lạ hơn nữa, bạn của Tí ở ngoài lại thấy Tí rơi chậm dần.", "fx": [["tick", 0.3], ["tick", 0.5], ["tick", 0.75]]},
+{"s": "friend2", "t": "Rồi đứng yên như bức ảnh, đỏ dần, và mờ hẳn đi.", "gap": 0.6, "fx": [["tick", 0.2], ["down", 0.7]]},
+{"s": "one", "t": "Với Tí thì mọi thứ vẫn bình thường. Chỉ là không có đường ra.", "gap": 0.5, "fx": [["thud", 0.85]]},
+{"s": "out", "t": "Tí có chạy hướng nào, cũng là chạy vào giữa hố đen.", "gap": 0.6, "fx": [["buzz", 0.7]]},
+{"s": "center", "t": "Ở chính giữa có gì? Câu trả lời là, chưa ai biết.", "gap": 0.6, "fx": [["boom", 0.8]]},
+{"s": "far", "t": "May là nó cách chúng ta khoảng 26 nghìn năm ánh sáng.", "gap": 0.7, "fx": [["ding", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]
