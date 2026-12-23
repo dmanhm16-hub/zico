@@ -121,5 +121,5 @@ function plow(c, x0, y0, x1, y1) { // từ tay bác tới vai trâu
   limb(c, [[x0, y0], [x0 + 50, y0 + 90], [x0 + 92, G - 6]], 19, K.brown, 6); limb(c, [[x0 + 74, G - 74], [(x0 + x1) / 2 + 30, G - 118], [x1, y1]], 16, K.brown, 6);
   P(c, '#aeb4b5', 7, c => { c.moveTo(x0 + 66, G - 34); c.lineTo(x0 + 176, G + 14); c.lineTo(x0 + 82, G + 22); c.closePath(); });
 }
-function seal(c, x, y, s, l1, l2) { at(c, x, y, { s, r: .05 }, c => { P(c, K.red, 0, c => c.roundRect(-92, -92, 184, 184, 16)); c.strokeStyle = K.cream; c.lineWidth = 6; c.strokeRect(-78, -78, 156, 156); text(c, l1, 0, -8, 54, { fill: K.cream, stroke: 0 }); text(c, l2, 0, 52, 54, { fill: K.cream, stroke: 0 }); }); }
+function seal(c, x, y, s, l1, l2) { at(c, x, y, { s, r: .05 }, c => { P(c, K.red, 0, c => c.roundRect(-92, -92, 184, 184, 16)); c.strokeStyle = K.cream; c.lineWidth = 6; c.strokeRect(-78, -78, 156, 156); text(c, l1, 0, -8, 54, { maxW: 126, fill: K.cream, stroke: 0 }); text(c, l2, 0, 52, 54, { maxW: 126, fill: K.cream, stroke: 0 }); }); }
 module.exports = { G, cam, cloud, sun, field, fieldFg, forest, forestFg, rays, treeTrunk, treeTop, rock, bush, tuft, flame, fire, smoke, puff, star, sweat, boom, rope, bubble, fish, bananaFruit, lamp, straw, tooth, plow, seal, banana, bamboo, leaf };
