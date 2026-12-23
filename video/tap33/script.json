@@ -1,17 +1,171 @@
 [
-{"s": "class", "t": "Lớp học im phăng phắc. Và thằng bạn làm rớt, một tiếng rắm.", "fx": [["tick", 0.4]]},
-{"s": "hold", "t": "Tí mím môi. Không được cười. Không, được, cười.", "gap": 0.6, "fx": [["buzz", 0.6]]},
-{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn nín cười mãi?", "gap": 0.8, "fx": [["laugh", 0.8]]},
-{"s": "body", "t": "Khi buồn cười, cơ hoành và cơ sườn của bạn co giật liên hồi.", "fx": [["rumble", 0.5]]},
-{"s": "snort", "t": "Nín lại, hơi phải tìm đường khác. Và nó chọn, lỗ mũi.", "gap": 0.6, "fx": [["horn", 0.7]]},
-{"s": "worse", "t": "Càng cố không nghĩ tới, não càng nhắc bạn nghĩ tới. Thế là, càng buồn cười hơn.", "fx": [["laugh", 0.7]]},
-{"s": "pain", "t": "Mà cười thì có ích thật. Các nhà khoa học Oxford cho người ta xem hài 15 phút.", "fx": [["ding", 0.5]]},
-{"s": "pain2", "t": "Sau đó, họ chịu đau giỏi hơn khoảng 10 phần trăm.", "gap": 0.6, "fx": [["win", 0.6]]},
-{"s": "why", "t": "Có thể vì cười làm não tiết ra endorphin, thuốc giảm đau tự nhiên.", "gap": 0.5, "fx": [["magic", 0.6]]},
-{"s": "social", "t": "Cười còn là keo dán bạn bè. Ở cùng người khác, ta cười nhiều hơn hẳn lúc một mình.", "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
-{"s": "stone", "t": "Nín cười mãi, Tí trở thành tượng đá. Không ai rủ đi chơi.", "gap": 0.6, "fx": [["sad", 0.6]]},
-{"s": "rat", "t": "Tới con chuột còn biết cười. Khi được cù, nó kêu chít chít, ở tần số người không nghe được.", "fx": [["squeak", 0.4], ["squeak", 0.6]]},
-{"s": "ok", "t": "Tất nhiên, có lúc nên nín. Đám tang. Phòng thi. Lúc sếp vấp té.", "gap": 0.6, "fx": [["ding", 0.6]]},
-{"s": "fix", "t": "Còn lại, cứ cười đi. Miễn phí mà.", "gap": 0.7, "fx": [["laugh", 0.4], ["laugh", 0.7]]},
-{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+ {
+  "s": "class",
+  "t": "Lớp học im phăng phắc. Và thằng bạn làm rớt, một tiếng rắm.",
+  "fx": [
+   [
+    "tick",
+    0.4
+   ]
+  ]
+ },
+ {
+  "s": "hold",
+  "t": "Tí mím môi. Không được cười. Không, được, cười.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "buzz",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "title",
+  "t": "Điều gì sẽ xảy ra, nếu bạn nín cười mãi?",
+  "gap": 0.8,
+  "fx": [
+   [
+    "laugh",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "body",
+  "t": "Khi buồn cười, cơ hoành và cơ sườn của bạn co giật liên hồi.",
+  "fx": [
+   [
+    "rumble",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "snort",
+  "t": "Nín lại, hơi phải tìm đường khác. Và nó chọn, lỗ mũi.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "horn",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "worse",
+  "t": "Càng cố không nghĩ tới, não càng nhắc bạn nghĩ tới. Thế là, càng buồn cười hơn.",
+  "fx": [
+   [
+    "laugh",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "pain",
+  "t": "Mà cười thì có ích thật. Các nhà khoa học Oxford cho người ta xem hài 15 phút.",
+  "fx": [
+   [
+    "ding",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "pain2",
+  "t": "Sau đó, họ chịu đau giỏi hơn khoảng 10 phần trăm.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "win",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "why",
+  "t": "Có thể vì cười làm não tiết ra endorphin, thuốc giảm đau tự nhiên.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "magic",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "social",
+  "t": "Cười còn là keo dán bạn bè. Ở cùng người khác, ta cười nhiều hơn hẳn lúc một mình.",
+  "fx": [
+   [
+    "pop",
+    0.3
+   ],
+   [
+    "pop",
+    0.5
+   ],
+   [
+    "pop",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "stone",
+  "t": "Nín cười mãi, Tí trở thành tượng đá. Không ai rủ đi chơi.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "sad",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "rat",
+  "t": "Tới con chuột còn biết cười. Khi được cù, nó kêu chít chít, ở tần số người không nghe được.",
+  "fx": [
+   [
+    "squeak",
+    0.4
+   ],
+   [
+    "squeak",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "ok",
+  "t": "Tất nhiên, có lúc nên nín. Khi đi đám tang. Khi đang thi. Khi sếp vấp té.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "ding",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "fix",
+  "t": "Còn lại, cứ cười đi. Miễn phí mà.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "laugh",
+    0.4
+   ],
+   [
+    "laugh",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "sub",
+  "t": "À mà khoan. Bấm follow trước đã.",
+  "gap": 3.0
+ }
 ]

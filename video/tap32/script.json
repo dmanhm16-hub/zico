@@ -1,17 +1,175 @@
 [
-{"s": "contest", "t": "Tí thi nhìn nhau với con mèo. Ai chớp mắt trước, thua.", "fx": [["tick", 0.3], ["tick", 0.6]]},
-{"s": "contest2", "t": "Tí quyết định, không chớp mắt nữa. Mãi mãi.", "gap": 0.6, "fx": [["win", 0.6]]},
-{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ chớp mắt?", "gap": 0.8, "fx": [["zap", 0.7]]},
-{"s": "rate", "t": "Bình thường, bạn chớp mắt khoảng 15 tới 20 lần mỗi phút.", "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
-{"s": "wiper", "t": "Mỗi lần chớp, là một lần cần gạt nước, lau và tráng lại lớp nước mắt.", "gap": 0.6, "fx": [["squeak", 0.3], ["squeak", 0.6]]},
-{"s": "s10", "t": "10 giây đầu. Mắt bắt đầu cay.", "fx": [["wind", 0.3], ["zap", 0.7]]},
-{"s": "s60", "t": "1 phút. Nước mắt trào ra, để cứu vãn tình hình.", "gap": 0.5, "fx": [["splash", 0.5]]},
-{"s": "blur", "t": "Rồi lớp nước vỡ ra thành từng mảng, và mọi thứ mờ đi.", "gap": 0.6, "fx": [["down", 0.6]]},
-{"s": "cornea", "t": "Giác mạc không có mạch máu. Nó lấy oxy phần lớn từ không khí, qua lớp nước mắt.", "fx": [["ding", 0.6]]},
-{"s": "cornea2", "t": "Để khô lâu, bề mặt mắt bị trầy, viêm, và có thể bị loét.", "gap": 0.6, "fx": [["crunch", 0.6]]},
-{"s": "sleep", "t": "Có người bệnh không nhắm kín mắt được. Họ phải nhỏ nước mắt nhân tạo, hoặc dán mắt khi ngủ.", "fx": [["tick", 0.5]]},
-{"s": "time", "t": "Bù lại, Tí không bỏ lỡ gì. Vì bình thường, bạn nhắm mắt cả chục phần trăm thời gian đang thức.", "gap": 0.5, "fx": [["boing", 0.7]]},
-{"s": "cat", "t": "Còn con mèo? Nó chớp mắt ít hơn bạn rất nhiều. Tí thua từ đầu rồi.", "fx": [["laugh", 0.6]]},
-{"s": "fix", "t": "Nào, chớp mắt một cái đi. Bạn vừa nhớ ra là phải chớp, đúng không?", "gap": 0.7, "fx": [["ding", 0.7]]},
-{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+ {
+  "s": "contest",
+  "t": "Tí thi nhìn nhau với con mèo. Ai chớp mắt trước, thua.",
+  "fx": [
+   [
+    "tick",
+    0.3
+   ],
+   [
+    "tick",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "contest2",
+  "t": "Tí quyết định, không chớp mắt nữa. Mãi mãi.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "win",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "title",
+  "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ chớp mắt?",
+  "gap": 0.8,
+  "fx": [
+   [
+    "zap",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "rate",
+  "t": "Bình thường, bạn chớp mắt khoảng 15 tới 20 lần mỗi phút.",
+  "fx": [
+   [
+    "pop",
+    0.3
+   ],
+   [
+    "pop",
+    0.5
+   ],
+   [
+    "pop",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "wiper",
+  "t": "Mỗi lần chớp, là một lần cần gạt nước, lau và tráng lại lớp nước mắt.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "squeak",
+    0.3
+   ],
+   [
+    "squeak",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "s10",
+  "t": "10 giây đầu tiên, mắt bắt đầu thấy cay.",
+  "fx": [
+   [
+    "wind",
+    0.3
+   ],
+   [
+    "zap",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "s60",
+  "t": "1 phút. Nước mắt trào ra, để cứu vãn tình hình.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "splash",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "blur",
+  "t": "Rồi lớp nước vỡ ra thành từng mảng, và mọi thứ mờ đi.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "down",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "cornea",
+  "t": "Giác mạc không có mạch máu. Nó lấy oxy phần lớn từ không khí, qua lớp nước mắt.",
+  "fx": [
+   [
+    "ding",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "cornea2",
+  "t": "Để khô lâu, bề mặt mắt bị trầy, viêm, và có thể bị loét.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "crunch",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "sleep",
+  "t": "Có người bệnh không nhắm kín mắt được. Họ phải nhỏ nước mắt nhân tạo, hoặc dán mắt khi ngủ.",
+  "fx": [
+   [
+    "tick",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "time",
+  "t": "Bù lại, Tí không bỏ lỡ gì. Vì bình thường, bạn nhắm mắt cả chục phần trăm thời gian đang thức.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "boing",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "cat",
+  "t": "Còn con mèo? Nó chớp mắt ít hơn bạn rất nhiều. Tí thua từ đầu rồi.",
+  "fx": [
+   [
+    "laugh",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "fix",
+  "t": "Nào, chớp mắt một cái đi. Bạn vừa nhớ ra là phải chớp, đúng không?",
+  "gap": 0.7,
+  "fx": [
+   [
+    "ding",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "sub",
+  "t": "À mà khoan. Bấm follow trước đã.",
+  "gap": 3.0
+ }
 ]

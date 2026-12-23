@@ -196,7 +196,8 @@ const CAPS=[];if(V){const L=JSON.parse(fs.readFileSync(EP+'/script.json')),tm=TL
  const tot=ps.join('').length;let a=tm[i][0];ps.forEach((p,q)=>{const b=a+tm[i][1]*p.length/tot;let o=p;for(const n of NUM)o=o.replace(n[0].replace(/ /g,'_'),n[1]);
   CAPS.push([a,q===ps.length-1?b+.25:b,o.replace(/[,.:]$/,'')]);a=b})})}
 function caption(t){const p=CAPS.find(p=>t>=p[0]&&t<p[1]);if(!p)return;c.font='800 78px Baloo';let ls=[p[2]];if(c.measureText(p[2]).width>880){const w=p[2].split(' ');let best=1e9;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),m=Math.max(c.measureText(a).width,c.measureText(b).width);if(m<best){best=m;ls=[a,b]}}}
- at(960,1205,.9+.1*ease((t-p[0])/.12),0,()=>ls.forEach((l,i)=>txt(l,0,(i-(ls.length-1)/2)*92,78,'#fff',{st:22})))}
+ const fk=Math.min(1,960/Math.max(...ls.map(l=>c.measureText(l).width))); // long captions shrink to stay inside the frame
+ at(960,1205,fk*(.9+.1*ease((t-p[0])/.12)),0,()=>ls.forEach((l,i)=>txt(l,0,(i-(ls.length-1)/2)*92,78,'#fff',{st:22})))}
 function frame(t){now=t;let i=TL.scenes.findLastIndex(s=>t>=s.start);if(i<0)i=0;const q=(t-TL.scenes[i].start)/.3;c.setTransform(1,0,0,1,-VX,-VY);c.globalAlpha=1;
  if(i&&q<1&&!(X.cuts||['car','sub']).includes(TL.scenes[i].id)){const e=io(q);at(-e*VW,0,1,0,()=>scene(i-1,TL.scenes[i].start-.001+q*.0));at(VW-e*VW,0,1,0,()=>scene(i,t))}else scene(i,t);
  if(V)caption(t);
