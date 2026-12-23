@@ -39,3 +39,31 @@ Two hundred more films, each described by one short spec: opening scene, break, 
 One film takes about 3 minutes on 4 cores. Videos go to `output/shorts/` and are not stored in git.
 
 `mux_audio.sh` joins picture and score and keeps the encoded peak under -1 dBTP; `./fix_audio.sh name ...` redoes only the sound of finished films.
+
+## Stand-alone films (`src/solo`)
+
+One theme (take the risk), but every film has its own form: own look, cast, length, pacing and music.
+
+```
+./solo.sh type silent            # -> output/shorts/<name>.mp4 (1440x2560, 60 fps)
+./solo.sh -s silent 1.5,20,36 3  # -> build/look/silent.jpg (stills at those seconds, 3 per row)
+```
+
+| film | form |
+|---|---|
+| `oneline` | one continuous drawn line |
+| `game` | handheld video game |
+| `chat` | a phone chat with your future self |
+| `weeks` | your life as a grid of dots |
+| `comic` | a character breaks out of a comic page |
+| `split` | split screen, two lives |
+| `type` | kinetic typography |
+| `manual` | flat-pack assembly leaflet |
+| `silent` | 1920s silent comedy |
+| `shadow` | paper shadow theatre |
+| `pov` | first person, no cuts away |
+| `wild` | nature documentary |
+| `zoom` | one infinite zoom |
+| `collage` | stop-motion newspaper collage |
+
+A film is one module exporting `dur` and `draw(t, frame)` (optional `crf`), plus one function of the same name in `score.py`. Helpers are in `kit.js`. Fonts in `src/solo/fonts` are OFL, licences alongside.

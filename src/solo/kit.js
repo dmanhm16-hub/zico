@@ -10,6 +10,7 @@ export function text(s, x, y, size, o = {}) { // o: f font, w weight, c colour, 
 }
 export const width = (s, size, f = 'Inter', w = 400, ls = 0) => { g.font = font(f, size, w); g.letterSpacing = `${ls * size}px`; const m = g.measureText(s).width; g.letterSpacing = '0px'; return m; };
 export function wrap(s, size, max, f, w) { const L = []; let c = ''; for (const x of s.split(' ')) { const n = c ? c + ' ' + x : x; if (width(n, size, f, w) > max && c) { L.push(c); c = x; } else c = n; } L.push(c); return L; }
+export function balance(s, size, max, f, w) { const n = wrap(s, size, max, f, w).length; let m = max; while (m > 200 && wrap(s, size, m - 20, f, w).length === n) m -= 20; return wrap(s, size, m, f, w); } // even line lengths
 export const fill = (c, x = 0, y = 0, w = W, h = H) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
 export const rr = (x, y, w, h, r, c, st, lw = 4) => { g.beginPath(); g.roundRect(x, y, w, h, r); if (c) { g.fillStyle = c; g.fill(); } if (st) { g.strokeStyle = st; g.lineWidth = lw; g.stroke(); } };
 export const disc = (x, y, r, c, st, lw = 4) => { g.beginPath(); g.arc(x, y, Math.max(0, r), 0, 7); if (c) { g.fillStyle = c; g.fill(); } if (st) { g.strokeStyle = st; g.lineWidth = lw; g.stroke(); } };
