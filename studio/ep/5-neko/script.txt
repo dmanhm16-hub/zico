@@ -1,0 +1,186 @@
+@music mystery
+@bg n01 dust
+N||名前を呼んでも、\n{来ない}||Gọi tên cũng không tới.
+@bg n02 dust
+N||こちらを見て、しっぽを振って、\n{それだけ}|こちらを見て、しっぽを、ひとふり。それだけ。|Liếc một cái, vẫy đuôi một cái. Chỉ vậy thôi.
+@bg n03 star
+N||でも、科学者が調べてみると。\n{ネコは、ぜんぶわかっていました}||Nhưng khi các nhà khoa học tìm hiểu: mèo biết hết.
+@bg n18 dust
+N||そして、今夜からできる。\nネコに「{大好き}」を伝える方法が、あります||Và có một cách nói “yêu lắm” với mèo, làm được ngay tối nay.
+@music title
+@title n22 star
+@music neko
+@bg lab2 sun
+Z|happy|{にゃー}！ 今日のボクは、\n{ネコヒツジ}なのだ！|にゃー！今日のボクは、ネコヒツジなのだ！|Meo! Hôm nay tớ là cừu mèo!
+M|happy|あら、{耳}が増えてる。\n……私のも？|あら、耳が増えてる。私のも？|Ồ, mọc thêm tai. …Cô cũng có à?
+@fx bars 日本で飼われている数（2025年）|万頭|出典：ペットフード協会 全国犬猫飼育実態調査|0+1>ネコ;885;約885万頭|0+2.2>イヌ;682;約682万頭
+M||日本で飼われているネコは、\n約{885万頭}。イヌよりも、多いの|日本で飼われているネコは、約、はっぴゃくはちじゅうごまんとう。イヌよりも、多いの。|Nhật có khoảng 8,85 triệu mèo nuôi, nhiều hơn chó.
+Z||なのに、\n{何を考えてるか}わからないのだ||Thế mà chẳng biết chúng nghĩ gì.
+@fx
+M|point|それが、この10年くらいで、わかってきたの。\n{8つの話}で、ネコの本音を見てみましょう|それが、この、じゅうねんくらいで、わかってきたの。やっつの話で、ネコの本音を見てみましょう。|Khoảng 10 năm nay ta bắt đầu hiểu. Cùng xem lòng mèo qua 8 câu chuyện.
+@chapter 1|名前、わかってて無視してる？|n05|dust
+@music neko
+@bg n04 dust
+@fx quiz ネコは、自分の名前を…|わかってない|わかってる
+M|point|まずはクイズ。ネコは、\n{自分の名前}を、わかっている？||Câu đố: mèo có hiểu tên mình không?
+Z||呼んでも来ないから、\n{わかってない}のだ！||Gọi không tới thì là không hiểu!
+@fx sound
+M||日本の研究チームは、ネコ{78匹}に、\nこんな声を聞かせたの|日本の研究チームは、ネコ、ななじゅうはっぴきに、こんな声を聞かせたの。|Nhóm nghiên cứu Nhật cho 78 con mèo nghe thế này.
+M||似た長さの{ちがう言葉}を、4つ。\nネコは、だんだん{飽きてくる}|似た長さの、ちがう言葉を、よっつ。ネコは、だんだん、飽きてくる。|Bốn từ khác có độ dài tương tự. Mèo dần chán.
+M||そこで5つめに、{自分の名前}を呼ぶと…|そこで、いつつめに、自分の名前を呼ぶと。|Rồi từ thứ năm là tên của nó…
+@sfx reveal
+M|happy|{ピクッ}。\n耳や頭が、動いたの||Giật tai. Tai và đầu cử động.
+Z|shock|{わかってる}のだ！！||Nó hiểu kìa!!
+M||しかも、{知らない人の声}でも\n聞き分けていた。{2019年}の発表よ|しかも、知らない人の声でも、聞き分けていた。にせんじゅうきゅうねんの発表よ。|Ngay cả giọng người lạ cũng phân biệt được. Công bố năm 2019.
+Z|sad|つまり、来ないのは……|つまり、来ないのは。|Vậy nó không tới là vì…
+M|happy|{来たくない}からね||Vì không muốn tới.
+@fx
+@bg n04 dust
+M||さらに{2022年}。京都大学などのチームが、\nもっと驚くことを見つけたの|さらに、にせんにじゅうにねん。京都大学などのチームが、もっと驚くことを見つけたの。|Năm 2022, nhóm Đại học Kyoto còn phát hiện điều ngạc nhiên hơn.
+M|point|いっしょに暮らす{ほかのネコの名前}と{顔}も、\nセットで覚えていたのよ||Mèo còn nhớ cả tên lẫn mặt của những con mèo sống cùng.
+Z|shock|ボクより\n{記憶力がいい}のだ！||Trí nhớ tốt hơn cả tớ!
+@chapter 2|見えないあなたを、追いかけている|n06|dust
+@music wonder
+@bg n06 dust
+M||ネコは、もっとすごいことをしているの。\n{見えない飼い主}の居場所を、頭の中で追っている||Mèo còn làm điều tuyệt hơn: theo dõi trong đầu vị trí của người chủ không nhìn thấy.
+@fx room
+M||京都大学の実験よ。まず、部屋の外の\nスピーカーから、{飼い主の声}を流す|京都大学の実験よ。まず、部屋の外のスピーカーから、飼い主の声を流す。|Thí nghiệm của Đại học Kyoto: phát giọng chủ từ loa ngoài phòng.
+M||次の瞬間、{ぜんぜんちがう場所}から、\n同じ声を流す|次の瞬間、ぜんぜんちがう場所から、同じ声を流す。|Ngay sau đó phát cùng giọng ấy từ chỗ hoàn toàn khác.
+Z|shock|飼い主が、\n{テレポート}したのだ！？||Chủ dịch chuyển tức thời á!?
+@fx
+@bg n07 dust
+M|happy|ネコもそう思ったみたい。\n耳や目を動かして、{おどろいた}の||Mèo cũng nghĩ thế. Nó động tai, đảo mắt vì ngạc nhiên.
+M|point|つまり、ふだんから「{今、あっちにいるな}」と\n思い浮かべている、ということ|つまり、ふだんから、今、あっちにいるな、と、思い浮かべている、ということ。|Tức là bình thường nó vẫn hình dung “giờ người ấy ở đằng kia”.
+Z||{知らんぷり}しながら、\nずっと気にしてるのだ||Làm ngơ nhưng vẫn luôn để ý.
+@chapter 3|「ニャー」は、人間のための言葉|n09|dust
+@music neko
+@bg n09 dust
+M||次は、{鳴き声}。じつは大人のネコは、\nネコどうしでは、あまり「{ニャー}」と鳴かないの|次は、鳴き声。じつは、おとなのネコは、ネコどうしでは、あまり、ニャーと鳴かないの。|Tiếp theo là tiếng kêu. Thật ra mèo trưởng thành ít kêu “meo” với nhau.
+Z|shock|えっ！？ じゃあ、\n{誰に}言ってるのだ！？|えっ！？じゃあ、誰に言ってるのだ！？|Hả!? Vậy nó nói với ai!?
+@bg n08 dust
+M||もともとは、{子ネコ}が{お母さん}を\n呼ぶときの声||Vốn là tiếng mèo con gọi mẹ.
+@bg n20 dust
+M|point|大人になっても、{人間}にだけは使いつづける。\nそう考えられているわ|おとなになっても、人間にだけは、使いつづける。そう考えられているわ。|Lớn lên, nó vẫn dùng tiếng đó với con người. Người ta cho là vậy.
+Z||じゃあボクら、ネコにとって…\n{お母さん}なのだ？|じゃあボクら、ネコにとって、お母さんなのだ？|Vậy với mèo, tụi mình là… mẹ à?
+M|happy|「{ごはんをくれる、大きなネコ}」\nくらいかもしれないけれど|ごはんをくれる、大きなネコ、くらいかもしれないけれど。|Có khi chỉ là “con mèo lớn cho ăn” thôi.
+@bg n19 dust
+Z||じゃあ、人間の「{ネコなで声}」は？\nつい、高い声になっちゃうのだ|じゃあ、人間の、ネコなで声は？つい、高い声になっちゃうのだ。|Thế còn giọng nựng mèo của con người? Tự nhiên giọng cứ cao lên.
+M|point|それがね。フランスの{2022年}の研究で、ネコは\n「{自分に向けた声}」を、聞き分けているとわかったの|それがね。フランスの、にせんにじゅうにねんの研究で、ネコは、自分に向けた声を、聞き分けているとわかったの。|Nghiên cứu ở Pháp năm 2022 cho thấy mèo phân biệt được giọng nói dành cho mình.
+M||ただし、反応したのは{飼い主の声}のとき。\n{知らない人}のネコなで声には、ほぼ知らんぷり||Nhưng chỉ phản ứng với giọng chủ. Người lạ nựng thì hầu như làm ngơ.
+Z|happy|{特別あつかい}\nされてるのだ！||Mình được đối xử đặc biệt đấy!
+M|happy|ええ。はずかしがらずに、\n{ネコなで声}でいいのよ||Ừ. Không cần ngại, cứ nựng mèo thoải mái.
+Z|happy|{せんせ〜い}、\n{ごはんまだなのだ〜}？|せんせーい、ごはんまだなのだー？|Cô ơiii, chưa có cơm ạaa?
+M|stern|……{私}には、いらないわ|私には、いらないわ。|…Với cô thì khỏi.
+@chapter 4|ゴロゴロは、幸せの音？|n10|ember
+@music lullaby
+@bg n10 ember
+M||なでると聞こえる、「{ゴロゴロ}」。\nもちろん、{うれしいとき}にも鳴らすけれど…||Tiếng gừ gừ khi vuốt ve. Tất nhiên là lúc vui…
+@bg n11 dust
+M||{ケガ}をしたときや、{病院}で不安なときにも、\n鳴らすことがあるの||…nhưng cũng có khi bị thương hay lo lắng ở phòng khám.
+Z|sad|{がまん}してる\nときもあるのだ……|がまんしてるときも、あるのだ。|Có lúc nó đang cố chịu…
+@fx num ゴロゴロ音の高さ|25〜150|ヘルツ|とても低い音。「体を治す」という説は、まだ仮説です|0+1.4
+M||音の高さは、{25から150ヘルツ}。\nこの振動が{体を治す}、という説もあるの|音の高さは、にじゅうごから、ひゃくごじゅうヘルツ。この振動が、体を治す、という説もあるの。|Tần số 25–150 Hz. Có thuyết cho rằng rung động này giúp chữa lành.
+M||ただ、それは{まだ仮説}。\nなぜ鳴らすのか、完全にはわかっていないわ||Nhưng mới là giả thuyết. Lý do thật vẫn chưa rõ hết.
+@fx
+Z||だから、ゴロゴロしてても、\n{様子がヘン}なら病院なのだ|だから、ゴロゴロしてても、様子がヘンなら、病院なのだ。|Nên dù gừ gừ mà thấy lạ thì phải đi khám.
+M|happy|ええ。{大事なこと}ね||Đúng. Điều quan trọng đấy.
+@chapter 5|マタタビの、300年の謎|n12|sun
+@music bossa
+@bg n12 sun
+M||{ネコにマタタビ}。\nごろごろ転がって、まるで{酔っぱらい}||Mèo gặp matatabi: lăn lộn như say rượu.
+Z||{遊んでる}だけなのだ？||Chỉ đang chơi thôi à?
+M|point|{2021年}、岩手大学などのチームが、\nその理由を突き止めたの|にせんにじゅういちねん、いわて大学などのチームが、その理由を突き止めたの。|Năm 2021, nhóm của Đại học Iwate đã tìm ra lý do.
+@bg n14 fly
+@fx say 蚊よけ！|葉の成分「ネペタラクトール」を、体にぬっていた
+@sfx reveal
+M||葉っぱの成分を、体にこすりつけて。\n{蚊}を、よけていたのよ|葉っぱの成分を、体にこすりつけて。かを、よけていたのよ。|Nó cọ chất trong lá lên người để đuổi muỗi.
+Z|shock|{虫よけスプレー}\nだったのだ！？||Hóa ra là thuốc xịt muỗi!?
+@fx
+@bg n13 sun
+M|happy|{ジャガー}や{ヒョウ}も、同じ成分に反応したの。\nネコの仲間の、古い知恵かもしれないわね|ジャガーや、ヒョウも、同じ成分に、反応したの。ネコの仲間の、古い知恵かもしれないわね。|Báo đốm và báo hoa mai cũng phản ứng. Có lẽ là trí khôn xưa của họ mèo.
+Z||酔っぱらいじゃなくて、\n{アウトドアの達人}なのだ！||Không phải say, mà là cao thủ dã ngoại!
+@chapter 6|なぜ、箱に入りたがるの？|n23|dust
+@music neko
+@bg n23 dust
+Z||高いベッドを買ったのに、\n{入ってた箱}のほうで寝てるのだ||Mua giường đắt tiền mà nó lại ngủ trong cái hộp đựng giường.
+M|happy|{ネコあるある}ね。\nでも、ちゃんと理由があるの||Chuyện thường ngày của mèo. Nhưng có lý do đấy.
+M||{オランダ}の研究では、保護されたばかりのネコに\n{箱}をあげると、{早く落ち着いた}そうよ||Nghiên cứu Hà Lan: mèo mới vào trại cứu hộ mà có hộp thì bình tĩnh nhanh hơn.
+M|point|せまい所に{かくれる}と、{安心}する。\n箱は、ネコの「{心の避難所}」なのね||Nấp chỗ hẹp thì yên tâm. Hộp là “hầm trú ẩn” của mèo.
+@bg n24 dust
+M||しかも。床に{テープ}で四角をかいただけでも、\n入ってしまうネコがいるの||Hơn nữa, chỉ dán băng dính thành hình vuông trên sàn, có con cũng vào ngồi.
+@fx illusion
+M||2021年の研究は、もっとすごい。\n{線のない}、「あるように見える」だけの四角|にせんにじゅういちねんの研究は、もっとすごい。線のない、あるように見えるだけの、しかく。|Nghiên cứu 2021 còn thú vị hơn: hình vuông không có nét, chỉ “trông như có”.
+Z||ほんとなのだ。{かいてない}のに、\n白い四角が見えるのだ|ほんとなのだ。かいてないのに、白いしかくが、見えるのだ。|Thật này. Không vẽ mà vẫn thấy hình vuông trắng.
+M||ネコは、その{まぼろしの四角}にも、\nちゃんと{座った}のよ||Mèo cũng ngồi vào đúng hình vuông ảo đó.
+Z|shock|ネコにも、\n{見えてる}のだ！？||Mèo cũng nhìn thấy à!?
+M||最後まで参加した家は、少なかったから、\n{これからの研究}も楽しみね||Số nhà tham gia đến cuối còn ít, nên chờ thêm nghiên cứu sau này nhé.
+@fx
+@bg n23 dust
+Z||それにしても、あんな小さい箱に、\n{どうやって}入ってるのだ？||Mà sao nó chui vừa cái hộp bé tí vậy?
+@fx tag 2017年|イグ・ノーベル賞「ネコは液体か？」
+M|happy|いい疑問ね。「{ネコは液体なのか？}」を\n大まじめに計算して、{イグ・ノーベル賞}をとった人がいるわ|いい疑問ね。ネコは液体なのか？を、大まじめに計算して、イグノーベル賞をとった人がいるわ。|Câu hỏi hay. Có người nghiêm túc tính toán “mèo có phải chất lỏng không?” và giành giải Ig Nobel.
+Z|shock|それで、{答え}は！？||Vậy câu trả lời là gì!?
+M||「{液体は、入れものに合わせて形を変える}」。\nだとすると……？|液体は、入れものに合わせて、形を変える。だとすると？|“Chất lỏng thay đổi hình dạng theo vật chứa.” Nếu vậy thì…?
+Z|happy|ネコは、\n{液体}なのだ！！||Mèo là chất lỏng!!
+@fx
+@chapter 7|三毛ネコは、ほとんどメス|n25|sun
+@music bossa
+@bg n25 sun
+@fx quiz 三毛ネコの、オスとメス。多いのは？|ほとんどオス|ほとんどメス
+M|point|クイズよ。{白・黒・オレンジ}の{三毛ネコ}。\nオスとメス、どちらが多い？|クイズよ。白、黒、オレンジの、みけネコ。オスとメス、どちらが多い？|Đố nhé: mèo tam thể trắng, đen, cam. Đực hay cái nhiều hơn?
+Z||さすがに、\n{半分ずつ}なのだ|さすがに、半分ずつなのだ。|Chắc là nửa nửa chứ.
+@sfx reveal
+M|happy|正解は、{ほとんどメス}。\nオスの三毛は、とてもめずらしいの|正解は、ほとんどメス。オスのみけは、とても、めずらしいの。|Đáp án: hầu hết là cái. Tam thể đực cực hiếm.
+@fx cards 毛の色を決めるもの|性染色体の「X」にのっています|0+3>X が 2本;メス：黒＋オレンジ OK|0+5>X が 1本;オス：どちらか 1色
+M||オレンジか黒かを決める遺伝子は、「{X}」という染色体の上。\nメスはXが{2本}、オスは{1本}しかないの|オレンジか黒かを決める遺伝子は、エックスという、染色体の上。メスは、エックスがにほん、オスは、いっぽんしかないの。|Gen quyết định cam hay đen nằm trên nhiễm sắc thể X. Con cái có hai X, con đực chỉ một.
+Z||だから、オスは\n{2色そろわない}のだ|だから、オスは、にしょく、そろわないのだ。|Nên con đực không có đủ hai màu.
+@fx
+@bg n26 sun
+M||でも、その遺伝子が{どれなのか}は、長い間ナゾだった。\n突き止めたのが、{九州大学}などのチームよ||Nhưng đó là gen nào thì lâu nay là bí ẩn. Nhóm Đại học Kyushu đã tìm ra.
+@fx tag 2025年|オレンジ色の遺伝子が、判明！
+M||発表は、{2025年}。遺伝子の一部が{欠けている}と、\n毛がオレンジになることが、わかったの|発表は、にせんにじゅうごねん。遺伝子の一部が欠けていると、体のけが、オレンジになることが、わかったの。|Công bố năm 2025: một phần gen bị khuyết thì lông thành màu cam.
+Z|shock|つい{最近}なのだ！\nネコ、まだまだナゾだらけなのだ！||Mới đây thôi! Mèo vẫn đầy bí ẩn!
+@fx
+@chapter 8|ネコの「大好き」の伝え方|n16|dust
+@music tender
+@hide
+@bg n15 dust
+N||およそ{9500年前}。\n地中海の、{キプロス島}|およそ、きゅうせんごひゃくねん前。地中海の、キプロスとう。|Khoảng 9.500 năm trước, trên đảo Síp ở Địa Trung Hải.
+N||ひとりの人のお墓から、わずか{40センチ}のところに、\n{ネコ}が、ていねいに葬られていました|ひとりの人のお墓から、わずか、よんじゅっセンチのところに、ネコが、ていねいに、ほうむられていました。|Cách mộ một người chỉ 40 cm, một con mèo được chôn cất cẩn thận.
+@bg n17 ember
+N||平安時代の{宇多天皇}は、\n黒ネコの美しさを、{日記}に書き残しています|平安時代の、うだてんのうは、黒ネコの美しさを、日記に書き残しています。|Thời Heian, Thiên hoàng Uda ghi trong nhật ký vẻ đẹp của chú mèo đen.
+N||ずっと昔から、人は{ネコに夢中}でした。\nでは、ネコのほうは？||Từ xa xưa con người đã mê mèo. Còn mèo thì sao?
+@bg n20 dust
+@fx num 飼い主に「安定した愛着」を示した子ネコ|64.3|％|出典：Vitale et al., Current Biology, 2019（70匹を分類）|0+2.4
+N||2019年。アメリカの研究で、子ネコの{64％}が、\n飼い主に「{安定した愛着}」を示しました|にせんじゅうきゅうねん。アメリカの研究で、子ネコの、64パーセントが、飼い主に、安定した愛着を示しました。|Năm 2019, nghiên cứu Mỹ cho thấy 64% mèo con gắn bó an toàn với chủ.
+N||これは、{人間の赤ちゃん}が、親に示す割合と、\nほとんど同じです||Gần bằng tỷ lệ trẻ sơ sinh gắn bó với cha mẹ.
+@fx
+@show
+Z|sad|……ちゃんと、\n{好き}だったのだ|ちゃんと、好きだったのだ。|…Nó thật sự yêu mình.
+M||ええ。そして、{こちらから伝える}\n方法も、あるの||Ừ. Và mình cũng có cách nói lại với nó.
+@bg n18 dust
+@fx rank ネコに「大好き」を伝える方法|参考：Humphrey et al., Scientific Reports, 2020|0+0.6>ネコと、やさしく目を合わせる|0+2.2>ゆっくり、目を細める|0+3.6>そのまま、ゆっくり閉じる
+M|point|目が合ったら、{ゆっくり}、まぶたを細めて。\nそのまま、{そっと閉じる}||Khi chạm mắt, từ từ nheo mắt lại, rồi nhẹ nhàng nhắm.
+M||イギリスの研究では、これをした人に、\nネコも{目を細め返し}、近づきやすくなったの||Nghiên cứu Anh: mèo cũng nheo mắt đáp lại và dễ lại gần hơn.
+Z|happy|{まばたきのハグ}\nなのだ！||Cái ôm bằng chớp mắt!
+@fx
+@hide
+@bg n19 dust
+N||言葉は、通じません。\n呼んでも、{来ない}かもしれません||Không chung ngôn ngữ. Gọi có khi không tới.
+@bg n21 ember
+N||日本で飼われているネコの平均寿命は、\nおよそ{16年}といわれています|日本で飼われているネコの平均寿命は、およそ、じゅうろくねん、といわれています。|Mèo nuôi ở Nhật sống trung bình khoảng 16 năm.
+N||わたしたちには、人生の{ほんの一部}。\nでも、その子にとっては、{一生のすべて}|わたしたちには、人生のほんの一部。でも、その子にとっては、一生のすべて。|Với ta chỉ là một phần đời. Nhưng với bé ấy là trọn cả cuộc đời.
+N||その長い時間を。{あなたの気配}を感じながら、\n生きているのです||Suốt quãng thời gian ấy, nó sống và luôn cảm nhận sự hiện diện của bạn.
+N||あなたの{足音}を、\n{声}を、ちゃんと知っている||Nhưng nó biết rõ bước chân và giọng nói của bạn.
+@bg n22 star
+N||今夜、目が合ったら。\n{ゆっくり、まばたき}を||Tối nay khi chạm mắt, hãy chớp mắt thật chậm.
+N||きっと、伝わります。\n「{ここにいてくれて、ありがとう}」||Chắc chắn nó sẽ hiểu: “Cảm ơn vì đã ở đây”.
+@music neko
+@show
+@bg lab2 sun
+Z|happy|先生、目が合ったのだ。\n……{ゆっくり、ぱち}|先生、目が合ったのだ。ゆっくり、ぱち。|Cô ơi, chạm mắt rồi. …Chớp thật chậm.
+M|happy|あら。\n……{ゆっくり、ぱち}|あら。ゆっくり、ぱち。|Ồ. …Chớp thật chậm.
+Z||みんなの{うちの子の名前}、\nコメントで教えてほしいのだ！||Bình luận tên bé nhà bạn cho tớ biết nhé!
+M|happy|ネコがいない人は、\n{好きな動物}でもいいわよ||Không nuôi mèo thì kể con vật yêu thích cũng được.
+Z|happy|それじゃあ、またにゃー！||Vậy hẹn gặp lại meo!
+@end n22 star

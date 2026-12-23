@@ -1,0 +1,172 @@
+@music mystery
+@bg t02 dust
+N||え、もう{年末}？\n…毎年、言っていませんか？|え、もう年末？毎年、言っていませんか？|“Ơ, cuối năm rồi á?” Năm nào bạn cũng nói vậy phải không?
+@bg t03 sun
+N||子どものころの{夏休み}は、\nあんなに{長かった}のに||Kỳ nghỉ hè thời bé từng dài đến thế…
+@bg t04 warp0
+N||大人になると、1年が\n{飛ぶように}すぎていく|おとなになると、いちねんが、飛ぶようにすぎていく。|…mà lớn lên, một năm trôi vèo.
+@bg t10 dust
+N||この謎を解くために。人を\n{31メートル}の高さから落とした、科学者がいます|この謎を解くために。人を、さんじゅういちメートルの高さから落とした、科学者がいます。|Để giải bí ẩn này, có nhà khoa học đã cho người rơi từ độ cao 31 mét.
+@bg t05 star
+N||そして、時間を{のばす方法}は、\n{本当にある}のです||Và thật sự có cách để kéo dài thời gian.
+@music title
+@title t05 star
+@music clock
+@bg lab2 sun
+Z|sad|先生。ボクの{1年}が、\n{盗まれた}のだ|先生。ボクのいちねんが、盗まれたのだ。|Cô ơi, một năm của tớ bị đánh cắp rồi.
+M||あら、大変。\n最後に見たのは、いつ？||Ôi, nguy thật. Lần cuối em thấy nó là khi nào?
+Z||こないだまで{お正月}で、まばたきしたら、\nまた{お正月}だったのだ！||Mới Tết đó, chớp mắt cái lại Tết!
+M|happy|それは盗まれたんじゃなくて、\n{縮んだ}のよ。あなたの頭の中でね||Không phải bị trộm mà bị co lại đấy. Trong đầu em ấy.
+Z|shock|頭の中で！？\n{返してほしい}のだ！||Trong đầu á!? Trả lại đây!
+M|point|じゃあ今日は、{8つの話}で、\nあなたの1年を{取り返し}にいきましょう|じゃあ今日は、やっつの話で、あなたのいちねんを、取り返しに、いきましょう。|Vậy hôm nay ta đi giành lại một năm của em qua 8 câu chuyện.
+@chapter 1|5歳の1年と、50歳の1年|t06|dust
+@music clock
+@bg t06 dust
+M||19世紀、フランスの哲学者{ジャネ}が、\nこんなことを考えたの|じゅうきゅうせいき、フランスの哲学者ジャネが、こんなことを考えたの。|Thế kỷ 19, triết gia Pháp Janet đã nghĩ thế này.
+@bg t07 ember
+@fx pie
+M||{5歳}の子どもにとって、1年は、\n人生の{5分の1}|5歳の子どもにとって、いちねんは、人生の、ごぶんのいち。|Với đứa trẻ 5 tuổi, một năm là 1/5 cuộc đời.
+M||でも{50歳}の人にとっては、\nたったの{50分の1}|でも、50歳の人にとっては、たったの、ごじゅうぶんのいち。|Nhưng với người 50 tuổi thì chỉ là 1/50.
+Z|shock|{ケーキ}が、\nぺらっぺらなのだ！||Miếng bánh mỏng dính!
+M||これを「{ジャネーの法則}」と呼ぶの。\n有名だけど、1つだけ注意してね|これを、ジャネーの法則、と呼ぶの。有名だけど、ひとつだけ、注意してね。|Đây gọi là “định luật Janet”. Nổi tiếng, nhưng cần lưu ý một điều.
+M|point|これは{考え方}であって、\n実験で確かめられた{法則ではない}の||Đó là một cách nghĩ, không phải định luật đã được thực nghiệm chứng minh.
+@fx
+Z||じゃあ、{実験}した人は\nいるのだ？||Vậy có ai làm thí nghiệm chưa?
+M|happy|もちろん。\nまずは、{あなたも一緒に}やってみましょう||Tất nhiên. Trước tiên, bạn cũng làm thử cùng nhé.
+Z||ボクは、{何分の1}なのだ？|ボクは、なんぶんのいちなのだ？|Còn tớ là một phần mấy?
+M|happy|あなたは……{年齢を聞いても}、\n毎回ちがう答えが返ってくるから、計算できないわ|あなたは。年齢を聞いても、毎回ちがう答えが返ってくるから、計算できないわ。|Em thì… hỏi tuổi lần nào cũng trả lời khác nên cô không tính được.
+@chapter 2|10秒チャレンジ|t08|dust
+@bg t08 dust
+M|point|画面の前のあなたも、ご一緒に。\n「スタート」で{目を閉じて}、{10秒}を数えてね|画面の前のあなたも、ご一緒に。スタートで目を閉じて、じゅうびょうを、数えてね。|Bạn trước màn hình cũng tham gia nhé. Nghe “bắt đầu” thì nhắm mắt và đếm 10 giây.
+M||10秒たったと思ったら、{目を開ける}。\n準備はいい？|じゅうびょう、たったと思ったら、目を開ける。準備はいい？|Khi nghĩ đã đủ 10 giây thì mở mắt. Sẵn sàng chưa?
+@music
+@fx timer 10
+M||よーい、{スタート}||Chuẩn bị… bắt đầu.
+@pause 13.2
+@sfx reveal
+@music clock
+M|happy|はい、{おしまい}。\n数字は、いくつだった？||Rồi, hết giờ. Con số bao nhiêu?
+Z|happy|ボクは、\n{4秒}で開けちゃったのだ！|ボクは、よんびょうで、開けちゃったのだ！|Tớ mở mắt ở giây thứ 4!
+M||……{せっかち}ね|せっかちね。|…Hấp tấp quá.
+@fx
+@bg t09 warp0
+M||アメリカの研究者が、これを{3分}でやったの。\n若い人と、{60歳以上}の人でね|アメリカの研究者が、これを、さんぷんでやったの。若い人と、ろくじゅっさい以上の人でね。|Nhà nghiên cứu Mỹ đã làm với 3 phút, so người trẻ và người trên 60.
+@fx bars 「3分たった」と思ったときの、本当の時間|秒|P. マンガンらの実験（若者25人・高齢者15人）|0+1.2>19〜24歳;183;3分3秒|1+1.2>60〜80歳;220;3分40秒
+M||若い人は、平均{3分3秒}。\nほとんど、ぴったり|若い人は、平均、さんぷん、さんびょう。ほとんど、ぴったり。|Người trẻ trung bình 3 phút 3 giây, gần như chính xác.
+M||でも60歳以上の人は、平均{3分40秒}。\n「まだ3分よ」と思っている間に、時間が先へ進んでいた|でも、ろくじゅっさい以上の人は、平均、さんぷんよんじゅうびょう。まだ、さんぷんよ、と思っている間に、時間が先へ進んでいた。|Người trên 60 trung bình 3 phút 40 giây: tưởng mới 3 phút mà thời gian đã đi trước.
+Z|shock|{40秒}、\nどろぼうされてるのだ！|よんじゅうびょう、どろぼうされてるのだ！|Bị trộm mất 40 giây rồi!
+M||ただし、これは{40人}の小さな実験。\n{ちがう結果}が出た研究もあるわ|ただし、これは、よんじゅうにんの、小さな実験。ちがう結果が出た研究も、あるわ。|Nhưng đây là thí nghiệm nhỏ 40 người, cũng có nghiên cứu cho kết quả khác.
+M|point|つまり「{体内時計}」だけでは、\n1年の速さは、説明しきれないの|つまり、体内時計だけでは、いちねんの速さは、説明しきれないの。|Tức là chỉ “đồng hồ sinh học” thì chưa giải thích hết.
+@fx
+@chapter 3|止まる秒針の、ひみつ|t22|dust
+@music wonder
+@bg t22 dust
+M||こんな経験はない？ ふと{時計}を見ると、\n{秒針が、一瞬止まっている}|こんな経験はない？ふと時計を見ると、秒針が、一瞬、止まっている。|Bạn từng thế này chưa? Chợt nhìn đồng hồ thì kim giây như đứng lại một thoáng.
+Z|shock|あるのだ！ {壊れた}と思ったら、\nちゃんと動きだすのだ！|あるのだ！壊れたと思ったら、ちゃんと動きだすのだ！|Có! Tưởng hỏng rồi, ai ngờ lại chạy!
+M|point|それは「{クロノスタシス}」という錯覚。\n{あなたの脳}が、時間を書きかえているの||Đó là ảo giác “chronostasis”: não bạn đang viết lại thời gian.
+M||目をすばやく動かしている間、\nじつは、{ほとんど何も見えていない}||Trong lúc đảo mắt nhanh, thật ra ta gần như không thấy gì.
+@fx cards 時計を見た、その一瞬|参考：Yarrow et al., Nature, 2001|0+0.6>①;目を動かす|0+2.4>②;景色が とぎれる|1+0.4>③;時計の絵で うめる
+M||その{空白}を、脳は、着いた先の景色で\n{うめてしまう}。だから、最初の1秒が長く見えるの|その空白を、脳は、着いた先の景色で、うめてしまう。だから、最初のいちびょうが、長く見えるの。|Não lấp khoảng trống ấy bằng hình ảnh ở điểm đến, nên giây đầu trông dài hơn.
+Z|shock|脳が、\n{編集}してるのだ！？||Não đang dựng phim á!?
+M|happy|ええ。それも、一日じゅう、\n{あなたにだまって}ね|ええ。それも、いちにちじゅう、あなたに、だまってね。|Ừ, suốt cả ngày, mà không nói cho bạn biết.
+@fx
+@bg t05 star
+M|point|つまり、私たちが感じる「時間」は、\n時計の針じゃなくて、{脳が作った作品}なの||Tức là “thời gian” ta cảm nhận không phải kim đồng hồ mà là tác phẩm của não.
+@chapter 4|待つと、なぜ長い？|t23|steam
+@music clock
+@bg t23 steam
+Z||ボクの脳は、カップめんの{3分}だけ、\n{30分}に編集するのだ|ボクの脳は、カップめんのさんぷんだけ、さんじゅっぷんに編集するのだ。|Não tớ dựng 3 phút chờ mì ly thành 30 phút.
+M|happy|{見つめるなべは、煮え立たない}。\n昔から、そういうことわざがあるわ|見つめるなべは、煮えたたない。昔から、そういうことわざがあるわ。|“Ấm nước bị canh thì không sôi”, tục ngữ xưa đã nói thế.
+M||1980年に、それを{本当に試した}研究もあるの。\n「お湯がわいたら教えて」と頼まれた人は…|千九百八十年に、それを本当に試した研究もあるの。お湯がわいたら教えて、と頼まれた人は。|Năm 1980 có nghiên cứu thử thật: người được nhờ “sôi thì báo nhé”…
+M||何も頼まれなかった人より、\n同じ{4分間}を、{長く感じた}の|何も頼まれなかった人より、同じ、よんぷんかんを、長く感じたの。|…thấy cùng 4 phút đó dài hơn người không được nhờ.
+Z||{時間を気にする}と、\n時間はのびるのだ？||Cứ để ý thời gian thì nó dài ra à?
+M|point|そう。逆に{夢中}になると、時間を数えるのを\n忘れる。だから、あっという間||Đúng. Ngược lại khi say mê, ta quên đếm giờ nên thấy vèo cái.
+@bg t24 dust
+M||もうひとつ、おもしろい話。1930年代、\n奥さんが{高い熱}を出した、科学者がいたの|もうひとつ、おもしろい話。千九百三十年代、奥さんが高い熱を出した、科学者がいたの。|Một chuyện hay nữa: thập niên 1930, vợ một nhà khoa học bị sốt cao.
+M||「1秒ずつ、{60}まで数えて」と頼むと、\n熱が高いほど、{数えるのが速かった}|いちびょうずつ、ろくじゅうまで数えて、と頼むと、熱が高いほど、数えるのが、速かった。|Ông nhờ vợ đếm từng giây tới 60: sốt càng cao, đếm càng nhanh.
+Z|shock|奥さんが熱なのに、\n{実験}してるのだ！？||Vợ đang sốt mà ông ấy đi làm thí nghiệm!?
+M|happy|……{看病もした}と、\n信じたいわね|看病もしたと、信じたいわね。|…Cô muốn tin là ông ấy cũng chăm vợ.
+M||{体温}が上がると、体の中の時計も速くなる。\nその後の研究でも、{同じ傾向}が見られているの||Thân nhiệt tăng thì đồng hồ trong người chạy nhanh. Các nghiên cứu sau cũng thấy xu hướng tương tự.
+@chapter 5|落ちる人に、時計を見せる|t10|dust
+@music tension
+@bg t10 dust
+Z||じゃあ、逆に時間が\n{スローモーション}になるのは、なんでなのだ？||Thế sao có lúc thời gian lại quay chậm?
+M||{事故}の瞬間とかね。\nそれを本気で調べた、脳科学者がいるの||Như khoảnh khắc tai nạn. Có nhà khoa học não đã nghiên cứu nghiêm túc.
+M|scary|人を{31メートル}の高さから、{後ろ向き}に落とす。\nもちろん、下には{ネット}があるわ|人を、さんじゅういちメートルの高さから、後ろ向きに落とす。もちろん、下にはネットがあるわ。|Thả người rơi ngửa từ độ cao 31 mét. Tất nhiên bên dưới có lưới.
+@bg t11 star
+Z|shock|科学、\n{こわい}のだ！！||Khoa học đáng sợ quá!!
+@fx num 落ちた時間を、どれだけ長く感じた？|36|％ 長い|出典：Stetson, Fiesta & Eagleman, PLoS ONE, 2007|0+2.2
+M||すると、落ちた時間を、\n実際より{36％も長く}感じていた|すると、落ちた時間を、実際より、36パーセントも、長く感じていた。|Kết quả: họ thấy thời gian rơi dài hơn thực tế 36%.
+Z|happy|やっぱり、\n{スロー}になってるのだ！||Đúng là quay chậm thật!
+@fx
+@bg t08 dust
+M|point|ところが。腕には、{速すぎて読めない}\n数字の時計を、つけてもらっていたの||Nhưng trên tay họ có đồng hồ số nhấp nháy nhanh đến mức không đọc được.
+M||本当に世界がスローなら、\n落ちながら、{読めるはず}よね？||Nếu thế giới thật sự chậm lại thì khi rơi phải đọc được, đúng không?
+@sfx don
+M||結果は。\n……誰も、{読めるようにはならなかった}|結果は。誰も、読めるようには、ならなかった。|Kết quả: không ai đọc được cả.
+@bg t12 star
+M|point|つまり、{その瞬間}がのびたんじゃない。\n{あとから思い出した}とき、長くなっていたの|つまり、その瞬間が、のびたんじゃない。あとから思い出したとき、長くなっていたの。|Tức là khoảnh khắc ấy không dài ra; nó chỉ dài khi nhớ lại.
+M||怖い体験は、脳が{こまかく記憶}する。\n{思い出の量}が多いと、長く感じるのね||Trải nghiệm sợ hãi được não ghi rất chi tiết. Nhiều ký ức thì thấy dài.
+Z||時間の長さは…\n{思い出の量}！|時間の長さは、思い出の量！|Độ dài thời gian… là lượng ký ức!
+M|happy|そこ、{テストに出ます}||Cái đó sẽ thi đấy.
+@chapter 6|旅行は、短いのに長い|t13|sun
+@music bossa
+@bg t13 sun
+M||楽しい{旅行}は、あっという間。\nなのに帰ると、「{ずいぶん長くいた}気がする」||Chuyến đi vui trôi vèo, mà về nhà lại thấy như đã đi rất lâu.
+Z||わかるのだ。\nふしぎなのだ||Đúng rồi. Lạ thật.
+M||イギリスの作家ハモンドは、これを\n「{休日のパラドックス}」と名づけたの||Tác giả Anh Hammond gọi đó là “nghịch lý kỳ nghỉ”.
+@fx dots
+M||ふだんの生活で、新しい思い出は、\n{2週間で6〜9個}ほど|ふだんの生活で、新しい思い出は、にしゅうかんで、ろっこから、きゅうこほど。|Ngày thường, 2 tuần chỉ có khoảng 6–9 ký ức mới.
+M||ところが旅行中は、それが\n{たった1日}で、できるというの|ところが旅行中は、それが、たったいちにちで、できるというの。|Còn khi đi du lịch, chỉ một ngày đã có chừng đó.
+Z|shock|1日が、\n{2週間ぶん}なのだ！？|いちにちが、にしゅうかんぶんなのだ！？|Một ngày bằng hai tuần á!?
+@fx
+@bg t14 dust
+M||逆に、毎日が{同じくり返し}だと、\n脳は、ひとまとめにして{しまってしまう}||Ngược lại, ngày nào cũng lặp lại thì não gộp hết vào một.
+M||だから、あとで開けると\n{ほとんど空っぽ}。1年が、短く見えるのね|だから、あとで開けると、ほとんど空っぽ。いちねんが、短く見えるのね。|Mở ra gần như trống rỗng, nên một năm trông thật ngắn.
+@bg t03 sun
+M||子どもの1年が長いのは、\n毎日が{「はじめて」だらけ}だから、とも考えられるわ|子どものいちねんが長いのは、毎日が、はじめてだらけだから、とも考えられるわ。|Có thể một năm của trẻ dài vì ngày nào cũng đầy “lần đầu tiên”.
+Z||きのうの{晩ごはん}も、\nもう空っぽなのだ||Bữa tối hôm qua tớ cũng trống trơn rồi.
+M|happy|{カレー}よ。\n3日連続のね|カレーよ。みっか連続のね。|Cà ri đấy. Ba ngày liền rồi.
+Z|shock|{ひとまとめ}に\nされてたのだ！||Bị gộp làm một mất rồi!
+@chapter 7|じつは、1日はのびている|t16|dust
+@music wonder
+@bg t16 dust
+M||ここで、ちょっと寄り道。\n{恐竜の時代}、1日は何時間だったと思う？|ここで、ちょっと寄り道。恐竜の時代、いちにちは、なんじかんだったと思う？|Rẽ ngang chút: thời khủng long, một ngày dài bao nhiêu giờ?
+Z||24時間に\n{決まってる}のだ|にじゅうよじかんに、決まってるのだ。|Đương nhiên 24 tiếng.
+@bg t17 star
+@fx cards 地球の「1日の長さ」|岩石や貝の化石などからの推定|0+1.2>18時間;約14億年前|0+4>23時間半;約7000万年前|1+2>24時間;現在
+M||約14億年前は、およそ{18時間}。\n7000万年前の恐竜の時代で、およそ{23時間半}|約、じゅうよんおくねん前は、およそ、じゅうはちじかん。ななせんまんねん前の、恐竜の時代で、およそ、にじゅうさんじかんはん。|1,4 tỷ năm trước khoảng 18 giờ. Thời khủng long 70 triệu năm trước khoảng 23 giờ rưỡi.
+M||{月の引力}のせいで、地球の回転は、\n少しずつ{遅くなっている}の||Do lực hút của Mặt Trăng, Trái Đất quay chậm dần.
+Z|happy|じゃあ待ってれば、\n1日が{長くなる}のだ！|じゃあ待ってれば、いちにちが、長くなるのだ！|Vậy cứ chờ là một ngày sẽ dài ra!
+M|happy|ええ。{100年}で、\nだいたい{0.002秒}|ええ。ひゃくねんで、だいたい、れいてん、れいれいにびょう。|Ừ. 100 năm được khoảng 0,002 giây.
+Z|sad|……{自分でなんとか}するのだ|自分で、なんとかするのだ。|…Thôi tự mình lo vậy.
+@fx
+@chapter 8|1年を、取り返す方法|t19|ember
+@music tender
+@bg t19 ember
+M||答えは、もう出ているわ。\n{思い出の量}を、増やせばいいの||Câu trả lời đã có rồi: tăng lượng ký ức lên.
+@fx rank 1年を長くする、小さな「はじめて」|今日から、できること|0+0.6>ひとつ手前の駅で、降りてみる|0+2.2>食べたことのないものを、頼む|1+0.6>寝る前に、今日の「はじめて」を1行
+M|point|たとえば、{ひとつ手前の駅}で降りてみる。\n{食べたことのないもの}を、頼んでみる||Ví dụ xuống tàu sớm một ga, gọi món chưa từng ăn.
+M||そして寝る前に、今日の「{はじめて}」を、\n{1行だけ}書いておく|そして寝る前に、今日のはじめてを、いちぎょうだけ、書いておく。|Rồi trước khi ngủ, viết một dòng về “lần đầu tiên” hôm nay.
+Z|happy|{大冒険}じゃなくて\nいいのだ！||Không cần phiêu lưu lớn!
+@fx
+@hide
+@bg t15 dust
+N||年をとった人に、\n「{人生の思い出}」をたずねると||Khi hỏi người lớn tuổi về những kỷ niệm trong đời…
+N||{10代から20代}の記憶が、\nとくに多いことが、知られています|じゅうだいから、にじゅうだいの記憶が、とくに多いことが、知られています。|…ký ức tuổi 10 đến 30 được nhắc nhiều nhất.
+@bg t18 dust
+N||はじめての{友だち}。はじめての{恋}。\nはじめての{失敗}||Người bạn đầu tiên, mối tình đầu, thất bại đầu tiên.
+@bg t20 sun
+N||でも、「はじめて」に、\n{年齢制限}はありません||Nhưng “lần đầu tiên” không giới hạn tuổi tác.
+N||{今日}は、あなたにとって、\n生まれて{はじめての日}なのですから|きょうは、あなたにとって、生まれてはじめての日、なのですから。|Vì hôm nay là ngày đầu tiên như thế trong đời bạn.
+@bg t21 dust+star
+N||来年の終わりに。\n「{長い1年だったな}」と、笑えますように|来年の終わりに。長いいちねんだったな、と、笑えますように。|Mong cuối năm sau bạn sẽ mỉm cười: “Một năm thật dài”.
+@music bossa
+@show
+@bg lab2 sun
+Z|happy|先生！ 今日のボクの「はじめて」、\n{決まった}のだ！|先生！今日のボクのはじめて、決まったのだ！|Cô ơi! “Lần đầu” hôm nay của tớ có rồi!
+M||あら、なあに？||Ồ, gì thế?
+Z|happy|{宿題}を、\nはじめて最後までやったのだ！||Lần đầu tiên làm bài tập đến cuối!
+M|shock|……それは、\n{一生忘れない}わ|それは、一生忘れないわ。|…Cái đó thì cô nhớ cả đời.
+Z||みんなの{今年の「はじめて」}は？\nコメントで教えてほしいのだ！|みんなの、今年のはじめては？コメントで教えてほしいのだ！|“Lần đầu tiên” năm nay của bạn là gì? Bình luận nhé!
+@end t21 star

@@ -1,0 +1,184 @@
+@music morning
+@bg m01 sun
+N||今年こそ、{毎日}続けるぞ。\nそう決めた、1月1日|今年こそ、毎日続けるぞ。そう決めた、いちがつついたち。|“Năm nay nhất định ngày nào cũng làm!” Bạn quyết tâm vào mùng 1 tháng 1.
+@bg m02 dust
+N||……そして、1月4日|そして、いちがつよっか。|…Và rồi, mùng 4 tháng 1.
+@fx num 新年の目標を「上回る」達成ができた人|2.8|％|出典：株式会社ミズカラ 2026年調査（働く男女500人）|0+1.6
+N||ある調査では、目標をこえて達成できた人は、\n100人のうち、{たった3人}でした|ある調査では、目標をこえて達成できた人は、ひゃくにんのうち、たった、さんにんでした。|Theo một khảo sát, chỉ 3 trên 100 người vượt mục tiêu đề ra.
+@fx
+@bg m19 star
+N||でも。あなたの{意志が弱い}\nわけでは、ありません||Nhưng không phải vì ý chí bạn yếu.
+@bg m20 dust
+N||必要なのは、{根性}ではなく、\n{しくみ}だったのです||Thứ cần có không phải nghị lực mà là phương pháp.
+@music title
+@title m17 sun
+@music march
+@bg lab2 sun
+Z|happy|先生！ ボクは今日から、\n毎日{腕立て100回}するのだ！|先生！ボクは今日から、毎日、腕立て、ひゃっかいするのだ！|Cô ơi! Từ hôm nay ngày nào tớ cũng chống đẩy 100 cái!
+M||去年は「毎日{日記}」。\nおととしは「毎日{早起き}」だったわね||Năm ngoái là “viết nhật ký mỗi ngày”, năm kia là “dậy sớm mỗi ngày”.
+Z|sad|……日記は、\n{1月3日}が最終回なのだ|日記は、いちがつみっかが、最終回なのだ。|…Nhật ký thì mùng 3 tháng 1 là tập cuối.
+M|happy|りっぱな{三日坊主}ね||Đúng là “mikka-bōzu” chính hiệu.
+M|point|今日は{9つの話}で、「続かない」の\n{正体と直し方}を、見ていきましょう|今日は、ここのつのハナシで、続かないの、正体と直し方を、見ていきましょう。|Hôm nay qua 9 câu chuyện, ta xem vì sao bỏ cuộc và cách sửa.
+@chapter 1|三日坊主の「坊主」って誰？|m03|dust
+@music march
+@bg m03 dust
+Z||そもそも、{坊主}って\n誰なのだ？||Rốt cuộc “bōzu” (nhà sư) là ai?
+@bg m04 dust
+M||お寺に入った、{修行僧}のことだといわれているわ。\n朝早くから、{掃除}に{お経}に、食事のしたく||Được cho là các chú tiểu mới vào chùa: dậy sớm quét dọn, tụng kinh, nấu ăn.
+@bg m05 dust
+M||そのきびしさに耐えられず、\n{3日ほどで逃げ出す}。だから「三日坊主」|そのきびしさに耐えられず、みっかほどで、逃げ出す。だから、みっかぼうず。|Không chịu nổi, khoảng 3 ngày là bỏ trốn. Nên gọi là “sư ba ngày”.
+Z|happy|{プロ}でも逃げるなら、\nしかたないのだ！||Dân chuyên còn trốn thì tớ chịu thôi!
+M|stern|そこで{安心しない}||Đừng có yên tâm chỗ đó.
+M|happy|しかも、これは{日本だけ}じゃないの。\n{韓国}にも、「{作心三日}」という言葉があるわ|しかも、これは日本だけじゃないの。韓国にも、チャクシムサミルという言葉があるわ。|Mà không chỉ Nhật. Hàn Quốc cũng có câu “tác tâm tam nhật”.
+Z||どういう意味なのだ？||Nghĩa là gì?
+M||「決めた心も、{三日まで}」|決めた心も、みっかまで。|“Quyết tâm nào cũng chỉ được ba ngày.”
+Z|happy|{海をこえて}、\nみんな三日なのだ！|海をこえて、みんな、みっかなのだ！|Vượt cả biển, ai cũng ba ngày!
+M||それくらい、{人間にとって自然なこと}なのよ。\nあなただけじゃ、ないの||Nó tự nhiên với con người đến vậy đấy. Không chỉ riêng em đâu.
+@chapter 2|目標を立てるのは、ムダ？|m06|dust
+@bg m06 dust
+@music clock
+Z||どうせ続かないなら、目標なんて\n{立てないほうがいい}のだ？||Đằng nào cũng bỏ thì đừng đặt mục tiêu cho xong?
+M|point|いい質問ね。{アメリカ}の心理学者が、\nそれを{比べた}の||Hỏi hay. Một nhà tâm lý học Mỹ đã so sánh điều đó.
+@fx bars 半年後、「うまくいっている」と答えた人|％|出典：J. Norcross らの研究（APA）／本人の申告による|0+1.6>新年に誓った人;46;40〜46％|1+1.4>変わりたいと思っただけ;4;4％
+M||新年に{ちゃんと誓った人}は、半年後、\n40パーセント以上が、続いていた||Người có tuyên bố quyết tâm: sau nửa năm hơn 40% vẫn duy trì.
+M||でも「{変わりたいな}」と思っただけの人は、\nたったの{4％}|でも、変わりたいな、と思っただけの人は、たったの、4パーセント。|Người chỉ “muốn thay đổi” thôi: vỏn vẹn 4%.
+Z|shock|{10倍}なのだ！？|じゅうばいなのだ！？|Gấp 10 lần!?
+M||本人の申告だから、{多めに出ている}\n可能性はある。でも、立てる意味はあるわ||Vì là tự khai nên có thể cao hơn thật, nhưng đặt mục tiêu vẫn có ích.
+@fx
+@bg m18 sun
+M||しかも人は、{月曜日}や{月の初め}、{誕生日}のあとに、\nやる気が上がりやすい||Người ta cũng dễ có động lực vào thứ Hai, đầu tháng, sau sinh nhật.
+M|point|これを「{フレッシュスタート効果}」というの。\nお正月は、その{最強の日}ね||Đó là “hiệu ứng khởi đầu mới”. Năm mới là ngày mạnh nhất.
+Z||つまり、{毎週月曜日}が\nプチお正月なのだ！||Vậy thứ Hai nào cũng là Tết mini!
+@chapter 3|「やめる」より、「やる」|m24|sun
+@music bossa
+@bg m24 sun
+Z||目標なら、ほかにもあるのだ。\n「{お菓子をやめる}」「{夜ふかしをやめる}」||Tớ còn mục tiêu khác: “bỏ ăn vặt”, “bỏ thức khuya”.
+M|point|おしい。その{言い方}で、\n損をしているかも||Suýt đúng. Có thể em thiệt vì cách nói đó.
+@fx bars 1年後「うまくいった」と答えた人|％|出典：Oscarsson et al., PLOS ONE, 2020（スウェーデン・約1,000人）|1+0.8>「〜する」目標;58.9;約59％|2+0.4>「〜をやめる」目標;47.1;約47％
+M||{スウェーデン}の研究では、約1000人の\n新年の目標を、{1年間}追いかけたの|スウェーデンの研究では、約、せんにんの、新年の目標を、いちねんかん、追いかけたの。|Nghiên cứu Thụy Điển theo dõi mục tiêu năm mới của khoảng 1.000 người trong một năm.
+M||「{〜する}」という目標は、\n約{59％}が、うまくいったと答えた|なになにする、という目標は、約、59パーセントが、うまくいったと答えた。|Mục tiêu dạng “làm…”: khoảng 59% nói là thành công.
+M||でも「{〜をやめる}」という目標は、\n約{47％}だったの|でも、なになにをやめる、という目標は、約、47パーセントだったの。|Còn dạng “bỏ…”: khoảng 47%.
+Z||じゃあ「お菓子をやめる」じゃなくて…\n「{くだものを食べる}」！|じゃあ、お菓子をやめる、じゃなくて。くだものを食べる！|Vậy thay vì “bỏ ăn vặt” thì… “ăn trái cây”!
+M|happy|{満点}。「夜ふかしをやめる」なら、\n「{11時に布団に入る}」ね|満点。夜ふかしをやめる、なら、じゅういちじに、布団に入る、ね。|Điểm tuyệt đối. Thay “bỏ thức khuya” là “11 giờ lên giường”.
+Z|happy|{言いかえる}だけなら、\nタダなのだ！||Đổi cách nói thôi thì miễn phí!
+@fx
+@chapter 4|「21日で習慣になる」の、うそ|m08|dust
+@music wonder
+@bg m09 sun
+Z||「{21日}続ければ習慣になる」って、\n聞いたことあるのだ|にじゅういちにち続ければ、習慣になるって、聞いたことあるのだ。|Tớ nghe nói làm 21 ngày là thành thói quen.
+@bg m10 sun
+M||有名な話ね。でも{ロンドン大学}が\n調べたら、ぜんぜんちがったの|有名な話ね。でも、ロンドン大学が調べたら、ぜんぜんちがったの。|Nổi tiếng đấy. Nhưng Đại học London khảo sát thì khác hẳn.
+@fx num 習慣になるまでの日数（平均）|66|日|出典：Lally et al., 2010（82人）。長いほうは計算上の予測|0+0.8
+M||平均すると、\n{66日}|平均すると、ろくじゅうろくにち。|Trung bình là 66 ngày.
+@fx cards 人によって、こんなにちがう|出典：Lally et al., 2010（82人）。254日は計算上の予測|0+1.2>18日;いちばん早い人|0+3>66日;平均|0+4.4>254日;いちばん遅い人
+M||しかも早い人で{18日}、\n遅い人だと{254日}。個人差が、ものすごいの|しかも、早い人で、じゅうはちにち、遅い人だと、にひゃくごじゅうよっか。個人差が、ものすごいの。|Người nhanh 18 ngày, người chậm 254 ngày. Chênh lệch cực lớn.
+Z|sad|{254日}……。\n気が遠くなるのだ|にひゃくごじゅうよっか。気が遠くなるのだ。|254 ngày… choáng quá.
+@fx curve
+M|happy|でも、いちばん大事なのは、ここ。\n1日{サボっても}、ほとんど影響はなかったの|でも、いちばん大事なのは、ここ。いちにちサボっても、ほとんど影響は、なかったの。|Nhưng quan trọng nhất: lỡ một ngày hầu như không ảnh hưởng.
+Z|shock|えっ！？ 1日休んだら、\n{ぜんぶ終わり}じゃないのだ！？|えっ！？いちにち休んだら、ぜんぶ終わりじゃないのだ！？|Hả!? Nghỉ một ngày không phải là hỏng hết à!?
+M|point|ええ。1回の失敗で「もうダメだ」と\n{やめてしまう}こと。それが、本当の敵なのよ|ええ。いっかいの失敗で、もうダメだ、とやめてしまうこと。それが、本当の敵なのよ。|Đúng. Kẻ thù thật sự là vì một lần lỡ mà bỏ luôn.
+@fx
+Z||そういえば、{歯みがき}は\n1回忘れても、やめないのだ|そういえば、歯みがきは、いっかい忘れても、やめないのだ。|Mà này, đánh răng quên một lần thì cũng đâu có bỏ luôn.
+M|happy|そう！ {それ}なのよ。\n歯みがきを忘れて「もう一生みがかない」とは言わないでしょう？|そう！それなのよ。歯みがきを忘れて、もう一生みがかない、とは言わないでしょう？|Đúng! Chính là thế. Quên đánh răng thì đâu ai nói “cả đời không đánh nữa”.
+Z|happy|{日記}も、歯みがきと\n同じにすればいいのだ！||Nhật ký cũng cứ coi như đánh răng là được!
+@chapter 5|魔法の言葉「もし、なら」|m12|steam
+@music march
+@bg m12 steam
+M||ここからは、{続けるしくみ}を4つ。\n1つめは、「{もし〜なら、〜する}」|ここからは、続けるしくみを、よっつ。ひとつめは、もし、なになになら、なになにする。|Giờ là 4 phương pháp. Thứ nhất: “Nếu… thì…”.
+@bg m13 sun
+@fx cards 「いつか」を「いつ」に変える|「もし〜なら〜する」と決める方法（if-then プランニング）|0+0.8>✕ 毎日やる！;いつ？ どこで？|1+0.5>◯ 歯をみがいたら;腕立てを1回
+M||「毎日、腕立てをする」じゃなくて。\n「{歯をみがいたら}、腕立てを{1回}する」|毎日、腕立てをする、じゃなくて。歯をみがいたら、腕立てを、いっかいする。|Không phải “ngày nào cũng chống đẩy” mà “đánh răng xong thì chống đẩy 1 cái”.
+Z|shock|{1回}！？\n少なすぎるのだ！|いっかい！？少なすぎるのだ！|1 cái!? Ít quá!
+M|happy|いいの。{始めること}が、\nいちばんむずかしいんだから||Không sao. Bắt đầu mới là khó nhất.
+@fx num この方法を確かめた研究|94|件|出典：Gollwitzer & Sheeran, 2006（8,000人以上の分析）|0+1.6
+M||この方法は、{94件}の研究をまとめた分析でも、\nはっきり{効果があった}の|この方法は、きゅうじゅうよんけんの研究をまとめた分析でも、はっきり、効果があったの。|Phân tích 94 nghiên cứu cho thấy cách này có hiệu quả rõ rệt.
+@fx
+@bg m14 sun
+M||「帰ったら、{くつをぬぐ前に}5分歩く」。\n「コーヒーをいれたら、{1ページ}読む」|帰ったら、くつをぬぐ前に、ごふん歩く。コーヒーをいれたら、いちページ読む。|“Về nhà thì đi bộ 5 phút trước khi cởi giày.” “Pha cà phê xong thì đọc 1 trang.”
+Z|happy|{いつもの行動}に、\nくっつけちゃうのだ！||Gắn luôn vào việc vẫn làm hằng ngày!
+M|point|画面の前のあなたも、{1つだけ}考えてみて。\n「もし{◯◯したら}、{◯◯する}」|画面の前のあなたも、ひとつだけ、考えてみて。もし、なになにしたら、なになにする。|Bạn trước màn hình cũng thử nghĩ một câu nhé: “Nếu … thì …”.
+Z||もし{ねむくなったら}、\n{ねる}！||Nếu buồn ngủ thì… ngủ!
+M|happy|……それは、もう{できてる}わ|それは、もう、できてるわ。|…Cái đó em làm được sẵn rồi.
+@chapter 6|ごほうびを、人質にする|m15|dust
+@music bossa
+@bg m15 dust
+M||2つめ。{好きなこと}と、\n{やるべきこと}を、セットにする|ふたつめ。好きなことと、やるべきことを、セットにする。|Thứ hai: gộp việc mình thích với việc phải làm.
+@bg m07 sun
+M||アメリカの大学で、こんな実験をしたの。\n続きが気になる{オーディオブック}を、用意して…||Một đại học ở Mỹ làm thí nghiệm với sách nói hấp dẫn…
+M|point|「{ジムでしか聴けない}」\nルールにした||…với quy tắc: chỉ được nghe ở phòng gym.
+Z|shock|{人質}なのだ！\nごほうびの人質なのだ！||Bắt cóc phần thưởng làm con tin!
+@fx num ジムに行く回数（はじめのころ）|51|％ 増えた|出典：Milkman et al., Management Science, 2014|0+1
+M||するとジムに行く回数は、\nはじめ、{51％も増えた}|すると、ジムに行く回数は、はじめ、51パーセントも、増えた。|Ban đầu số lần đến gym tăng 51%.
+M||ただし、長い{お休み}をはさむと、\n効果は{うすれて}しまったの||Nhưng sau kỳ nghỉ dài thì hiệu quả giảm dần.
+@fx
+@bg m16 sun
+Z||休みのあとは、{また始めれば}\nいいのだ。…あれ？|休みのあとは、また始めればいいのだ。あれ？|Sau kỳ nghỉ thì bắt đầu lại là được. …Ơ?
+M|happy|気づいたわね。\nそれが、{最後の話}よ||Em nhận ra rồi đấy. Đó là câu chuyện cuối cùng.
+Z||ボクなら、{お風呂の中だけ}、\n好きなマンガを読んでいいことにするのだ|ボクなら、お風呂の中だけ、好きなマンガを読んでいいことにするのだ。|Tớ thì chỉ cho phép đọc truyện tranh yêu thích trong bồn tắm.
+M|happy|いい案ね。\n……{のぼせない}ようにね|いい案ね。のぼせないようにね。|Ý hay đấy. …Đừng ngâm lâu quá mà choáng nhé.
+@chapter 7|スタンプカードの魔法|m21|bub
+@music clock
+@bg m21 bub
+M||アメリカの{洗車場}で、こんな実験があったの。\nお客さんに、{スタンプカード}を配る||Một thí nghiệm ở tiệm rửa xe Mỹ: phát thẻ tích điểm cho khách.
+@fx stamps
+M||Aは、{8個}ためるカード。\nBは、10個だけど、{最初から2個}押してある|エーは、はっこためるカード。ビーは、じゅっこだけど、最初から、にこ、押してある。|Thẻ A cần 8 dấu. Thẻ B cần 10 dấu nhưng đã đóng sẵn 2.
+Z||どっちも、あと{8回}なのだ。\n{同じ}なのだ|どっちも、あと、はっかいなのだ。同じなのだ。|Cái nào cũng còn 8 lần. Như nhau mà.
+M||ところが、最後までためた人は、\nAが{19％}。Bは、{34％}|ところが、最後までためた人は、エーが、19パーセント。ビーは、34パーセント。|Nhưng tỷ lệ người gom đủ: A 19%, B 34%.
+Z|shock|{2個のおまけ}だけで、\nそんなに！？|にこの、おまけだけで、そんなに！？|Chỉ 2 dấu tặng thêm mà chênh vậy á!?
+M|point|人は「{もう始まっている}」と感じると、\n続けたくなるの||Khi cảm thấy “đã bắt đầu rồi”, người ta muốn làm tiếp.
+@fx
+@bg m09 sun
+M|happy|だから、記録は{今日から}つけなくていい。\n先週できた分も、{カレンダーに丸}をつけちゃう||Nên không cần ghi từ hôm nay; việc tuần trước đã làm cũng khoanh lên lịch luôn.
+Z|happy|{過去のボク}に、\nおまけをもらうのだ！||Nhận quà tặng từ tớ của quá khứ!
+@chapter 8|意志より、置き場所|m23|dust
+@music wonder
+@bg m23 dust
+M||もうひとつ。私たちの毎日の行動の、\nどれくらいが「{くり返し}」だと思う？||Một điều nữa: bao nhiêu phần hành động hằng ngày là lặp lại?
+@fx num いつもと同じ場所・状況での、くり返しの行動|43|％|出典：ウェンディ・ウッド博士（南カリフォルニア大学）の研究|0+0.8
+M||およそ{43％}。しかも、たいてい\n{別のことを考えながら}、やっているの|およそ、43パーセント。しかも、たいてい、別のことを考えながら、やっているの。|Khoảng 43%, và thường là vừa làm vừa nghĩ chuyện khác.
+Z||半分近く、\n{自動運転}なのだ||Gần một nửa là lái tự động.
+@fx
+M|point|だから、{自動運転の行き先}を変えればいい。\nカギは、「{場所}」よ||Vậy thì chỉ cần đổi điểm đến của chế độ tự lái. Chìa khóa là “vị trí”.
+@fx rank 意志のかわりに、置き場所を変える|参考：行動を「かんたん」にすると、続きやすい|0+0.8>やりたいもの … すぐ手がとどく所に|0+2.8>へらしたいもの … 見えない所に
+M||ギターは、ケースから出して{部屋のまんなか}に。\nお菓子は、{いちばん高い棚}に||Đàn guitar bỏ khỏi hộp, đặt giữa phòng. Đồ ăn vặt để trên kệ cao nhất.
+Z|sad|ボクの身長だと、\n{一生とどかない}のだ……|ボクの身長だと、一生、とどかないのだ。|Với chiều cao của tớ thì cả đời không với tới…
+M|happy|{大成功}ね||Thành công mỹ mãn.
+Z|shock|{やられた}のだ！||Bị lừa rồi!
+@fx
+@bg lab2 sun
+@fx rank 「続くしくみ」のおさらい|どれか1つだけでも、じゅうぶんです|1+0.3>① もし〜なら〜する|1+2.2>② 好きなこととセット|1+4.4>③ もう始まっている|2+0.6>④ 置き場所を変える
+Z||いっぱい出てきて、\n{こんがらがってきた}のだ||Nhiều quá, tớ rối rồi.
+M|point|おさらいね。1つめ、{もし〜なら}。2つめ、{好きなこととセット}。\n3つめ、{もう始まっている}ことにする|おさらいね。ひとつめ、もし、なになになら。ふたつめ、好きなこととセット。みっつめ、もう始まっていることにする。|Ôn lại nhé. Một: “nếu… thì”. Hai: gộp với điều mình thích. Ba: coi như đã bắt đầu rồi.
+M||4つめ、{置き場所}を変える。\nどれか{1つだけ}で、じゅうぶんよ|よっつめ、置き場所を変える。どれか、ひとつだけで、じゅうぶんよ。|Bốn: đổi chỗ đặt đồ. Chỉ cần một cách là đủ.
+Z|happy|{全部やる}って言ったら、\n三日坊主になるやつなのだ！|全部やる、って言ったら、みっかぼうずになるやつなのだ！|Nói “làm hết” là thành “sư ba ngày” ngay!
+M|happy|……{成長}したわね||…Em trưởng thành rồi đấy.
+@fx
+@chapter 9|三日坊主を、10回やる|m11|sun
+@music tender
+@bg m11 sun
+@fx cal
+M||3日続けて、1日休む。\nまた、{3日続ける}|みっか続けて、いちにち休む。また、みっか、続ける。|Làm 3 ngày, nghỉ 1 ngày, rồi lại làm 3 ngày.
+M||これを{10回}くり返したら、\n何日やったことになる？|これを、じゅっかい、くりかえしたら、なんにち、やったことになる？|Lặp 10 lần thì được bao nhiêu ngày?
+Z||3かける10で……\n……{30日}！？|さんかけるじゅうで。さんじゅうにち！？|3 nhân 10… 30 ngày!?
+M|happy|そう。{三日坊主10回}は、\nもう{立派な習慣}よ|そう。みっかぼうず、じゅっかいは、もう、立派な習慣よ。|Đúng. 10 lần “ba ngày” đã là một thói quen đàng hoàng.
+@fx
+@hide
+@bg m02 dust
+N||続かなかった、日記。\n使わなくなった、道具||Cuốn nhật ký bỏ dở. Dụng cụ không còn dùng.
+N||それは、あなたが{ダメだった}証拠では\nありません||Đó không phải bằng chứng bạn kém cỏi.
+@bg m19 star
+N||あの日、{変わろうとした}証拠です||Đó là bằng chứng ngày ấy bạn đã muốn thay đổi.
+@bg m08 dust
+N||止まっても、いい。\n{何度でも}、始めればいい||Dừng lại cũng được. Bắt đầu lại bao nhiêu lần cũng được.
+@bg m20 dust
+N||{4日目の朝}に、もう一度。\nそれができる人を、「{続く人}」と呼ぶのです|よっかめの朝に、もう一度。それができる人を、続く人、と呼ぶのです。|Sáng ngày thứ tư, làm lại một lần nữa. Người làm được điều đó gọi là “người bền bỉ”.
+@music march
+@show
+@bg lab2 sun
+Z|happy|決めたのだ！ 歯をみがいたら、\n腕立て{1回}なのだ！|決めたのだ！歯をみがいたら、腕立て、いっかいなのだ！|Quyết định rồi! Đánh răng xong, chống đẩy 1 cái!
+M|happy|いいわね。\nさっそく、{見せてくれる}？||Hay lắm. Làm cô xem luôn nhé?
+Z|shock|ふんっ……！ んんん……！\n{い、1回}……！！|ふんっ！んんんっ！い、いっかい！！|Hự…! Ư ư ư…! M-một cái…!!
+M|happy|{すごいじゃない}。\nあしたも、待ってるわ||Giỏi lắm. Mai cô lại chờ.
+Z||みんなの{今年の目標}は？\n「もし〜なら」の形で、コメントしてほしいのだ！|みんなの、今年の目標は？もし、なになになら、の形で、コメントしてほしいのだ！|Mục tiêu năm nay của bạn? Hãy bình luận theo kiểu “Nếu… thì…” nhé!
+Z|happy|{4日目}に、\nまた会おうなのだ！|よっかめに、また会おうなのだ！|Hẹn gặp lại vào ngày thứ tư!
+@end m20 dust

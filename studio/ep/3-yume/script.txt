@@ -1,0 +1,177 @@
+@music mystery
+@bg d01 star
+N||あなたは、ゆうべ、\n{どんな夢}を見ましたか？|あなたは、ゆうべ、どんな夢を見ましたか？|Đêm qua bạn đã mơ thấy gì?
+N||「見ていない」。\n…それは、{忘れているだけ}かもしれません|見ていない。それは、忘れているだけかもしれません。|“Không mơ gì.” Có thể bạn chỉ quên thôi.
+@bg d11 bub
+N||{夢の中の人}と、\n{会話}に成功した研究者がいます|夢の中の人と、会話に成功した、研究者がいます。|Có nhà nghiên cứu đã trò chuyện được với người đang nằm mơ.
+@bg d14 dust
+N||見ている夢を、\n{機械}で読み取った、日本のチームがいます||Có nhóm nghiên cứu Nhật đã dùng máy đọc giấc mơ.
+@bg d17 sun
+N||そして。{世界で最も有名な曲}のひとつは、\n夢の中で、生まれました||Và một trong những bài hát nổi tiếng nhất thế giới đã ra đời trong mơ.
+@music title
+@title d02 star
+@music lullaby
+@bg lab2 sun
+Z|sleep|むにゃ……{プリン}……\nプリンの海なのだ……|むにゃ。プリン。プリンの海なのだ。|Ưm… pudding… biển pudding…
+M|stern|起きなさい。\nもう、{始まってる}わよ||Dậy đi. Bắt đầu rồi đấy.
+Z|shock|はっ！？ {スプーン}は！？\nボクのスプーンは！？|はっ！？スプーンは！？ボクのスプーンは！？|Hả!? Thìa đâu!? Thìa của tớ đâu!?
+M|happy|いい夢だったみたいね。\n今日のテーマは、その「{夢}」よ|いい夢だったみたいね。今日のテーマは、その、夢よ。|Có vẻ mơ đẹp. Chủ đề hôm nay chính là “giấc mơ”.
+M|point|{8つの話}で、{夢の正体}に\n近づいてみましょう|やっつの話で、夢の正体に、近づいてみましょう。|Qua 8 câu chuyện, ta sẽ tiến gần bản chất của giấc mơ.
+@chapter 1|初夢は、いつ見る夢？|d03|dust
+@music koto
+@bg d03 dust
+M||新しい年に、最初に見る夢。「{初夢}」。\nでも、{いつの夜}のことか、知っている？|新しい年に、最初に見る夢。はつゆめ。でも、いつの夜のことか、知っている？|Giấc mơ đầu tiên của năm mới. Nhưng em biết là đêm nào không?
+Z||大みそかの夜なのだ？\n…いや、{元日の夜}？|おおみそかの夜なのだ？いや、がんじつの夜？|Đêm giao thừa? …Hay đêm mùng Một?
+M||じつは、{時代によって}バラバラ。\n今は、{1月2日の夜}とする説が一般的よ|じつは、時代によってバラバラ。今は、いちがつふつかの夜とする説が、一般的よ。|Mỗi thời một khác. Nay phổ biến nhất là đêm mùng 2 tháng 1.
+@bg d04 dust
+@fx rank 初夢で見ると、縁起がいいもの|四から先は、後から足されたともいわれます|0+0.4>一　富士|0+1.2>二　鷹|0+2>三　なすび|2+0.8>四　扇|2+1.7>五　たばこ|2+2.6>六　座頭
+M||縁起がいいのは、\n「{一富士、二鷹、三なすび}」|縁起がいいのは、いちふじ、にたか、さんなすび。|Điềm lành: “nhất Phú Sĩ, nhì chim ưng, ba cà tím”.
+Z||{なす}だけ、\n急に台所なのだ||Riêng cà tím thì tự dưng vào bếp.
+M|happy|しかも、続きがあるの。\n「{四扇、五たばこ、六座頭}」|しかも、続きがあるの。しおうぎ、ごたばこ、ろくざとう。|Còn nữa cơ: “bốn quạt, năm thuốc lá, sáu zatō”.
+M||{座頭}は、髪をそった琵琶法師など。\n「{毛がない}」から「{ケガない}」という、だじゃれよ|ざとうは、髪をそった、びわほうしなど。毛がないから、ケガない、という、だじゃれよ。|“Zatō” là nhạc sư mù cạo đầu. “Không tóc” đồng âm “không bị thương”: chơi chữ đấy.
+Z|shock|江戸の人、\n{ノリがいい}のだ！||Người Edo vui tính ghê!
+@fx
+@bg d05 dust
+M||いい夢を見たいなら、{宝船の絵}を\n{枕の下}に入れて寝る。昔からのおまじないよ|いい夢を見たいなら、たからぶねの絵を、枕の下に入れて寝る。昔からの、おまじないよ。|Muốn mơ đẹp thì đặt tranh thuyền báu dưới gối, mẹo từ xưa.
+M|point|その絵には、よく{ふしぎな歌}が書いてあるの。\n{うしろから}読んでみて||Trên tranh đó thường có một bài thơ kỳ lạ. Em thử đọc ngược xem.
+@fx say なかきよの とおのねふりの みなめさめ|なみのりふねの おとのよきかな|2
+M||「{なかきよの とおのねふりの みなめさめ}、\n{なみのりふねの おとのよきかな}」|なかきよの、とおのねふりの、みなめさめ。なみのりふねの、おとのよきかな。|“Nakakiyo no tō no nefuri no mina mezame, naminori fune no oto no yoki kana.”
+Z||な、か、き、よ、の……\n{のよきかな}……！？|な、か、き、よ、の。のよきかな！？|…na-ka-ki-yo-no…!?
+Z|shock|{前から}読んでも、\n{うしろから}読んでも、同じなのだ！！||Đọc xuôi hay đọc ngược đều giống nhau!!
+M|happy|{回文}という、言葉遊びよ。\nいい夢が、行ったり来たりしそうでしょう？|かいぶんという、言葉遊びよ。いい夢が、行ったり来たりしそうでしょう？|Đó là thơ thuận nghịch. Nghe như giấc mơ đẹp cứ đi rồi lại về, nhỉ?
+@fx
+@chapter 2|まぶたの下で、動く目|d07|dust
+@music wonder
+@bg d07 dust
+M||夢の科学が始まったのは、{1953年}。\nアメリカの、小さな研究室よ|夢の科学が、大きく動いたのは、千九百五十三年。アメリカの、小さな研究室よ。|Khoa học về giấc mơ chuyển mình năm 1953, trong một phòng thí nghiệm nhỏ ở Mỹ.
+@bg d08 dust
+M||眠っている人の目が、まぶたの下で\n{すばやく動く}時間がある。それが「{レム睡眠}」||Có lúc mắt người ngủ chuyển động nhanh dưới mí mắt: đó là giấc ngủ REM.
+M||そのとき起こしてみると、\nほとんどの人が、{ありありと夢を語った}の|そのとき、起こしてみると、多くの人が、ありありと、夢を語ったの。|Đánh thức lúc đó, nhiều người kể lại giấc mơ rất sống động.
+@fx night
+M||レム睡眠は、およそ{90分ごと}に来る。\nしかも{朝に近づくほど長く}なるの|レム睡眠は、およそ、きゅうじゅっぷんごとに来る。しかも、朝に近づくほど、長くなるの。|REM đến khoảng 90 phút một lần, càng gần sáng càng dài.
+Z||じゃあ{二度寝}は、\n{夢の食べ放題}なのだ！|じゃあ、二度寝は、夢の食べ放題なのだ！|Vậy ngủ nướng là buffet giấc mơ!
+M|happy|うまいこと言うわね。\n{遅刻}はしないように||Nói hay đấy. Đừng đi muộn là được.
+@fx
+Z|sad|でもボク、{夢を見ない夜}も\nあるのだ||Nhưng có đêm tớ không mơ gì cả.
+M||それはたぶん、{覚えていない}だけ。\n人は、ひと晩に{何度も}夢を見ているといわれるの|それはたぶん、覚えていないだけ。人は、ひとばんに、何度も夢を見ている、といわれるの。|Có lẽ chỉ là em không nhớ. Người ta nói mỗi đêm ta mơ nhiều lần.
+@chapter 3|その夢、色がついてる？|d09|flick
+@music clock
+@bg d10 dust
+M|point|ここで質問。あなたの夢は、{カラー}？\nそれとも、{白黒}？||Hỏi nhé: giấc mơ của bạn có màu, hay đen trắng?
+Z||カラーなのだ。\nプリンは、ちゃんと{黄色}だったのだ||Có màu. Pudding vàng đàng hoàng.
+@bg d09 flick
+M||イギリスの調査で、おもしろいことが\nわかったの。カギは、{子どものころのテレビ}||Một khảo sát ở Anh phát hiện điều thú vị. Mấu chốt là chiếc TV thời thơ ấu.
+@fx bars 「白黒の夢」を見る割合|％|出典：Murzyn, 2008（計60人・本人の申告による）|0+1>25歳未満;4.4;4.4％|0+2.4>55歳以上（カラーで育つ）;7.3;7.3％|1+0.6>55歳以上（白黒で育つ）;25;約25％
+M||若い人や、カラーで育った人は、\n白黒の夢は、{ほんの少し}||Người trẻ hoặc lớn lên với TV màu thì rất ít mơ đen trắng.
+M||でも{白黒テレビで育った人}は、\nおよそ{4分の1}が、白黒の夢だったの|でも、白黒テレビで育った人は、夢のおよそ、よんぶんのいちが、白黒だったの。|Còn người lớn lên với TV đen trắng thì khoảng 1/4 giấc mơ là đen trắng.
+Z|shock|テレビが、\n夢の{絵の具}になってるのだ！||TV thành màu vẽ của giấc mơ!
+M||ただ、{記憶や思いこみ}の影響かもしれない。\nはっきりした答えは、まだ出ていないわ||Nhưng có thể do trí nhớ hay định kiến. Chưa có câu trả lời chắc chắn.
+@fx
+@chapter 4|世界でいちばん多い夢|d21|dust
+@music tension
+@bg d21 dust
+@fx quiz みんながいちばん見ている夢は？|追いかけられる|空を飛ぶ
+M|point|クイズよ。{カナダ}の大学生に聞いた、\n「見たことのある夢」。{いちばん多かった}のは？||Đố nhé: hỏi sinh viên Canada về “giấc mơ từng thấy”, cái nào nhiều nhất?
+Z|happy|{空を飛ぶ}夢！\n……じゃないと、悲しいのだ|空を飛ぶ夢！じゃないと、悲しいのだ。|Mơ bay trên trời! …Không phải thì buồn lắm.
+@sfx reveal
+@fx bars 見たことがある夢（カナダの大学生）|％|出典：Nielsen et al., 2003|0+1.2>追いかけられる;81.5;約82％|0+3.2>落ちる;74;約74％
+M||残念。1位は「{追いかけられる}」で、8割以上。\n「{落ちる}」夢も、7割をこえていたわ|残念。いちいは、追いかけられるで、はちわり以上。落ちる夢も、ななわりを、こえていたわ。|Tiếc quá. Hạng nhất là bị đuổi, hơn 80%. Mơ rơi cũng hơn 70%.
+Z|shock|みんな、\n{逃げすぎ}なのだ！||Ai cũng chạy trốn nhiều quá!
+M||国がちがっても、この2つは{上位の常連}。\n人間の夢は、けっこう{似ている}の|国がちがっても、このふたつは、上位の常連。人間の夢は、けっこう似ているの。|Khác nước nhưng hai loại này luôn ở top. Giấc mơ của con người khá giống nhau.
+@fx
+@bg d22 dust
+Z|sad|こわい夜といえば……\n{金縛り}も、あるのだ|こわい夜といえば。かなしばりも、あるのだ。|Nói đến đêm đáng sợ… còn cả bóng đè nữa.
+M||目は覚めているのに、{体が動かない}。\nでも、{おばけのしわざ}じゃないのよ||Tỉnh rồi mà người không cử động được. Nhưng không phải do ma đâu.
+@fx cards 金縛りの、しくみ|医学では「睡眠麻痺」と呼ばれます|0+0.6>夢を見る;体の力が ぬける|0+4>先に目が覚める;体は まだ 眠ったまま
+M||夢を見ている間、体は{力がぬけている}。夢のとおりに\n動かないためにね。そこで、{頭だけ先に起きてしまう}||Khi mơ, cơ thể thả lỏng để không cử động theo mơ. Rồi đầu óc lại tỉnh trước.
+M|happy|つかれや{寝不足}のときに、起きやすいの。\nたいてい、{少し待てば}とけるわ||Dễ xảy ra khi mệt hay thiếu ngủ. Thường chờ một lát là hết.
+Z||おばけより、\n{夜ふかし}がこわいのだ||Thức khuya còn đáng sợ hơn ma.
+@fx
+@chapter 5|なぜ、夢は消えてしまう？|d23|sun
+@music wonder
+@bg d23 sun
+Z|sad|いい夢ほど、{起きたら消えてる}のだ。\nプリンの味も、もう思い出せないのだ||Mơ càng đẹp tỉnh dậy càng quên. Vị pudding tớ cũng chẳng nhớ nữa.
+M||それ、脳が{わざと}\n消しているのかもしれないわ||Có thể là não cố tình xóa đấy.
+Z|shock|{犯人}は、\nボクの中にいたのだ！？||Thủ phạm ở ngay trong tớ!?
+@bg d15 dust
+M||{2019年}。名古屋大学などのチームが、\nネズミの脳で、ある{神経細胞}を見つけたの|にせんじゅうきゅうねん。名古屋大学などのチームが、ネズミの脳で、ある神経細胞の働きを、見つけたの。|Năm 2019, nhóm Đại học Nagoya phát hiện vai trò của một loại tế bào thần kinh ở chuột.
+M||{レム睡眠}のときに働いて、\n{記憶を消す}のを、手伝っていた||Chúng hoạt động trong giấc ngủ REM và giúp xóa ký ức.
+M||もし人間でも同じなら、夢を覚えていないのは、\nこの{お掃除}のせいかもしれないわね||Nếu ở người cũng vậy, ta quên mơ có lẽ là do việc “dọn dẹp” này.
+@bg d20 sun
+Z||じゃあ、夢を{覚えておく方法}は、\nないのだ？||Vậy không có cách nào nhớ giấc mơ à?
+@fx rank 夢を覚えておくコツ|夢の研究でも使われる「夢日記」の方法|0+0.6>枕元に、ノートとペン|0+2.2>起きたら、動かずに思い出す|0+4>ひとことでも、すぐに書く
+M|happy|枕元に、{ノートとペン}を置いておく。目が覚めたら、\n{動かずに}思い出して、{ひとことでも}書くの||Để sổ và bút cạnh gối. Tỉnh dậy thì nằm yên nhớ lại rồi viết ngay dù chỉ một câu.
+Z|happy|今夜から、\n「{プリン日記}」なのだ！||Từ tối nay là “nhật ký pudding”!
+@fx
+@chapter 6|夢の中から、返事がきた|d11|bub
+@music tension
+@bg d12 dust
+M||2021年。アメリカ、フランス、ドイツ、\nオランダのチームが、{とんでもない実験}を発表したの|にせんにじゅういちねん。アメリカ、フランス、ドイツ、オランダのチームが、とんでもない実験を発表したの。|Năm 2021, các nhóm ở Mỹ, Pháp, Đức, Hà Lan công bố một thí nghiệm khó tin.
+M||「{これは夢だ}」と気づきながら見る夢。\n「{明晰夢}」の中の人に、話しかける|これは夢だ、と気づきながら見る夢。めいせきむの中の人に、話しかける。|Họ bắt chuyện với người đang mơ mà biết mình mơ (mơ tỉnh).
+@bg d11 bub
+@fx quiz 眠っている人に、出された問題|8 − 6 ＝ ？
+M|point|問題は、「{8ひく6は？}」|問題は、はち、ひく、ろくは？|Câu hỏi: “8 trừ 6 bằng mấy?”
+Z||寝てる人に算数……\n{鬼}なのだ|寝てる人に算数。鬼なのだ。|Bắt người ngủ làm toán… ác quá.
+@sfx reveal
+@fx wave
+M||すると、眠ったままの{目}が動いた。\n左右に、{1回。2回}。|すると、眠ったままの目が、動いた。左右に、いっかい。にかい。|Đôi mắt đang ngủ chuyển động, trái phải: một lần, hai lần.
+Z|shock|{2}！\n正解なのだ！！|に！正解なのだ！！|2! Đúng rồi!!
+M|happy|夢の中から、\n{返事がきた}のよ||Lời đáp đến từ trong mơ.
+@fx num 夢の中の人が、正しく答えた割合|18|％|出典：Konkoly et al., Current Biology, 2021（36人・158回の質問）|0+2.4
+M||もちろん、簡単じゃない。36人が参加して、\n正しく答えられたのは、{約18％}|もちろん、簡単じゃない。さんじゅうろくにんが参加して、正しく答えられたのは、約、18パーセント。|Tất nhiên không dễ: 36 người tham gia, chỉ khoảng 18% câu trả lời đúng.
+Z||起きてるボクの、\n{算数のテスト}と同じくらいなのだ||Bằng điểm toán của tớ lúc tỉnh.
+M|stern|……{あとで話しましょう}|あとで、話しましょう。|…Lát nữa nói chuyện.
+@fx
+@chapter 7|夢をのぞく、機械|d13|dust
+@music wonder
+@bg d13 dust
+M||夢を「見る」研究なら、日本もすごいの。\n{2013年}、京都の{ATR}のチームよ|夢を見る研究なら、日本もすごいの。にせんじゅうさんねん、京都の、エーティーアールのチームよ。|Nghiên cứu “nhìn” giấc mơ thì Nhật cũng giỏi: nhóm ATR ở Kyoto, 2013.
+M||{3人}に、機械の中で眠ってもらい、\n夢を見たころに{起こして}、内容を聞く|さんにんに、機械の中で眠ってもらい、夢を見たころに起こして、内容を聞く。|Cho 3 người ngủ trong máy, đến lúc mơ thì đánh thức và hỏi nội dung.
+Z|sad|それを、\n{何回}くり返したのだ？|それを、なんかい、くり返したのだ？|Lặp lại bao nhiêu lần?
+@fx num 1人あたりの、夢の聞き取り|200|回 前後|出典：ATR・Horikawa et al., Science, 2013／Nature|0+1.2
+M||ひとりにつき、\nおよそ{200回}|ひとりにつき、およそ、にひゃっかい。|Mỗi người khoảng 200 lần.
+Z|shock|{寝かせてあげて}\nほしいのだ！！||Cho người ta ngủ đi chứ!!
+@fx
+@bg d14 dust
+M||その結果。{本}や{車}など、夢に出てきた\nものの種類を、{脳の活動}から当てることができたの||Nhờ vậy, từ hoạt động não họ đoán được loại vật xuất hiện trong mơ như sách, xe.
+M|point|つまり夢を見ているとき、脳は\n{本当に見ているとき}と、似た動きをしていたのよ||Tức là khi mơ, não hoạt động giống như khi thật sự nhìn thấy.
+Z||プリンの海も、脳にとっては\n{本物}だったのだ……|プリンの海も、脳にとっては、本物だったのだ。|Với não, biển pudding cũng là thật…
+M||ちなみに、わかったのは「{何が出てきたか}」の種類まで。\n夢を{動画のように}再生できるわけではないの||Nhưng mới chỉ biết được loại vật xuất hiện, chưa thể phát lại giấc mơ như video.
+Z|happy|よかったのだ。\n{プリンに泳がれる夢}は、見られたくないのだ||May quá. Tớ không muốn ai thấy giấc mơ bị pudding bơi vào người.
+M|stern|……{どんな夢}なの、それ|どんな夢なの、それ。|…Đó là giấc mơ kiểu gì vậy.
+@chapter 8|夢は、なんのため？|d15|dust
+@music lullaby
+@bg d15 dust
+M||最後は、いちばん大きな謎。\n{なぜ、夢を見るのか}||Cuối cùng là bí ẩn lớn nhất: vì sao ta mơ?
+M||{迷路}を走ったネズミが眠ると、脳の中で、\n{同じ道}を、もう一度走っていたの||Chuột chạy mê cung khi ngủ thì trong não chạy lại đúng con đường đó.
+@bg d16 star
+M||人間でも、昼寝で{迷路の夢}を見た人は、\nそのあと、{成績が大きく伸びた}という研究がある||Ở người cũng vậy: ai ngủ trưa mơ thấy mê cung thì sau đó tiến bộ nhiều hơn.
+Z|happy|夢の中で、\n{復習}してるのだ！||Ôn bài trong mơ!
+M||そうかもしれない。でも、\n理由は、まだ{ぜんぶはわかっていない}の||Có thể. Nhưng lý do thì vẫn chưa hiểu hết.
+@hide
+@music tender
+@bg d17 sun
+N||1964年ごろの、ロンドン。\nひとりの青年が、目を覚まします|千九百六十四年ごろの、ロンドン。ひとりの青年が、目を覚まします。|London, khoảng năm 1964. Một chàng trai tỉnh giấc.
+N||頭の中に、{美しいメロディ}が流れていました。\n急いで、{ベッドの横のピアノ}へ||Trong đầu anh vang lên một giai điệu đẹp. Anh vội đến cây đàn cạnh giường.
+N||「きっと、{誰かの曲}だ」。\nそう思って、会う人ごとに、聴かせました||“Chắc là bài của ai đó.” Anh đàn cho mọi người nghe để hỏi.
+N||でも誰も、知りません。それは夢の中で生まれた、\n{彼自身の曲}だったのです||Nhưng không ai biết. Đó là bài hát của chính anh, sinh ra trong mơ.
+@fx say 『イエスタデイ』|ポール・マッカートニー
+N||{ポール・マッカートニー}。\n曲の名は、『{イエスタデイ}』|ポール・マッカートニー。曲の名は、イエスタデイ。|Paul McCartney. Tên bài hát: “Yesterday”.
+@fx
+@bg d18 fly
+N||夢の中では、もう会えない人に、\n{会える}ことがあります||Trong mơ, đôi khi ta gặp lại người không còn gặp được nữa.
+@bg d19 fly
+N||なつかしい声。{あのころ}の、笑顔。\n目が覚めて、少しだけ、泣いてしまう朝||Giọng nói thân quen, nụ cười ngày ấy. Có buổi sáng tỉnh dậy và khóc một chút.
+N||それは、あなたの脳が、大切な人を、\n今も{ちゃんと覚えている}ということ||Nghĩa là não bạn vẫn nhớ rõ người quan trọng ấy.
+@bg d20 sun
+N||今夜も、あなたの眠りに、\n{やさしい夢}が、訪れますように||Mong đêm nay một giấc mơ dịu dàng sẽ đến với bạn.
+@music lullaby
+@show
+@bg lab2 sun
+Z|sad|先生は、\nどんな夢を見るのだ？||Cô thường mơ gì?
+M||そうね。このあいだは、あなたが\n{テストで100点}を取る夢だったわ|そうね。このあいだは、あなたが、テストで、ひゃくてんを取る夢だったわ。|Hôm nọ cô mơ em được 100 điểm.
+Z|happy|{正夢}なのだ！|まさゆめなのだ！|Mơ thành thật đấy!
+M|happy|ふふ。……{目が覚めちゃった}けどね|ふふ。目が、覚めちゃったけどね。|…Nhưng cô tỉnh mất rồi.
+Z||みんなが見た、{いちばん変な夢}は？\nコメントで教えてほしいのだ！||Giấc mơ kỳ lạ nhất của bạn là gì? Bình luận nhé!
+Z|sleep|それじゃあ……\n{おやすみ}なのだ……|それじゃあ。おやすみなのだ。|Vậy thì… chúc ngủ ngon…
+@end d18 fly

@@ -1,0 +1,189 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg s01 dust
+N||お正月は、{大昔から}続く、\n日本の伝統行事||Tết Nhật là phong tục truyền lại từ ngàn xưa…
+@bg s02 snow
+N||…と、思っていませんか？|と、思っていませんか？|…bạn có nghĩ vậy không?
+@bg s03 steam+snow
+N||{初詣}が広まった陰には、\n{鉄道会社}の宣伝がありました|はつもうでが広まった陰には、鉄道会社の宣伝がありました。|Đằng sau tục đi lễ đầu năm là quảng cáo của các hãng đường sắt.
+@bg s10 dust
+N||{お年玉}は、もともと、\n{お金ではありませんでした}|お年玉は、もともと、お金ではありませんでした。|Lì xì vốn dĩ không phải là tiền.
+@bg s18 dust
+N||そして。{焼け野原}の日本で、\nひとりの男が思いついた、{年賀状}の話|そして。焼け野原の日本で、ひとりの男が思いついた、ねんがじょうの話。|Và chuyện tấm thiệp năm mới do một người nghĩ ra giữa nước Nhật hoang tàn.
+@music title
+@title s01 dust
+@music wa_play
+@bg s04 dust
+Z|happy|あけまして、{おめでとう}なのだ！\n見て見て、この頭！||Chúc mừng năm mới! Nhìn đầu tớ này!
+M|happy|……{鏡もち}ね。\nみかんまで乗せて|かがみもちね。みかんまで乗せて。|…Bánh kagami mochi à. Còn đội cả quả quýt.
+Z||お正月は、{神社}に行って、{お年玉}をもらって、\n{おせち}を食べる。1000年の伝統なのだ！|お正月は、神社に行って、お年玉をもらって、おせちを食べる。せんねんの伝統なのだ！|Tết là đi đền, nhận lì xì, ăn osechi. Truyền thống nghìn năm đấy!
+M|point|じつは今の形になったのは、\n{けっこう最近}のことばかりなのよ|じつは、今の形になったのは、けっこう最近のことばかりなのよ。|Thật ra hầu hết chỉ mới có hình dạng như nay gần đây thôi.
+Z|shock|えっ！？\n{1000年}じゃないのだ！？|えっ！？せんねんじゃないのだ！？|Hả!? Không phải nghìn năm á!?
+M||今日は{7つの話}で、お正月の\n「本当のところ」を見ていきましょう|今日は、ななつのハナシで、お正月の、本当のところを見ていきましょう。|Hôm nay cùng xem sự thật về Tết qua 7 câu chuyện.
+@chapter 1|全員が、同じ日に年をとった|s05|snow
+@music wa_play
+@bg s05 snow
+@fx quiz 昔の日本。12月31日に生まれた赤ちゃん、翌日は何歳？|0歳|2歳
+M|point|ここでクイズ。昔の日本で、{大みそか}に生まれた\n赤ちゃん。次の日、{何歳}でしょう？|ここでクイズ。昔の日本で、おおみそかに生まれた赤ちゃん。次の日、なんさいでしょう？|Đố nhé: em bé Nhật ngày xưa sinh đúng 31/12, hôm sau mấy tuổi?
+Z|happy|生まれたばっかりなんだから、\n{0歳}に決まってるのだ！|生まれたばっかりなんだから、ゼロさいに決まってるのだ！|Mới đẻ thì đương nhiên là 0 tuổi!
+@fx cards 数え年のルール|昔は、生まれた日を「1歳」と数えた|1+0.2>1歳;12月31日 誕生|2+0.4>2歳;1月1日 お正月
+@sfx reveal
+M|happy|答えは、{2歳}||Đáp án: 2 tuổi.
+M||昔は{数え年}といって、\n生まれた時点で、もう{1歳}|昔は、かぞえどしといって、生まれた時点で、もういっさい。|Ngày xưa tính tuổi mụ: vừa sinh ra đã 1 tuổi.
+M||そして{元日}に、みんないっせいに\n1つ年をとる。だから次の日に2歳|そして、がんじつに、みんないっせいに、ひとつ年をとる。だから、次の日に、にさい。|Rồi đúng mùng Một, mọi người cùng thêm một tuổi. Nên hôm sau thành 2 tuổi.
+@fx
+@bg s06 ember
+Z|shock|つまりお正月は、\n{全員の誕生日}だったのだ！？||Tức là Tết từng là sinh nhật của tất cả mọi người!?
+M||そう。「おめでとう」には、\n{無事に年をとれた}お祝いの意味もあったの|そう。おめでとうには、無事に年をとれた、お祝いの意味もあったの。|Đúng. “Chúc mừng” còn mang ý mừng vì đã bình an thêm một tuổi.
+@bg s07 sun
+@fx tag 1950年|満年齢で数えることに
+M||それを変えたのが、{1950年}に始まった法律。\n「{満年齢}で数えましょう」とね|それを変えたのが、千九百五十年に始まった法律。まん年齢で数えましょう、とね。|Điều đó thay đổi nhờ luật có hiệu lực năm 1950: “hãy tính tuổi tròn”.
+M|happy|国会では、こんな理由も出たそうよ。\n「みんなが{若返って}、気持ちが明るくなる」||Ở quốc hội còn có lý do này: “Ai cũng trẻ ra, lòng sẽ vui hơn”.
+Z|happy|{法律で若返る}なんて、\n最高なのだ！||Trẻ lại nhờ luật pháp, tuyệt quá!
+@fx
+@chapter 2|お年玉の、正体|s08|dust
+@music koto
+@bg s08 dust
+M||お年玉の始まりは、{おもち}。\n神様にお供えした、{丸いもち}だといわれているわ||Lì xì khởi đầu là bánh mochi, loại bánh tròn dâng thần linh.
+@bg s09 star+snow
+M||お正月には、「{年神様}」が家にやってくる。\nその{魂}が、おもちに宿ると考えたのね|お正月には、としがみさまが、家にやってくる。その魂が、おもちに宿ると、考えたのね。|Người ta tin rằng dịp Tết thần năm mới đến nhà, và linh hồn thần trú trong bánh.
+@bg s08 dust
+@fx cards 「お年玉」の名前|由来には諸説あります|0+1>年神様;新しい年の神様|0+2>魂（たま）;いのちの力|1+0.8>お年玉;新しい1年ぶんの力
+M||年神様の「{魂}（たま）」だから、\n「{としだま}」。こう説明されることが多いわ|としがみさまの、たまだから、としだま。こう説明されることが、多いわ。|Vì là “tama” (hồn) của thần năm nên gọi là “toshidama”. Đây là cách giải thích phổ biến.
+Z||おもちを食べて、{1年ぶんの力}を\nもらってたのだ！|おもちを食べて、いちねんぶんの力を、もらってたのだ！|Ăn bánh để nhận sức mạnh cho cả năm!
+@fx
+@bg s10 dust
+M||{お金}が主流になったのは、{昭和30年代}ごろ。\n高度経済成長の時代、という説が有力よ|お金が主流になったのは、昭和三十年代ごろ。高度経済成長の時代、という説が有力よ。|Tiền trở nên phổ biến khoảng thập niên 1950–60, thời kinh tế tăng trưởng mạnh.
+Z|sad|ボクの先生も、\nそろそろ{昭和}に追いついてほしいのだ……|ボクの先生も、そろそろ、昭和に追いついてほしいのだ。|Cô của tớ cũng nên theo kịp thời Showa đi thôi…
+M|happy|はい、{おもち}||Đây, bánh mochi.
+Z|shock|{伝統的}なのだ！？||Truyền thống quá vậy!?
+Z||じゃあボクも、来年は\n{現金}がいいのだ|じゃあボクも、来年は、現金がいいのだ。|Vậy sang năm tớ muốn tiền mặt.
+M|happy|いいわよ。{お手伝い}1回につき、\nおもち1つから、始めましょう|いいわよ。お手伝い、いっかいにつき、おもちひとつから、始めましょう。|Được thôi. Bắt đầu từ: mỗi lần giúp việc được một cái bánh.
+Z|sad|まだ{江戸時代}なのだ……|まだ、江戸時代なのだ。|Vẫn là thời Edo mà…
+@chapter 3|初詣は、電車が広めた？|s12|sun
+@music train
+@bg s02 snow
+@fx quiz 「初詣」という言葉が広まったのは？|平安時代|明治時代 以降
+M|point|では、次のクイズ。「{初詣}」という言葉。\n広まったのは、いつ？|では、次のクイズ。はつもうで、という言葉。広まったのは、いつ？|Câu đố tiếp: từ “hatsumōde” phổ biến từ bao giờ?
+Z||これはさすがに、\n{平安時代}なのだ！||Cái này chắc chắn là thời Heian!
+@sfx reveal
+M|happy|正解は、{明治時代}から後。\nそれまでは、別のお参りが主流だったの|正解は、明治時代からあと。それまでは、別のお参りが主流だったの。|Đáp án: từ thời Minh Trị trở đi. Trước đó người ta đi lễ kiểu khác.
+@fx
+@bg s09 star+snow
+M||たとえば「{恵方詣り}」。その年の\n{縁起のいい方角}の、神社やお寺へ行く|たとえば、えほうまいり。その年の、縁起のいい方角の、神社やお寺へ行く。|Ví dụ “ehō-mairi”: đến đền chùa nằm ở hướng tốt của năm.
+@bg s03 steam
+@fx tag 1872年|川崎に、駅ができる
+M||ところが{1872年}。日本初の鉄道が開業して、\n{川崎}に駅ができた|ところが、千八百七十二年。日本初の鉄道が開業して、川崎に駅ができた。|Rồi năm 1872, tuyến đường sắt đầu tiên khai trương và có ga ở Kawasaki.
+@fx
+@bg s11 steam
+M||すると東京の人が、汽車に乗って、\n{川崎大師}へお参りに行くようになった|すると、東京の人が、汽車に乗って、かわさきだいしへ、お参りに行くようになった。|Thế là dân Tokyo bắt đầu đi tàu tới chùa Kawasaki Daishi.
+Z|happy|{お参り}と{電車の旅}、\n両方できるのだ！||Vừa đi lễ vừa được đi tàu!
+@bg s13 steam
+M||そう、{レジャー}だったの。鉄道会社どうしの\n競争も始まって、{宣伝合戦}に|そう、レジャーだったの。鉄道会社どうしの競争も始まって、宣伝がっせんに。|Đúng, đó là đi chơi. Các hãng tàu cạnh tranh và đua nhau quảng cáo.
+@bg s12 sun
+@fx cards 広告が変えた、お参り|参考：平山昇『鉄道が変えた社寺参詣』（異なる見方もあります）|0+0.6>恵方詣り;今年の「良い方角」へ|1+0.6>初詣;どの方角でもOK！
+M||「恵方」だと、行き先が{毎年変わって}しまう。\nそれでは、毎年は乗ってもらえない|恵方だと、行き先が毎年、変わってしまう。それでは、毎年は、乗ってもらえない。|Theo hướng tốt thì mỗi năm một nơi, khách không đi tàu của họ hằng năm được.
+M||だから{方角に関係ない}「初詣」が、\n便利だった。そう考える研究者がいるの|だから、方角に関係ない、はつもうでが、便利だった。そう考える研究者がいるの。|Nên “hatsumōde” không cần phương hướng rất tiện. Có nhà nghiên cứu nghĩ vậy.
+Z|shock|ボクの{伝統}、\n{広告}だったのだ！？||Truyền thống của tớ hóa ra là quảng cáo!?
+M|happy|きっかけは広告でも、{手を合わせる気持ち}は\n本物でしょう？||Khởi đầu là quảng cáo, nhưng lòng thành khi chắp tay là thật mà?
+@fx
+@chapter 4|除夜の鐘と、ラジオ|s14|snow
+@music koto
+@bg s14 snow
+M||大みそかの夜に聞こえる、{除夜の鐘}。\n有名なのは、{煩悩の数}で108回という説ね|おおみそかの夜に聞こえる、じょやのかね。有名なのは、ぼんのうの数で、ヒャクハチカイ、という説ね。|Tiếng chuông giao thừa: nổi tiếng nhất là thuyết 108 tiếng ứng với 108 phiền não.
+@fx cards もうひとつの「108」説|回数の由来には諸説あります|0+0.8>12;か月|0+2>24;二十四節気|0+3.4>72;七十二候|1+0.3>108;ぜんぶ足すと！
+M||じつは別の説もあって。\n12か月、二十四節気、七十二候。1年の{暦}を足すと…|じつは別の説もあって。じゅうにかげつ、にじゅうしせっき、しちじゅうにこう。いちねんの暦を足すと。|Còn thuyết khác: 12 tháng, 24 tiết khí, 72 hậu. Cộng lịch của một năm lại…
+Z|shock|{108}になったのだ！\nぴったりなのだ！|ヒャクハチに、なったのだ！ぴったりなのだ！|Thành đúng 108 luôn!
+@fx
+@bg s15 ember
+M||でも、{全国}で鐘をつくようになったのは、\n{昭和}になってから、といわれているの||Nhưng người ta nói đến thời Showa thì khắp nước mới đánh chuông.
+M|point|そのきっかけが、{ラジオ}。\n鐘の音が、{生中継}で日本中に流れたのよ|そのきっかけが、ラジオ。鐘の音が、なまちゅうけいで、日本中に流れたのよ。|Bước ngoặt là radio: tiếng chuông được truyền trực tiếp khắp nước Nhật.
+Z||「うちの寺でも、やるのだ！」って\nなったのだ？|うちの寺でも、やるのだ！って、なったのだ？|Rồi ai cũng bảo “chùa mình cũng làm đi!” à?
+M|happy|そういうこと。\n{昔のバズり}ね||Chuẩn. Kiểu “viral” ngày xưa.
+@bg s02 snow
+Z||じゃあ、{年越しそば}は？\nあれこそ、大昔からなのだ！|じゃあ、としこしそばは？あれこそ、大昔からなのだ！|Thế mì soba giao thừa? Cái đó mới là từ ngàn xưa!
+M||あれが広まったのは、{江戸時代}。\n理由には、いろんな説があるの||Món đó phổ biến từ thời Edo. Lý do thì có nhiều thuyết.
+@fx cards 年越しそばを食べる理由（諸説あり）|由来には諸説あります|0+0.6>細く長く;長生きできますように|0+3>切れやすい;悪い縁を、断ち切る
+M||「{細く長く}」生きられるように。そばは{切れやすい}から、\n悪いことを{断ち切る}ように||Để sống “mảnh mà dài”. Soba dễ đứt nên cắt đứt được điều xấu.
+Z|happy|{長い}のがよくて、\n{切れる}のもいい。欲ばりなのだ！||Dài cũng tốt, đứt cũng tốt. Tham thật!
+M|happy|{願いごと}って、\nそういうものでしょう？||Điều ước vốn thế mà?
+@fx
+@chapter 5|おせちは、主役じゃなかった|s16|steam
+@music wa_play
+@bg s16 dust
+Z|happy|でも{おせち}は！\nおせちだけは、ずっと主役なのだ！||Nhưng osechi thì khác! Osechi thì luôn là nhân vật chính!
+@bg s17 steam
+M|happy|残念。お正月料理の主役は、もともと{お雑煮}。\n重箱の料理は、その{添え物}だったそうよ|残念。お正月料理の主役は、もともとお雑煮。じゅうばこの料理は、その添え物だったそうよ。|Tiếc quá. Món chính vốn là canh ozōni, đồ trong hộp chỉ là món kèm.
+Z|sad|{エビ}さんが、\n添え物……|エビさんが、添え物。|Anh tôm mà là món kèm…
+@bg s16 dust
+M||しかも「{おせち}」という呼び名が広まったのは、\n{戦後}。{デパート}がそう名づけて売ったから、といわれるの|しかも、おせちという呼び名が広まったのは、戦後。デパートが、そう名づけて売ったから、といわれるの。|Tên “osechi” cũng chỉ phổ biến sau chiến tranh, nhờ các bách hóa bán với tên đó.
+@fx rank お正月を作った「意外な立役者」|くわしくは概要欄の参考文献へ|0+0.8>初詣 … 鉄道会社|0+1.8>除夜の鐘 … ラジオ|0+2.8>おせち … デパート
+M|point|初詣は{鉄道}。鐘は{ラジオ}。\nおせちは{デパート}|はつもうでは、鉄道。鐘は、ラジオ。おせちは、デパート。|Đi lễ nhờ đường sắt, chuông nhờ radio, osechi nhờ bách hóa.
+Z||お正月って、{みんなで作った}\n行事だったのだ||Tết hóa ra là do mọi người cùng tạo nên.
+M|happy|いい言葉ね。最後は、その中でも、\nいちばん{あたたかい話}よ||Nói hay lắm. Cuối cùng là câu chuyện ấm áp nhất.
+@fx
+@chapter 6|2027年は、ボクの年|s23|sun
+@music wa_play
+@bg s23 sun
+Z|happy|ところで先生！ {2027年}は、\n何の年か、知ってるのだ！？|ところで先生！にせんにじゅうななねんは、なんの年か、知ってるのだ！？|À cô ơi! Cô có biết 2027 là năm con gì không!?
+M|happy|ええ。{ひつじ年}ね。\nおめでとう||Biết chứ. Năm con Cừu. Chúc mừng em.
+Z|happy|{12年に1度}の、\nボクの時代なのだーー！！|じゅうにねんに、いちどの、ボクの時代なのだーー！！|Thời đại của tớ, 12 năm mới có một lần!!
+M|point|じゃあ、主役に問題。ひつじ年の「{未}」という字。\nもともとは、{ヒツジ}の意味だった？|じゃあ、主役に問題。ひつじどしの、みという字。もともとは、ヒツジの意味だった？|Vậy đố nhân vật chính: chữ 未 vốn có nghĩa là con cừu không?
+Z||{どう見ても}\nヒツジなのだ||Nhìn kiểu gì cũng là cừu.
+@fx cards 「未」は、もともと何の字？|十二支と動物の由来には諸説あります|1+0.6>もともと;草木のようすを表す字|1+3.4>あとから;動物を当てはめた
+M||残念。どこにも{いない}わ||Tiếc quá. Chẳng có con cừu nào trong đó.
+M||十二支の字は、もともと{植物}の様子などを表すもの。\n動物は、{覚えやすいように}、後から当てはめたといわれるの||Các chữ địa chi vốn tả trạng thái cây cỏ; con vật được gán sau cho dễ nhớ.
+Z|shock|ボク、{後づけ}\nだったのだ！？||Hóa ra tớ được thêm vào sau!?
+@fx
+@bg s24 dust
+M||しかも日本には、{ヒツジがほとんどいなかった}。\n昔の絵を見ると、{あごひげ}がはえているの||Mà ở Nhật ngày xưa hầu như không có cừu. Trong tranh cổ, con vật ấy có râu cằm.
+Z||……それ、\n{ヤギ}なのだ|それ、ヤギなのだ。|…Đó là con dê mà.
+M|happy|{本物}を見たことがなくて、\n想像でかいたのかもしれないわね||Có lẽ họ chưa thấy cừu thật nên vẽ theo tưởng tượng.
+@fx tag 599年|日本に、はじめてヒツジが来た
+M||記録に残る最初のヒツジは、{599年}。\n朝鮮半島の{百済}から、贈り物として、{2頭}|記録に残る、最初のヒツジは、ごひゃくきゅうじゅうきゅうねん。朝鮮半島の、くだらから、贈り物として、にとう。|Ghi chép đầu tiên là năm 599: hai con cừu do nước Baekje tặng.
+Z|sad|{ご先祖さま}……\n遠くから、ようこそなのだ|ご先祖さま。遠くから、ようこそなのだ。|Các cụ ơi… chào mừng từ phương xa tới.
+@fx
+@bg s23 sun
+M|happy|{1400年}以上たって、\nこんなに立派な子孫が、おもちをのせているわ|せんよんひゃくねん以上たって、こんなに立派な子孫が、おもちをのせているわ。|Hơn 1.400 năm sau, hậu duệ oai phong thế này đang đội bánh mochi.
+Z|happy|{えっへん}なのだ！||Hãnh diện ghê!
+M||ちなみに{ベトナム}では、\nひつじ年は「{ヤギ年}」と呼ばれるそうよ|ちなみに、ベトナムでは、ひつじどしは、ヤギどしと呼ばれるそうよ。|À, ở Việt Nam, năm nay được gọi là năm con Dê đấy.
+Z|shock|{ヤギ}のほうが、\n本家かもしれないのだ！？||Có khi Dê mới là chính chủ!?
+@chapter 7|焼け野原の、年賀状|s18|dust
+@music tender
+@hide
+@bg s18 dust
+N||戦争が終わった、日本。\n町は焼け、{郵便}も、まだ元どおりではありません||Nước Nhật sau chiến tranh. Phố phường cháy rụi, bưu chính chưa khôi phục.
+N||あの人は、{生きているだろうか}。\nそれさえ、わからない時代でした||Người ấy còn sống không? Thời đó đến điều ấy cũng không biết được.
+@bg s19 ember
+N||大阪で洋品の店を営んでいた、\n{林正治}さん。42歳|大阪で、洋品の店をいとなんでいた、はやしまさじさん。よんじゅうにさい。|Ông Hayashi Masaji, 42 tuổi, chủ một cửa hàng may mặc ở Osaka.
+N||彼は、こう考えました。\n「{年賀状}があれば、お互いの{無事}がわかる」|彼は、こう考えました。ねんがじょうがあれば、お互いの無事がわかる。|Ông nghĩ: “Có thiệp năm mới thì sẽ biết nhau còn bình an”.
+N||そこに{お年玉のくじ}をつければ、\nきっと、みんなが書きたくなる||Gắn thêm vé số trúng thưởng thì ai cũng sẽ muốn viết.
+N||自分で{見本}と{ポスター}を作り、\n郵政省へ、持ちこみます|自分で、見本とポスターを作り、ゆうせいしょうへ、持ちこみます。|Ông tự làm mẫu và áp phích rồi mang tới Bộ Bưu chính.
+@bg s20 snow
+@fx tag 1949年|お年玉つき年賀はがき、誕生
+N||反対の声もありました。それでも{1949年}。\n{お年玉つき年賀はがき}が、発売されたのです|反対の声もありました。それでも、千九百四十九年。お年玉つき、ねんがはがきが、発売されたのです。|Có người phản đối. Nhưng năm 1949, thiệp năm mới kèm xổ số ra đời.
+N||特等の賞品は、{ミシン}。\n服も足りない時代の、{あこがれの品}でした||Giải đặc biệt là máy khâu, món đồ mơ ước thời thiếu cả quần áo.
+@fx bars 年賀はがきの発行枚数|億枚|出典：日本郵便（当初発行枚数）ほか|0+1.5>2004年用;44.5;44.5億|1+1.2>2027年用;5.6;5.6億
+N||それから年賀状は増えつづけ、\nピークには、年に{44億枚}をこえました|それから、ねんがじょうは増えつづけ、ピークには、年に、よんじゅうよんおく枚をこえました。|Thiệp năm mới tăng mãi, lúc cao điểm vượt 4,4 tỷ tấm một năm.
+N||今年は、{5億6000万枚}。\nおよそ{8分の1}です|今年は、ごおく、ろくせんまん枚。およそ、はちぶんのいちです。|Năm nay chỉ 560 triệu tấm, khoảng một phần tám.
+@fx
+@show
+Z|sad|……{なくなっちゃう}のだ？|なくなっちゃうのだ？|…Sẽ biến mất sao?
+M||形は変わっていくわ。\n{恵方詣り}が、{初詣}になったようにね|形は、変わっていくわ。恵方詣りが、はつもうでに、なったようにね。|Hình thức sẽ thay đổi, như cách đi lễ ngày xưa đã đổi.
+@hide
+@bg s21 dust
+N||けれど、いちばん最初の願いは、\n今も、{変わっていません}||Nhưng điều ước ban đầu thì vẫn không đổi.
+N||「あなたが、{無事でいますように}」||“Mong bạn được bình an.”
+@bg s22 sun
+N||はがきでも、{スマホ}でもいい。\n今年、{しばらく会っていない人}に、送ってみませんか||Thiệp hay điện thoại đều được. Năm nay hãy thử nhắn cho người lâu rồi chưa gặp.
+N||「あけましておめでとう。\n{元気ですか？}」||“Chúc mừng năm mới. Bạn khỏe không?”
+@music wa_play
+@show
+@bg s04 dust
+Z|happy|先生にも、年賀状なのだ！\nはい、{ボクの似顔絵}！||Cô cũng có thiệp! Đây, chân dung của tớ!
+M|happy|まあ。……{おもち}じゃなくて？|まあ。おもち、じゃなくて？|Ôi. …Không phải bánh mochi à?
+Z|shock|{ヒツジ}なのだ！||Là cừu mà!
+M|happy|ふふ。大切にするわね。\n今年も、{よろしく}||Cô sẽ giữ gìn. Năm nay cũng nhờ em nhé.
+Z||みんなの家の、{お雑煮}はどんな味？\nコメントで教えてほしいのだ！|みんなの家の、お雑煮は、どんな味？コメントで教えてほしいのだ！|Ozōni nhà bạn vị thế nào? Bình luận cho tớ biết nhé!
+Z|happy|{今年もよろしく}なのだー！||Năm nay cũng mong được giúp đỡ!
+@end s22 sun

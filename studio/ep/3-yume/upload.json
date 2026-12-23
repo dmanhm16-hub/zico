@@ -1,0 +1,27 @@
+{
+ "vi": "Tập 3: Giấc mơ là gì",
+ "t1": "夢の中の人と「会話」できた？世界でいちばん多い夢と、忘れる理由がわかった",
+ "t2": "初夢はいつ見る夢？金縛り・白黒の夢・忘れる理由、「夢の正体」8つの話",
+ "mean": "Trò chuyện được với người trong mơ? Giấc mơ phổ biến nhất thế giới và lý do ta quên mơ.",
+ "when": "1/1 hoặc 2/1 (giờ Nhật), vì người Nhật tìm “初夢” nhiều nhất vào đêm mùng 2.",
+ "desc": "あなたは、ゆうべ、どんな夢を見ましたか？\n眠っている人に算数の問題を出した研究。夢を機械で読み取った、日本のチーム。世界でいちばん多い夢、金縛りのしくみ、そして夢の中で生まれた名曲。\nヒツジとフクロウ先生が、「夢の正体」に8つの話でせまります。",
+ "ask": "今までに見た「いちばん変な夢」は？コメントで教えてね！",
+ "music": "ブラームス「子守歌」（1868／著作権保護期間終了）を独自に編曲、ほかオリジナル",
+ "tags": "#夢 #初夢 #ずんだもん #雑学 #解説",
+ "pin": "あなたの夢は… 🎨カラー / ⬛白黒 / ❓覚えてない どれ？🐑",
+ "refs": [
+  "初夢はいつ？（All About） https://news.allabout.co.jp/articles/o/54876/",
+  "一富士二鷹三茄子の続き（和樂web） https://intojapanwaraku.com/culture/65931/",
+  "レム睡眠の発見（Smithsonian Magazine） https://www.smithsonianmag.com/science-nature/the-stubborn-scientist-who-unraveled-a-mystery-of-the-night-91514538/",
+  "Murzyn, 2008（白黒の夢） https://pubmed.ncbi.nlm.nih.gov/18845457/",
+  "よく見る夢の調査（Nielsen et al., 2003 ほかのレビュー） https://journals.ub.uni-heidelberg.de/index.php/IJoDR/article/download/75878/74408/218877",
+  "金縛りのしくみ https://crexgroup.com/ja/sleep/sleep-science/sleep-paralysis-causes-solutions/",
+  "Izawa et al., Science, 2019（記憶を消す神経細胞） https://pubmed.ncbi.nlm.nih.gov/31604241/",
+  "Konkoly et al., Current Biology, 2021（夢の中の人との会話） https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/",
+  "夢の解読（ATR, 2013） https://www.atr.jp/topics/press_pdf/20130405_Science_130405.pdf",
+  "ネズミと迷路（MIT, 2001） https://news.mit.edu/2001/dreaming.html",
+  "迷路の夢と学習（Wamsley et al., 2010） https://pmc.ncbi.nlm.nih.gov/articles/PMC2869395",
+  "「イエスタデイ」と夢（biography.com） https://www.biography.com/musicians/paul-mccartney-the-beatles-yesterday-dream"
+ ],
+ "note": "※動画に『イエスタデイ』の音源は使用していません。\n※睡眠の悩みが続くときは、医療機関にご相談ください。"
+}

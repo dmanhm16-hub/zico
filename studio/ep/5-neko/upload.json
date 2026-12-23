@@ -1,0 +1,29 @@
+{
+ "vi": "Tập 5: Mèo thật ra nghĩ gì",
+ "t1": "ネコは名前をわかってて無視してる。研究でわかった「ネコの本当の気持ち」",
+ "t2": "【猫好き必見】「ニャー」は人間専用？ネコに「大好き」を伝える科学的な方法",
+ "mean": "Mèo hiểu tên mình mà vẫn làm ngơ. Khoa học nói gì về lòng mèo, và cách nói “yêu lắm” với mèo.",
+ "when": "Lúc nào cũng được. Nếu muốn dồn sức, 22/2 là “Ngày của Mèo” ở Nhật (đọc là nya-nya-nya).",
+ "desc": "呼んでも来ない。でもネコは、ぜんぶわかっていました。\n78匹で調べた「名前」の実験、見えない飼い主を追いかける頭の中、「ニャー」が人間に向けた言葉といわれる理由、マタタビの本当の目的。\n最後に、今夜からできる「大好き」の伝え方を紹介します。",
+ "ask": "うちの子の名前を教えてね！",
+ "music": "「ねこふんじゃった」（作者不詳の古い曲）を独自に編曲、ほかオリジナル",
+ "tags": "#猫 #ネコ #ずんだもん #雑学 #解説",
+ "pin": "うちの子は、名前を呼んだら… 🐈来る / 👂耳だけ動く / 😼完全に無視 どれ？🐑",
+ "refs": [
+  "Saito et al., Scientific Reports, 2019（名前） https://pmc.ncbi.nlm.nih.gov/articles/PMC6449508",
+  "飼い主の居場所（京都大学, 2021） https://www.kyoto-u.ac.jp/sites/default/files/2021-11/20211110-takagi-d36fcddf8721f763c655e347da8ffd01.pdf",
+  "友達ネコの名前（京都大学, 2022） https://www.kyoto-u.ac.jp/ja/research-news/2022-04-25-0",
+  "ネコが人に鳴く理由（Live Science） https://www.livescience.com/animals/cats-love-to-meow-at-humans-now-we-know-why",
+  "飼い主の声と知らない人の声（de Mouzon et al., 2022／16匹） https://link.springer.com/article/10.1007/s10071-022-01674-w",
+  "ゴロゴロの理由（Scientific American） https://www.scientificamerican.com/article/why-do-cats-purr/",
+  "マタタビと蚊（京都大学, 2021） https://www.kyoto-u.ac.jp/ja/research-news/2021-01-21",
+  "箱と「まぼろしの四角」（Smithsonian Magazine） https://www.smithsonianmag.com/smart-news/if-i-fits-i-sits-experiment-shows-felines-also-sit-illusory-boxes-180977681",
+  "オレンジ色の遺伝子（サイエンスポータル, 2025） https://scienceportal.jst.go.jp/stories/20250623_g01/",
+  "キプロス島のネコの墓（National Geographic） https://www.nationalgeographic.com/animals/article/oldest-known-pet-cat-9500-year-old-burial-found-on-cyprus",
+  "宇多天皇の黒ネコ（和樂web） https://intojapanwaraku.com/culture/115326/",
+  "子ネコの愛着（Vitale et al., 2019） https://www.eurekalert.org/news-releases/762627",
+  "ゆっくりまばたき（Humphrey et al., 2020） https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/",
+  "飼育頭数（ペットフード協会 2025年調査） https://midori-ikimono.com/2025/12/22/petfoodkyokai2025/"
+ ],
+ "note": "※ネコの様子がいつもとちがうときは、動物病院にご相談ください。"
+}
