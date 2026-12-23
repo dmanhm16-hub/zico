@@ -21,7 +21,7 @@ for i,l in enumerate(L):
 for a,b in zip(scenes,scenes[1:]+[{"start":total}]): a["end"]=b["start"]
 json.dump({"total":total,"scenes":scenes},open("timeline.json","w"),indent=1)
 f=lambda s:f"{int(s//3600):02d}:{int(s//60%60):02d}:{int(s%60):02d},{int(s%1*1000):03d}"
-disp=lambda s:s.replace("a đê nô xin","adenosine").replace("Ghi nét","Guinness")
+disp=lambda s:s
 open("subs.srt","w").write("\n".join(f"{i+1}\n{f(l['start'])} --> {f(l['start']+l['dur'])}\n{disp(l['t'])}\n" for i,l in enumerate(L)))
 # ---- sfx
 T=lambda s:np.arange(int(s*SR))/SR

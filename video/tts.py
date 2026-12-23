@@ -1,10 +1,6 @@
-"""python tts.py <voice.onnx> <outdir>  -> one wav per script line"""
-import json,sys,wave,os
-from concurrent.futures import ThreadPoolExecutor
-from piper import PiperVoice, SynthesisConfig
-v=PiperVoice.load(sys.argv[1]); out=sys.argv[2]; os.makedirs(out,exist_ok=True)
-cfg=SynthesisConfig(length_scale=1.18,noise_scale=0.6,noise_w_scale=0.7)
-def one(a):
-    i,l=a
-    with wave.open(f"{out}/{i:02d}.wav","wb") as w: v.synthesize_wav(l["t"],w,syn_config=cfg)
-with ThreadPoolExecutor(3) as p: list(p.map(one,enumerate(json.load(open("script.json")))))
+"""python tts.py <voice name> <outdir>  -> one wav per script line (VieNeu-TTS v3 Turbo, Apache 2.0)"""
+import json,sys,os,numpy as np,soundfile as sf
+from vieneu import Vieneu
+voice,out=sys.argv[1:3]; os.makedirs(out,exist_ok=True); tts=Vieneu()
+for i,l in enumerate(json.load(open("script.json"))):
+    sf.write(f"{out}/{i:02d}.wav",np.asarray(tts.infer(l["t"],voice=voice)).squeeze(),48000,subtype="PCM_16")

@@ -181,11 +181,11 @@ end(t,T,k){room(()=>{const u=t-k[0][0],d=k[0][1],ph=io((u-d*.3)/.6),off=u>d*.62,
  else if(!off){const r=io((u-d*.45)/.3);limb([1120,900],[1300+NX,900],[lerp(1500,1610,r)+NX,lerp(700,600,r)],'#2ec4b6',36);blob(lerp(1500,1610,r)+NX,lerp(700,600,r),27,27,SKIN,9,4)}
  if(off)dark(.42);if(sl)zzz(1080,470,1.1)})},
 sub(t,T,k){room(()=>{const u=t-k[0][0],d=k[0][1],ck=d*.85,done=u>ck,sl=u>ck+1.3;bedroom({phoneDown:1,light:false,min:13});blanket;at(960,650,1.05*(1+.08*Math.exp(-cl(u,0,9)*5)),0,()=>face({eyes:sl?'closed':'wide',mouth:sl?'sleep':done?'grin':'o',bags:.6,noblink:1}));blanket();dark(sl?.42:.2);if(sl)zzz(1080,470,1.1);
- const pr=done&&u<ck+.15?.9:1;at(960,250,pop((u-d*.35)/.35)*pr,0,()=>{box(-330,-90,660,180,50,done?'#8d99ae':'#ff1f3d',12);txt(done?'ĐÃ ĐĂNG KÝ':'ĐĂNG KÝ',done?-30:0,10,done?86:104,'#fff',{st:0});if(done)line([[245,5],[265,28],[300,-24]],'#fff',15)});
+ const pr=done&&u<ck+.15?.9:1;at(960,250,pop((u-d*.35)/.35)*pr,0,()=>{box(-330,-90,660,180,50,done?'#8d99ae':'#ff1f3d',12);txt(done?'ĐÃ FOLLOW':'FOLLOW',done?-30:0,10,done?86:104,'#fff',{st:0});if(done)line([[245,5],[265,28],[300,-24]],'#fff',15)});
  const m=io((u-d*.5)/(d*.3));if(u>d*.4&&!sl)at(lerp(1700,1130,m),lerp(900,290,m),1.5*pr,0,()=>{c.beginPath();c.moveTo(0,0);c.lineTo(0,80);c.lineTo(20,62);c.lineTo(34,94);c.lineTo(50,86);c.lineTo(36,56);c.lineTo(62,54);c.closePath();fs_('#fff',7)})})}};
 function scene(i,t){const s=TL.scenes[i],k=s.lines.map(l=>[l[0]-s.start,l[1]]);c.save();c.beginPath();c.rect(VX,VY,VW,VH);c.clip();SC[s.id](t-s.start,s.end-s.start,k);c.restore()}
 // burned-in captions (vertical only): each narration line split into short chunks, timed by length
-const NUM=[['a đê nô xin','adenosine'],['Ghi nét','Guinness'],['một nghìn chín trăm sáu mươi tư','1964'],['hai mươi tư giờ','24 giờ'],['bốn mươi tám giờ','48 giờ'],['bảy mươi hai giờ','72 giờ'],['mười bảy tuổi','17 tuổi'],['mười một ngày','11 ngày'],['ba giờ sáng','3 giờ sáng']];
+const NUM=[['một nghìn chín trăm sáu mươi tư','1964'],['hai mươi tư giờ','24 giờ'],['bốn mươi tám giờ','48 giờ'],['bảy mươi hai giờ','72 giờ'],['mười bảy tuổi','17 tuổi'],['mười một ngày','11 ngày'],['ba giờ sáng','3 giờ sáng']];
 const CAPS=[];if(V){const L=JSON.parse(fs.readFileSync('script.json')),tm=TL.scenes.flatMap(s=>s.lines);L.forEach((l,i)=>{if(l.s==='title')return;
  // number words stay glued together; split on punctuation, halve long phrases, merge tiny ones
  let x=l.t;for(const n of NUM)x=x.replace(n[0],n[0].replace(/ /g,'_'));
