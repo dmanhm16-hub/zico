@@ -1,5 +1,5 @@
 // Places for the first act: SETS[name](t, colours, spec, S). Colours: see each line.
-import * as C from '../shorts/kit.js'; import { bx, door, text, lamp } from './props.js'; const { g, W, H, PI, clamp, lerp, seg, sseg, hash, mix, rgba, pr, toCam, cam, poly, box, line3, glow, glow3, bg, horizon, ground, puff, hills, land, sea, cone } = C;
+import * as C from '../shorts/kit.js'; import * as RI from './rich.js'; import { bx, door, text, lamp } from './props.js'; const { g, W, H, PI, clamp, lerp, seg, sseg, hash, mix, rgba, pr, toCam, cam, poly, box, line3, glow, glow3, bg, horizon, ground, puff, hills, land, sea, cone } = C;
 const flat = (x0, x1, z0, z1, c, y = 0) => poly([[x0, y, z0], [x1, y, z0], [x1, y, z1], [x0, y, z1]], c);
 const contact = (S, x = 0, y = 0, z = 0, a = .3) => {};
 const floorG = (c0, c1, y0) => { const q = g.createLinearGradient(0, y0, 0, H); q.addColorStop(0, c0); q.addColorStop(1, c1); return q; };
@@ -30,7 +30,7 @@ export const SETS = {
   // cliff: [sky top, sky bottom, rock top, rock face]  edge at x = A.edge (default 1.6)
   cliff(t, [a, b, c, d], A) { const hor = horizon(), E = A.edge ?? 1.6; bg([[0, a], [.55, b], [1, mix(b, a, .4)]]); hills(hor + 40, [[mix(b, d, .3), 280, .9, 1, 3], [mix(b, d, .5), 170, 1.4, 4, 6]], cam.p[0]); g.fillStyle = mix(b, d, .5); g.fillRect(0, hor + 40, W, H); for (let i = 0; i < 11; i++) { const X = E - 4 + i * 2.6, p = pr(X, -7 - 4 * hash(i), 4 + 5 * hash(i + .3)); puff(p[0] + 30 * Math.sin(t * .3 + i), p[1], 3 * p[2], mix(b, '#ffffff', .45), b, .75, i); } land(() => 0, -34, E, -2.2, 6, [mix(c, '#ffffff', .05), mix(c, '#ffffff', .22)], [d, mix(d, '#000010', .6)], .8, 16, mix(c, '#ffffff', .5)); },
   // sea: [sky top, sky bottom, far, near]
-  sea(t, [a, b, f, n], A, S) { const hor = horizon(); sky(a, b, hor); S.w = (X, z) => (A.wv ?? .12) * Math.sin(X * .5 + t * 1.2 + z * .4) + (A.wv ?? .12) * .5 * Math.sin(X * 1.2 - t * 1.6); g.fillStyle = f; g.fillRect(0, hor - 2, W, H); sea(t, (X, z) => S.w(X, z), 2.5, 160, 18, f, n, mix(f, '#ffffff', .5), A.gap ? (za, zb) => A.gap(t, S, za, zb) : null); },
+  sea(t, [a, b, f, n], A, S) { const hor = horizon(); sky(a, b, hor); S.w = (X, z) => (A.wv ?? .12) * Math.sin(X * .5 + t * 1.2 + z * .4) + (A.wv ?? .12) * .5 * Math.sin(X * 1.2 - t * 1.6); g.fillStyle = f; g.fillRect(0, hor - 2, W, H); sea(t, (X, z) => S.w(X, z), 2.5, 160, 18, f, n, mix(f, '#ffffff', .5), (za, zb) => { if (A.dress !== 0) RI.seaLife(t, za, zb, S.w, S.sd); A.gap?.(t, S, za, zb); }); },
   // hall of doors: [wall, floor, door]
   hall(t, [w, f, d], A) { SETS.room(t, [w, f, mix(w, '#ffffff', .2)], { ...A, win: null }); for (let i = -5; i < 6; i++) { const X = Math.round(cam.p[0] / 3) * 3 + i * 3 + (A.dx || 0); if (A.skip && A.skip(X)) continue; door(X, (A.Z || 4.6) - .15, 0, d); text(String(Math.abs(Math.round(X / 3)) + 100), X, 2.95, (A.Z || 4.6) - .2, .26, mix(w, '#ffffff', .75)); } },
   // office: [wall, floor, desk, screen]

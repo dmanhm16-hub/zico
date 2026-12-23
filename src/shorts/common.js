@@ -20,10 +20,10 @@ export const shake = (t, hits, amp = 18) => { let s = 0; for (const h of hits) s
 export function hero(p, yaw, q, o = {}) { // p = [x, groundY, z]
   const sk = skeleton(p, yaw, q, o.S || 1, o.hang ? null : p[1]), wind = o.wind || [-.4 * Math.cos(yaw), 0, -.4 * Math.sin(yaw)];
   if (!o.air && !o.hang) shadow(p, o.sh);
-  figure(sk, { ...(o.pal || PAL.hero), rim: o.rim }, o.noScarf ? {} : { scarf: { wind, t: o.t, col: o.col, lo: o.lo } }); return sk;
+  figure(sk, { ...(o.pal || PAL.hero), rim: o.rim }, { mood: o.mood, hat: o.hat, noFace: o.noFace, ...(o.noScarf ? {} : { shoe: o.col || '#e8303a', scarf: { wind, t: o.t, col: o.col, lo: o.lo } }) }); return sk;
 }
 export function shadow(p, a = .38, r = .5) { const c = toCam(p); if (c[2] < .5) return; const q = pr(p[0], p[1] + .01, p[2]); g.fillStyle = `rgba(0,0,10,${a})`; g.beginPath(); g.ellipse(q[0], q[1], r * q[2], r * q[2] * Math.max(.1, Math.abs((cam.p[1] - p[1]) / c[2])), 0, 0, 7); g.fill(); }
-export const person = (p, yaw, q, fogCol, fog, o = {}) => { const c = toCam([p[0], p[1] + 1, p[2]]); if (c[2] < .6) return null; const s = pr(p[0], p[1] + 1, p[2]); if (s[0] < -2 * s[2] || s[0] > W + 2 * s[2] || s[1] < -2 * s[2] || s[1] > H + 2 * s[2]) return null; const sk = skeleton(p, yaw, q, o.S || 1, o.hang ? null : p[1]); figure(sk, palMix(o.pal || PAL.crowd, fogCol, fog), o.scarf ? { scarf: o.scarf } : {}); return sk; };
+export const person = (p, yaw, q, fogCol, fog, o = {}) => { const c = toCam([p[0], p[1] + 1, p[2]]); if (c[2] < .6) return null; const s = pr(p[0], p[1] + 1, p[2]); if (s[0] < -2 * s[2] || s[0] > W + 2 * s[2] || s[1] < -2 * s[2] || s[1] > H + 2 * s[2]) return null; const sk = skeleton(p, yaw, q, o.S || 1, o.hang ? null : p[1]); figure(sk, palMix(o.pal || PAL.crowd, fogCol, fog), { mood: o.mood, noFace: o.noFace, ...(o.scarf ? { scarf: o.scarf } : {}) }); return sk; };
 
 export function bg(stops, y0 = 0, y1 = H) { const q = g.createLinearGradient(0, y0, 0, y1); stops.forEach(([a, c]) => q.addColorStop(a, c)); g.fillStyle = q; g.fillRect(0, 0, W, H); }
 export const blend = (A, B, u) => A.map(([a, c], i) => [lerp(a, B[i][0], u), mix(c, B[i][1], u)]);

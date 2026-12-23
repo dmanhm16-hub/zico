@@ -27,12 +27,14 @@ Twenty-five hand-made films (`src/shorts/<name>.js`) on the same theme, each wit
 Two hundred more films, each described by one short spec: opening scene, break, journey, ending, captions, sound cues.
 
     ./prev.sh snooze couch       # contact sheet of stills -> build/prev/sheet.png
+    ./look.sh pot 2,13.4,33      # large stills of one film -> build/look/pot.png
     ./queue_next.sh 20           # render the next 20 films that have no video yet; run again to continue
     ./queue.sh snooze couch      # render these, one after another, from a snapshot of src
     ./check.sh snooze couch      # format, loudness, black/frozen frames, contact sheet in build/check
 
 - `src/films/list/*.js`: the specs, by film name
 - `src/films/story.js`: turns a spec into a film. `sets.js`, `worlds.js`, `vehicles.js`, `finales.js`, `props.js`: the parts it uses
+- `src/films/rich.js`: the detail layer every film gets: furnished sets, foreground, distant scenery, animals, the Doubt creature and the word-by-word captions. `STYLE` in `src/engine.js` turns on faces, shoes, gloves and hats
 
 One film takes about 3 minutes on 4 cores. Videos go to `output/shorts/` and are not stored in git.
 
