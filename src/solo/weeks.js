@@ -17,7 +17,7 @@ const big = (s, y, size, a, c = INK, o = {}) => a > 0 && text(s, 66, y, size, { 
 export const EV = { T0, PART };
 export function draw(t, f) {
   const fly = seg(t, 28.6, 33), inv = ease(seg(t, 33.4, 34.6)); fill(BG); const wr = inv * 1700; if (inv > 0) disc(540, 900, wr, RED); const show = (a, b) => Math.min(out3(seg(t, a, a + .3)), 1 - seg(t, b, b + .25));
-  const intro = seg(t, .9, 3.6), z = keys(t, [[0, 26], [.9, 26], [3.4, 1, ease]]), hx = gx(ONE), hy = gy(ONE), fx = lerp(W / 2, hx, (z - 1) / 25), fy = lerp(H / 2, hy, (z - 1) / 25), only = 1 - seg(t, .95, 1.3);
+  const intro = seg(t, .9, 3.6), z = keys(t, [[0, 26], [1.1, 26], [3.4, 1, ease]]), hx = gx(ONE), hy = gy(ONE), fx = lerp(W / 2, hx, (z - 1) / 25), fy = lerp(H / 2, hy, (z - 1) / 25), only = 1 - seg(t, 1.15, 1.5);
   g.save(); if (z > 1) { g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-fx, -fy); }
   const breath = 1 + .05 * Math.sin(t * 2), cols = PART.map(p => p[2]), R = 6.6, gone = ease(seg(t, 26.4, 28.4));
   for (let i = 0; i < N; i++) { const o = owner[i]; if (o < 0) continue; const x = gx(i), y = gy(i); if (z > 1 && (Math.abs(x - fx) * z > 900 || Math.abs(y - fy) * z > 1500)) continue; const row = Math.floor(i / C), h = hash(i), t0 = T0[o] + (o ? h * .9 : row / 26 * 1.1), u = seg(t, t0, t0 + .35); let c = u > 0 ? mix(INK, cols[o], u) : INK, r = R * (1 + .5 * Math.sin(Math.PI * u)), a = i === ONE ? 1 : 1 - only, Y = y; const fall = o ? T0[o] + 1.05 + h * .7 : T0[0] + 1.5 + h * .7, d = t - fall; if (d > 0) { r = lerp(r, 2.1, clamp(d * 2.2)); } if (gone > 0) { a = 1 - gone * .75; Y += gone * gone * 60 * h; } if (inv > 0) a *= 1 - inv; if (a <= .01) continue; g.globalAlpha = a; g.fillStyle = c; g.beginPath(); g.arc(x, Y, r, 0, 7); g.fill(); } g.globalAlpha = 1;
@@ -30,7 +30,7 @@ export function draw(t, f) {
   // rushing dots behind the runner
   if (inv > 0) for (let i = 0; i < 90; i++) { const v = 500 + 900 * hash(i), x = W + 100 - ((t * v + hash(i + .2) * 1500) % (W + 300)), y = 300 + hash(i + .4) * 1060; g.globalAlpha = .5 * inv; g.fillStyle = '#ffd9cf'; g.beginPath(); g.roundRect(x, y, 20 + v * .06, 5, 3); g.fill(); } g.globalAlpha = 1;
   // labels
-  big('This is one week.', 520, 104, show(.15, 1.3)); big('4,000 weeks.', 200, 124, show(3.4, 5)); big('One life.', 1880, 92, show(4, 5));
+  big('This is one week.', 520, 104, show(.15, .85)); big('4,000 weeks.', 200, 124, show(3.4, 5)); big('One life.', 1880, 92, show(4, 5));
   PART.forEach(([n, q], i) => { const a = show(T0[i], i === 4 ? 15.6 : T0[i + 1] - .25); if (a <= 0) return; big(n, 158, 50, a, INK, { ls: .02 }); big('−' + num(q * ease(seg(t, T0[i], T0[i] + 1.1))), 1890, 130, a, mix(PART[i][2], INK, .25)); if (!i) big('If you are 25:', 226, 40, a, '#8a8274', { w: 600, ls: 0 }); });
   big('What is left:', 158, 60, show(16, 19.6)); big(num(LEFT) + ' weeks', 1890, 130, show(16.4, 19.6), RED);
   big('Most of us spend', 128, 72, show(20, 23)); big('those waiting.', 208, 72, show(20.5, 23)); big('What if one', 128, 72, show(23.4, 26)); big("didn't wait?", 208, 72, show(24, 26), RED);
