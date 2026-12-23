@@ -1,0 +1,4 @@
+node_modules
+audio/voice/*.take.wav
+__pycache__
+audio/mix.wav

@@ -1,0 +1,59 @@
+{
+ "title": "Trí khôn của ta đây",
+ "voices": {
+  "n": {"name": "Người kể", "voice": "Quỳnh Anh", "pitch": 0, "tempo": 0.92},
+  "f": {"name": "Bác nông dân", "voice": "Anh Khôi", "pitch": 0.6, "tempo": 1.05},
+  "t": {"name": "Hổ", "voice": "Mạnh Dũng", "pitch": -3.0, "tempo": 1.02},
+  "b": {"name": "Trâu", "voice": "Đức Trí", "pitch": -2.0, "tempo": 0.95}
+ },
+ "scenes": [
+  {"id": "hook", "pre": 0.15, "post": 0.35, "lines": [
+   {"id": "h1", "sp": "n", "text": "Bạn có biết, vì sao hổ lại có vằn đen khắp mình?", "gap": 0.2},
+   {"id": "h2", "sp": "n", "text": "Và vì sao con trâu, lại không có hàm răng trên?", "gap": 0.25},
+   {"id": "h3", "sp": "n", "text": "Tất cả, chỉ vì một thứ mà bác nông dân nói là để quên ở nhà!", "gap": 0}]},
+  {"id": "title", "pre": 3.2, "post": 0, "lines": []},
+  {"id": "field", "pre": 0.6, "post": 0.5, "lines": [
+   {"id": "a1", "sp": "n", "text": "Ngày xửa ngày xưa, bộ lông của hổ vàng óng, không có lấy một vết vằn.", "gap": 0.4},
+   {"id": "a2", "sp": "n", "text": "Một buổi sáng, hổ mò ra bìa rừng, thấy bác nông dân đang cày ruộng với một con trâu to lớn.", "gap": 0.3},
+   {"id": "a3", "sp": "f", "text": "Vắt! Vắt! Đi nào, trâu ơi!", "gap": 0.7},
+   {"id": "a4", "sp": "t", "text": "Ơ, lạ thật! Con trâu to khỏe như thế, mà lại chịu nghe lời một người bé tí?", "gap": 0}]},
+  {"id": "meet", "pre": 0.4, "post": 0.5, "lines": [
+   {"id": "b1", "sp": "n", "text": "Đến trưa, bác nông dân ra suối uống nước. Hổ liền rón rén lại gần trâu.", "gap": 0.5},
+   {"id": "b2", "sp": "t", "text": "Này trâu! Anh to gấp mấy lần con người, sao lại để họ bắt đi cày thế?", "gap": 0.4},
+   {"id": "b3", "sp": "b", "text": "Tôi cũng chẳng rõ. Chỉ nghe nói, con người có một thứ, gọi là trí khôn.", "gap": 0.4},
+   {"id": "b4", "sp": "t", "text": "Trí khôn? Nó là cái gì? Trông nó ra sao?", "gap": 0.4},
+   {"id": "b5", "sp": "n", "text": "Hổ nghĩ mãi. Nó là con cá? Là cái nón? Hay là quả chuối?", "gap": 0.6},
+   {"id": "b6", "sp": "b", "text": "Muốn biết, thì anh đi mà hỏi bác ấy!", "gap": 0}]},
+  {"id": "ask", "pre": 0.3, "post": 0.4, "lines": [
+   {"id": "c1", "sp": "n", "text": "Vừa lúc đó, bác nông dân quay lại. Hổ nhảy phóc ra!", "gap": 0.7},
+   {"id": "c2", "sp": "f", "text": "Ối trời ơi! Hổ!", "gap": 0.3},
+   {"id": "c3", "sp": "t", "text": "Đừng sợ! Ta không ăn thịt ngươi đâu. Ta chỉ muốn xem cái trí khôn của ngươi thôi!", "gap": 0.4},
+   {"id": "c4", "sp": "n", "text": "Bác nông dân run lắm. Nhưng bác nghĩ rất nhanh.", "gap": 0.9},
+   {"id": "c5", "sp": "f", "text": "À, trí khôn hả? Tiếc quá! Tôi để quên ở nhà mất rồi!", "gap": 0.3},
+   {"id": "c6", "sp": "t", "text": "Thế thì về nhà lấy đi! Ta chờ!", "gap": 0.3},
+   {"id": "c7", "sp": "f", "text": "Về thì được. Nhưng lỡ tôi đi rồi, anh ăn mất trâu của tôi thì sao?", "gap": 0.4},
+   {"id": "c8", "sp": "t", "text": "Ừ nhỉ. Thế phải làm sao?", "gap": 0.4},
+   {"id": "c9", "sp": "f", "text": "Hay là, anh cho tôi trói tạm vào gốc cây này. Thế thì tôi mới yên tâm.", "gap": 0.3},
+   {"id": "c10", "sp": "t", "text": "Được! Trói đi! Nhanh lên!", "gap": 0}]},
+  {"id": "tie", "pre": 0.4, "post": 0.4, "lines": [
+   {"id": "d1", "sp": "n", "text": "Thế là bác nông dân cuốn một vòng, hai vòng, ba vòng, chặt cứng!", "gap": 0.4},
+   {"id": "d2", "sp": "f", "text": "Có chặt không?", "gap": 0.2},
+   {"id": "d3", "sp": "t", "text": "Chặt lắm! Giờ thì về lấy trí khôn đi!", "gap": 0.5},
+   {"id": "d4", "sp": "n", "text": "Nhưng bác nông dân không về nhà. Bác chất rơm quanh gốc cây, châm lửa, rồi cười lớn.", "gap": 0.4},
+   {"id": "d5", "sp": "f", "text": "Trí khôn của ta đây! Trí khôn của ta đây!", "gap": 0}]},
+  {"id": "fire", "pre": 0.3, "post": 0.6, "lines": [
+   {"id": "e1", "sp": "n", "text": "Lửa bén vào dây thừng. Hổ nóng quá, gầm rú vang trời!", "gap": 0.2},
+   {"id": "e2", "sp": "t", "text": "Nóng! Nóng! Nóng quá!", "gap": 0.5},
+   {"id": "e3", "sp": "n", "text": "Trâu thấy thế, khoái chí quá, cười ngặt nghẽo, lăn lộn trên mặt đất.", "gap": 0.2},
+   {"id": "e4", "sp": "b", "text": "Há há há! Há há há há!", "gap": 0.2},
+   {"id": "e5", "sp": "n", "text": "Chẳng may, hàm trên đập trúng tảng đá.", "gap": 1.5},
+   {"id": "e6", "sp": "n", "text": "Răng văng sạch, không còn một chiếc!", "gap": 0}]},
+  {"id": "escape", "pre": 0.4, "post": 0.7, "lines": [
+   {"id": "g1", "sp": "n", "text": "Một lúc sau, dây thừng cháy đứt. Hổ vùng dậy, phóng một mạch vào rừng, không dám ngoái đầu lại.", "gap": 0.8},
+   {"id": "g2", "sp": "n", "text": "Những chỗ dây thừng cháy, in hằn lên bộ lông vàng, thành những vằn đen, mãi không phai.", "gap": 0}]},
+  {"id": "end", "pre": 0.5, "post": 2.6, "lines": [
+   {"id": "k1", "sp": "n", "text": "Từ đó, con cháu nhà hổ, ai cũng có vằn. Còn trâu, thì chẳng con nào có hàm răng trên.", "gap": 0.6},
+   {"id": "k2", "sp": "n", "text": "Hổ có sức mạnh. Trâu cũng có sức mạnh. Nhưng người thắng, lại là người biết dùng cái đầu.", "gap": 0.7},
+   {"id": "k3", "sp": "n", "text": "Còn bạn, nếu gặp hổ, bạn sẽ nói gì? Bình luận cho mình biết nhé!", "gap": 0}]}
+ ]
+}
