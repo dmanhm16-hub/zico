@@ -8,6 +8,6 @@ function frame(t, f) { // t = scene time
 }
 if (a === 'still') { mkdirSync(out, { recursive: true }); for (const t of b.split(',')) { const T = Date.now(); frame(+t + 1e-4, Math.round(t * 60)); const c = createCanvas(W / 3, H / 3); c.getContext('2d').drawImage(cv, 0, 0, W / 3, H / 3); writeFileSync(`${out}/${name}_${(+t).toFixed(2).padStart(5, '0')}.jpg`, c.toBuffer('image/jpeg', 90)); console.log(name, t, Date.now() - T); } }
 else {
-  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W * SC}x${H * SC}`, '-r', FPS, '-i', '-', '-vf', 'format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', process.env.CRF || '22', '-threads', '1', '-bf', '2', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W * SC}x${H * SC}`, '-r', FPS, '-i', '-', '-vf', 'format=yuv420p', '-c:v', 'libx264', '-preset', process.env.PRESET || 'faster', '-crf', process.env.CRF || '22', '-threads', '1', '-bf', '2', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let f = +a; f < +b; f++) { frame(f / FPS * K + 1e-4, f); if (!ff.stdin.write(Buffer.from(cv.data()))) await new Promise(r => ff.stdin.once('drain', r)); } ff.stdin.end(); await new Promise(r => ff.on('close', r));
 }
