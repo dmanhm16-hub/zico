@@ -1,0 +1,225 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch tiếng Việt    W: Z=Cừu M=Cú N=người dẫn
+@music box
+@bg c01
+N||今年のクリスマス。\n「{予定はない}」と答えた人は…|今年のクリスマス。予定はない、と答えた人は。|Giáng sinh năm nay, số người trả lời “không có kế hoạch gì”…
+@fx pct
+N||{55.1％}。日本の、半分以上です|55.1パーセント。日本の、半分以上です。|…là 55,1%. Hơn một nửa nước Nhật.
+@fx
+@bg c02
+N||もし今夜、あなたが{ひとり}でも。\n聞いてほしい話があります||Nếu tối nay bạn chỉ có một mình, có vài câu chuyện tôi muốn kể.
+@bg c03
+N||{1本の電話}から生まれた、奇跡|いっぽんの電話から生まれた、奇跡。|Phép màu bắt đầu từ một cuộc điện thoại.
+@bg c04
+N||{戦争が止まった}、ある冬の夜||Một đêm đông, khi chiến tranh dừng lại.
+@bg g2
+N||そして。{8歳の少女}が、\n新聞社に送った手紙|そして。はっさいの少女が、新聞社に送った手紙。|Và lá thư một cô bé 8 tuổi gửi tới tòa soạn báo.
+@music title
+@title c05
+@music jingle
+@bg a1
+Z|happy|{メリークリスマス}なのだ！\n見て見て、この服！||Merry Christmas! Nhìn bộ đồ của tớ này!
+M|happy|あら、似合うわね。\n{サンタヒツジ}さん||Ồ, hợp đấy, Cừu Noel.
+Z||サンタの服が{赤い}のは、\n{コカ・コーラ}が決めたからなのだ！|サンタの服が赤いのは、コカコーラが決めたからなのだ！|Đồ ông già Noel màu đỏ là do Coca-Cola quyết định đấy!
+M|stern|はい、ストップ。\nそれ、{まちがい}よ||Dừng lại. Sai rồi nhé.
+Z|shock|えっ！？ {違う}のだ！？|えっ！？違うのだ！？|Hả!? Không phải à!?
+M|point|クリスマスは、{思いこみ}だらけなの。\n今日は{6つの話}で、本当のことを見ていきましょう|クリスマスは、思いこみだらけなの。今日は、むっつの話で、本当のことを見ていきましょう。|Giáng sinh đầy những hiểu lầm. Hôm nay cùng xem sự thật qua 6 câu chuyện.
+M|happy|後半は、{ハンカチ}を用意してね|後半は、ハンカチを、用意してね。|Nửa sau nhớ chuẩn bị khăn tay nhé.
+@chapter 1|サンタクロースの正体|a2
+@music jingle
+@bg a2
+M||モデルになったのは、4世紀ごろ、\n今の{トルコ}にいた司教、{聖ニコラウス}|モデルになったのは、よんせいきごろ、今のトルコにいた司教、せいニコラウス。|Hình mẫu là Thánh Nicholas, giám mục ở vùng nay là Thổ Nhĩ Kỳ, khoảng thế kỷ 4.
+Z||{北極}じゃなくて、\nトルコなのだ！？||Không phải Bắc Cực mà là Thổ Nhĩ Kỳ á!?
+@bg a3
+M||こんな伝説があるの。お金に困っていた\n{3人の娘}の家に、夜、こっそり…|こんな伝説があるの。お金に困っていた、3人の娘の家に、夜、こっそり。|Truyền thuyết kể: đêm nọ, ông lén tới nhà ba cô gái nghèo…
+@bg a4
+@sfx reveal
+M|happy|{金貨}を投げ入れた。それが、\n干してあった{靴下}に入った、という話もあるわ|金貨を投げ入れた。それが、ほしてあった、靴下に入った、という話もあるわ。|…ném vàng vào. Có bản kể rằng vàng rơi vào chiếc tất đang phơi.
+Z|happy|だから{靴下}なのだ！\nナイスシュートなのだ！||Nên mới có chiếc tất! Ném chuẩn quá!
+@bg a5
+@fx route
+M|point|ニコラウスは、オランダで「{シンタクラース}」に。\n海を渡って、アメリカで「{サンタクロース}」になった||Nicholas thành “Sinterklaas” ở Hà Lan, rồi vượt biển thành “Santa Claus” ở Mỹ.
+Z||{伝言ゲーム}みたいなのだ|伝言ゲームみたいなのだ。|Cứ như trò truyền tin vậy.
+@fx
+@bg a6
+Z||それで、{赤い服}は誰が決めたのだ？||Thế bộ đồ đỏ là do ai?
+@fx red
+M|point|有名なのは、19世紀のアメリカの画家、\n{トーマス・ナスト}の絵よ|有名なのは、じゅうきゅうせいきの、アメリカの画家、トーマスナストの絵よ。|Nổi tiếng nhất là tranh của họa sĩ Mỹ thế kỷ 19, Thomas Nast.
+M||コカ・コーラの広告に、あの\n有名なサンタが登場するのは、{1931年}|コカコーラの広告に、あの有名なサンタが登場するのは、せんきゅうひゃくさんじゅういちねん。|Ông già Noel nổi tiếng trong quảng cáo Coca-Cola xuất hiện năm 1931.
+M||つまり赤いサンタは、{その前から}いた。\nコカ・コーラは、世界中に{広めた}側なの|つまり、赤いサンタは、その前からいた。コカコーラは、世界中に広めた側なの。|Tức là ông già Noel áo đỏ đã có từ trước; Coca-Cola là bên giúp phổ biến khắp thế giới.
+@fx
+@bg a7
+Z|sad|ボク、10年くらい\n{ドヤ顔}で話してたのだ……|ボク、十年くらい、ドヤ顔で話してたのだ。|Tớ đã vênh mặt kể chuyện đó suốt 10 năm…
+M|happy|今日から、{正しいドヤ顔}ができるわね||Từ nay cậu có thể vênh mặt cho đúng rồi.
+@chapter 2|赤い鼻のトナカイの、本当の話|b1
+@music deck
+@bg b2
+@fx quiz サンタのトナカイは、どっち？|A　オス|B　メス
+M|point|ここでクイズ。サンタのそりを引くトナカイ。\n{オス}と{メス}、どっちだと思う？||Đố nhé: tuần lộc kéo xe của ông già Noel là đực hay cái?
+Z|happy|立派な{角}があるから、\n{オス}に決まってるのだ！|立派なつのがあるから、オスに決まってるのだ！|Có sừng to thế thì chắc chắn là đực!
+@fx antler
+M||じつはトナカイは、{メスにも角がある}の。\nそして大人のオスの多くは…|じつはトナカイは、メスにも、ツノが、あるの。そして、おとなのオスの多くは。|Thật ra tuần lộc cái cũng có sừng. Còn phần lớn con đực trưởng thành…
+@sfx don
+M|stern|{12月ごろまでに}、角が落ちてしまう|十二月ごろまでに、つのが落ちてしまう。|…rụng sừng trước khoảng tháng 12.
+Z|shock|じゃあ、クリスマスに角があるのは……\n{メス}なのだ！？|じゃあ、クリスマスに、つのがあるのは、メスなのだ！？|Vậy con còn sừng vào Giáng sinh là… con cái!?
+M|happy|その可能性が高いわね。{冬の間も}、\nメスの角は残っているから|その可能性が高いわね。冬のあいだも、メスのつのは残っているから。|Khả năng cao là thế. Con cái giữ sừng suốt mùa đông.
+@fx
+@bg b3
+M||トナカイは、{目の色}も変わるのよ。\n夏は{金色}、冬は{青色}||Mắt tuần lộc cũng đổi màu: mùa hè vàng, mùa đông xanh.
+M||暗い冬の北極で、{わずかな光}を\nとらえるための仕組みなの||Đó là cách để bắt lấy chút ánh sáng trong mùa đông Bắc Cực tối tăm.
+@bg b4
+Z||じゃあ、{赤い鼻}は\nさすがにウソなのだ？||Thế còn mũi đỏ chắc là bịa?
+@fx nose
+M|point|それが、2012年に{本当に調べた}研究者がいるの。\n鼻の{細い血管}が、人間よりぎっしりだった|それが、二千十二年に、本当に調べた研究者がいるの。鼻の細い血管が、人間より、ぎっしりだった。|Năm 2012 có nhà khoa học kiểm tra thật: mao mạch ở mũi chúng dày đặc hơn người.
+Z|shock|{まじめに調べた}のだ！？||Nghiên cứu nghiêm túc á!?
+M|happy|ただし、調べたトナカイは、{2頭}だけよ|ただし、調べたトナカイは、にとうだけよ。|Có điều chỉ khảo sát hai con thôi.
+@fx
+@music box
+@hide
+@bg b5
+N||「{赤鼻のトナカイ}」が生まれたのは、\n1939年。シカゴの{通信販売会社}でした|アカハナの、トナカイが生まれたのは、千九百三十九年。シカゴの、通信販売会社でした。|“Tuần lộc mũi đỏ” ra đời năm 1939 tại một công ty bán hàng qua thư ở Chicago.
+N||クリスマスに配る絵本を任されたのは、\n社員の、{ロバート・メイ}|クリスマスに配る絵本を任されたのは、社員の、ロバート・メイ。|Nhân viên Robert May được giao viết cuốn truyện tranh tặng dịp Giáng sinh.
+@bg b6
+N||書いている途中で、彼は{妻を病気で亡くします}。\n上司は「{代わろうか}」と言いました|書いている途中で、彼は、妻を病気で亡くします。上司は、代わろうか、と言いました。|Đang viết dở, ông mất vợ vì bệnh. Sếp hỏi: “Để người khác làm nhé?”
+N||でもメイは{断って}、4歳の娘に読み聞かせながら、\n物語を{書きあげた}のです|でもメイは断って、よんさいの娘に、読み聞かせながら、物語を書きあげたのです。|Nhưng May từ chối, vừa đọc cho cô con gái 4 tuổi nghe vừa viết xong câu chuyện.
+@bg b4
+N||{笑われていた鼻}が、暗い夜に、\nみんなの道を照らす物語。その年、{240万部}が配られました|笑われていた鼻が、暗い夜に、みんなの道を照らす物語。その年、240万部が配られました。|Chuyện về chiếc mũi bị chê cười lại soi đường trong đêm tối. Năm đó 2,4 triệu bản được phát.
+@show
+Z|sad|……もう{ハンカチ}いるのだ||…Cần khăn tay rồi đây.
+@chapter 3|日本のクリスマスが、ちょっと変なわけ|d7
+@music wish
+@bg d1
+Z||そもそも、12月25日って\n{キリストの誕生日}なのだ？|そもそも、十二月二十五日って、キリストの誕生日なのだ？|Mà ngày 25/12 có phải sinh nhật Chúa Jesus không?
+M||じつは、聖書には{日付が書かれていない}の||Thật ra Kinh Thánh không ghi ngày nào cả.
+Z|shock|{書いてない}のだ！？||Không ghi á!?
+@bg d2
+M||25日に祝った、いちばん古い記録は、\n{336年のローマ}とされているわ|二十五日に祝った、いちばん古い記録は、さんびゃくさんじゅうろくねんの、ローマとされているわ。|Ghi chép cổ nhất về việc mừng ngày 25 được cho là ở Rome năm 336.
+M||なぜこの日なのかは、\n今も{意見が分かれている}の||Vì sao là ngày này thì đến nay vẫn còn tranh luận.
+@bg d3
+@fx year 1552|現存する、いちばん古い記録
+M|point|日本では、{1552年}。{山口}で開かれたミサが、\n記録に残る、いちばん古いクリスマス|日本では、せんごひゃくごじゅうにねん。山口で開かれたミサが、記録に残る、いちばん古いクリスマス。|Ở Nhật, Giáng sinh cổ nhất còn ghi lại là buổi lễ ở Yamaguchi năm 1552.
+Z|happy|{戦国時代}なのだ！\n{織田信長}もサンタを待ってたのだ？|戦国時代なのだ！おだのぶながも、サンタを待ってたのだ？|Thời Chiến quốc! Oda Nobunaga cũng đợi ông già Noel hả?
+M|stern|待ってないわね||Không có đâu.
+@bg d4
+@fx year 1927〜1947|12月25日は、お休みだった
+M||おもしろいのは、ここから。\n昭和のはじめ、12月25日は{休日}だったの|おもしろいのは、ここから。昭和のはじめ、十二月二十五日は、休日だったの。|Thú vị là từ đây: đầu thời Showa, ngày 25/12 từng là ngày nghỉ.
+Z|happy|クリスマスだからなのだ！||Vì là Giáng sinh!
+M|stern|いいえ。{大正天皇}が亡くなった日だから||Không. Vì đó là ngày Thiên hoàng Taisho qua đời.
+M||でも、お休みと重なって、\n街の{クリスマス騒ぎ}は大きくなっていったそうよ|でも、お休みと重なって、街のクリスマス騒ぎは、大きくなっていったそうよ。|Nhưng vì trùng ngày nghỉ nên không khí Giáng sinh ngoài phố ngày càng náo nhiệt.
+@fx
+@bg d5
+@fx year 1910|不二家が、クリスマスケーキを発売
+M||ケーキは、1910年に{不二家}が\n売り出したのが、始まりと言われているわ|ケーキは、せんきゅうひゃくじゅうねんに、ふじやが売り出したのが、始まりと言われているわ。|Bánh kem Giáng sinh được cho là bắt đầu từ tiệm Fujiya năm 1910.
+@bg d6
+@fx year 1974|「クリスマスにはケンタッキー」
+M|point|そして{1974年}。{ケンタッキー}が、\n全国でクリスマスのキャンペーンを始める|そして、せんきゅうひゃくななじゅうよねん。ケンタッキーが、全国で、クリスマスのキャンペーンを始める。|Rồi năm 1974, KFC mở chiến dịch Giáng sinh toàn quốc.
+@fx kfc
+M||2023年は、3日間の売り上げが、\n{約70億円}|二千二十三年は、みっかかんの売り上げが、約、ななじゅうおくえん。|Năm 2023, doanh thu 3 ngày khoảng 7 tỷ yên.
+Z|shock|{70億円}！？\nチキン、強すぎるのだ！|ななじゅうおくえん！？チキン、強すぎるのだ！|7 tỷ yên!? Gà rán bá đạo quá!
+@fx
+@bg d7
+M||{宣伝}と、{偶然のお休み}と、甘いケーキ。\n日本のクリスマスは、そうやって育ったの|宣伝と、偶然のお休みと、甘いケーキ。日本のクリスマスは、そうやって育ったの。|Quảng cáo, một ngày nghỉ tình cờ và chiếc bánh ngọt: Giáng sinh Nhật lớn lên như thế.
+Z|happy|ちょっと変だけど、\n{おいしい}から{いい}のだ！|ちょっと変だけど、おいしいから、いいのだ！|Hơi lạ, nhưng ngon là được!
+@chapter 4|サンタを追跡する軍隊|e1
+@music bells
+@hide
+@bg e1
+N||1955年、冬。\nアメリカの空を守る、{防空司令部}|千九百五十五年、冬。アメリカの空を守る、防空司令部。|Mùa đông 1955, tại bộ chỉ huy phòng không bảo vệ bầu trời nước Mỹ.
+N||敵の攻撃に備える、この場所に。\n{1本の電話}がかかってきます|敵の攻撃にそなえる、この場所に。いっぽんの電話がかかってきます。|Ở nơi canh chừng tấn công này, một cuộc điện thoại gọi đến.
+@bg e3
+N||受話器を取ったのは、{ハリー・シャウプ大佐}。\n聞こえてきたのは、{小さな子ども}の声でした|受話器を取ったのは、ハリー・シャウプたいさ。聞こえてきたのは、小さな子どもの声でした。|Người nhấc máy là Đại tá Harry Shoup. Đầu dây là giọng một đứa trẻ.
+@bg e4
+N||「……{サンタさん}ですか？」|サンタさんですか？|“…Ông già Noel phải không ạ?”
+@show
+Z|shock|{かけまちがい}なのだ！？|かけまちがいなのだ！？|Gọi nhầm số à!?
+M||デパートの広告にのった{サンタへの電話番号}。\nその{誤植}とも、押しまちがいとも言われているわ|デパートの広告にのった、サンタへの電話番号。その、ごしょくとも、かけまちがいとも言われているわ。|Có thuyết nói số “gọi cho ông già Noel” trên quảng cáo cửa hàng bị in sai, có thuyết nói đứa bé gọi nhầm.
+@hide
+@bg e3
+N||怒ってもいい場面で。\n大佐は、{サンタになりきって}答えました|怒ってもいい場面で。大佐は、サンタになりきって、答えました。|Đáng lẽ có thể nổi giận, nhưng ông đại tá đã nhập vai ông già Noel để trả lời.
+N||それからも、電話が鳴るたび、\n部下たちが{サンタの居場所}を伝えたのです|それからも、電話が鳴るたび、部下たちが、サンタの居場所を伝えたのです。|Từ đó, mỗi lần chuông reo, cấp dưới của ông lại báo vị trí ông già Noel.
+@music jingle
+@bg e5
+@show
+@fx norad
+M|happy|これが、70年以上続く「{サンタ追跡}」の始まり。\n今は{1000人以上}のボランティアが、電話を待っているの|これが、ななじゅうねん以上続く、サンタ追跡の始まり。今は、せんにん以上のボランティアが、電話を待っているの。|Đó là khởi đầu của chương trình theo dõi ông già Noel hơn 70 năm nay, giờ có hơn 1.000 tình nguyện viên trực máy.
+M||2024年には、およそ{38万件}の電話がかかってきたそうよ|二千二十四年には、およそ、さんじゅうはちまんけんの電話が、かかってきたそうよ。|Năm 2024 có khoảng 380 nghìn cuộc gọi.
+@fx
+@bg e6
+Z||でも、ひと晩で世界中って、\n{どれくらいの速さ}なのだ？||Nhưng một đêm đi khắp thế giới thì phải nhanh cỡ nào?
+@fx speed
+M|point|イギリスの物理学者の計算では、\n{時速 約1000万キロ}|イギリスの物理学者の計算では、時速、約、いっせんまんキロ。|Theo tính toán của một nhà vật lý Anh: khoảng 10 triệu km/h.
+Z|shock|{新幹線の3万倍}以上なのだ！？|新幹線の、さんまんばい以上なのだ！？|Hơn 30.000 lần tàu Shinkansen á!?
+M|happy|だから、{姿が見えない}のかもしれないわね||Có lẽ vì vậy mà ta không nhìn thấy ông.
+@fx
+@chapter 5|戦争が止まった夜|f1
+@music night
+@hide
+@bg f1
+N||1914年、12月24日。{第一次世界大戦}。\nベルギーとフランスにのびる、{西部戦線}|千九百十四年、十二月二十四日。第一次世界大戦。ベルギーとフランスにのびる、西部戦線。|Ngày 24/12/1914, Thế chiến thứ nhất, mặt trận phía Tây trải dài qua Bỉ và Pháp.
+N||凍った{塹壕}の中で、兵士たちは、\nにらみ合っていました|凍った、ざんごうの中で、兵士たちは、にらみ合っていました。|Trong chiến hào đóng băng, binh lính hai bên gườm nhau.
+@bg c04
+N||その夜。ドイツ軍の塹壕に、\n{小さな明かり}が、ともり始めます|その夜。ドイツ軍のざんごうに、小さな明かりが、ともり始めます。|Đêm đó, phía chiến hào Đức bắt đầu thắp lên những đốm sáng nhỏ.
+N||{ろうそく}と、{クリスマスツリー}でした||Đó là nến và cây thông Noel.
+@music silent
+N||そして、聞こえてきたのは。\n「{きよしこの夜}」|そして、聞こえてきたのは。きよしこの夜。|Và rồi vang lên bài “Đêm thánh vô cùng”.
+N||イギリス兵も、歌で返しました。\n曲は、「{牧人 羊を}」（The First Nowell）|イギリス兵も、歌で返しました。曲は、まきびと、ひつじを。|Lính Anh đáp lại bằng một bài hát: “The First Nowell”.
+@bg f3
+N||夜が明けると。ひとり、またひとりと、\n{武器を持たずに}、外へ出ていきます|夜が明けると。ひとり、またひとりと、武器を持たずに、外へ出ていきます。|Trời sáng, từng người một bước ra ngoài, không mang vũ khí.
+N||昨日まで{撃ち合っていた}相手と、\n{握手}をしたのです|きのうまで、撃ち合っていた相手と、握手をしたのです。|Họ bắt tay với những người mà hôm qua còn bắn nhau.
+@bg f4
+N||たばこや、お菓子や、{服のボタン}を交換し。\n{亡くなった仲間}を、弔いました|たばこや、お菓子や、服のボタンを交換し。亡くなった仲間を、とむらいました。|Họ trao nhau thuốc lá, bánh kẹo, cúc áo, và chôn cất đồng đội đã mất.
+@bg f5
+N||{サッカーをした}という証言もあります。\n本当かどうかは、今も{意見が分かれています}|サッカーをした、という証言もあります。本当かどうかは、今も、意見が分かれています。|Có lời kể rằng họ đã đá bóng; thực hư đến nay vẫn còn tranh luận.
+@fx truce
+N||この休戦に加わった兵士は、\nおよそ{10万人}といわれます|この休戦に加わった兵士は、およそ、10万人といわれます。|Ước tính khoảng 100.000 binh lính đã tham gia cuộc đình chiến này.
+@fx
+@bg f6
+N||しかし、上官たちは{きびしく禁じました}。\n同じ規模の休戦は、{二度と起きませんでした}|しかし、上官たちは、きびしく禁じました。同じ規模の休戦は、にどと、起きませんでした。|Nhưng cấp trên nghiêm cấm. Không còn cuộc đình chiến nào lớn như vậy nữa.
+N||戦争は、そのあと、\n{4年近く}続いたのです|戦争は、そのあと、よねん近く続いたのです。|Chiến tranh còn kéo dài gần 4 năm sau đó.
+@show
+Z|sad|……{歌}で、止まったのに|歌で、止まったのに。|…Đã dừng lại nhờ một bài hát cơ mà.
+M||ええ。命令じゃなくて、{ひとりひとり}が\n止めた。だから、忘れられていないのよ|ええ。命令じゃなくて、ひとりひとりが、止めた。だから、忘れられていないのよ。|Ừ. Không phải mệnh lệnh, mà từng người đã dừng lại. Vì thế nó không bị lãng quên.
+@chapter 6|サンタは、いるの？|g1
+@music dream
+@hide
+@bg g1
+N||1897年。ニューヨークの新聞「{ザ・サン}」に、\n一通の手紙が届きます|千八百九十七年。ニューヨークの新聞、ザ・サンに、いっつうの手紙が届きます。|Năm 1897, tờ báo The Sun ở New York nhận được một lá thư.
+@bg g2
+@fx letter わたしは、8歳です。|友だちが「サンタはいない」と言います。|本当のことを教えてください。|サンタクロースは、いるのですか？
+N||「わたしは、{8歳}です。\n友だちが、{サンタはいない}と言います」|わたしは、はっさいです。友だちが、サンタはいない、と言います。|“Cháu 8 tuổi. Mấy bạn cháu nói không có ông già Noel.
+N||「{本当のこと}を教えてください。\nサンタクロースは、いるのですか？」|本当のことを教えてください。サンタクロースは、いるのですか？|Xin hãy cho cháu biết sự thật. Ông già Noel có thật không ạ?”
+N||差出人は、{ヴァージニア}・オハンロン|差出人は、ヴァージニア・オハンロン。|Người gửi: Virginia O'Hanlon.
+@fx
+@show
+Z|sad|……先生。これ、\nなんて答えればいいのだ？|先生。これ、なんて答えればいいのだ？|…Cô ơi, biết trả lời thế nào đây?
+@hide
+@music noel
+@bg g3
+N||ペンを取ったのは、記者の\n{フランシス・チャーチ}でした|ペンを取ったのは、記者の、フランシス・チャーチでした。|Người cầm bút là nhà báo Francis Church.
+@bg g4
+@fx letter そうです、ヴァージニア。|サンタクロースは、いるのです。|愛や、思いやりや、まごころが|あるのと、同じように。
+N||「そうです、ヴァージニア。\n{サンタクロースは、いるのです}」|そうです、ヴァージニア。サンタクロースは、いるのです。|“Đúng vậy, Virginia. Ông già Noel có thật.
+N||「{愛}や、{思いやり}や、{まごころ}が、\nあるのと同じように」|愛や、思いやりや、まごころが、あるのと、同じように。|Cũng như tình yêu, lòng nhân hậu và sự tận tâm là có thật.
+@fx letter この世で、いちばん確かなもの。|それは、子どもの目にも、|大人の目にも、|見えないものなのです。
+N||「この世で{いちばん確かなもの}。それは、\n子どもの目にも、大人の目にも、{見えない}ものなのです」|この世で、いちばん確かなもの。それは、子どもの目にも、おとなの目にも、見えないものなのです。|Những điều chân thật nhất trên đời là những điều cả trẻ em lẫn người lớn đều không nhìn thấy.”
+@fx
+@bg g5
+N||この返事は、{100年以上}たった今も、\n世界中で読みつがれています|この返事は、ひゃくねん以上たった今も、世界中で、読みつがれています。|Hơn 100 năm sau, lời hồi đáp này vẫn được truyền đọc khắp thế giới.
+N||そしてヴァージニアは、大人になり。\n{学校の先生}になりました|そしてヴァージニアは、おとなになり。学校の先生になりました。|Còn Virginia lớn lên và trở thành cô giáo.
+@bg a1
+@show
+Z|sad|サンタは……\n{いる}のだ|サンタは。いるのだ。|Ông già Noel… có thật.
+M|happy|ええ。{誰かを喜ばせたい}と思った人が、\nみんな、少しずつサンタなのよ||Ừ. Ai muốn làm người khác vui thì đều là một chút ông già Noel.
+@hide
+@bg z1
+N||だから。{予定のない夜}も、\nさびしい夜とは、かぎりません|だから。予定のない夜も、さびしい夜とは、かぎりません。|Vì vậy, một đêm không kế hoạch chưa hẳn là một đêm cô đơn.
+N||誰かに、「{元気？}」と送ってみる。\n自分に、{ケーキ}をひとつ買ってみる|誰かに、元気？と送ってみる。自分に、ケーキをひとつ買ってみる。|Thử nhắn ai đó “Khỏe không?”. Thử mua cho mình một chiếc bánh.
+@bg z2
+N||それだけで。あなたも、もう\n{誰かのサンタ}なのです|それだけで。あなたも、もう、誰かのサンタなのです。|Chỉ vậy thôi, bạn đã là ông già Noel của ai đó rồi.
+@show
+@bg a1
+Z|happy|先生に、{プレゼント}なのだ！\n……ボクの{毛}で編んだマフラー！|先生に、プレゼントなのだ！ボクの毛で編んだ、マフラー！|Tặng cô này! Khăn quàng đan bằng lông của tớ!
+M|happy|あら……{あったかい}。\nありがとう、小さなサンタさん|あら。あったかい。ありがとう、小さなサンタさん。|Ôi… ấm quá. Cảm ơn nhé, ông già Noel nhỏ.
+Z||みんなは、今年の{クリスマスどう過ごす}？\nコメントで教えてほしいのだ！||Giáng sinh năm nay các bạn làm gì? Bình luận cho tớ biết nhé!
+Z|happy|それじゃあ、せーの…|それじゃあ、せーの！|Nào, một hai ba…
+M|happy|{メリークリスマス}||Giáng sinh vui vẻ!
+@end z1
