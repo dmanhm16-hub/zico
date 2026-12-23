@@ -1,18 +1,185 @@
 [
-{"s": "sofa", "t": "Bài tập nặng nhất hôm nay của Tí, là với cái điều khiển.", "fx": [["thud", 0.5]]},
-{"s": "sofa2", "t": "Tí thua.", "gap": 0.6, "fx": [["boing", 0.7]]},
-{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ tập thể dục?", "gap": 0.8, "fx": [["thud", 0.6]]},
-{"s": "stair", "t": "Đầu tiên, cầu thang 2 tầng trở thành đỉnh Everest.", "fx": [["heart", 0.3], ["heart", 0.5], ["heart", 0.7]]},
-{"s": "heart", "t": "Vì tim yếu dần, mỗi lần bơm được ít máu hơn.", "gap": 0.6, "fx": [["heart", 0.5]]},
-{"s": "bed", "t": "Năm 1966, 5 chàng trai 20 tuổi được trả tiền, để nằm trên giường 3 tuần.", "fx": [["tick", 0.4], ["ding", 0.8]]},
-{"s": "bed2", "t": "Sau 3 tuần, thể lực của họ giảm 27 phần trăm.", "gap": 0.5, "fx": [["down", 0.6]]},
-{"s": "bed3", "t": "30 năm sau, người ta đo lại đúng 5 người đó.", "fx": [["tick", 0.4], ["boom", 0.8]]},
-{"s": "bed4", "t": "Hóa ra, nằm 3 tuần còn hại thể lực hơn, già đi 30 tuổi.", "gap": 0.7, "fx": [["boom", 0.5]]},
-{"s": "muscle", "t": "Cơ bắp không dùng thì teo lại. Cơ thể không nuôi ai ngồi chơi.", "fx": [["down", 0.6]]},
-{"s": "bone", "t": "Xương cũng vậy. Không có lực ép, nó thưa dần.", "gap": 0.5, "fx": [["crunch", 0.7]]},
-{"s": "mood", "t": "Tâm trạng cũng tệ hơn, và ngủ không ngon.", "fx": [["sad", 0.6]]},
-{"s": "good", "t": "Nhưng 5 người đó đã tập lại 6 tháng, và lấy lại phần lớn phong độ.", "gap": 0.6, "fx": [["up", 0.4], ["win", 0.7]]},
-{"s": "fix", "t": "Bạn chỉ cần khoảng 150 phút mỗi tuần. Tức là 22 phút một ngày.", "fx": [["ding", 0.6]]},
-{"s": "fix2", "t": "Đi bộ nhanh cũng tính. Đi đổ rác thì, hơi khó tính.", "gap": 0.7, "fx": [["win", 0.6]]},
-{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+ {
+  "s": "sofa",
+  "t": "Bài tập nặng nhất hôm nay của Tí, là với cái điều khiển.",
+  "fx": [
+   [
+    "thud",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "sofa2",
+  "t": "Và Tí thua luôn.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "boing",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "title",
+  "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ tập thể dục?",
+  "gap": 0.8,
+  "fx": [
+   [
+    "thud",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "stair",
+  "t": "Đầu tiên, cầu thang 2 tầng trở thành đỉnh Everest.",
+  "fx": [
+   [
+    "heart",
+    0.3
+   ],
+   [
+    "heart",
+    0.5
+   ],
+   [
+    "heart",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "heart",
+  "t": "Vì tim yếu dần, mỗi lần bơm được ít máu hơn.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "heart",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "bed",
+  "t": "Năm 1966, 5 chàng trai 20 tuổi được trả tiền, để nằm trên giường 3 tuần.",
+  "fx": [
+   [
+    "tick",
+    0.4
+   ],
+   [
+    "ding",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "bed2",
+  "t": "Sau 3 tuần, thể lực của họ giảm 27 phần trăm.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "down",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "bed3",
+  "t": "30 năm sau, người ta đo lại đúng 5 người đó.",
+  "fx": [
+   [
+    "tick",
+    0.4
+   ],
+   [
+    "boom",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "bed4",
+  "t": "Hóa ra, nằm 3 tuần còn hại thể lực hơn, già đi 30 tuổi.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "boom",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "muscle",
+  "t": "Cơ bắp không dùng thì teo lại. Cơ thể không nuôi ai ngồi chơi.",
+  "fx": [
+   [
+    "down",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "bone",
+  "t": "Xương cũng vậy. Không có lực ép, nó thưa dần.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "crunch",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "mood",
+  "t": "Tâm trạng cũng tệ hơn, và ngủ không ngon.",
+  "fx": [
+   [
+    "sad",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "good",
+  "t": "Nhưng 5 người đó đã tập lại 6 tháng, và lấy lại phần lớn phong độ.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "up",
+    0.4
+   ],
+   [
+    "win",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "fix",
+  "t": "Bạn chỉ cần khoảng 150 phút mỗi tuần. Tức là 22 phút một ngày.",
+  "fx": [
+   [
+    "ding",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "fix2",
+  "t": "Đi bộ nhanh cũng tính. Đi đổ rác thì, hơi khó tính.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "win",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "sub",
+  "t": "À mà khoan. Bấm follow trước đã.",
+  "gap": 3.0
+ }
 ]

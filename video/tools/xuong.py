@@ -5,11 +5,15 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R); W=os
 TP,PY=os.environ["TTS_PY"],os.environ["PY"]; VO=os.environ.get("VOICE","Mạnh Dũng"); env=dict(os.environ,HF_HUB_OFFLINE="1",OMP_NUM_THREADS="2")
 a=sys.argv[1:]; draw="--draw" in a; eps=[x.split(":")[0] for x in a if x[0]!="-"]; only={x.split(":")[0]:[int(q) for q in x.split(":")[1].split(",")] for x in a if ":" in x}; T0=time.time()
 log=lambda *x:print(f"[{time.time()-T0:.0f}s]",*x,flush=True)
-def par(cmds,**k):
-    ps=[sp.Popen(c,stdout=sp.DEVNULL,stderr=sp.PIPE,text=True,**k) for c in cmds]
+def par(cmds,stop=True,**k):
+    bad=None; ps=[sp.Popen(c,stdout=sp.DEVNULL,stderr=sp.PIPE,text=True,**k) for c in cmds]
     for p in ps:
         e=p.communicate()[1]
-        if p.returncode: log("FAIL",e[-1500:]); sys.exit(1)
+        if p.returncode: bad=e[-1500:]
+    if bad is not None:
+        log("FAIL",bad)
+        if stop: sys.exit(1)
+    return bad is None
 if not draw:
     best={}; tag=eps[0]; d=f"{W}/{tag}"; shutil.rmtree(d,ignore_errors=True); os.makedirs(d)
     lines=[(e,i,l.get("say",l["t"])) for e in eps for i,l in enumerate(json.load(open(e+"/script.json"))) if e not in only or i in only[e]]
@@ -33,7 +37,7 @@ if not draw:
 for e in eps:
     if sp.run([PY,"../mix.py","voice",f"{W}/{e}.wav"],cwd=e,stdout=sp.DEVNULL).returncode: log("MIX FAIL",e); continue
     n=int(json.load(open(e+"/timeline.json"))["total"]*30); v=dict(os.environ,EP=e,VERTICAL="1")
-    par([["node","render.js","seg",str(n*i//4),str(n*(i+1)//4),f"{W}/{e}_{i}.mp4"] for i in range(4)],env=v)
+    if not par([["node","render.js","seg",str(n*i//4),str(n*(i+1)//4),f"{W}/{e}_{i}.mp4"] for i in range(4)],env=v,stop=False): log("RENDER FAIL",e); continue
     open(f"{W}/{e}.txt","w").write("".join(f"file '{W}/{e}_{i}.mp4'\n" for i in range(4)))
     sp.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",f"{W}/{e}.txt","-i",f"{W}/{e}.wav","-c:v","copy","-af","loudnorm=I=-15:TP=-2,aresample=192000,alimiter=limit=0.75:level=0","-ar","48000","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",f"{e}/{e}.mp4"],check=True)
     sp.run(["node","render.js","cover",f"{e}/bia.png"],env=v,check=True)
