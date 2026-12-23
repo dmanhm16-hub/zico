@@ -339,9 +339,10 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
             <M g={boxG(5.6, 0.12, 11)} c={dusty("#7a5c40", dust)} tex="planks" p={[0, -0.06, 0]} />
             {p.cargo ? (
               <>
-                <Freighter p={[-2.7, -1.2, -13]} k={0.95} hull="#2a3a5a" sand={dust} />
-                <Freighter p={[3.0, -1.2, -15]} k={1.0} dir={-1} hull="#3a4a3a" sand={dust} />
-                <Freighter p={[0.4, -1.2, -20]} k={0.9} hull="#4a2a2a" sand={dust} />
+                <Freighter p={[-2.6, -0.9, -11]} k={1.25} hull="#2a3a5a" sand={dust} />
+                <Freighter p={[3.0, -0.8, -13]} k={1.5} dir={-1} hull="#3a4a3a" sand={dust} />
+                <Freighter p={[0.2, -0.7, -17]} k={1.45} hull="#4a2a2a" sand={dust} />
+                <pointLight position={[-1, 4.5, -7.5]} color="#ffd08a" intensity={p.night ? 12 : 30 + 60 * dust} distance={17} decay={1.6} />
                 <M g={cylG(0.09, 0.12, 5.4, 12)} c={dusty("#8a7a5a", dust)} p={[-1.75, 2.7, -3.4]} />
                 <M g={cylG(0.09, 0.12, 5.4, 12)} c={dusty("#8a7a5a", dust)} p={[1.75, 2.7, -3.4]} />
                 <M g={boxG(3.6, 0.09, 0.09)} c={dusty("#8a7a5a", dust)} p={[0, 5.0, -3.4]} />
@@ -351,14 +352,14 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
                 {dust > 0.02 ? [[-1.5, -2.2, 0.9], [1.55, -2.3, 1.0], [0.1, -2.55, 1.3], [-0.95, -1.2, 0.5], [1.15, -1.0, 0.55]].map(([x, z, r]) => <M key={x} g={sphG(1, 24)} c="#d8a03c" p={[x, 0, z]} s={[r * dust, 0.26 * dust, r * 0.6 * dust]} />) : null}
                 {p.sand !== undefined && p.sand !== 1 ? Array.from({ length: 70 }, (_, i) => {
                   const x = ((u * 0.55 + i * 0.137) % 1) * 7 - 3.5;
-                  return <mesh key={i} geometry={sphG(0.022, 6)} material={coreMat("#f0c060", 0.9, 0.7)} position={[x, ((i * 0.618) % 1) * 4.2 + 0.15 * Math.sin(u * 3 + i), 1.6 - ((i * 0.371) % 1) * 4]} scale={[4, 1, 1]} userData={{ outline: false }} />;
+                  return <mesh key={i} geometry={sphG(0.02, 6)} material={coreMat("#d8a040", 0.85, 0.6)} position={[x, ((i * 0.618) % 1) * 4.2 + 0.15 * Math.sin(u * 3 + i), 1.6 - ((i * 0.371) % 1) * 4]} scale={[2.6, 0.55, 0.55]} userData={{ outline: false }} />;
                 }) : null}
                 {(p.bunting ?? []).map((k, i, all) => {
                   const row = Math.floor(i / 4), q = (i % 4) - 1.5, n = all.length;
                   return (
                     <group key={k + i} position={[q * 0.82, 3.95 - row * 0.62 - 0.1 * (2.25 - q * q), -2.9 + row * 0.1]} rotation={[0, 0.12 * Math.sin(t * 2.2 + i), 0.05 * Math.sin(t * 1.7 + i * 2 + n) + q * 0.07]}>
                       <M g={boxG(0.7, 0.44, 0.02)} c="#2a2630" />
-                      <mesh position={[0, 0, 0.018]} userData={{ outline: false }}><planeGeometry args={[0.65, 0.39]} /><meshToonMaterial map={flag(k)} /></mesh>
+                      <mesh position={[0, 0, 0.018]} userData={{ outline: false }}><planeGeometry args={[0.65, 0.39]} /><meshBasicMaterial map={flag(k)} color="#b4aca4" toneMapped={false} /></mesh>
                     </group>
                   );
                 })}
@@ -387,7 +388,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
                 <M g={boxG(1.5, 0.05, 0.05)} c="#4c5563" p={[0, 5.7, -5.5]} />
               </>
             )}
-            {p.flag ? <WallFlag tex={flag(p.flag)} p={[0, p.tent ? 4.0 : 2.85, p.tent ? -3.2 : -4.9]} /> : null}
+            {p.flag ? <WallFlag tex={flag(p.flag)} p={[0, p.cargo ? 3.75 : p.tent ? 4.0 : 2.85, p.cargo || p.tent ? -3.2 : -4.9]} /> : null}
             {[-2.4, -1.2, 0, 1.2, 2.4].map((x) => <M key={x} g={cylG(0.03, 0.03, 0.95, 8)} c="#8a94a2" p={[x, 0.47, -2.05]} />)}
             {[0.5, 0.92].map((y) => <M key={y} g={cylG(0.018, 0.018, 5.4, 8)} c="#8a94a2" p={[0, y, -2.05]} r={[0, 0, Math.PI / 2]} />)}
           </>

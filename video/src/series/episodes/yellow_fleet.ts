@@ -24,12 +24,11 @@ export const YELLOW_FLEET: Episode = {
         stamp: { text: "8 YEARS", at: r(1, 0, 0.9) }, cams: [[0, "wide"]] } },
     // "On June 5th, 1967, a convoy was halfway through,"
     { a: c[2], type: "map", p: {
-      center: [33.0, 30.5], from: { h: 3.6, back: 2.6, side: -0.5, fov: 46, roll: -4 }, to: { h: 3.0, back: 2.2, side: 0.2, fov: 45, roll: 0 },
+      center: [32.8, 30.5], from: { h: 2.7, back: 1.9, side: -0.4, fov: 46, roll: -4 }, to: { h: 2.1, back: 1.5, side: 0.1, fov: 45, roll: 0 },
       fills: [{ pts: "egypt", color: "#c1272d", op: 0.2, at: 0.1 }, { pts: "israel", color: "#3f6fd0", op: 0.4, at: 0.3 }],
       borders: [{ pts: SHAPE.canal, close: false, at: 0.5, dur: 1.0, w: 7, color: "#6ec1ff" }],
       routes: [{ a: [32.75, 29.2], b: LAKE, at: 1.6, dur: 2.2 }],
-      strips: [{ text: "5 JUNE 1967", xy: [540, 440], at: 0.4, size: 74, bg: "#f2c23a", fg: "#14100c" }, { text: "14 SHIPS", p: [33.9, 29.4], at: 2.4, size: 48 }],
-      pins: [{ p: PLACE.portSaid, text: "Port Said", at: 0.8, up: 70, size: 34 }, { p: PLACE.suez, text: "Suez", at: 1.1, up: 70, size: 34 }],
+      strips: [{ text: "5 JUNE 1967", xy: [540, 440], at: 0.4, size: 74, bg: "#f2c23a", fg: "#14100c" }, { text: "14 SHIPS", p: [33.75, 30.1], at: 2.4, size: 52, bg: "#14100c", fg: "#f2c23a" }, { text: "PORT SAID", p: [31.6, 31.85], at: 0.8, size: 38 }, { text: "SUEZ", p: [31.75, 29.75], at: 1.1, size: 38 }],
       slug: "ARCHIVE 02 // THE CONVOY" } },
     // "when war broke out between Israel and its Arab neighbours."
     { a: c[3], type: "duo", slug: "ARCHIVE 03 // THE SIX-DAY WAR",
@@ -40,9 +39,9 @@ export const YELLOW_FLEET: Episode = {
       } },
     // "Egypt blocked the canal at both ends."
     { a: c[4], type: "map", p: {
-      center: [32.9, 30.6], from: { h: 3.0, back: 2.2, side: 0.4, fov: 45, roll: 3 }, to: { h: 2.8, back: 2.0, side: -0.1, fov: 45, roll: 0 },
+      center: [32.6, 30.6], from: { h: 2.3, back: 1.6, side: 0.3, fov: 45, roll: 3 }, to: { h: 2.0, back: 1.4, side: 0, fov: 45, roll: 0 },
       borders: [{ pts: SHAPE.canal, close: false, at: 0, dur: 0.3, w: 7, color: "#6ec1ff" }],
-      strips: [{ text: "BLOCKED", p: [32.55, 31.6], at: 0.9, size: 58, bg: "#c8141e" }, { text: "BLOCKED", p: [32.8, 29.55], at: 1.3, size: 58, bg: "#c8141e", rot: 3 }],
+      strips: [{ text: "BLOCKED", p: [32.4, 31.75], at: 0.9, size: 58, bg: "#c8141e" }, { text: "BLOCKED", p: [32.6, 29.5], at: 1.3, size: 58, bg: "#c8141e", rot: 3 }],
       flashes: [{ p: PLACE.portSaid, at: 0.85 }, { p: PLACE.suez, at: 1.25 }],
       slug: "ARCHIVE 04 // THE TRAP" } },
     // "The ships dropped anchor in the Great Bitter Lake."
@@ -86,7 +85,7 @@ export const YELLOW_FLEET: Episode = {
       p: { set: "deck", cargo: true, night: true, people: [
         { who: "seamanUSmug", x: -0.6, z: 0.1, beats: B("hold smug yaw=0.3", [0.9, "hold smug talk"], [2.0, "hold smug nod"]) },
         { who: "capBGmug", x: 0.6, z: 0, flip: true, beats: B("hold smug yaw=0.3", [1.4, "hold smug nod"], [2.2, "hold smug talk hop"]) },
-      ], cams: [[0, "push"]] } },
+      ], cams: [[0, "wide"]] } },
     // "They drew their own stamps. Collectors still hunt for them."
     { a: c[14], type: "stage", slug: "ARCHIVE 11 // THE POST OFFICE",
       p: { a: { who: "artist", beats: B("hold neutral", [0.4, "hold smug talk wag=8"], [2.0, "hold smug nod"]) }, wall: "#4a3a30", light: "#ffe8c8", postage: [0.35, 0.85, 1.35], cams: [[0, "wide"]] } },
@@ -94,8 +93,8 @@ export const YELLOW_FLEET: Episode = {
     { a: c[15], type: "outdoor", slug: "ARCHIVE 12 // THE GAMES",
       lts: [{ title: "October 1968", slug: "BITTER LAKE OLYMPICS", at: 0.2, out: 3.7 }],
       p: { set: "deck", cargo: true, bunting: EIGHT, people: [
-        { who: "seamanSE", x: -1.0, z: -0.8, walk: [0.5, 0.5, 3.8], beats: B("idle angry yaw=0.6", [0.6, "point angry"], [2.6, "cheer shocked"]) },
-        { who: "capPL", x: -1.0, z: 0.1, walk: [0.85, 0.5, 3.4], beats: B("hips angry yaw=0.6", [0.6, "point angry"], [2.8, "cheer smug"]) },
+        { who: "seamanSE", x: -1.0, z: -0.8, walk: [-0.1, 0.5, 3.8], beats: B("idle angry yaw=0.6", [0.6, "point angry"], [2.6, "cheer shocked"]) },
+        { who: "capPL", x: -1.0, z: 0.1, walk: [0.6, 0.5, 3.4], beats: B("hips angry yaw=0.6", [0.6, "point angry"], [2.8, "cheer smug"]) },
       ], cams: [[0, "wide"]] } },
     // "Poland won."
     { a: c[16], type: "outdoor", slug: "ARCHIVE 13 // THE WINNER",
@@ -112,11 +111,11 @@ export const YELLOW_FLEET: Episode = {
       p: { set: "deck", cargo: true, sand: 1, people: [], cams: [[0, "crane"]] } },
     // "In 1975, the canal was finally cleared."
     { a: c[20], type: "map", p: {
-      center: [33.0, 30.6], from: { h: 2.8, back: 2.0, side: -0.4, fov: 45, roll: -3 }, to: { h: 3.4, back: 2.5, side: 0.2, fov: 45, roll: 0 },
+      center: [32.8, 30.8], from: { h: 2.0, back: 1.4, side: -0.3, fov: 45, roll: -3 }, to: { h: 2.4, back: 1.7, side: 0.1, fov: 45, roll: 0 },
       fills: [{ pts: "egypt", color: "#d9a04a", op: 0.2, at: 0.1 }],
       borders: [{ pts: SHAPE.canal, close: false, at: 0.6, dur: 1.4, w: 9, color: "#6ec1ff" }],
       routes: [{ a: LAKE, b: [32.5, 32.4], at: 2.0, dur: 1.4 }],
-      strips: [{ text: "1975", xy: [540, 440], at: 0.3, size: 100, bg: "#f2c23a", fg: "#14100c" }, { text: "CANAL OPEN", p: [33.7, 30.0], at: 1.7, size: 56, bg: "#1c6a4a" }],
+      strips: [{ text: "1975", xy: [540, 440], at: 0.3, size: 100, bg: "#f2c23a", fg: "#14100c" }, { text: "CANAL OPEN", p: [33.6, 29.7], at: 1.7, size: 56, bg: "#1c6a4a" }],
       slug: "ARCHIVE 16 // THE CANAL REOPENS" } },
     // "Only two ships, both German, could still sail home on their own engines."
     { a: c[21], type: "outdoor", slug: "ARCHIVE 17 // HOMEWARD",
@@ -145,7 +144,7 @@ export const YELLOW_FLEET: Episode = {
     { a: c[24], type: "outdoor", slug: "ARCHIVE 20 // GREAT BITTER LAKE",
       p: { set: "deck", cargo: true, sand: 1, bunting: EIGHT, people: [
         { who: "seamanUSmug", x: -0.64, z: 0.1, beats: B("hold neutral yaw=0.3", [1.4, "hold smug talk"], [3.0, "hold smug nod"]) },
-        { who: "capUKmug", x: 0, z: -0.7, beats: B("hold neutral", [1.9, "hold smug nod"], [3.3, "hold smug talk"]) },
+        { who: "capUK", x: 0, z: -0.7, beats: B("idle neutral", [1.9, "cheer smug talk"], [3.3, "cheer smug nod"]) },
         { who: "capPLmug", x: 0.64, z: 0.05, flip: true, beats: B("hold neutral yaw=0.3", [2.3, "hold smug talk hop"], [3.6, "hold smug nod"]) },
       ], cams: [[0, "wide"]] } },
   ],
