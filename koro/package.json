@@ -1,0 +1,1 @@
+{"name":"koro-the-last-light","private":true,"type":"module","scripts":{"build":"esbuild src/main.js --bundle --format=iife --outfile=build/film.js"},"dependencies":{"three":"^0.170.0"},"devDependencies":{"esbuild":"^0.24.0"}}
