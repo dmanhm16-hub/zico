@@ -176,6 +176,25 @@ const DRAW: Record<string, (g: G, w: number, h: number) => void> = {
     g.fillRect(0, h / 2 - h * 0.1, w, h * 0.2);
   },
   france: (g, w, h) => bands(g, w, h, ["#002395", "#fbfbf7", "#ed2939"], true),
+  germany: (g, w, h) => bands(g, w, h, ["#1a1a1e", "#d8161e", "#f2c23a"]),
+  poland: (g, w, h) => bands(g, w, h, ["#fbfbf7", "#dc143c"]),
+  bulgaria: (g, w, h) => bands(g, w, h, ["#fbfbf7", "#1f8a5c", "#d62612"]),
+  sweden: (g, w, h) => {
+    g.fillStyle = "#1a5a9a";
+    g.fillRect(0, 0, w, h);
+    g.fillStyle = "#f2c23a";
+    g.fillRect(w * 0.3, 0, w * 0.12, h);
+    g.fillRect(0, h * 0.4, w, h * 0.2);
+  },
+  czech: (g, w, h) => {
+    bands(g, w, h, ["#fbfbf7", "#d7141a"]);
+    g.fillStyle = "#11457e";
+    g.beginPath();
+    g.moveTo(0, 0);
+    g.lineTo(w / 2, h / 2);
+    g.lineTo(0, h);
+    g.fill();
+  },
   portugal: (g, w, h) => {
     g.fillStyle = "#c8202a";
     g.fillRect(0, 0, w, h);

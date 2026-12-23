@@ -14,10 +14,11 @@ for (const ep of EPISODES) {
       return;
     }
     for (const l of s.lts ?? []) lts.push(s.a + l.at);
-    const p = s.p as { stamp?: { at: number }; glyph?: { at: number }; bills?: [number, number]; gift?: { at: number }; cases?: { at: number }; reactor?: { boom?: number } };
+    const p = s.p as { stamp?: { at: number }; glyph?: { at: number }; bills?: [number, number]; gift?: { at: number }; cases?: { at: number }; reactor?: { boom?: number }; postage?: number[] };
     if (p.stamp) stamps.push(s.a + p.stamp.at);
     if (p.reactor?.boom !== undefined) stamps.push(s.a + p.reactor.boom);
     if (p.glyph) pops.push(s.a + p.glyph.at);
+    for (const x of p.postage ?? []) pops.push(s.a + x);
     if (p.gift) pops.push(s.a + p.gift.at);
     if (p.cases) pops.push(s.a + p.cases.at);
     if (p.bills) for (let k = 0; k < 14; k++) bills.push(s.a + p.bills[0] + (k / 14) * (p.bills[1] - p.bills[0]) * 0.9 + 0.17);

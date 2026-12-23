@@ -259,6 +259,24 @@ const sky = (k: "deck" | "desert" | "night" | "forest") => {
     g.fillRect(0, 0, w, h);
   });
 };
+const Freighter: React.FC<{ p: V3; k: number; dir?: number; hull: string; sand: number }> = ({ p, k, dir = 1, hull, sand }) => {
+  const c = (x: string) => dusty(x, sand);
+  return (
+    <group position={p} scale={[k * dir, k, k]}>
+      <M g={boxG(5.0, 0.75, 1.0)} c={c(hull)} p={[0, 0.3, 0]} />
+      <M g={boxG(0.9, 0.35, 0.9)} c={c(hull)} p={[2.2, 0.8, 0]} />
+      <M g={boxG(5.02, 0.16, 1.02)} c={c("#8a2a22")} p={[0, 0, 0]} />
+      <M g={boxG(1.3, 0.75, 0.9)} c={c("#f0ece2")} p={[-1.3, 1.05, 0]} />
+      <M g={boxG(0.9, 0.4, 0.8)} c={c("#f0ece2")} p={[-1.3, 1.6, 0]} />
+      <M g={cylG(0.2, 0.24, 0.7, 14)} c={c("#c8322c")} p={[-1.55, 2.1, 0]} />
+      {[0.3, 1.4].map((x) => <M key={x} g={cylG(0.05, 0.06, 1.7, 8)} c={c("#8a7a5a")} p={[x, 1.45, 0]} />)}
+      {[0.3, 1.4].map((x) => <M key={x} g={cylG(0.03, 0.03, 1.0, 6)} c={c("#8a7a5a")} p={[x + 0.36, 1.6, 0]} r={[0, 0, -0.9]} />)}
+      {[-1.7, -1.4, -1.1].map((x) => <mesh key={x} material={coreMat("#ffd890", 0.95)} position={[x, 1.12, 0.46]} userData={{ outline: false }}><planeGeometry args={[0.16, 0.14]} /></mesh>)}
+    </group>
+  );
+};
+/** a colour with sand settled on it, 0..1 */
+const dusty = (c: string, k: number) => (k <= 0 ? c : "#" + new THREE.Color(c).lerp(new THREE.Color("#d8a03c"), 0.78 * k).getHexString());
 export type OutdoorP = {
   set: "deck" | "desert" | "forest";
   night?: boolean;
@@ -276,6 +294,12 @@ export type OutdoorP = {
   jets?: JetsP[];
   /** deck only: a white pleasure yacht instead of a warship */
   yacht?: boolean;
+  /** deck only: a cargo ship; other ships lie at anchor behind it */
+  cargo?: boolean;
+  /** cargo only: sand settling on everything, over a time span, or 1 = already covered */
+  sand?: [number, number] | 1;
+  /** cargo only: strings of small flags overhead */
+  bunting?: string[];
   /** desert only: a domed reactor instead of the derrick; boom = when the bombs hit, "ruin" = already hit */
   reactor?: { boom?: number; ruin?: boolean };
   /** desert only: bare sand, no derrick */
@@ -290,6 +314,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
   const hits = [...(p.stamp ? [p.stamp.at + 0.05] : []), ...(p.reactor?.boom !== undefined ? [p.reactor.boom + 0.05] : [])];
   const s = shoot(CAM9, p.cams ?? [[0, "wide"]], u, dur, t, p.set === "deck" ? 0.008 : 0.005, hits.map((h) => [h, 0.012] as [number, number]));
   const deck = p.set === "deck";
+  const dust = p.sand === undefined ? 0 : p.sand === 1 ? 1 : ease((u - p.sand[0]) / (p.sand[1] - p.sand[0]));
   const pl = p.plane ? cl((u - p.plane[0]) / (p.plane[1] - p.plane[0])) : 0;
   const warm = p.night ? "#9fb4ff" : "#ffb878";
   return {
@@ -311,7 +336,34 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
                 <planeGeometry args={[1.3, 0.05]} />
               </mesh>
             ))}
-            <M g={boxG(5.6, 0.12, 11)} c="#7a5c40" tex="planks" p={[0, -0.06, 0]} />
+            <M g={boxG(5.6, 0.12, 11)} c={dusty("#7a5c40", dust)} tex="planks" p={[0, -0.06, 0]} />
+            {p.cargo ? (
+              <>
+                <Freighter p={[-2.7, -1.2, -13]} k={0.95} hull="#2a3a5a" sand={dust} />
+                <Freighter p={[3.0, -1.2, -15]} k={1.0} dir={-1} hull="#3a4a3a" sand={dust} />
+                <Freighter p={[0.4, -1.2, -20]} k={0.9} hull="#4a2a2a" sand={dust} />
+                <M g={cylG(0.09, 0.12, 5.4, 12)} c={dusty("#8a7a5a", dust)} p={[-1.75, 2.7, -3.4]} />
+                <M g={cylG(0.09, 0.12, 5.4, 12)} c={dusty("#8a7a5a", dust)} p={[1.75, 2.7, -3.4]} />
+                <M g={boxG(3.6, 0.09, 0.09)} c={dusty("#8a7a5a", dust)} p={[0, 5.0, -3.4]} />
+                <M g={boxG(1.9, 0.5, 1.2)} c={dusty("#4a5563", dust)} p={[0, 0.25, -3.3]} />
+                <M g={boxG(1.7, 0.08, 1.1)} c={dusty("#6a7583", dust)} p={[0, 0.54, -3.3]} />
+                {[[-1.75, 0.3, -2.7, 0.6], [1.8, 0.35, -2.8, 0.7]].map(([x, y, z, k]) => <M key={x} g={boxG(k, k, k)} c={dusty("#8a6238", dust)} tex="planks" p={[x, y, z]} />)}
+                {dust > 0.02 ? [[-1.5, -2.2, 0.9], [1.55, -2.3, 1.0], [0.1, -2.55, 1.3], [-0.95, -1.2, 0.5], [1.15, -1.0, 0.55]].map(([x, z, r]) => <M key={x} g={sphG(1, 24)} c="#d8a03c" p={[x, 0, z]} s={[r * dust, 0.26 * dust, r * 0.6 * dust]} />) : null}
+                {p.sand !== undefined && p.sand !== 1 ? Array.from({ length: 70 }, (_, i) => {
+                  const x = ((u * 0.55 + i * 0.137) % 1) * 7 - 3.5;
+                  return <mesh key={i} geometry={sphG(0.022, 6)} material={coreMat("#f0c060", 0.9, 0.7)} position={[x, ((i * 0.618) % 1) * 4.2 + 0.15 * Math.sin(u * 3 + i), 1.6 - ((i * 0.371) % 1) * 4]} scale={[4, 1, 1]} userData={{ outline: false }} />;
+                }) : null}
+                {(p.bunting ?? []).map((k, i, all) => {
+                  const row = Math.floor(i / 4), q = (i % 4) - 1.5, n = all.length;
+                  return (
+                    <group key={k + i} position={[q * 0.82, 3.95 - row * 0.62 - 0.1 * (2.25 - q * q), -2.9 + row * 0.1]} rotation={[0, 0.12 * Math.sin(t * 2.2 + i), 0.05 * Math.sin(t * 1.7 + i * 2 + n) + q * 0.07]}>
+                      <M g={boxG(0.7, 0.44, 0.02)} c="#2a2630" />
+                      <mesh position={[0, 0, 0.018]} userData={{ outline: false }}><planeGeometry args={[0.65, 0.39]} /><meshToonMaterial map={flag(k)} /></mesh>
+                    </group>
+                  );
+                })}
+              </>
+            ) : null}
             {p.yacht ? (
               <>
                 <M g={boxG(3.3, 1.5, 1.6)} c="#f0ece2" p={[0, 0.75, -4.4]} />
@@ -322,7 +374,7 @@ export const outdoor = (p: OutdoorP) => (u: number, t: number, reg: Reg, dur: nu
                 <M g={cylG(0.04, 0.05, 1.6, 10)} c="#e4dfd2" p={[0, 3.4, -4.6]} />
               </>
             ) : null}
-            {p.tent || p.yacht ? null : (
+            {p.tent || p.yacht || p.cargo ? null : (
               <>
                 {/* a gun turret, and the bridge tower with its flag */}
                 <M g={cylG(0.95, 1.05, 0.5, 28)} c="#5c6674" p={[0, 0.25, -3.6]} />

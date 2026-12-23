@@ -98,6 +98,7 @@ const STAGE9 = (ax: number, bx: number): Record<string, Preset> => ({
 });
 export type StageP = { a: Act; b?: Act; wall?: string; floor?: string; light?: string; glyph?: { ch: string; at: number; sink?: [number, number]; color?: string }; stamp?: StampP; cams?: CamCuts;
   /** 9:16: framed paintings on the wall */ gallery?: boolean;
+  /** 9:16: home-made postage stamps pinned to the wall, one after another */ postage?: number[];
   /** 9:16: a pie on a round table in front; the small slice lifts out at this time */ pie?: number };
 /** a pie with one eighteen-degree slice (five per cent) that lifts out */
 const Pie: React.FC<{ u: number; at: number }> = ({ u, at }) => {
@@ -139,6 +140,33 @@ const Painting: React.FC<{ a: (typeof ART)[number] }> = ({ a: [x, y, w, h, c] })
     <pointLight position={[0, h * 0.7, 0.7]} color="#ffe0b0" intensity={2.4} distance={2.2} decay={2} />
   </group>
 );
+const postage = (i: number) => canvasTex("postage" + i, 300, 380, (g, w, h) => {
+  g.fillStyle = "#f4ecd8";
+  g.fillRect(0, 0, w, h);
+  g.fillStyle = "#2a2028";
+  for (let q = 0; q < 15; q++) for (const y of [0, h]) { g.beginPath(); g.arc(10 + q * 20, y, 6.5, 0, 7); g.fill(); }
+  for (let q = 0; q < 19; q++) for (const x of [0, w]) { g.beginPath(); g.arc(x, 10 + q * 20, 6.5, 0, 7); g.fill(); }
+  const [sky, sea, ink] = [["#f0b040", "#1c5a8a", "#8a1f1a"], ["#7ab0d8", "#1f6a5a", "#1c2a55"], ["#e8845a", "#3a3a7a", "#1a1a1e"]][i % 3];
+  g.fillStyle = sky;
+  g.fillRect(26, 26, w - 52, h - 110);
+  g.fillStyle = "#fff4d0";
+  g.beginPath();
+  g.arc(w * (0.3 + 0.2 * i), 95, 34, 0, 7);
+  g.fill();
+  g.fillStyle = sea;
+  g.fillRect(26, 210, w - 52, h - 294);
+  g.fillStyle = ink;
+  g.beginPath();
+  g.moveTo(52, 176); g.lineTo(250, 176); g.lineTo(226, 222); g.lineTo(76, 222);
+  g.fill();
+  g.fillRect(90, 138, 58, 40);
+  g.fillRect(106, 108, 18, 32);
+  g.fillRect(186, 104, 7, 74);
+  g.fillStyle = ink;
+  g.textAlign = "center";
+  g.font = "bold 44px Arial";
+  g.fillText("G.B.L.A.", w / 2, h - 38);
+});
 export const stage = (p: StageP, tall = false) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
   const hits = p.stamp ? [p.stamp.at + 0.05] : [];
   const ax = tall ? (p.b ? -0.55 : 0) : -0.3, bx = tall ? 0.62 : 1.5;
@@ -161,6 +189,15 @@ export const stage = (p: StageP, tall = false) => (u: number, t: number, reg: Re
         <pointLight position={[-0.2, 3.6, 1.4]} color={light} intensity={22} distance={8} decay={2} castShadow />
         <Shafts from={[-0.3, 5.2, -0.8]} to={[-0.3, 0.1, -1.0]} w={2.6} color={light} op={0.1} n={3} />
         {p.gallery ? ART.map((a, i) => <Painting key={i} a={a} />) : null}
+        {(p.postage ?? []).map((at, i) => {
+          const k = pop((u - at) / 0.5);
+          return k > 0 ? (
+            <group key={i} position={[[-1.0, 0.95, -0.02][i], [2.85, 3.05, 3.95][i], -2.2]} rotation={[0, 0, [0.09, -0.08, 0.03][i]]} scale={k}>
+              <M g={boxG(1.0, 1.26, 0.03)} c="#2a2028" />
+              <mesh position={[0, 0, 0.025]} userData={{ outline: false }}><planeGeometry args={[0.96, 1.22]} /><meshBasicMaterial map={postage(i)} color="#e8dcc8" toneMapped={false} /></mesh>
+            </group>
+          ) : null;
+        })}
         {p.pie !== undefined ? <Pie u={u} at={p.pie} /> : null}
         {g && !p.b ? (
           <>
