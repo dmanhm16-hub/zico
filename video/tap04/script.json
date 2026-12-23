@@ -1,0 +1,18 @@
+[
+{"s": "desk", "t": "Trên bàn có một ly nước. Và Tí quyết định, không uống.", "fx": [["thud", 0.7]]},
+{"s": "desk2", "t": "Ly nước rất buồn.", "gap": 0.6, "fx": [["sad", 0.5]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không uống nước?", "gap": 0.8, "fx": [["splash", 0.6]]},
+{"s": "body", "t": "Khoảng 60 phần trăm cơ thể bạn là nước. Bạn là một cái bình biết đi.", "fx": [["splash", 0.4], ["ding", 0.8]]},
+{"s": "leak", "t": "Và cái bình này rò rỉ liên tục. Mồ hôi, hơi thở, nước tiểu.", "gap": 0.5, "fx": [["squeak", 0.3], ["squeak", 0.5], ["squeak", 0.7]]},
+{"s": "pee", "t": "Sau vài tiếng, nước tiểu vàng đậm. Đó là chuông báo động đầu tiên.", "fx": [["alarm", 0.4]]},
+{"s": "head", "t": "Rồi Tí đau đầu, chóng mặt, và cáu với cả cái quạt.", "gap": 0.5, "fx": [["thud", 0.3], ["thud", 0.5], ["thud", 0.7]]},
+{"s": "kidney", "t": "Hai quả thận cuống lên, cố giữ lại từng giọt nước.", "fx": [["pop", 0.3], ["buzz", 0.8]]},
+{"s": "blood", "t": "Máu ít đi, nên tim phải đập nhanh hơn để bù lại.", "gap": 0.5, "fx": [["heart", 0.3], ["heart", 0.6]]},
+{"s": "day2", "t": "Sang ngày thứ hai, miệng khô khốc, đầu óc lơ mơ.", "fx": [["wind", 0.2], ["down", 0.8]]},
+{"s": "day3", "t": "Và khoảng ngày thứ ba, tính mạng đã rất nguy hiểm.", "gap": 0.8, "fx": [["heart", 0.3], ["boom", 0.7]]},
+{"s": "compare", "t": "Người ta có thể nhịn ăn vài tuần. Nhưng nhịn nước thì chỉ vài ngày.", "gap": 0.5, "fx": [["ding", 0.4], ["ding", 0.9]]},
+{"s": "food", "t": "May là cơm, canh, và trái cây cũng chứa nhiều nước.", "fx": [["pop", 0.4], ["pop", 0.6]]},
+{"s": "color", "t": "Cách kiểm tra đơn giản nhất, nước tiểu vàng nhạt là ổn.", "gap": 0.6, "fx": [["ding", 0.8]]},
+{"s": "drink", "t": "Nên bây giờ, uống một ngụm nước đi nào.", "gap": 0.7, "fx": [["gulp", 0.5], ["gulp", 0.6], ["gulp", 0.7], ["win", 0.9]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

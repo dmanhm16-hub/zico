@@ -1,0 +1,17 @@
+[
+{"s": "fridge", "t": "11 giờ đêm. Tí mở tủ lạnh, chỉ để nhìn thôi.", "fx": [["tick", 0.2], ["magic", 0.6]]},
+{"s": "fridge2", "t": "5 phút sau, tủ lạnh trống không.", "gap": 0.6, "fx": [["crunch", 0.4], ["crunch", 0.6], ["crunch", 0.8]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn ăn khuya mỗi đêm?", "gap": 0.8, "fx": [["crunch", 0.6]]},
+{"s": "shift", "t": "Lúc đó, dạ dày vừa thay đồ ngủ, thì bị gọi đi làm lại.", "fx": [["alarm", 0.4], ["buzz", 0.7]]},
+{"s": "reflux", "t": "Ăn xong nằm liền, axit chảy ngược lên, nóng rát cả ngực.", "gap": 0.5, "fx": [["up", 0.4], ["zap", 0.8]]},
+{"s": "sleep", "t": "Tí ngủ không sâu, vì trong bụng vẫn đang có công trình.", "gap": 0.5, "fx": [["tick", 0.3], ["tick", 0.5], ["thud", 0.8]]},
+{"s": "harvard", "t": "Các nhà khoa học Harvard thử cho người ta ăn cùng một thực đơn, nhưng trễ hơn 4 tiếng.", "fx": [["ding", 0.6]]},
+{"s": "harvard2", "t": "Kết quả, họ thấy đói hơn, dù ăn y như nhau.", "fx": [["rumble", 0.5]]},
+{"s": "harvard3", "t": "Cơ thể cũng đốt ít hơn khoảng 60 calo mỗi ngày, và thích cất mỡ hơn.", "gap": 0.6, "fx": [["down", 0.5]]},
+{"s": "loop", "t": "Sáng dậy không thấy đói, nên Tí bỏ bữa sáng.", "fx": [["boing", 0.7]]},
+{"s": "loop2", "t": "Tới khuya lại đói. Và vòng lặp cứ thế xoay.", "gap": 0.6, "fx": [["down", 0.7]]},
+{"s": "why", "t": "Nhiều khi bạn không đói đâu. Bạn chỉ buồn, chán, hoặc thức quá trễ.", "fx": [["ding", 0.6]]},
+{"s": "fix", "t": "Hãy ăn xong trước khi ngủ khoảng 3 tiếng.", "fx": [["pop", 0.2], ["pop", 0.6]]},
+{"s": "fix2", "t": "Còn nếu đói thật, một trái chuối hay ly sữa ấm là đủ.", "gap": 0.7, "fx": [["ding", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

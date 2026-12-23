@@ -1,0 +1,17 @@
+[
+{"s": "swap", "t": "Tí đổ hết nước lọc đi, và thay bằng nước ngọt.", "fx": [["pop", 0.4], ["thud", 0.8]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn uống nước ngọt thay nước lọc?", "gap": 0.8, "fx": [["slurp", 0.6]]},
+{"s": "burp", "t": "Ngụm đầu tiên sảng khoái. Ợ một cái, vui vẻ.", "gap": 0.5, "fx": [["slurp", 0.1], ["boing", 0.8]]},
+{"s": "sugar", "t": "Một lon có khoảng 35 gam đường. Mà mỗi ngày bạn cần gần 2 lít nước.", "fx": [["up", 0.3], ["buzz", 0.8]]},
+{"s": "sugar2", "t": "Tức là Tí uống hơn 200 gam đường. Gần bằng một chén cơm đầy đường.", "gap": 0.6, "fx": [["thud", 0.3], ["thud", 0.5], ["thud", 0.7]]},
+{"s": "full", "t": "Lạ là uống nhiều vậy, Tí vẫn đói.", "fx": [["boing", 0.7]]},
+{"s": "full2", "t": "Vì não rất kém trong việc đếm calo ở dạng lỏng.", "gap": 0.5, "fx": [["buzz", 0.6]]},
+{"s": "teeth", "t": "Răng thì được ngâm trong axit, cả ngày.", "fx": [["crunch", 0.4], ["crunch", 0.6], ["crunch", 0.8]]},
+{"s": "teeth2", "t": "Mà men răng đã mòn đi, thì không mọc lại được.", "gap": 0.5, "fx": [["thud", 0.6]]},
+{"s": "pancreas", "t": "Tuyến tụy phải tăng ca liên tục, để kéo đường xuống.", "fx": [["alarm", 0.3], ["alarm", 0.7]]},
+{"s": "risk", "t": "Chỉ 1 tới 2 ly đồ ngọt mỗi ngày, nguy cơ tiểu đường đã tăng khoảng 26 phần trăm.", "gap": 0.6, "fx": [["buzz", 0.6]]},
+{"s": "thirst", "t": "Còn cái khát? Uống xong, miệng Tí vẫn dính dính, và lại muốn uống.", "fx": [["slurp", 0.3], ["boing", 0.8]]},
+{"s": "water", "t": "Trong khi nước lọc, không đường, không axit, và gần như miễn phí.", "gap": 0.6, "fx": [["splash", 0.4], ["win", 0.7]]},
+{"s": "fix", "t": "Nước ngọt để dành cho tiệc thôi. Còn khát thì, uống nước.", "gap": 0.7, "fx": [["ding", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

@@ -1,0 +1,18 @@
+[
+{"s": "plate", "t": "Bữa sáng của Tí. 1 quả trứng, 5 quả trứng, 10 quả trứng.", "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
+{"s": "hen", "t": "Con gà bắt đầu thấy lo lắng.", "gap": 0.6, "fx": [["horn", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn ăn 10 quả trứng mỗi ngày?", "gap": 0.8, "fx": [["crunch", 0.7]]},
+{"s": "pro", "t": "10 quả trứng cho bạn khoảng 60 gam đạm. Cơ bắp rất vui.", "fx": [["up", 0.4], ["win", 0.8]]},
+{"s": "chol", "t": "Nhưng cũng kèm theo gần 2000 miligam cholesterol.", "gap": 0.6, "fx": [["alarm", 0.4], ["buzz", 0.8]]},
+{"s": "liver", "t": "Nghe đáng sợ, nhưng phần lớn cholesterol trong máu là do gan tự làm ra.", "fx": [["ding", 0.6]]},
+{"s": "liver2", "t": "Khi bạn ăn nhiều, gan của nhiều người sẽ tự giảm sản xuất lại.", "gap": 0.5, "fx": [["pop", 0.7]]},
+{"s": "old", "t": "Năm 1991, bác sĩ kể về một cụ ông 88 tuổi, ăn 25 quả trứng mỗi ngày.", "fx": [["tick", 0.3], ["boing", 0.8]]},
+{"s": "old2", "t": "Suốt ít nhất 15 năm. Và cholesterol của cụ vẫn bình thường.", "gap": 0.6, "fx": [["win", 0.7]]},
+{"s": "warn", "t": "Nhưng đừng bắt chước. Cơ thể cụ rất đặc biệt, còn bạn thì chưa chắc.", "gap": 0.6, "fx": [["buzz", 0.6]]},
+{"s": "people", "t": "Có người chỉ ăn vài quả, mỡ máu đã tăng.", "fx": [["down", 0.6]]},
+{"s": "fart", "t": "Ngoài ra, còn có một tác dụng phụ, mà cả phòng đều biết.", "gap": 0.6, "fx": [["horn", 0.7]]},
+{"s": "bore", "t": "Và khi bụng toàn trứng, sẽ không còn chỗ cho rau và trái cây.", "fx": [["sad", 0.6]]},
+{"s": "fix", "t": "Với đa số người khỏe mạnh, khoảng 1 quả một ngày là ổn.", "gap": 0.6, "fx": [["ding", 0.7]]},
+{"s": "fix2", "t": "Nếu bạn bị mỡ máu hay tiểu đường, hãy hỏi bác sĩ trước.", "gap": 0.7, "fx": [["win", 0.6]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

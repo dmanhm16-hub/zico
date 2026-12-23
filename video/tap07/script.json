@@ -1,0 +1,17 @@
+[
+{"s": "bye", "t": "Tí vứt hết bánh kẹo, và nói lời chia tay với đường.", "fx": [["sad", 0.4], ["thud", 0.8]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn ngừng ăn đường?", "gap": 0.8, "fx": [["crunch", 0.7]]},
+{"s": "day1", "t": "Ngày 1. Dễ ợt. Tí thấy mình thật mạnh mẽ.", "gap": 0.5, "fx": [["ding", 0.6]]},
+{"s": "day2", "t": "Ngày 2. Cái bánh kem trong tủ lạnh bắt đầu gọi tên Tí.", "fx": [["magic", 0.5]]},
+{"s": "day3", "t": "Ngày 3 tới ngày 5 là đỉnh điểm. Thèm, mệt, và đau đầu.", "gap": 0.6, "fx": [["buzz", 0.3], ["thud", 0.7]]},
+{"s": "brain", "t": "Vì não đã quen được thưởng, giờ thì hết quà.", "fx": [["coin", 0.3], ["buzz", 0.7]]},
+{"s": "hidden", "t": "Rồi Tí phát hiện, đường trốn ở khắp nơi. Tương cà, sữa chua, cả nước sốt.", "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
+{"s": "week2", "t": "Qua tuần thứ hai, cơn thèm dịu xuống, và năng lượng ổn định hơn.", "gap": 0.5, "fx": [["win", 0.6]]},
+{"s": "taste", "t": "Khi quen ăn ít ngọt, một trái chuối cũng có thể thành món tráng miệng.", "fx": [["ding", 0.4], ["magic", 0.8]]},
+{"s": "teeth", "t": "Răng của Tí thì mở tiệc ăn mừng.", "gap": 0.5, "fx": [["win", 0.5]]},
+{"s": "germ", "t": "Còn vi khuẩn sâu răng thì thất nghiệp hàng loạt.", "gap": 0.6, "fx": [["sad", 0.4]]},
+{"s": "fruit", "t": "Lưu ý nhé. Trái cây nguyên quả không phải kẻ thù.", "fx": [["ding", 0.6]]},
+{"s": "fruit2", "t": "Nó có chất xơ và vitamin. Kẻ thù là đường người ta thêm vào.", "gap": 0.5, "fx": [["boing", 0.8]]},
+{"s": "limit", "t": "Bạn không cần bỏ sạch. Chỉ cần dưới 50 gam mỗi ngày.", "gap": 0.7, "fx": [["ding", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

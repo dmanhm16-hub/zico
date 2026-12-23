@@ -1,0 +1,18 @@
+[
+{"s": "gulp", "t": "Tí đang nhai kẹo cao su. Rồi lỡ, ực.", "fx": [["gulp", 0.7]]},
+{"s": "panic", "t": "Tí nhớ lời mẹ dặn. Nuốt kẹo cao su sẽ dính ruột 7 năm.", "gap": 0.6, "fx": [["alarm", 0.5]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn nuốt kẹo cao su?", "gap": 0.8, "fx": [["gulp", 0.6]]},
+{"s": "mouth", "t": "Cục kẹo trượt xuống cổ họng, và rơi vào dạ dày.", "fx": [["whoosh", 0.5]]},
+{"s": "acid", "t": "Axit lao vào tấn công. Đường và mùi bạc hà tan ngay.", "gap": 0.5, "fx": [["splash", 0.3], ["boing", 0.8]]},
+{"s": "base", "t": "Nhưng phần cao su thì cứng đầu. Cơ thể không tiêu hóa được.", "fx": [["buzz", 0.6]]},
+{"s": "myth", "t": "Vậy là nó ở lại 7 năm thật sao? Không.", "fx": [["boing", 0.5]]},
+{"s": "belt", "t": "Ruột co bóp như băng chuyền, đẩy nó đi cùng mọi thứ khác.", "gap": 0.6, "fx": [["whoosh", 0.4], ["ding", 0.8]]},
+{"s": "exit", "t": "Và sau vài ngày, nó rời khỏi Tí, theo cách mà ai cũng biết.", "gap": 0.7, "fx": [["splash", 0.8]]},
+{"s": "many", "t": "Nhưng nếu ngày nào cũng nuốt thật nhiều, thì lại là chuyện khác.", "fx": [["pop", 0.2], ["pop", 0.3], ["pop", 0.4], ["pop", 0.5], ["thud", 0.8]]},
+{"s": "case", "t": "Bác sĩ từng gặp vài em nhỏ bị tắc ruột, vì có thói quen nuốt kẹo mỗi ngày.", "gap": 0.6, "fx": [["alarm", 0.5]]},
+{"s": "case2", "t": "Có em còn nuốt luôn cả đồng xu, và kẹo dính chúng lại thành một cục.", "fx": [["coin", 0.6], ["thud", 0.8]]},
+{"s": "kid", "t": "Nên đừng cho trẻ quá nhỏ ăn kẹo cao su. Vì còn có thể bị hóc.", "gap": 0.5, "fx": [["ding", 0.6]]},
+{"s": "ok", "t": "Còn bạn lỡ nuốt một viên? Không sao đâu.", "gap": 0.6, "fx": [["win", 0.5]]},
+{"s": "mom", "t": "Mẹ chỉ nói quá lên 7 năm thôi.", "gap": 0.7, "fx": [["laugh", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

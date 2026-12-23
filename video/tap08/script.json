@@ -1,0 +1,18 @@
+[
+{"s": "one", "t": "Ly cà phê thứ nhất. Tí tỉnh ngủ.", "fx": [["slurp", 0.5], ["ding", 0.9]]},
+{"s": "two", "t": "Ly thứ hai. Tí trả lời hết 47 email.", "fx": [["slurp", 0.4], ["win", 0.8]]},
+{"s": "three", "t": "Ly thứ ba. Tí nghe được cả tiếng con kiến đi.", "gap": 0.6, "fx": [["slurp", 0.4], ["zap", 0.8]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn uống 5 ly cà phê một ngày?", "gap": 0.8, "fx": [["heart", 0.4], ["heart", 0.6]]},
+{"s": "how", "t": "Trong não có một chất gây buồn ngủ, đi tìm ghế để ngồi.", "fx": [["pop", 0.4], ["pop", 0.6]]},
+{"s": "how2", "t": "Caffeine tới trước, và ngồi luôn vào cái ghế đó.", "gap": 0.6, "fx": [["thud", 0.4], ["boing", 0.8]]},
+{"s": "fake", "t": "Nên bạn không hết mệt đâu. Bạn chỉ không biết là mình đang mệt.", "fx": [["buzz", 0.6]]},
+{"s": "limit", "t": "Người lớn khỏe mạnh nên dừng ở 400 miligam caffeine một ngày.", "fx": [["tick", 0.3], ["ding", 0.7]]},
+{"s": "limit2", "t": "Năm ly cà phê đậm là dễ dàng vượt qua con số này.", "gap": 0.5, "fx": [["alarm", 0.6]]},
+{"s": "shake", "t": "Tay run, tim đập nhanh, bụng cồn cào.", "fx": [["zap", 0.3], ["heart", 0.5], ["heart", 0.7]]},
+{"s": "night", "t": "Khoảng 5 tiếng sau, một nửa lượng caffeine vẫn còn trong người.", "gap": 0.6, "fx": [["tick", 0.3], ["tick", 0.5], ["tick", 0.7]]},
+{"s": "night2", "t": "Nên ly cà phê 5 giờ chiều, sẽ thức cùng Tí tới khuya.", "fx": [["boing", 0.7]]},
+{"s": "quit", "t": "Còn nếu đột ngột bỏ, bạn sẽ được tặng một cơn đau đầu.", "gap": 0.6, "fx": [["thud", 0.6], ["sad", 0.8]]},
+{"s": "good", "t": "Tin vui là, uống vừa phải thì cà phê không hại với đa số mọi người.", "fx": [["win", 0.6]]},
+{"s": "fix", "t": "Một, hai ly vào buổi sáng là đẹp.", "gap": 0.7, "fx": [["ding", 0.3], ["ding", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]
