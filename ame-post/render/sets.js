@@ -118,7 +118,7 @@ function street(ctx, t, px, { lit = 1, amt = 1, winter = 0 } = {}) {
 function hill(ctx, t, px, { mood = 'rain', amt = 1 } = {}) {
   const sno = mood === 'snow', o_ = SN; SN = sno;
   sky(ctx, t, mood); const M = MOOD[mood];
-  const strip = (key, w, k, y, fn) => { const c = cache(key + mood, w, 700, fn), o = ((px * k) % w + w) % w; ctx.drawImage(c, -o, y); if (w - o < W + 200) ctx.drawImage(c, w - o, y); };
+  const strip = (key, w, k, y, fn) => { const c = cache(key + mood, w, 900, g => { g.translate(0, 200); fn(g); }), o = ((px * k) % w + w) % w; ctx.drawImage(c, -o, y - 200); if (w - o < W + 200) ctx.drawImage(c, w - o, y - 200); };   // 200 px of headroom for tall trees
   const wave = (g, w, b, a, n, col) => { g.beginPath(); g.moveTo(0, 700); for (let x = 0; x <= w; x += 12) g.lineTo(x, b - a * Math.sin(x / w * TAU * n) - a * .4 * Math.sin(x / w * TAU * n * 3 + 1)); g.lineTo(w, 700); fs(g, col, null); };
   strip('h1', 2400, .1, 330, g => wave(g, 2400, 230, 70, 2, M[4])); strip('h2', 2600, .28, 440, g => { wave(g, 2600, 210, 40, 3, M[5]); for (let i = 0; i < 9; i++) { const x = 100 + i * 280; house(g, x, 235, 92, 52, i + 40, .7); winRects(x, 235, 92, 52, i + 40).forEach(r => pane(g, r, .9)); } });
   strip('h3', 3000, .7, 380, g => { wave(g, 3000, 350, 22, 3, lin(g, 150, 600, [M[6], sno ? '#a9b9e4' : '#3d6b4a'])); for (let i = 0; i < 12; i++) tree(g, 130 + i * 246, 360, 1.1 + hash(i) * .8, mood === 'clear' ? '#5fa354' : '#4b8560', mood === 'clear' ? '#83c266' : '#5f9b70', i * 5); });
