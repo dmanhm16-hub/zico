@@ -11,3 +11,13 @@ Vertical animated short: one worker leaves the wheel, takes the risk, finds free
 - `src/office.js`: 0-24 s, the building and the RISK door
 - `src/journey.js`: 24-52.8 s, the leap, the bridge, freedom
 - `src/music.py`: score and sound effects. Delete `build/music.wav` after editing it
+
+## Shorts
+
+Five more on the same theme, each with its own score:
+
+    ./build_short.sh cage        # or ladder, weight, conveyor, circle -> output/shorts/<name>.mp4
+    node src/render_short.js cage still 1,12.8,28 build/st   # preview, scene time 0-36
+
+- `src/shorts/<name>.js`: one file per film. `src/shorts/common.js`: sky, land, crowd, captions
+- `src/synth.py`: instruments and mastering. `src/music_short.py`: the five scores and their sound cues
