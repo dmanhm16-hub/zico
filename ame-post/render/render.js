@@ -7,7 +7,7 @@ const XF = SH.XF || { tree: 1, title: .8, office_wide: 1, past_door: .8, drop_le
 const cv = createCanvas(W, H), cx = cv.getContext('2d'), cv2 = createCanvas(W, H), cx2 = cv2.getContext('2d');
 const env = (sh, t) => ({ L: sh.lines, m: who => { for (const l of sh.lines) if (l.who === who && t >= l.a && t < l.b) return l.env[Math.floor((t - l.a) * FPS)] || 0; return 0; } });
 const draw = (ctx, i, t) => { const sh = TL.shots[i]; ctx.save(); ctx.globalAlpha = 1; SH[sh.id](ctx, t, sh.d, env(sh, t)); ctx.restore(); };
-const COL = { N: '#2c3557', PO: '#7a3f22', KY: '#2f5f2c', HA: '#a22f3a', GE: '#27456f', TO: '#6a4386', MI: '#8a5316', YU: '#1f6147', SA: '#9c2f2c' };
+const COL = { N: '#2c3557', PO: '#7a3f22', KY: '#2f5f2c', HA: '#a22f3a', GE: '#27456f', TO: '#6a4386', MI: '#8a5316', YU: '#1f6147', SA: '#9c2f2c', ...(SH.COL || {}) };
 function wrap(ctx, s, max) { if (ctx.measureText(s).width <= max) return [s]; let best = null; for (let i = 1; i < s.length; i++) if ('、。！？　 '.includes(s[i - 1]) && !'、。！？'.includes(s[i])) { const d = Math.abs(ctx.measureText(s.slice(0, i)).width - ctx.measureText(s.slice(i)).width); if (!best || d < best[0]) best = [d, i]; } const i = best ? best[1] : Math.ceil(s.length / 2); return [s.slice(0, i).trim(), s.slice(i).trim()]; }
 function subs(ctx, sh, t) { for (const l of sh.lines) { const a = clamp((t - l.a + .08) / .12) * clamp((l.b + .3 - t) / .15); if (a <= 0) continue; ctx.font = '54px ZenB'; const R = wrap(ctx, l.ja, 1500); R.forEach((r, i) => text(ctx, r, W / 2, 1010 - (R.length - 1 - i) * 72, 54, 'ZenB', '#fffdf5', { stroke: COL[l.who], sw: 15, a })); return; } }
 function frame(n) {
