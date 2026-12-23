@@ -1,0 +1,5 @@
+// EP=... WORK=... node camcheck.js : camera frames that look outside 0..1920 x 0..1080, per shot (drawing is skipped, so it takes seconds)
+const L = require('./render/lib'), fs = require('fs'); let rec = null; L.cam = (x, a, b, z) => { if (!rec) rec = [a - 960 / z, 1920 - a - 960 / z, b - 540 / z, 1080 - b - 540 / z]; };
+const S = require(process.env.EP + '/shots.js'), tl = JSON.parse(fs.readFileSync(process.env.WORK + '/timeline.json')), x = L.createCanvas(64, 36).getContext('2d');
+const out = {}; for (const s of tl.shots) { if (!S[s.id]) continue; const st = { L: s.lines, m: () => 0 }; for (let f = 0; f < s.d * 24; f++) { rec = null; try { S[s.id](x, f / 24, s.d, st); } catch (e) { } if (rec) rec.forEach((v, i) => { if (v < -1) { const o = out[s.id] = out[s.id] || {}, k = ['L', 'R', 'T', 'B'][i], F = Math.round(s.t0 * 24) + f; o[k] = o[k] || [F, F, 0]; o[k][1] = F; o[k][2] = Math.max(o[k][2], Math.round(-v)); } }); } }
+for (const k in out) console.log(k, Object.entries(out[k]).map(([a, [f, g, v]]) => `${a}:${v}px f${f}-${g}`).join('  '));

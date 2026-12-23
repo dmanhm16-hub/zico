@@ -12,4 +12,4 @@ ls $WORK/voice/*.wav | xargs -P 4 -I{} sh -c 'ffmpeg -y -loglevel error -i "$1" 
 for f in $OUTD/${NAME}_*.mp4; do ffprobe -v error -count_packets -show_entries stream=codec_name,width,height,nb_read_packets,duration -of csv=p=0 $f; ls -l $f | awk '{print $5/1e6" MB"}'; done
 ffmpeg -hide_banner -i $OUTD/${NAME}_1080p.mp4 -vn -af ebur128=peak=true -f null - 2>&1 | grep -E "^ +(I|Peak):"
 ./contact.sh $OUTD/${NAME}_720p.mp4 $WORK/contact.jpg
-[ "$KEEP" ] || rm -rf $WORK/seg $WORK/p?.mp4; echo finished
+rm -f $WORK/p?.mp4; [ "$KEEP" ] || rm -rf $WORK/seg; echo finished
