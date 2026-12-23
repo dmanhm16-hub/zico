@@ -10,7 +10,7 @@ N||この謎を解くために。人を\n{31メートル}の高さから落と�
 @bg t05 star
 N||そして、時間を{のばす方法}は、\n{本当にある}のです||Và thật sự có cách để kéo dài thời gian.
 @music title
-@title t05 star
+@title t01 star
 @music clock
 @bg lab2 sun
 Z|sad|先生。ボクの{1年}が、\n{盗まれた}のだ|先生。ボクのいちねんが、盗まれたのだ。|Cô ơi, một năm của tớ bị đánh cắp rồi.
