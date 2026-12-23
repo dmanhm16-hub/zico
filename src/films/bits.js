@@ -1,0 +1,13 @@
+// Small drawing helpers for the second series. Inside L(x, y, z, angle, () => { ... }) all of these use metres with y up.
+import * as K from './story.js'; const { g, PI, pr, P2, L, mix, hash } = K; const OL = '#14101e';
+const st = (s, w) => { if (s) { g.strokeStyle = s; g.lineWidth = w; g.lineJoin = 'round'; g.stroke(); } };
+export const ci = (x, y, r, c, s = OL, w = .05) => { g.beginPath(); g.arc(x, -y, r, 0, 7); if (c) { g.fillStyle = c; g.fill(); } st(s, w); };
+export const el = (x, y, a, b, c, rot = 0, s = OL, w = .05) => { g.beginPath(); g.ellipse(x, -y, a, b, -rot, 0, 7); if (c) { g.fillStyle = c; g.fill(); } st(s, w); };
+export const rr = (x, y, w, h, r, c, s = OL, lw = .05) => { g.beginPath(); g.roundRect(x, -y - h, w, h, r); if (c) { g.fillStyle = c; g.fill(); } st(s, lw); };
+export const ln = (P, c, w, o = 1) => { const f = (k, W) => { g.strokeStyle = k; g.lineWidth = W; g.lineCap = g.lineJoin = 'round'; g.beginPath(); P.forEach((p, i) => i ? g.lineTo(p[0], -p[1]) : g.moveTo(p[0], -p[1])); g.stroke(); }; if (o) f(OL, w + .055); f(c, w); };
+export const tx = (s, x, y, h, c = '#ffffff', al = 'center') => { g.fillStyle = c; g.font = `900 ${h * 100}px Inter`; g.textAlign = al; g.textBaseline = 'middle'; g.save(); g.translate(x, -y); g.scale(.01, .01); g.fillText(s, 0, 0); g.restore(); };
+export const carS = (x, y, z, s, c, f = 1, t = 0) => L(x, y, z, 0, () => { g.scale(s * f, s); P2([[-1.7, .35], [-1.75, .85], [-1.0, .95], [-.6, 1.5], [.55, 1.5], [1.0, .95], [1.7, .85], [1.75, .35]], c, OL, .06); P2([[-.85, .95], [-.52, 1.38], [-.05, 1.38], [-.05, .95]], '#cfe8f8', OL, .04); P2([[.05, .95], [.05, 1.38], [.48, 1.38], [.85, .95]], '#cfe8f8', OL, .04); for (const X of [-1.0, 1.0]) { ci(X, .35, .34, '#2a2434'); ci(X, .35, .16, '#c8ccd8'); } ci(1.62, .7, .1, '#fff6c0', null); });
+export const gift = (x, y, z, s, c, r, up = 0) => L(x, y, z, 0, () => { g.scale(s, s); rr(-.6, 0, 1.2, .9, .05, c); rr(-.12, 0, .24, .9, 0, r, null); g.save(); g.translate(.5 * up, -up * 1.6); g.rotate(up * .8); rr(-.7, .9, 1.4, .28, .05, mix(c, '#ffffff', .2)); rr(-.12, .9, .24, .28, 0, r, null); el(-.22, 1.35, .24, .14, r, -.5); el(.22, 1.35, .24, .14, r, .5); g.restore(); });
+export const lens = (a, b, u) => a + (b - a) * u;
+export const btn = (s, x, y, z, h, on, c = '#e8404a') => L(x, y, z, 0, () => { const w = s.length * h * .72 + h; rr(-w / 2, -h * .8, w, h * 1.6, h * .35, on ? c : mix(c, '#20202c', .55), OL, .04); tx(s, 0, 0, h, '#ffffff'); });
+export const tv = (x, y, z, w, h, c, f) => L(x, y, z, 0, () => { rr(-w / 2 - .12, -.12, w + .24, h + .24, .12, '#1c1c28'); rr(-w / 2, 0, w, h, .04, c, null); f && f(w, h); });
