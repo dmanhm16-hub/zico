@@ -104,7 +104,7 @@ def fx(n,t,*a):
         if n=='hum': y=y*.6+.12*np.sign(np.sin(2*np.pi*55*x))*env(d,.4,.2)
         if n=='fire': y*=(R.random(len(y))>.9985).astype(float).cumsum()%2*.6+.3
         put('fx',t,y,(a[1] if len(a)>1 else .25)*{'wind':.5,'rain':.3,'drag':.9,'hum':.6,'fire':.35}[n])
-    elif n=='creak': x=T(1.1*K); put('fx',t,filt(np.sin(2*np.pi*(180*x+14*np.sin(2*np.pi*3.1*x)))*(.5+.5*np.sign(np.sin(2*np.pi*31*x)))*env(len(x)/SR,.1,.3)[:len(x)],[200,2600],'band'),.22,wet=.6)
+    elif n=='creak': x=T(1.1*K); put('fx',t,filt(np.sin(2*np.pi*(180*x+14*np.sin(2*np.pi*3.1*x)))*(.5+.5*np.sign(np.sin(2*np.pi*31*x)))*env(1.1*K,.1,.3),[200,2600],'band'),.22,wet=.6)
     elif n=='clank': x=T(.7); put('fx',t,sum(np.sin(2*np.pi*f*x)*np.exp(-x*q) for f,q in((523,9),(1187,12),(1893,15),(2741,20)))+filt(noise(.7),3000,'high')*np.exp(-x*60),.22*a[0],wet=.6)
     elif n=='press': x=T(.35); put('fx',t,filt(kick(1.2),700)[:len(x)]*.9+sum(np.sin(2*np.pi*f*x)*np.exp(-x*22) for f in(311,733,1471))*.25,.6*a[0],wet=.3); put('fx',t+.09,filt(noise(.4),3500,'high')*np.exp(-T(.4)*9),.12*a[0],pan=.4,wet=.3)
     elif n=='snap': put('fx',t,filt(noise(.25),1500,'high')*np.exp(-T(.25)*32),.8,wet=.5)
