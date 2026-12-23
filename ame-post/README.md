@@ -28,7 +28,7 @@ Xem thử một khung hình: `node render/render.js still out.png 130`
 | 1. あめふり郵便局 (8:44) | thư mục gốc | `./build.sh` |
 | 2. サンタさんへ、ありがとう, tập Noel (8:15) | `ep2/` | `EP=ep2 WORK=$PWD/work2 ./build.sh` |
 | 3. 今年こそ、会いましょう, tập Năm mới (8:14) | `ep3/` | `EP=ep3 WORK=$PWD/work3 ./build.sh` |
-| 4. 二十歳の、あなたへ, tập Lễ Thành nhân (đang dựng) | `ep4/` | `EP=ep4 WORK=$PWD/work4 ./build.sh` |
+| 4. 二十歳の、あなたへ, tập Lễ Thành nhân (8:46) | `ep4/` | `EP=ep4 WORK=$PWD/work4 ./build.sh` |
 | 5. 鬼は、そと？, tập Setsubun (đang dựng) | `ep5/` | `EP=ep5 WORK=$PWD/work5 ./build.sh` |
 | 6. とまった時計と、チョコレート, tập Valentine (đang dựng) | `ep6/` | `EP=ep6 WORK=$PWD/work6 ./build.sh` |
 | 7. おひなさま、海へ行く, tập Lễ Búp bê (đang dựng) | `ep7/` | `EP=ep7 WORK=$PWD/work7 ./build.sh` |
