@@ -1,3 +1,5 @@
 node_modules/
 build/
 __pycache__/
+# new shorts are delivered as files, not stored in git (about 25 MB each)
+output/shorts/*.mp4
