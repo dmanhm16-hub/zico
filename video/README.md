@@ -1,4 +1,9 @@
-# Điều gì xảy ra nếu bạn không ngủ nữa?
+# Video hoạt hình nhân vật Tí
+
+- **Tập 1** (thư mục này): Điều gì xảy ra nếu bạn không ngủ nữa?
+- **Tập 2** (`tap2/`): Điều gì xảy ra nếu bạn chỉ ăn mì tôm? Dựng lại: `EP=tap2 NAME=mi-tom VOICE_DIR=tap2/voice ./build.sh`; ảnh bìa: `EP=tap2 VERTICAL=1 node render.js cover tap2/bia-tiktok.png`
+- **Tập mới**: tạo thư mục có `script.json` (lời thoại), `scenes.js` (cảnh vẽ), `sfx.py` (hiệu ứng, nhạc) theo mẫu `tap2/`
+
 Video hoạt hình giải thích 1920x1080, 30fps, dựng hoàn toàn bằng code.
 
 - `script.json`: lời thoại (`s` = cảnh, `t` = câu đọc, `gap` = khoảng nghỉ sau câu)

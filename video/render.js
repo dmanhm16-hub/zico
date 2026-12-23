@@ -3,7 +3,7 @@ const {createCanvas,GlobalFonts}=require('@napi-rs/canvas');const fs=require('fs
 process.chdir(__dirname);
 GlobalFonts.registerFromPath('assets/Baloo2.ttf','Baloo');GlobalFonts.registerFromPath('assets/PatrickHand-Regular.ttf','Hand');
 const V=process.env.VERTICAL==='1',v=(h,x)=>V?x:h; // VERTICAL=1: 1080x1920; the view shows x 420..1500, y -300..1620 of the same scene space
-const TL=JSON.parse(fs.readFileSync('timeline.json')),W=1920,H=1080,FPS=30,VX=v(0,420),VY=v(0,-300),VW=v(W,1080),VH=v(H,1920),Y0=v(0,-500),YH=v(H,2300);
+const EP=process.env.EP||'.',TL=JSON.parse(fs.readFileSync(EP+'/timeline.json')) /* EP=tap2: episode folder */,W=1920,H=1080,FPS=30,VX=v(0,420),VY=v(0,-300),VW=v(W,1080),VH=v(H,1920),Y0=v(0,-500),YH=v(H,2300);
 const cv=createCanvas(VW,VH);let c=cv.getContext('2d');
 const INK='#22223b',P2=Math.PI*2;let now=0;
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lerp=(a,b,t)=>a+(b-a)*t;
@@ -31,7 +31,7 @@ const SKIN='#ffe3c4';
 function face(o={}){const {eyes='open',mouth='smile',bags=0,lx=0,ly=0,hair='ti',skin=SKIN,brow=0,seed=5}=o;
  blob(-148,12,26,32,skin,9,seed+90);blob(148,12,26,32,skin,9,seed+120);blob(0,0,150,142,skin,10,seed);
  c.beginPath();if(hair==='ti'){c.moveTo(-149,-20);c.quadraticCurveTo(-165,-150,-40,-162);c.lineTo(-52,-222+boil(1,4));c.lineTo(8,-172);c.lineTo(38,-232+boil(2,4));c.lineTo(58,-164);c.quadraticCurveTo(165,-140,149,-20);c.quadraticCurveTo(110,-60,95,-88);c.lineTo(48,-56);c.lineTo(20,-92);c.lineTo(-30,-54);c.lineTo(-62,-92);c.quadraticCurveTo(-105,-70,-149,-20);fs_('#3a2e4f',10)}
- else{c.moveTo(-150,-14);c.quadraticCurveTo(-170,-175,10,-170);c.quadraticCurveTo(180,-165,150,-14);c.quadraticCurveTo(130,-80,60,-86);c.quadraticCurveTo(-60,-70,-90,-100);c.quadraticCurveTo(-130,-70,-150,-14);fs_('#e8a33d',10)}
+ else{c.moveTo(-150,-14);c.quadraticCurveTo(-170,-175,10,-170);c.quadraticCurveTo(180,-165,150,-14);c.quadraticCurveTo(130,-80,60,-86);c.quadraticCurveTo(-60,-70,-90,-100);c.quadraticCurveTo(-130,-70,-150,-14);fs_(o.hairCol||'#e8a33d',10)}
  const blink=o.noblink?0:(now%3.1<.12);
  for(const s of[-1,1]){const x=s*56+lx*.5,y=4+ly*.5;
   if(bags>0){c.globalAlpha=bags;c.beginPath();c.ellipse(x,y+26,34,20,0,0,Math.PI);c.fillStyle='#b48ab8';c.fill();c.globalAlpha=1}
@@ -183,20 +183,22 @@ end(t,T,k){room(()=>{const u=t-k[0][0],d=k[0][1],ph=io((u-d*.3)/.6),off=u>d*.62,
 sub(t,T,k){room(()=>{const u=t-k[0][0],d=k[0][1],ck=d*.85,done=u>ck,sl=u>ck+1.3;bedroom({phoneDown:1,light:false,min:13});blanket;at(960,650,1.05*(1+.08*Math.exp(-cl(u,0,9)*5)),0,()=>face({eyes:sl?'closed':'wide',mouth:sl?'sleep':done?'grin':'o',bags:.6,noblink:1}));blanket();dark(sl?.42:.2);if(sl)zzz(1080,470,1.1);
  const pr=done&&u<ck+.15?.9:1;at(960,250,pop((u-d*.35)/.35)*pr,0,()=>{box(-330,-90,660,180,50,done?'#8d99ae':'#ff1f3d',12);txt(done?'ĐÃ FOLLOW':'FOLLOW',done?-30:0,10,done?86:104,'#fff',{st:0});if(done)line([[245,5],[265,28],[300,-24]],'#fff',15)});
  const m=io((u-d*.5)/(d*.3));if(u>d*.4&&!sl)at(lerp(1700,1130,m),lerp(900,290,m),1.5*pr,0,()=>{c.beginPath();c.moveTo(0,0);c.lineTo(0,80);c.lineTo(20,62);c.lineTo(34,94);c.lineTo(50,86);c.lineTo(36,56);c.lineTo(62,54);c.closePath();fs_('#fff',7)})})}};
+// Later episodes bring their own scenes.js, evaluated here so it can use every drawing helper above.
+const X=EP==='.'?{}:eval(fs.readFileSync(EP+'/scenes.js','utf8'));Object.assign(SC,X.SC||{});
 function scene(i,t){const s=TL.scenes[i],k=s.lines.map(l=>[l[0]-s.start,l[1]]);c.save();c.beginPath();c.rect(VX,VY,VW,VH);c.clip();SC[s.id](t-s.start,s.end-s.start,k);c.restore()}
 // burned-in captions (vertical only): each narration line split into short chunks, timed by length
-const NUM=[['một nghìn chín trăm sáu mươi tư','1964'],['hai mươi tư giờ','24 giờ'],['bốn mươi tám giờ','48 giờ'],['bảy mươi hai giờ','72 giờ'],['mười bảy tuổi','17 tuổi'],['mười một ngày','11 ngày'],['ba giờ sáng','3 giờ sáng']];
-const CAPS=[];if(V){const L=JSON.parse(fs.readFileSync('script.json')),tm=TL.scenes.flatMap(s=>s.lines);L.forEach((l,i)=>{if(l.s==='title')return;
+const NUM=X.NUM||[['một nghìn chín trăm sáu mươi tư','1964'],['hai mươi tư giờ','24 giờ'],['bốn mươi tám giờ','48 giờ'],['bảy mươi hai giờ','72 giờ'],['mười bảy tuổi','17 tuổi'],['mười một ngày','11 ngày'],['ba giờ sáng','3 giờ sáng']];
+const CAPS=[];if(V){const L=JSON.parse(fs.readFileSync(EP+'/script.json')),tm=TL.scenes.flatMap(s=>s.lines);L.forEach((l,i)=>{if(l.s==='title')return;
  // number words stay glued together; split on punctuation, halve long phrases, merge tiny ones
  let x=l.t;for(const n of NUM)x=x.replace(n[0],n[0].replace(/ /g,'_'));
  let ps=x.match(/[^,.:!?]+[,.:!?]*/g).map(p=>p.trim()).filter(Boolean).flatMap(p=>{const w=p.split(' ');if(w.length<=8)return[p];const h=Math.ceil(w.length/2);return[w.slice(0,h).join(' '),w.slice(h).join(' ')]});
- const cnt=p=>p.split(' ').length;for(let q=0;q<ps.length-1;)if(cnt(ps[q])+cnt(ps[q+1])<=8&&Math.min(cnt(ps[q]),cnt(ps[q+1]))<=3)ps.splice(q,2,ps[q]+' '+ps[q+1]);else q++;
+ const cnt=p=>p.split(' ').length;for(let q=0;q<ps.length-1;)if(!(X.hardStops&&/[.!?]$/.test(ps[q]))&&cnt(ps[q])+cnt(ps[q+1])<=8&&Math.min(cnt(ps[q]),cnt(ps[q+1]))<=3)ps.splice(q,2,ps[q]+' '+ps[q+1]);else q++;
  const tot=ps.join('').length;let a=tm[i][0];ps.forEach((p,q)=>{const b=a+tm[i][1]*p.length/tot;let o=p;for(const n of NUM)o=o.replace(n[0].replace(/ /g,'_'),n[1]);
   CAPS.push([a,q===ps.length-1?b+.25:b,o.replace(/[,.:]$/,'')]);a=b})})}
 function caption(t){const p=CAPS.find(p=>t>=p[0]&&t<p[1]);if(!p)return;c.font='800 78px Baloo';let ls=[p[2]];if(c.measureText(p[2]).width>880){const w=p[2].split(' ');let best=1e9;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),m=Math.max(c.measureText(a).width,c.measureText(b).width);if(m<best){best=m;ls=[a,b]}}}
  at(960,1205,.9+.1*ease((t-p[0])/.12),0,()=>ls.forEach((l,i)=>txt(l,0,(i-(ls.length-1)/2)*92,78,'#fff',{st:22})))}
 function frame(t){now=t;let i=TL.scenes.findLastIndex(s=>t>=s.start);if(i<0)i=0;const q=(t-TL.scenes[i].start)/.3;c.setTransform(1,0,0,1,-VX,-VY);c.globalAlpha=1;
- if(i&&q<1&&!['car','sub'].includes(TL.scenes[i].id)){const e=io(q);at(-e*VW,0,1,0,()=>scene(i-1,TL.scenes[i].start-.001+q*.0));at(VW-e*VW,0,1,0,()=>scene(i,t))}else scene(i,t);
+ if(i&&q<1&&!(X.cuts||['car','sub']).includes(TL.scenes[i].id)){const e=io(q);at(-e*VW,0,1,0,()=>scene(i-1,TL.scenes[i].start-.001+q*.0));at(VW-e*VW,0,1,0,()=>scene(i,t))}else scene(i,t);
  if(V)caption(t);
  const f=cl((TL.total-t)/.6);if(f<1){c.fillStyle=`rgba(0,0,0,${1-f})`;c.fillRect(VX,VY,VW,VH)}}
 // TikTok cover: VERTICAL=1 node render.js cover out.png  (everything important sits in the central 3:4 area the profile grid shows)
@@ -210,7 +212,7 @@ function cover(){now=1.3;c.setTransform(1,0,0,1,-VX,-VY);rays(960,900,'#5a2ca0',
  at(960,105,1,-.03,()=>txt('KHÔNG NGỦ',0,0,166,'#fff',{st:40}));
  at(960,290,1,-.03,()=>txt('11 NGÀY?',0,0,226,'#ffca3a',{st:50}));
 }
-(async()=>{const[,,m,a,b,o]=process.argv;if(m==='cover'){cover();fs.writeFileSync(a,cv.toBuffer('image/png'));return}
+(async()=>{const[,,m,a,b,o]=process.argv;if(m==='cover'){(X.cover||cover)();fs.writeFileSync(a,cv.toBuffer('image/png'));return}
  if(m==='caps'){CAPS.forEach(p=>console.log(p[0].toFixed(2),p[2]));return}
  if(m==='still'){frame(+a);fs.writeFileSync(b,cv.toBuffer('image/png'));return}
  if(m==='sheet'){ // contact sheet: node render.js sheet t1,t2,... out.png
