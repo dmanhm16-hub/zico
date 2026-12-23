@@ -23,6 +23,8 @@ NAMES = {
     "Begin": ("b\u026a\u0261\u02c8\u026an", "b\u02c8e\u026a\u0261\u026an"),
     "Menachem": ("m\u02c8\u025bn\u00e6\u0283\u0259m", "m\u0259n\u02c8\u0251\u02d0k\u0259m"),
     "Anwar": ("\u02c8\u00e6nw\u0254\u02d0\u0279", "\u02c8\u0251\u02d0nw\u0251\u02d0\u0279"),
+    "Calouste": ("k\u02c8\u00e6la\u028ast", "k\u0259l\u02c8u\u02d0st"),
+    "Gulbenkian": ("\u0261\u028clb\u02c8", "\u0261\u028alb\u02c8"),
 }
 def say(text):
     names = [n for n in NAMES if n in text]

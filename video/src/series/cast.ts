@@ -79,6 +79,13 @@ export const PEOPLE: Record<string, Ch> = {
   egySoldier: { hair: "short", hairColor: "#2a2018", facial: "moustache", hat: "helmet", hatColor: "#a08a58", outfit: uniform("#a8915e", "#3a3428") },
   idfSoldier: { hair: "short", hairColor: "#4a3a2a", hat: "helmet", hatColor: "#4a5a3a", outfit: uniform("#5f6b45", "#3a3428") },
   palestinian: { hair: "none", hat: "ghutra", facial: "moustache", hairColor: "#3a3a3e", outfit: suit("#5a5248", "#8a7a5a") },
+  gulbenkian: { hair: "sides", hairColor: "#6a645e", facial: "walrus", outfit: { ...suit("#26242c", "#d9b24a"), db: true } },
+  gulbPencil: { hair: "sides", hairColor: "#6a645e", facial: "walrus", outfit: { ...suit("#26242c", "#d9b24a"), db: true }, prop: "pencil" },
+  gulbOld: { hair: "sides", hairColor: "#e8e4dc", facial: "walrus", outfit: { ...suit("#26242c", "#d9b24a"), db: true } },
+  german: { hair: "short", hairColor: "#c9a45a", facial: "big", outfit: suit("#4a4a3a", "#1a1a1e") },
+  usOil: { hair: "side", hairColor: "#8a5a2a", glasses: true, outfit: suit("#6a5a44", "#2a3f7a") },
+  socal: { hair: "short", hairColor: "#c9a45a", facial: "moustache", hat: "cowboy", hatColor: "#8a6a42", outfit: suit("#8a6e4a", "#2a3f7a") },
+  usOil2: { hair: "short", hairColor: "#c8c2b8", facial: "moustache", hat: "tophat", hatColor: "#3a2e26", outfit: suit("#5a4436", "#c8322c") },
   // types
   officer: { hair: "short", hairColor: "#2a2420", facial: "moustache", hat: "cap", hatColor: "#3a4a3a", outfit: uniform("#4a5a3a") },
   officer2: { hair: "short", hairColor: "#4a3a2a", hat: "cap", hatColor: "#3a4a3a", outfit: uniform("#3f4f36") },

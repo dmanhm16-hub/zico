@@ -96,7 +96,49 @@ const STAGE9 = (ax: number, bx: number): Record<string, Preset> => ({
   two: { k: [P([0.3, 1.0, 6.7], [0, 1.4, -0.1], 42, 2), P([0.1, 1.05, 6.0], [0, 1.4, -0.1], 41, 0)], focus: [0, 1.35, -0.1], blur: 1.2 },
   closeR: { k: [P([bx - 0.7, 1.1, 3.6], [bx, 1.35, -0.2], 40, 5), P([bx - 0.45, 1.15, 3.1], [bx, 1.38, -0.2], 38, 3)], focus: [bx, 1.45, -0.2], blur: 2.0 },
 });
-export type StageP = { a: Act; b?: Act; wall?: string; floor?: string; light?: string; glyph?: { ch: string; at: number; sink?: [number, number]; color?: string }; stamp?: StampP; cams?: CamCuts };
+export type StageP = { a: Act; b?: Act; wall?: string; floor?: string; light?: string; glyph?: { ch: string; at: number; sink?: [number, number]; color?: string }; stamp?: StampP; cams?: CamCuts;
+  /** 9:16: framed paintings on the wall */ gallery?: boolean;
+  /** 9:16: a pie on a round table in front; the small slice lifts out at this time */ pie?: number };
+/** a pie with one eighteen-degree slice (five per cent) that lifts out */
+const Pie: React.FC<{ u: number; at: number }> = ({ u, at }) => {
+  const k = ease((u - at) / 0.6), five = Math.PI / 10, mid = five / 2;
+  const slab = (r: number, h: number, y: number, c: string, a0: number, arc: number) => <M key={`${r}${y}${a0}`} g={cylG(r, r, h, 48, false, a0, arc)} c={c} p={[0, y, 0]} side={THREE.DoubleSide} />;
+  const part = (a0: number, arc: number) => (
+    <>
+      {slab(0.64, 0.17, 0.085, "#8a3a1c", a0, arc)}
+      {slab(0.67, 0.05, 0.19, "#d99a4a", a0, arc)}
+    </>
+  );
+  return (
+    <group position={[0, 0, 1.0]} scale={0.74}>
+      <M g={cylG(0.86, 0.86, 0.07, 40)} c="#5a3a26" tex="wood" p={[0, 0.62, 0]} />
+      <M g={cylG(0.1, 0.16, 0.6, 16)} c="#4a2f20" tex="wood" p={[0, 0.3, 0]} />
+            {/* tipped toward the viewer, so the cut shows */}
+      <group position={[0, 1.0, 0]} rotation={[0.62, 0, 0]}>
+        <M g={cylG(0.74, 0.7, 0.03, 40)} c="#d8d2c8" p={[0, -0.02, 0]} />
+        <M g={boxG(0.5, 0.36, 0.3)} c="#3a2618" tex="wood" p={[0, -0.22, -0.12]} />
+        <group rotation={[0, -mid, 0]}>
+        {part(five, Math.PI * 2 - five)}
+        <group position={[Math.sin(mid) * 0.24 * k, 0.3 * k + 0.02 * k * Math.sin(u * 3), Math.cos(mid) * 0.24 * k]}>{part(0, five)}</group>
+        {Array.from({ length: 9 }, (_, i) => { const a = five + 0.35 + (i * (Math.PI * 2 - five - 0.7)) / 8; return <M key={i} g={sphG(0.07, 12)} c="#b3141a" p={[Math.sin(a) * 0.44, 0.22, Math.cos(a) * 0.44]} />; })}
+        </group>
+      </group>
+      <pointLight position={[0, 1.7, 0.9]} color="#ffd9a0" intensity={3.5} distance={2.6} decay={2} />
+    </group>
+  );
+};
+const ART: [number, number, number, number, string[]][] = [
+  [-1.15, 2.75, 1.0, 1.25, ["#2c3f6e", "#c8763a", "#e8c070"]], [0.1, 3.35, 1.1, 0.8, ["#7a9ac0", "#4a6a3a", "#2e3a26"]], [1.3, 2.7, 0.95, 1.3, ["#5a2a2a", "#d9b24a", "#1c1a1e"]],
+];
+const Painting: React.FC<{ a: (typeof ART)[number] }> = ({ a: [x, y, w, h, c] }) => (
+  <group position={[x, y, -2.26]}>
+    <M g={boxG(w + 0.16, h + 0.16, 0.06)} c="#c89a3a" />
+    <M g={boxG(w, h, 0.02)} c={c[0]} p={[0, 0, 0.04]} />
+    <M g={boxG(w, h * 0.42, 0.02)} c={c[2]} p={[0, -h * 0.29, 0.045]} />
+    <mesh geometry={sphG(Math.min(w, h) * 0.24, 24)} material={coreMat(c[1], 0.9)} position={[w * 0.12, h * 0.1, 0.05]} scale={[1, 1, 0.05]} userData={{ outline: false }} />
+    <pointLight position={[0, h * 0.7, 0.7]} color="#ffe0b0" intensity={2.4} distance={2.2} decay={2} />
+  </group>
+);
 export const stage = (p: StageP, tall = false) => (u: number, t: number, reg: Reg, dur: number): SceneOut => {
   const hits = p.stamp ? [p.stamp.at + 0.05] : [];
   const ax = tall ? (p.b ? -0.55 : 0) : -0.3, bx = tall ? 0.62 : 1.5;
@@ -118,11 +160,13 @@ export const stage = (p: StageP, tall = false) => (u: number, t: number, reg: Re
         <M g={boxG(16, 7, 0.2)} c={p.wall ?? "#4a1c20"} tex="plaster" p={[0, 3.5, -2.4]} />
         <pointLight position={[-0.2, 3.6, 1.4]} color={light} intensity={22} distance={8} decay={2} castShadow />
         <Shafts from={[-0.3, 5.2, -0.8]} to={[-0.3, 0.1, -1.0]} w={2.6} color={light} op={0.1} n={3} />
+        {p.gallery ? ART.map((a, i) => <Painting key={i} a={a} />) : null}
+        {p.pie !== undefined ? <Pie u={u} at={p.pie} /> : null}
         {g && !p.b ? (
           <>
             {/* 9:16: the glyph hangs above the head instead of beside it */}
             <pointLight position={tall ? [0, 2.9, -0.6] : [1.5, 1.6, -0.6]} color={g.color ?? "#f2c23a"} intensity={gk * 5} distance={4} decay={2} />
-            <Glyph ch={g.ch} p={[tall ? 0 : 1.5, (tall ? mix(3.0, 2.7, sink) : mix(1.55, 0.95, sink)) + 0.05 * Math.sin(u * 2.2), -1.0]} h={tall ? 1.6 : 2.3} k={gk} color={g.color} rot={mix(-0.1, 0.32, sink) + 0.05 * Math.sin(u * 1.6)} />
+            <Glyph ch={g.ch} p={[tall ? 0 : 1.5, (tall ? mix(3.0, 2.7, sink) : mix(1.55, 0.95, sink)) + 0.05 * Math.sin(u * 2.2), -1.0]} h={tall ? (g.ch.length > 1 ? 1.2 : 1.6) : 2.3} k={gk} color={g.color} rot={mix(-0.1, 0.32, sink) + 0.05 * Math.sin(u * 1.6)} />
           </>
         ) : null}
         {Bc ? (

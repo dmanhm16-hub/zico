@@ -655,9 +655,9 @@ Object.assign(CAST, CAST3);
 export const Glyph: React.FC<{ ch: string; p: V3; h: number; k: number; rot?: number; color?: string }> = ({ ch, p, h, k, rot = 0, color = "#f2c23a" }) =>
   k <= 0 ? null : (
     <mesh position={p} rotation={[0, 0, rot]} scale={Math.max(0.001, k)} userData={{ outline: false }}>
-      <planeGeometry args={[h * 0.75, h]} />
+      <planeGeometry args={[h * 0.75 * (ch.length > 1 ? ch.length : 1), h]} />
       <meshBasicMaterial
-        map={canvasTex(`glyph${ch}${color}`, 384, 512, (g, w, hh) => {
+        map={canvasTex(`glyph${ch}${color}`, 384 * ch.length, 512, (g, w, hh) => {
           g.font = `700 470px Georgia, "Times New Roman", serif`;
           g.textAlign = "center";
           g.textBaseline = "middle";
