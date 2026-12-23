@@ -1,0 +1,258 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch tiếng Việt    W: Z=Cừu M=Cú N=người dẫn
+@music dark
+@bg c01
+N||今年の秋。ネット中が、ある{生配信}に\nくぎづけになりました||Mùa thu năm nay, cả mạng xã hội dán mắt vào một buổi livestream.
+@bg c02
+N||短時間睡眠をうたう人物の、\n{1週間}にわたる{24時間生配信}||Một người quảng bá việc ngủ rất ít, phát sóng 24/24 suốt một tuần.
+N||「本当に、{寝なくても平気}なのか？」||“Thật sự không ngủ mà vẫn ổn sao?”
+@bg c03
+@fx count
+N||関連動画は、5251本。再生回数は、\n合計およそ{9.7億回}|関連動画は、五千二百五十一本。再生回数は、合計およそ、9.7億回。|5.251 video liên quan, tổng cộng khoảng 970 triệu lượt xem.
+@fx award
+N||「{ショートスリーパー}」は、\nYouTube流行語大賞に選ばれました|ショートスリーパーは、ユーチューブ流行語大賞に選ばれました。|“Short sleeper” đoạt giải Từ khóa YouTube của năm.
+@bg c04
+@fx years
+N||もし、1日の睡眠を{4時間}けずれたら。\n50年で、{8年分以上}の時間が手に入ります|もし、一日の睡眠を四時間けずれたら。五十年で、八年分以上の時間が手に入ります。|Nếu mỗi ngày bớt ngủ 4 tiếng, sau 50 năm bạn có thêm hơn 8 năm.
+@fx
+N||でも、その代わりに。\n私たちは、{何を失う}のでしょうか||Nhưng đổi lại, ta sẽ mất đi điều gì?
+@music title
+@title c05
+@music comedy
+@bg a1
+Z|happy|というわけで！ボクも今日から\n{ショートスリーパー}になるのだ！||Thế nên! Từ hôm nay tớ cũng sẽ thành short sleeper!
+M|stern|はい、ストップ。{ヒツジ}が\n寝なくて、どうするの||Dừng ngay. Cừu mà không ngủ thì còn ra gì?
+Z||ヒツジは{数えられる側}なのだ。\n寝てるヒマなんて、ないのだ！|ヒツジは、数えられる側なのだ。寝てるヒマなんて、ないのだ！|Cừu là bên được đếm cơ mà. Làm gì có thời gian ngủ!
+M|happy|ふふ。じゃあ今日は、寝ないと\n本当はどうなるのか、{6つの章}で見ていきましょう|ふふ。じゃあ今日は、寝ないと本当はどうなるのか、むっつの章で、見ていきましょう。|Hì hì. Vậy hôm nay cùng xem 6 chương: không ngủ thì thật ra sẽ thế nào.
+M|point|とくに{第3章}は、知らないと怖い話。\n最後に{今夜からできる5つの習慣}も紹介するわ|とくに第三章は、知らないと怖い話。最後に、今夜からできる、いつつの習慣も紹介するわ。|Đặc biệt chương 3 khá đáng sợ. Cuối video có 5 thói quen làm được ngay tối nay.
+Z|happy|{寝落ち}せずに、最後まで見るのだ！||Xem đến hết, không được ngủ gật nhé!
+@chapter 1|ショートスリーパーの正体|a2
+@music comedy
+@bg a3
+M||2009年。アメリカの研究チームが、\nある{親子}について発表したの|二千九年。アメリカの研究チームが、ある親子について発表したの。|Năm 2009, một nhóm nghiên cứu Mỹ công bố về hai mẹ con nọ.
+M||短い睡眠でも、昼間は{元気に過ごせる}\nという、珍しい親子よ||Hai mẹ con hiếm có: ngủ ít mà ban ngày vẫn khỏe khoắn.
+Z|happy|うらやましいのだ！\n{理想の体}なのだ！||Ghen tị quá! Cơ thể trong mơ!
+@bg a2
+@fx gene
+M|point|調べてみると、{DEC2}という遺伝子に\nとても珍しい{変異}が見つかった|調べてみると、デックツーという遺伝子に、とても珍しい、へんいが見つかった。|Kiểm tra thì thấy một đột biến rất hiếm ở gen DEC2.
+M||つまり本物は、努力じゃなくて{生まれつき}||Tức là người thật sự ngủ ít là do bẩm sinh, không phải nhờ nỗ lực.
+@fx bars
+Z||それで、その人たちは何時間寝てるのだ？\n{3時間}？ {2時間}？||Thế họ ngủ mấy tiếng? 3 tiếng? 2 tiếng?
+@sfx reveal
+M||平均で、{約6.25時間}|平均で、約、6.25時間。|Trung bình khoảng 6,25 tiếng.
+Z|shock|……{ふつうに寝てる}のだ！？|えっ。ふつうに寝てるのだ！？|…Ngủ bình thường mà!?
+M|happy|そう。{本物}でも、\n6時間くらいは寝ていたのよ||Đúng vậy. Người “thật” cũng ngủ khoảng 6 tiếng.
+@fx
+@bg a6
+M||しかも、睡眠研究の第一人者、\n{柳沢正史}教授によると…|しかも、睡眠研究の第一人者、柳沢、まさし教授によると。|Hơn nữa, theo GS Yanagisawa Masashi, chuyên gia đầu ngành về giấc ngủ…
+@fx p99
+M|stern|自称ショートスリーパーの\n{99％以上}は、ただの{寝不足}|自称ショートスリーパーの、きゅうじゅうきゅうパーセント以上は、ただの寝不足。|…hơn 99% người tự nhận ngủ ít thật ra chỉ là thiếu ngủ.
+Z|shock|きゅ、{99パーセント}！？|きゅ、きゅうじゅうきゅうパーセント！？|99 phần trăm!?
+@fx
+@bg a4
+Z||でも、{ナポレオン}は3時間しか\n寝なかったって聞いたのだ！||Nhưng nghe nói Napoléon chỉ ngủ 3 tiếng thôi mà!
+M||有名な話ね。でも記録には、\n{しょっちゅう居眠り}していた様子が残っているそうよ||Chuyện nổi tiếng đấy. Nhưng tư liệu cho thấy ông ấy hay ngủ gật.
+Z|sad|{寝てる}のだ……||Vẫn ngủ mà…
+@bg a5
+Z||じゃあ、{エジソン}はどうなのだ！？||Thế còn Edison!?
+M||およそ60時間、ほとんど寝ずに働いたあと、\n{30時間}眠り続けた、という逸話があるわ|およそ六十時間、ほとんど寝ずに働いたあと、三十時間、眠り続けた、という逸話があるわ。|Có giai thoại ông làm gần 60 tiếng không ngủ rồi ngủ liền 30 tiếng.
+Z|shock|{まとめ払い}なのだ！？|まとめ払いなのだ！？|Trả góp dồn một lần à!?
+@bg a1
+M||訓練でなれる、という{科学的な根拠}も\n見つかっていないの||Cũng chưa có bằng chứng khoa học nào là luyện tập sẽ thành được.
+Z|sad|じゃあ、もし{無理やり起き続けたら}……\n人間は、どうなるのだ？||Vậy nếu cố thức mãi… con người sẽ ra sao?
+@music
+M|scary|それを、{自分の体}で試した\n高校生がいたの||Có một học sinh cấp ba đã thử bằng chính cơ thể mình.
+@chapter 2|11日間、眠らなかった高校生|b3
+@music jazz
+@hide
+@bg b1
+N||1963年、12月。\nアメリカ、カリフォルニア州{サンディエゴ}|千九百六十三年、十二月。アメリカ、カリフォルニア州、サンディエゴ。|Tháng 12 năm 1963, San Diego, bang California, Mỹ.
+@bg b2
+N||17歳の高校生、{ランディ・ガードナー}は、\n友人たちと、科学コンテストの準備をしていました|17歳の高校生、ランディ・ガードナーは、友人たちと、科学コンテストの準備をしていました。|Randy Gardner, 17 tuổi, cùng bạn chuẩn bị cho cuộc thi khoa học.
+N||テーマは、「人は、{眠らないとどうなるのか}」||Đề tài: “Con người sẽ ra sao nếu không ngủ?”
+@bg b3
+@fx day 1
+N||12月28日。\n{眠らない実験}が、始まります|じゅうにがつ、にじゅうはちにち。眠らない実験が、始まります。|Ngày 28/12, thí nghiệm không ngủ bắt đầu.
+@bg b5
+@fx day 3
+N||{3日目}。吐き気と、\n{記憶の異変}が現れます|みっかめ。吐き気と、記憶の異変が現れます。|Ngày thứ 3: buồn nôn và trí nhớ bất thường.
+N||起きている時間が延びるほど、\nどんどん{怒りっぽく}なっていきました||Càng thức lâu, cậu càng dễ cáu gắt.
+@bg b4
+N||睡眠研究者の{ウィリアム・デメント}が合流。\n眠らせないために、一緒に{バスケットボール}をしました||Nhà nghiên cứu giấc ngủ William Dement đến, chơi bóng rổ để giữ cậu tỉnh.
+@bg b6
+@fx day 10
+N||{10日目}。ガードナーは、ピンボールで\n{研究者に勝った}といいます|十日目。ガードナーは、ピンボールで、研究者に勝ったといいます。|Ngày thứ 10, cậu còn thắng nhà nghiên cứu môn pinball.
+@show
+Z|happy|え、{元気そう}なのだ！||Ơ, trông vẫn khỏe mà!
+M|scary|そう見えるわよね。\nでも、本人は後にこう語っているの||Trông thì vậy. Nhưng sau này cậu ấy kể:
+@fx
+@hide
+@bg b5
+N||「まるで、{初期のアルツハイマー病}の\nようだった」|まるで、しょきの、アルツハイマー病のようだった。|“Cứ như giai đoạn đầu của Alzheimer vậy.”
+@bg b7
+@fx day 11
+@sfx flash
+N||1964年1月8日、午前2時。\n記録は、{264時間}。{丸11日間}でした|千九百六十四年、一月八日、午前二時。記録は、二百六十四時間。まる十一日間でした。|2 giờ sáng ngày 8/1/1964: kỷ lục 264 giờ, tròn 11 ngày.
+@fx
+@bg b8
+N||そのあと彼は、{14時間以上}、\n眠り続けました|そのあと彼は、十四時間以上、眠り続けました。|Sau đó cậu ngủ liền hơn 14 tiếng.
+@show
+Z|sad|無事でよかったのだ……||May mà không sao…
+@bg b9
+M||いまは、{ギネス世界記録}でも、\nこの記録は扱われていないわ||Hiện nay Guinness không còn công nhận kỷ lục này.
+M|stern|理由は、{健康に害がある}から||Lý do: có hại cho sức khỏe.
+@hide
+@bg b3
+@music dark
+N||そして、数十年後。彼は、\n{不眠症}に悩まされることになります||Và vài chục năm sau, ông mắc chứng mất ngủ.
+@show
+M||実験との関係は、{わかっていない}の。\nでも本人は、「{実験の報い}のようだ」と話しているわ||Chưa rõ có liên quan tới thí nghiệm hay không, nhưng ông nói nó “như quả báo”.
+Z|shock|ぜ、ぜったいに\n{マネしちゃダメ}なのだ！||T-tuyệt đối không được bắt chước!
+@chapter 3|静かに壊れていく脳|d2
+@music comedy
+@bg a1
+Z|happy|でもボクは徹夜なんてしないのだ。\n毎日{6時間}は寝てるのだ！||Nhưng tớ có thức trắng đâu, ngày nào cũng ngủ 6 tiếng mà!
+@music
+M|scary|ふふ。この章は、\n{そういう人}のための話よ|ふふ。この第三章は、そういう人のための話よ。|Hì. Chương này chính là dành cho những người như thế.
+@music tension
+@bg d1
+@fx groups
+M||2003年の実験。健康な大人48人を分けて、\n{14日間}、睡眠時間を管理したの|二千三年の実験。健康な大人、48人を分けて、十四日間、睡眠時間を管理したの。|Thí nghiệm năm 2003: 48 người lớn khỏe mạnh, kiểm soát giờ ngủ 14 ngày.
+M|point|{8時間}寝るグループ。\n{6時間}のグループ。{4時間}のグループ||Nhóm ngủ 8 tiếng, nhóm 6 tiếng, nhóm 4 tiếng.
+Z|happy|6時間なら、{余裕}なのだ！|6時間なら、余裕なのだ！|Nhóm 6 tiếng thì dư sức!
+@fx brain
+M||結果。6時間以下のグループは、\n日を追うごとに、{注意力が落ち続けた}|結果。六時間以下のグループは、日を追うごとに、注意力が落ち続けた。|Kết quả: nhóm từ 6 tiếng trở xuống, sự tập trung giảm dần mỗi ngày.
+@sfx don
+M|stern|2週間後には、最大で、\n{2日間徹夜}した人と同じレベル|二週間後には、最大で、ふつかかん徹夜した人と同じレベル。|Sau 2 tuần, tối đa ngang người thức trắng 2 ngày.
+Z|shock|{徹夜してない}のに、\n徹夜と同じなのだ！？||Không thức trắng mà như thức trắng á!?
+@fx
+@bg d5
+M|scary|でも、本当に怖いのは、{ここから}||Nhưng điều đáng sợ thật sự là từ đây.
+@fx aware
+M|scary|本人たちは、その低下に、\n{ほとんど気づいていなかった}の||Chính họ hầu như không nhận ra sự suy giảm đó.
+Z|sad|「自分は{大丈夫}」って……\n思ってたのだ？||Họ vẫn nghĩ “mình ổn” sao…?
+M||「寝なくても平気」と感じていても、\n{平気じゃないことに気づけない}だけかもしれない||Cảm thấy “không ngủ vẫn ổn” có khi chỉ là không nhận ra mình không ổn.
+@fx
+@bg d4
+M||別の研究では、{17時間から19時間}\n起き続けた人の成績は、テストによっては…|別の研究では、じゅうななじかんから、じゅうきゅうじかん、起き続けた人の成績は、テストによっては。|Nghiên cứu khác: người thức 17–19 tiếng, ở một số bài kiểm tra…
+@bg d6
+@fx alcohol
+M|stern|血中アルコール濃度{0.05％}の状態と、\n同じか、それより悪かった|血中アルコール濃度、れいてんれいごパーセントの状態と、同じか、それより悪かった。|…kết quả bằng hoặc kém hơn khi nồng độ cồn trong máu 0,05%.
+Z||それって、{どれくらい}なのだ？||Thế là cỡ nào?
+M|point|日本の{酒気帯び運転}の基準が、\n{0.03％}よ|日本の、しゅきおび運転の基準が、れいてんれいさんパーセントよ。|Mức phạt lái xe có cồn ở Nhật là 0,03%.
+Z|shock|朝7時に起きたら、{夜中の0時}には、\nもう17時間なのだ！|朝しちじに起きたら、よなかのれいじには、もう17時間なのだ！|Dậy lúc 7 giờ sáng thì nửa đêm đã là 17 tiếng rồi!
+M|stern|だから、眠いときの運転は、\n{絶対にしないで}||Vì vậy, tuyệt đối đừng lái xe khi buồn ngủ.
+@fx
+@hide
+@bg d2
+N||脳の明かりは、本人も気づかないうちに、\n{ひとつ、またひとつ}と、消えていくのです||Những ngọn đèn trong não cứ lần lượt tắt đi mà ta không hay.
+@chapter 4|眠っている間に、起きていること|f1
+@music dream
+@bg f1
+N||では、眠っている間。私たちの中では、\n{何が起きている}のでしょうか||Vậy trong lúc ngủ, điều gì diễn ra bên trong ta?
+@show
+@bg f2
+@fx cycle
+M|point|眠りには、2種類あるの。\n大脳を休める{ノンレム睡眠}と、夢を見る{レム睡眠}|眠りには、2種類あるの。大脳を休める、ノンレム睡眠と、夢を見る、レム睡眠。|Giấc ngủ có hai loại: non-REM để não nghỉ và REM để mơ.
+M||これを、{約90分}の周期で、\nひと晩に何度もくり返すの|これを、約90分の周期で、ひとばんに何度もくり返すの。|Chúng luân phiên theo chu kỳ khoảng 90 phút, lặp lại nhiều lần mỗi đêm.
+M||前半に多いのが、{深い眠り}。\n{成長ホルモン}が、さかんに出る時間よ||Nửa đầu đêm nhiều giấc ngủ sâu, lúc hormone tăng trưởng tiết mạnh.
+@fx
+@bg f4
+M|happy|そして後半は、{レム睡眠}が増える。\n{夢の時間}ね||Nửa sau tăng REM, thời gian của những giấc mơ.
+Z|happy|{空飛ぶクジラ}の夢、\n見たことあるのだ！||Tớ từng mơ thấy cá voi bay đấy!
+@bg f5
+M||このとき脳は、{記憶の整理}を\nしていると考えられているわ||Người ta cho rằng lúc này não đang sắp xếp ký ức.
+Z|sad|じゃあ、朝早く無理に起きると……\n{整理の時間}がへっちゃうのだ？|じゃあ、朝早く無理に起きると。整理の時間がへっちゃうのだ？|Vậy cố dậy sớm thì bị mất thời gian sắp xếp hả?
+M|happy|いいところに気づいたわね||Cậu tinh ý đấy.
+@bg f3
+M|point|そして、もうひとつ。\n眠りの間の、{脳のおそうじ}||Và thêm một điều: dọn dẹp não khi ngủ.
+@fx clean
+M||2013年の{マウスの研究}では、眠っている間、\n脳の細胞のすき間が、{約60％}広がっていたの|二千十三年の、マウスの研究では、眠っている間、脳の細胞のすきまが、約、ろくじゅっパーセント、広がっていたの。|Nghiên cứu trên chuột năm 2013: khi ngủ, khe giữa các tế bào não rộng thêm khoảng 60%.
+M||そこを液体が流れて、\nたまった{老廃物}を運び出していた||Chất lỏng chảy qua, cuốn đi chất thải tích tụ.
+Z|happy|夜中の{清掃チーム}なのだ！||Đội vệ sinh ca đêm!
+@fx wave
+M||人間でも、深い眠りの間、{約20秒ごと}に、\n脳へ{液体の波}が流れこむことがわかっているわ|人間でも、深い眠りの間、約、にじゅうびょうごとに、脳へ液体の波が流れこむことがわかっているわ。|Ở người, khi ngủ sâu, cứ khoảng 20 giây lại có một đợt sóng dịch chảy vào não.
+@fx
+@bg f6
+M||体を守る力にも、関係がある。164人の鼻に\n{風邪のウイルス}を入れた実験では…|体を守る力にも、関係がある。ひゃくろくじゅうよにんの鼻に、風邪のウイルスを入れた実験では。|Cả sức đề kháng nữa. Thí nghiệm đưa virus cảm vào mũi 164 người…
+@fx cold
+M|stern|睡眠6時間未満の人は、7時間より長く寝た人より\n{4.2倍}、風邪をひきやすかった|睡眠、六時間未満の人は、七時間より長く寝た人より、4.2倍、風邪をひきやすかった。|…người ngủ dưới 6 tiếng dễ bị cảm gấp 4,2 lần người ngủ trên 7 tiếng.
+Z|shock|{4倍}も違うのだ！？|4倍も違うのだ！？|Khác nhau tận 4 lần!?
+@fx
+@hide
+@bg f1
+N||眠りは、{何もしていない時間}ではありません||Giấc ngủ không phải khoảng thời gian vô ích.
+N||脳と体が、{明日の自分}を\nつくっている時間なのです||Đó là lúc não và cơ thể tạo ra con người ngày mai của bạn.
+@chapter 5|世界でいちばん、眠らない国|g1
+@music city
+@bg g1
+N||その大切な眠りが、\n{世界でもっとも短い国のひとつ}があります||Có một quốc gia thuộc nhóm ngủ ít nhất thế giới.
+@show
+@bg g2
+Z|sad|も、もしかして……||C-chẳng lẽ…
+@fx rank
+@sfx don
+M|stern|{日本}よ。2021年のOECDの調査では、\n33か国の中で、{もっとも短かった}|日本よ。二千二十一年の、オーイーシーディーの調査では、さんじゅうさんかこくの中で、もっとも短かった。|Nhật Bản. Khảo sát OECD 2021: ngắn nhất trong 33 nước.
+@fx
+@bg g3
+Z|sad|たしかに、電車で寝てる人、\n{いっぱいいる}のだ……||Đúng là trên tàu nhiều người ngủ thật…
+@bg g5
+M||2016年、ある研究機関が、\n{睡眠不足による経済損失}を試算したの|二千十六年、ある研究機関が、睡眠不足による経済損失を試算したの。|Năm 2016, một viện nghiên cứu ước tính thiệt hại kinh tế do thiếu ngủ.
+@bg g4
+@fx gdp
+M|point|日本は、年間、最大{1380億ドル}。\nGDPの、最大{2.92％}|日本は、年間、最大、せんさんびゃくはちじゅうおくドル。ジーディーピーの、最大、2.92パーセント。|Nhật Bản: tối đa 138 tỷ USD mỗi năm, tối đa 2,92% GDP.
+M||調べた5か国の中で、\n{いちばん大きい割合}だったわ|調べたごかこくの中で、いちばん大きい割合だったわ。|Tỷ lệ lớn nhất trong 5 nước được khảo sát.
+Z|shock|寝ないでがんばってるのに、\n{損してる}のだ！？||Cố không ngủ để làm mà lại lỗ à!?
+@fx
+@bg d3
+M||「{寝る間も惜しんで}」は、\nもう、ほめ言葉じゃないのかもしれないわね|ねるまもおしんで、は、もう、ほめ言葉じゃないのかもしれないわね。|“Quên ăn quên ngủ” có lẽ không còn là lời khen nữa.
+@chapter 6|今夜からできる、5つの習慣|h5
+@music bright
+@bg a1
+Z||先生！どうすれば\n{ぐっすり眠れる}のだ？||Cô ơi! Làm sao để ngủ ngon?
+M|happy|厚生労働省の「睡眠ガイド2023」などから、\n{5つ}紹介するわ|厚生労働省の、睡眠ガイド2023などから、いつつ、紹介するわ。|Từ “Hướng dẫn giấc ngủ 2023” của Bộ Y tế Nhật và các nguồn khác, đây là 5 cách.
+@bg h1
+@fx tip 1|朝の光を浴びる
+M|point|ひとつめ。{朝の光}を浴びる。\n{体内時計}がリセットされて、リズムが整うの||Một: đón ánh nắng sáng để đặt lại đồng hồ sinh học.
+@bg h2
+@fx tip 2|カフェインは1日400mgまで
+M||ふたつめ。カフェインは、{1日400ミリグラム}まで。\nコーヒーなら、4杯くらいが目安|ふたつめ。カフェインは、いちにち、400ミリグラムまで。コーヒーなら、よんはいくらいが目安。|Hai: caffeine tối đa 400 mg/ngày, khoảng 4 tách cà phê.
+Z||{夕方からの一杯}も、\nひかえめにするのだ|夕方からのいっぱいも、ひかえめにするのだ。|Buổi chiều tối cũng nên bớt lại.
+@bg h3
+@fx tip 3|寝酒をしない
+M|stern|みっつめ。{寝酒}をしない。\n夜中に目が覚めやすくなって、{休んだ感じ}が減ってしまう|みっつめ。寝酒をしない。よなかに目が覚めやすくなって、休んだ感じが減ってしまう。|Ba: không uống rượu để dễ ngủ. Dễ tỉnh giữa đêm và bớt cảm giác được nghỉ.
+Z|stern|大人のみんな、{聞いてる}のだ？||Người lớn nghe rõ chưa nào?
+@bg h4
+@fx tip 4|昼寝は、短く
+M|happy|よっつめ。どうしても眠い日は、{短い昼寝}。\nNASAの研究では、{約26分}の仮眠で…|よっつめ。どうしても眠い日は、短い昼寝。NASAの研究では、約26分の仮眠で。|Bốn: ngày quá buồn ngủ thì chợp mắt ngắn. Nghiên cứu của NASA: ngủ khoảng 26 phút…
+M||パイロットの{注意力}や{作業の成績}が、\nよくなったの。でも、{長すぎる昼寝}は逆効果よ||…giúp phi công tỉnh táo và làm việc tốt hơn. Nhưng ngủ trưa quá dài thì phản tác dụng.
+@bg h5
+@fx tip 5|寝る1〜2時間前から、暗く
+M|point|いつつめ。寝る{1、2時間前}から、\n明かりを落として、{スマホを置く}|いつつめ。寝る、一時間か、二時間前から、あかりを落として、スマホを置く。|Năm: 1–2 tiếng trước khi ngủ, giảm đèn và cất điện thoại.
+Z|sad|そ、それが{いちばん難しい}のだ……||C-cái đó khó nhất…
+M|happy|この動画を見終わったら、\n{そのまま置いて}寝ましょ||Xem xong video này thì đặt máy xuống rồi ngủ luôn nhé.
+@fx
+@bg h6
+M||それでも疲れが取れない、昼間の眠気が強い。\nそんなときは、{病院に相談}して|それでも疲れが取れない、昼間の眠気が強い。そんなときは、病院に相談して。|Nếu vẫn mệt hoặc ban ngày quá buồn ngủ, hãy đi khám.
+M||{睡眠時無呼吸}などの病気が、\n隠れていることもあるの|睡眠時無呼吸などの病気が、隠れていることもあるの。|Có thể ẩn chứa bệnh như ngưng thở khi ngủ.
+@bg a1
+@fx check
+M|point|最後に、{睡眠不足チェック}！||Cuối cùng, kiểm tra thiếu ngủ!
+M||休みの日に、いつもより{長く寝てしまう}||Ngày nghỉ ngủ dài hơn bình thường.
+M||{昼間に眠くなる}||Buồn ngủ ban ngày.
+M||寝ても、{疲れが残る}||Ngủ rồi vẫn mệt.
+Z|shock|ぜ、{全部}なのだ……||D-dính cả ba…
+M|happy|みんなは何個あてはまった？\n{コメント}で教えてね|みんなは、何個、当てはまった？コメントで教えてね。|Còn các bạn dính mấy cái? Bình luận nhé.
+@fx
+@hide
+@music ending
+@bg z1
+N||大人の睡眠は、{6時間以上}が目安。\n必要な長さには、個人差もあります|大人の睡眠は、六時間以上が目安。必要な長さには、個人差もあります。|Người lớn nên ngủ từ 6 tiếng trở lên, nhu cầu mỗi người có khác nhau.
+N||眠ることは、人生の{3分の1}を\n失うことではありません||Ngủ không phải là đánh mất một phần ba cuộc đời.
+@bg z2
+N||残りの{3分の2}を、\n{自分らしく生きる}ための時間です||Đó là thời gian để sống trọn vẹn hai phần ba còn lại.
+@show
+@bg z3
+Z||……先生。ボク、今日は\n{ちゃんと寝る}のだ|先生。ボク、今日は、ちゃんと寝るのだ。|…Cô ơi, tối nay tớ sẽ ngủ đàng hoàng.
+M|happy|ええ。{ヒツジ}でも数えながら、\nおやすみなさい||Ừ. Vừa đếm cừu vừa ngủ nhé, chúc ngủ ngon.
+Z|sleep|ヒツジが1匹……ヒツジが……\n{ボク}が、1匹……ぐぅ……|ヒツジが、いっぴき。ヒツジが。ボクが、いっぴき。ぐぅ。|Một con cừu… hai… tớ là… một con… khò…
+@end z1
