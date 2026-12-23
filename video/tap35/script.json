@@ -1,0 +1,17 @@
+[
+{"s": "beat", "t": "Trái tim của Tí đập khoảng 100 nghìn lần mỗi ngày. Không nghỉ phép.", "fx": [["heart", 0.2], ["heart", 0.5], ["heart", 0.8]]},
+{"s": "skip", "t": "Rồi hôm nay, nó hụt một nhịp.", "gap": 0.6, "fx": [["heart", 0.3], ["thud", 0.8]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu tim bạn ngừng một nhịp?", "gap": 0.8, "fx": [["heart", 0.8]]},
+{"s": "feel", "t": "Bạn thấy hẫng một cái trong ngực. Rồi, một cú đập thật mạnh.", "fx": [["heart", 0.3], ["boom", 0.7]]},
+{"s": "why", "t": "Thật ra tim không hề quên. Nó lỡ đập sớm, nên phải chờ một chút để vào nhịp lại.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "why2", "t": "Trong lúc chờ, máu dồn về nhiều hơn. Nên cú sau mới mạnh như vậy.", "gap": 0.6, "fx": [["boom", 0.6]]},
+{"s": "common", "t": "Chuyện này rất phổ biến. Với người có tim khỏe, thường là vô hại.", "fx": [["ding", 0.5]]},
+{"s": "cause", "t": "Hay gặp khi uống nhiều cà phê, thiếu ngủ, căng thẳng. Hoặc, thấy crush.", "gap": 0.6, "fx": [["slurp", 0.3], ["pop", 0.5], ["alarm", 0.7]]},
+{"s": "real", "t": "Nhưng tim ngừng hẳn thì khác. Chỉ trong vài giây, người ta bất tỉnh.", "fx": [["alarm", 0.5]]},
+{"s": "real2", "t": "Và chỉ sau vài phút, não bắt đầu tổn thương.", "gap": 0.5, "fx": [["tick", 0.3], ["tick", 0.5], ["tick", 0.7]]},
+{"s": "cpr", "t": "Lúc đó, hãy gọi 115. Rồi ép mạnh và nhanh, ở giữa ngực.", "fx": [["alarm", 0.4]]},
+{"s": "cpr2", "t": "Khoảng 100 tới 120 lần mỗi phút, cho tới khi có người tới giúp.", "gap": 0.5, "fx": [["thud", 0.3], ["thud", 0.5], ["thud", 0.7]]},
+{"s": "see", "t": "Còn nếu tim hụt nhịp thường xuyên, kèm chóng mặt, khó thở, hay đau ngực, thì đi khám ngay.", "fx": [["ding", 0.6]]},
+{"s": "end", "t": "Tim bạn vừa đập thêm vài chục cái khi xem video này. Cảm ơn nó đi.", "gap": 0.7, "fx": [["heart", 0.4], ["win", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

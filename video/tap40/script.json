@@ -1,0 +1,17 @@
+[
+{"s": "vow", "t": "Năm mới, Tí thề. Từ nay, tôi nói thật một trăm phần trăm.", "fx": [["ding", 0.5]]},
+{"s": "vow2", "t": "Em mặc cái này có mập không? Có.", "gap": 0.6, "fx": [["heart", 0.3], ["thud", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn luôn nói thật 100 phần trăm?", "gap": 0.8, "fx": [["boom", 0.7]]},
+{"s": "avg", "t": "Theo một nghiên cứu, người ta nói dối trung bình khoảng 1 đến 2 lần mỗi ngày.", "fx": [["ding", 0.5]]},
+{"s": "avg2", "t": "Một nghiên cứu khác thấy, trong 10 phút nói chuyện, 60 phần trăm người đã nói dối ít nhất một lần.", "gap": 0.6, "fx": [["pop", 0.4], ["pop", 0.7]]},
+{"s": "boss", "t": "Sếp hỏi, em thấy ý tưởng của anh sao? Tí nói, dở ạ.", "fx": [["horn", 0.6]]},
+{"s": "job", "t": "Tí có rất nhiều thời gian rảnh, từ hôm đó.", "gap": 0.6, "fx": [["thud", 0.5]]},
+{"s": "mom", "t": "Món này ngon không con? Dạ, mặn. Tối nay Tí ăn mì gói.", "fx": [["boing", 0.6]]},
+{"s": "friend", "t": "Sao mày tới trễ? Tại tao chưa ra khỏi giường, lúc tao nói tới rồi.", "gap": 0.6, "fx": [["sad", 0.7]]},
+{"s": "white", "t": "Hóa ra nhiều lời nói dối nhỏ, là để người khác vui. Người ta gọi đó là nói dối vô hại.", "fx": [["ding", 0.5]]},
+{"s": "good", "t": "Nhưng nói thật cũng có cái lợi. Tí không cần nhớ, mình đã bịa cái gì.", "gap": 0.6, "fx": [["win", 0.6]]},
+{"s": "trust", "t": "Và khi Tí khen ai, người đó biết, là khen thật.", "gap": 0.5, "fx": [["heart", 0.6]]},
+{"s": "fix", "t": "Bí quyết là, nói thật, nhưng nói tử tế. Thay vì, dở quá, hãy nói, chỗ này có thể tốt hơn.", "fx": [["ding", 0.5]]},
+{"s": "end", "t": "Còn câu, em có mập không? Thì, chạy đi.", "gap": 0.7, "fx": [["laugh", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

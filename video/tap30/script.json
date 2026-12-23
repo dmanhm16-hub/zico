@@ -1,0 +1,18 @@
+[
+{"s": "gone", "t": "Sáng thức dậy, Tí thấy người nhẹ hẳn. Vì 206 cái xương, đã đi du lịch.", "fx": [["magic", 0.6]]},
+{"s": "puddle", "t": "Tí ngồi dậy. À không. Tí chảy xuống giường.", "gap": 0.6, "fx": [["splash", 0.5]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không có xương?", "gap": 0.8, "fx": [["splash", 0.8]]},
+{"s": "frame", "t": "Xương là bộ khung. Không có nó, bạn là cái lều, bị rút hết cọc.", "fx": [["down", 0.6]]},
+{"s": "muscle", "t": "Cơ bắp vẫn còn khỏe. Nhưng không có gì để kéo, nên chỉ biết run run.", "gap": 0.6, "fx": [["boing", 0.7]]},
+{"s": "breath", "t": "Tệ hơn, xương sườn không còn, phổi bị đè xẹp. Tí không thở được.", "fx": [["wind", 0.4], ["alarm", 0.8]]},
+{"s": "brain", "t": "Não cũng mất cái mũ bảo hiểm xịn nhất, là hộp sọ.", "gap": 0.5, "fx": [["squeak", 0.6]]},
+{"s": "ear", "t": "Tí còn bị điếc nữa. Vì trong tai có 3 cái xương bé xíu, chuyên truyền âm thanh.", "fx": [["beep", 0.5]]},
+{"s": "blood", "t": "Và nhà máy tạo máu, tủy xương, cũng nghỉ luôn.", "gap": 0.6, "fx": [["pop", 0.3], ["pop", 0.5], ["sad", 0.8]]},
+{"s": "calcium", "t": "Xương còn là ngân hàng canxi. Tim và cơ đều phải vay ở đó.", "gap": 0.5, "fx": [["coin", 0.5]]},
+{"s": "octopus", "t": "Vậy mà bạch tuộc không có cái xương nào, vẫn sống khỏe.", "fx": [["splash", 0.4], ["win", 0.7]]},
+{"s": "octopus2", "t": "Vì nước đỡ cơ thể nó. Nó chui lọt cả khe nhỏ xíu.", "gap": 0.6, "fx": [["boing", 0.7]]},
+{"s": "baby", "t": "Bật mí nhé. Em bé có nhiều xương hơn người lớn. Lớn lên, một số xương dính lại với nhau.", "fx": [["ding", 0.6]]},
+{"s": "fix", "t": "Nên hãy đối tốt với 206 người bạn này. Vận động, ăn đủ canxi, và phơi nắng chút.", "fx": [["crunch", 0.4], ["crunch", 0.6], ["win", 0.8]]},
+{"s": "end", "t": "Xương ơi, về đi. Tí muốn đứng dậy.", "gap": 0.7, "fx": [["sad", 0.5]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

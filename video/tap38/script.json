@@ -1,0 +1,17 @@
+[
+{"s": "quiet", "t": "Tí thua cá cược. Hình phạt là, 1 năm không được nói một chữ.", "fx": [["tick", 0.4], ["tick", 0.7]]},
+{"s": "quiet2", "t": "Mẹ Tí mừng lắm.", "gap": 0.6, "fx": [["laugh", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không nói chuyện 1 năm?", "gap": 0.8, "fx": [["sad", 0.7]]},
+{"s": "order", "t": "Ngày đầu. Tí ra quán, diễn tả món bún bò, bằng tay.", "fx": [["horn", 0.4], ["boing", 0.8]]},
+{"s": "order2", "t": "Quán mang ra, một con bò.", "gap": 0.6, "fx": [["boing", 0.6]]},
+{"s": "voice", "t": "Dây thanh cũng là cơ. Lâu không dùng, nó yếu đi. Giọng thành khàn, và nhanh mệt.", "fx": [["wind", 0.5]]},
+{"s": "voice2", "t": "Nhưng bác sĩ nói, tập lại một thời gian, giọng thường sẽ trở về.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "brain", "t": "Còn ngôn ngữ thì không mất. Bạn vẫn nghĩ bằng lời, và cãi nhau trong đầu suốt ngày.", "fx": [["ding", 0.5]]},
+{"s": "win", "t": "Tí thắng mọi cuộc cãi lộn. Lúc 2 giờ sáng. Một mình.", "gap": 0.6, "fx": [["win", 0.5]]},
+{"s": "lonely", "t": "Cái khó nhất, là cô đơn. Bạn bè kể chuyện, còn Tí chỉ biết gật đầu.", "fx": [["sad", 0.6]]},
+{"s": "lonely2", "t": "Các nghiên cứu lớn cho thấy, sống cô lập lâu dài làm tăng nguy cơ chết sớm gần 30 phần trăm.", "gap": 0.6, "fx": [["alarm", 0.6]]},
+{"s": "text", "t": "Nhưng im lặng, không có nghĩa là phải cô lập. Tí còn nhắn tin, viết, và ôm.", "gap": 0.6, "fx": [["ding", 0.4]]},
+{"s": "good", "t": "Và Tí học được một thứ hay. Đó là, lắng nghe.", "fx": [["magic", 0.5]]},
+{"s": "end", "t": "Hết 1 năm. Cả nhà chờ câu đầu tiên của Tí. Mẹ ơi, hết giấy!", "gap": 0.7, "fx": [["boom", 0.5], ["laugh", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

@@ -1,0 +1,17 @@
+[
+{"s": "cave", "t": "Tí kéo rèm lại. Và quyết định, không gặp mặt trời nữa.", "fx": [["thud", 0.6]]},
+{"s": "cave2", "t": "Hàng xóm bắt đầu nghi, Tí là ma cà rồng.", "gap": 0.6, "fx": [["magic", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ ra nắng?", "gap": 0.8, "fx": [["wind", 0.6]]},
+{"s": "factory", "t": "Da bạn là một nhà máy. Có nắng vào, nó làm ra vitamin D.", "fx": [["pop", 0.5], ["ding", 0.8]]},
+{"s": "close", "t": "Không có nắng, nhà máy đóng cửa. Công nhân về quê.", "gap": 0.6, "fx": [["down", 0.6]]},
+{"s": "bone", "t": "Thiếu vitamin D, cơ thể khó hấp thụ canxi. Xương mềm và yếu dần.", "fx": [["crunch", 0.7]]},
+{"s": "bone2", "t": "Trẻ em thì có thể bị còi xương, chân cong vòng kiềng.", "gap": 0.5, "fx": [["sad", 0.6]]},
+{"s": "clock", "t": "Ánh sáng ban ngày còn chỉnh đồng hồ sinh học. Không có nó, Tí ngủ lung tung.", "fx": [["tick", 0.3], ["tick", 0.5], ["tick", 0.7]]},
+{"s": "mood", "t": "Tâm trạng cũng xuống theo, nhất là vào mùa ít nắng.", "gap": 0.6, "fx": [["sad", 0.4]]},
+{"s": "eye", "t": "Với trẻ em, ra ngoài trời khoảng 2 tiếng mỗi ngày còn giúp giảm nguy cơ cận thị.", "fx": [["ding", 0.7]]},
+{"s": "too", "t": "Nhưng đừng phơi nắng cả ngày. Cháy da, và tăng nguy cơ ung thư da.", "fx": [["zap", 0.6]]},
+{"s": "food", "t": "Nếu bạn ít ra ngoài, cá béo, trứng, và sữa bổ sung cũng giúp được.", "gap": 0.5, "fx": [["pop", 0.4], ["pop", 0.6], ["pop", 0.8]]},
+{"s": "fix", "t": "Vài chục phút nắng sớm, đi bộ một vòng, là đủ vui rồi.", "fx": [["magic", 0.5]]},
+{"s": "fix2", "t": "Tí ra ngoài. Và không bốc cháy. Hàng xóm hơi thất vọng.", "gap": 0.7, "fx": [["zap", 0.5], ["win", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

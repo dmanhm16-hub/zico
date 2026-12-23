@@ -1,0 +1,17 @@
+[
+{"s": "toe", "t": "Tí đá ngón chân út vào cạnh bàn. Và, không thấy gì hết.", "fx": [["thud", 0.6]]},
+{"s": "toe2", "t": "Tí thấy mình như siêu anh hùng.", "gap": 0.6, "fx": [["win", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không thể cảm thấy đau?", "gap": 0.8, "fx": [["zap", 0.6]]},
+{"s": "real", "t": "Chuyện này có thật. Một số rất ít người sinh ra đã không biết đau.", "fx": [["ding", 0.5]]},
+{"s": "jo", "t": "Bà Jo Cameron ở Scotland, năm 8 tuổi bị gãy tay. Mà mấy ngày không nói với ai.", "gap": 0.6, "fx": [["crunch", 0.5], ["boing", 0.8]]},
+{"s": "jo2", "t": "Mãi tới hơn 60 tuổi, bác sĩ mới tìm ra bà có đột biến gen hiếm.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "cook", "t": "Nghe sướng, nhưng thử nấu ăn xem. Tí ngửi thấy mùi thịt nướng.", "fx": [["zap", 0.5]]},
+{"s": "cook2", "t": "Rồi mới phát hiện, đó là tay mình.", "gap": 0.6, "fx": [["alarm", 0.5]]},
+{"s": "kid", "t": "Trẻ em mắc bệnh này có thể cắn rách lưỡi, hay gãy xương, mà vẫn chơi tiếp.", "fx": [["crunch", 0.6]]},
+{"s": "alarm", "t": "Vì cơn đau chính là chuông báo cháy. Không có chuông, nhà cháy cũng chẳng ai hay.", "gap": 0.5, "fx": [["alarm", 0.4]]},
+{"s": "belly", "t": "Viêm ruột thừa mà không đau, thì tới lúc biết, có thể đã quá trễ.", "gap": 0.6, "fx": [["boom", 0.7]]},
+{"s": "shoe", "t": "Mỗi tối, họ phải tự kiểm tra cả người, xem có vết thương nào không.", "fx": [["ding", 0.6]]},
+{"s": "thanks", "t": "Cho nên lần tới bị đau, hãy cảm ơn nó. Nó đang canh cho bạn đó.", "gap": 0.6, "fx": [["sad", 0.3], ["ding", 0.8]]},
+{"s": "end", "t": "Trừ ngón chân út. Cái đó thì, đau vô lý.", "gap": 0.7, "fx": [["thud", 0.5]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

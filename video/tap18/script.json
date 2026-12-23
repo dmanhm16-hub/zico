@@ -1,0 +1,17 @@
+[
+{"s": "day", "t": "Tí ngồi học, ngồi làm, ngồi ăn, rồi ngồi chơi game.", "fx": [["tick", 0.2], ["tick", 0.4], ["tick", 0.6]]},
+{"s": "day2", "t": "Tới tối, cái ghế đã biết hết mọi bí mật của Tí.", "gap": 0.6, "fx": [["boing", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn ngồi cả ngày?", "gap": 0.8, "fx": [["thud", 0.7]]},
+{"s": "leg", "t": "Sau khoảng nửa tiếng, cơ chân tắt máy. Gần như không làm gì.", "fx": [["down", 0.4]]},
+{"s": "sugar", "t": "Đường và mỡ trong máu không có ai dùng, nên cứ chạy vòng vòng.", "gap": 0.5, "fx": [["pop", 0.3], ["pop", 0.5]]},
+{"s": "back", "t": "Lưng Tí cong dần, từ người, thành con tôm.", "fx": [["thud", 0.3], ["thud", 0.6]]},
+{"s": "butt", "t": "Còn cơ mông thì quên mất nhiệm vụ của mình.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "vein", "t": "Máu ở chân đi lên chậm hơn, nên chân dễ sưng và tê.", "fx": [["rumble", 0.5]]},
+{"s": "study", "t": "Một nghiên cứu theo dõi hơn 100 nghìn người, ở 21 nước.", "gap": 0.5, "fx": [["ding", 0.5]]},
+{"s": "study2", "t": "Ngồi hơn 8 tiếng một ngày, nguy cơ bệnh tim và tử vong tăng từ 17 tới 50 phần trăm.", "gap": 0.6, "fx": [["alarm", 0.7]]},
+{"s": "gym", "t": "Vậy đi tập 1 tiếng là huề? Đỡ nhiều, nhưng chưa chắc xóa hết.", "fx": [["boing", 0.7]]},
+{"s": "good", "t": "Tin vui là, cơ thể bật máy lại rất nhanh.", "gap": 0.5, "fx": [["win", 0.6]]},
+{"s": "fix", "t": "Cứ 30 phút, đứng lên đi vài phút. Rót nước, nghe điện thoại, đi vệ sinh.", "fx": [["ding", 0.4], ["ding", 0.8]]},
+{"s": "end", "t": "Nào, bây giờ xem tiếp video này, nhưng đứng lên đi.", "gap": 0.7, "fx": [["boing", 0.6]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

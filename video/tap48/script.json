@@ -1,0 +1,18 @@
+[
+{"s": "sun", "t": "Mặt Trời xin nghỉ phép. Rồi, biến mất.", "fx": [["magic", 0.5]]},
+{"s": "sun2", "t": "Và bạn, không biết gì hết. Trong 8 phút 20 giây.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu Mặt Trời đột nhiên biến mất?", "gap": 0.8, "fx": [["down", 0.7]]},
+{"s": "light", "t": "Vì ánh sáng cần chừng đó thời gian, để bay từ Mặt Trời tới đây.", "fx": [["zap", 0.5]]},
+{"s": "grav", "t": "Lực hút cũng vậy. Nên suốt 8 phút, Trái Đất vẫn quay quanh, một chỗ trống.", "gap": 0.6, "fx": [["whoosh", 0.6]]},
+{"s": "dark", "t": "Rồi, tắt đèn. Mặt Trăng cũng tối thui, vì nó chỉ phản chiếu ánh sáng thôi.", "fx": [["click", 0.5]]},
+{"s": "drift", "t": "Trái Đất tuột dây, và trôi thẳng vào không gian.", "gap": 0.6, "fx": [["whoosh", 0.5]]},
+{"s": "plant", "t": "Cây cối ngừng quang hợp ngay lập tức. Hầu hết cây nhỏ, sẽ chết trong vài tuần.", "fx": [["sad", 0.6]]},
+{"s": "cold", "t": "Sau 1 tuần, nhiệt độ trung bình khoảng âm 18 độ. Sau 1 năm, khoảng âm 73 độ.", "gap": 0.5, "fx": [["wind", 0.5]]},
+{"s": "sea", "t": "Mặt biển đóng băng. Nhưng lớp băng đó lại giữ ấm, cho nước ở bên dưới.", "gap": 0.5, "fx": [["crunch", 0.6]]},
+{"s": "oxy", "t": "Lạ là, bạn không ngạt thở ngay đâu. Oxy trong khí quyển, còn đủ dùng rất lâu.", "fx": [["ding", 0.6]]},
+{"s": "life", "t": "Và dưới đáy biển, quanh các miệng phun nước nóng, vi khuẩn vẫn sống tốt. Chúng chưa từng cần Mặt Trời.", "gap": 0.6, "fx": [["splash", 0.5], ["win", 0.8]]},
+{"s": "human", "t": "Con người thì có thể chui xuống lòng đất, dùng nhiệt của Trái Đất, và ăn nấm. Rất nhiều nấm.", "gap": 0.6, "fx": [["rumble", 0.5]]},
+{"s": "calm", "t": "Nhưng yên tâm. Mặt Trời còn cháy được, khoảng 5 tỷ năm nữa.", "fx": [["ding", 0.6]]},
+{"s": "end", "t": "Nên hãy ra ngoài, và cảm ơn nó. Nhớ bôi kem chống nắng.", "gap": 0.7, "fx": [["zap", 0.4], ["laugh", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

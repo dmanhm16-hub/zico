@@ -1,0 +1,18 @@
+[
+{"s": "video", "t": "Tí xem một video. Tỷ phú nào cũng dậy lúc 4 giờ sáng.", "fx": [["win", 0.5]]},
+{"s": "video2", "t": "Tí nghĩ, vậy dậy 4 giờ, là thành tỷ phú.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn dậy lúc 4 giờ sáng mỗi ngày?", "gap": 0.8, "fx": [["alarm", 0.7]]},
+{"s": "d1", "t": "Ngày 1. Tí tập thể dục, đọc sách, thiền, và ăn sáng. Mới có 5 giờ.", "fx": [["alarm", 0.2], ["win", 0.7]]},
+{"s": "d1b", "t": "Tới 10 giờ sáng, Tí ngủ gục trên bàn phím.", "gap": 0.6, "fx": [["sad", 0.7]]},
+{"s": "d3", "t": "Ngày 3. Tí bỏ muối vào cà phê. Và uống hết.", "gap": 0.5, "fx": [["down", 0.6]]},
+{"s": "math", "t": "Vấn đề không phải là dậy lúc mấy giờ. Mà là, ngủ được mấy tiếng.", "fx": [["tick", 0.5]]},
+{"s": "math2", "t": "Ngủ lúc 12 giờ, dậy lúc 4 giờ. Vậy là 4 tiếng. Quá ít.", "gap": 0.6, "fx": [["alarm", 0.6]]},
+{"s": "gene", "t": "Hơn nữa, gần một nửa chuyện bạn là chim sớm hay cú đêm, là do gen.", "fx": [["ding", 0.5]]},
+{"s": "gene2", "t": "Bắt cú đêm dậy lúc 4 giờ, giống như bắt con cá, đi leo cây.", "gap": 0.6, "fx": [["boing", 0.6]]},
+{"s": "teen", "t": "Tuổi teen còn bị lệch giờ tự nhiên. Các em buồn ngủ trễ hơn, không hẳn vì lười.", "gap": 0.5, "fx": [["ding", 0.6]]},
+{"s": "good", "t": "Nhưng cũng có cái hay. Sáng sớm yên tĩnh, không ai nhắn tin, không ai làm phiền.", "fx": [["magic", 0.5]]},
+{"s": "social", "t": "Đổi lại, 8 giờ tối Tí phải đi ngủ. Tiệc sinh nhật, Tí chúc mừng, trong mơ.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "fix", "t": "Muốn dậy sớm, hãy ngủ sớm hơn trước. Dời từng 15 phút một, và giữ đều cả cuối tuần.", "fx": [["ding", 0.6]]},
+{"s": "end", "t": "Sau 30 ngày, Tí chưa thành tỷ phú. Nhưng Tí biết, mấy con gà thức lúc mấy giờ.", "gap": 0.7, "fx": [["coin", 0.5], ["laugh", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

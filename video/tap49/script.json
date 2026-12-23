@@ -1,0 +1,18 @@
+[
+{"s": "time", "t": "Tí bấm nhầm nút trên máy thời gian. Và rơi về, 66 triệu năm trước.", "fx": [["magic", 0.5], ["boom", 0.8]]},
+{"s": "roar", "t": "Đằng sau Tí, có tiếng thở. Rất to. Và rất thơm mùi thịt.", "gap": 0.6, "fx": [["rumble", 0.3], ["boom", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn gặp khủng long bạo chúa?", "gap": 0.8, "fx": [["boom", 0.7]]},
+{"s": "still", "t": "Trong phim, bạn đứng im thì nó không thấy. Tí đứng im.", "fx": [["tick", 0.4]]},
+{"s": "still2", "t": "Sai rồi. Mắt nó hướng về phía trước, và rất có thể tinh như mắt chim săn mồi.", "gap": 0.6, "fx": [["alarm", 0.6]]},
+{"s": "smell", "t": "Mũi nó cũng cực thính. Trốn trong bụi, nó vẫn ngửi ra Tí. Nhất là, khi Tí chưa tắm.", "gap": 0.6, "fx": [["slurp", 0.5]]},
+{"s": "bite", "t": "Lực cắn của nó thì ước tính từ 35 nghìn niu tơn trở lên. Đủ để, nghiền nát xương.", "fx": [["crunch", 0.7]]},
+{"s": "arm", "t": "Bù lại, tay nó ngắn. Nó không tự gãi lưng được.", "gap": 0.6, "fx": [["laugh", 0.6]]},
+{"s": "run", "t": "Vậy chạy có thoát không? Đây mới là chỗ bất ngờ.", "fx": [["whoosh", 0.5]]},
+{"s": "run2", "t": "Nghiên cứu năm 2017 cho rằng, nó quá nặng để chạy. Nếu chạy thật, xương chân có thể gãy.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "run3", "t": "Nên nó chỉ đi nhanh, khoảng 20 cây số một giờ. Người chạy nước rút, có cơ may.", "gap": 0.5, "fx": [["thud", 0.3], ["thud", 0.6]]},
+{"s": "tired", "t": "Chỉ là, Tí chạy được 100 mét, thì hết pin.", "gap": 0.6, "fx": [["sad", 0.7]]},
+{"s": "other", "t": "Mà thời đó còn nhiều thứ khác muốn ăn bạn. Kể cả mấy con nhỏ, có lông vũ, chạy nhanh hơn nhiều.", "fx": [["ding", 0.6]]},
+{"s": "bird", "t": "Và bí mật là, khủng long chưa tuyệt chủng hết đâu. Chim, chính là hậu duệ của chúng.", "fx": [["squeak", 0.6]]},
+{"s": "end", "t": "Tức là con gà nhà bạn, có họ hàng với bạo chúa. Hãy lễ phép với nó.", "gap": 0.7, "fx": [["squeak", 0.5], ["boom", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

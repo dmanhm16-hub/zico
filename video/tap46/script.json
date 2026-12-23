@@ -1,0 +1,17 @@
+[
+{"s": "go", "t": "Tí mua nhà ở sao Hỏa. Giá rẻ, view đẹp, không hàng xóm.", "fx": [["rumble", 0.3], ["whoosh", 0.6]]},
+{"s": "go2", "t": "Đường đi hơi xa một chút. Khoảng 7 tháng.", "gap": 0.6, "fx": [["tick", 0.4], ["tick", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn sống trên sao Hỏa?", "gap": 0.8, "fx": [["whoosh", 0.7]]},
+{"s": "air", "t": "Việc đầu tiên, đừng mở mũ. Không khí ở đây có hơn 95 phần trăm, là khí các bô níc.", "fx": [["wind", 0.5]]},
+{"s": "air2", "t": "Và cực kỳ loãng, chỉ khoảng 1 phần trăm so với Trái Đất. Không có đồ bảo hộ, bạn ngất trong vài giây.", "gap": 0.6, "fx": [["alarm", 0.5]]},
+{"s": "cold", "t": "Nhiệt độ trung bình, khoảng âm 60 độ. Tủ đông nhà bạn, còn ấm hơn nhiều.", "gap": 0.5, "fx": [["wind", 0.5]]},
+{"s": "jump", "t": "Nhưng vui là, trọng lực chỉ bằng hơn một phần 3. Tí nhảy cao gần gấp 3 lần.", "fx": [["boing", 0.3], ["boing", 0.7]]},
+{"s": "weak", "t": "Có điều, sống nhẹ quá lâu, cơ và xương sẽ yếu đi. Tập thể dục mỗi ngày là bắt buộc.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "rad", "t": "Sao Hỏa cũng gần như không có từ trường che chở. Phóng xạ từ vũ trụ chiếu xuống, nên nhà phải xây dưới đất.", "gap": 0.5, "fx": [["zap", 0.5]]},
+{"s": "food", "t": "Đất thì có chất độc. Nên muốn trồng khoai, phải rửa đất trước.", "fx": [["pop", 0.5], ["sad", 0.8]]},
+{"s": "msg", "t": "Nhắn tin về nhà, chờ từ 3 tới 22 phút mới tới. Cãi nhau với người yêu, mất nguyên buổi chiều.", "gap": 0.6, "fx": [["beep", 0.3], ["tick", 0.6]]},
+{"s": "day", "t": "Một ngày ở đây dài hơn Trái Đất khoảng 40 phút. Tức là, được ngủ thêm 40 phút!", "fx": [["ding", 0.6]]},
+{"s": "sunset", "t": "Và hoàng hôn trên sao Hỏa, có màu xanh.", "gap": 0.6, "fx": [["magic", 0.4]]},
+{"s": "end", "t": "Đẹp lắm. Nhưng ở đây, không có trà sữa. Tí về đây.", "gap": 0.7, "fx": [["sad", 0.4], ["boing", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "s": "alarm",
+  "t": "7 giờ 45. Tí dậy trễ, và bữa sáng bị bỏ rơi.",
+  "fx": [
+   [
+    "alarm",
+    0.1
+   ],
+   [
+    "thud",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "bread",
+  "t": "Ổ bánh mì nhìn theo, không nói lời nào.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "sad",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "title",
+  "t": "Điều gì sẽ xảy ra, nếu bạn bỏ bữa sáng mỗi ngày?",
+  "gap": 0.8,
+  "fx": [
+   [
+    "crunch",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "tank",
+  "t": "Sau một đêm, cơ thể đã khoảng 10 tiếng chưa được nạp gì.",
+  "fx": [
+   [
+    "down",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "liver",
+  "t": "Nhưng đừng lo. Gan có sẵn một kho đường để phát dần cho não.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "pop",
+    0.3
+   ],
+   [
+    "pop",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "nine",
+  "t": "9 giờ 30. Dạ dày bắt đầu biểu diễn nhạc sống giữa lớp.",
+  "fx": [
+   [
+    "rumble",
+    0.4
+   ],
+   [
+    "rumble",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "angry",
+  "t": "Tí bắt đầu cáu kỉnh. Vì khi đói, người ta dễ nổi giận hơn thật.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "buzz",
+    0.5
+   ],
+   [
+    "thud",
+    0.85
+   ]
+  ]
+ },
+ {
+  "s": "lunch",
+  "t": "Tới trưa, Tí ăn như chưa từng được ăn.",
+  "fx": [
+   [
+    "horn",
+    0.2
+   ],
+   [
+    "crunch",
+    0.6
+   ],
+   [
+    "crunch",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "myth",
+  "t": "Nhưng khoan. Bỏ bữa sáng có làm bạn béo lên không?",
+  "fx": [
+   [
+    "ding",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "study",
+  "t": "Các nhà khoa học gộp 13 thử nghiệm lại, và kết quả khá bất ngờ.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "tick",
+    0.4
+   ],
+   [
+    "boing",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "study2",
+  "t": "Nhóm bỏ bữa sáng, trung bình còn nhẹ hơn gần nửa ký.",
+  "fx": [
+   [
+    "down",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "study3",
+  "t": "Vì buổi trưa họ ăn bù, nhưng không bù hết.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "crunch",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "so",
+  "t": "Vậy bữa sáng không phải phép màu, cũng không phải bắt buộc.",
+  "fx": [
+   [
+    "pop",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "who",
+  "t": "Nhưng trẻ em đang lớn, hay người bị tiểu đường, thì đừng tự ý bỏ.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "alarm",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "good",
+  "t": "Còn nếu ăn sáng, trứng với bánh mì sẽ no lâu hơn trà sữa.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "win",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "sub",
+  "t": "À mà khoan. Bấm follow trước đã.",
+  "gap": 3.0
+ }
+]

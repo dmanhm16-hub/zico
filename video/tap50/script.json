@@ -1,0 +1,18 @@
+[
+{"s": "edge", "t": "Tí đứng ở miệng núi lửa để chụp hình. Lùi thêm chút nữa. Chút nữa.", "fx": [["rumble", 0.4]]},
+{"s": "fall", "t": "Và đó là, tấm hình cuối cùng.", "gap": 0.6, "fx": [["fall", 0.5]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn rơi vào miệng núi lửa?", "gap": 0.8, "fx": [["boom", 0.8]]},
+{"s": "gas", "t": "Chưa cần chạm vào dung nham đâu. Khí nóng và khí độc, đã làm bạn ngạt trước rồi.", "fx": [["whoosh", 0.4], ["alarm", 0.7]]},
+{"s": "temp", "t": "Dung nham nóng khoảng 1 nghìn 100 độ. Lò nướng bánh pizza, chỉ cỡ 400.", "gap": 0.6, "fx": [["alarm", 0.6]]},
+{"s": "sink", "t": "Trong phim, người ta chìm từ từ xuống. Ngoài đời thì, không.", "fx": [["boing", 0.6]]},
+{"s": "dense", "t": "Dung nham đặc hơn nước khoảng 3 lần. Bạn sẽ nổi, như cái phao.", "gap": 0.6, "fx": [["thud", 0.6]]},
+{"s": "dense2", "t": "Một cái phao, đang cháy.", "gap": 0.6, "fx": [["rumble", 0.6]]},
+{"s": "bag", "t": "Năm 2002, ở núi lửa Erta Ale, người ta thử ném một bao rác hữu cơ 30 ký xuống hồ dung nham.", "fx": [["ding", 0.4], ["splash", 0.8]]},
+{"s": "bag2", "t": "Nó xuyên thủng lớp vỏ mỏng, rồi dung nham phun lên dữ dội.", "gap": 0.6, "fx": [["boom", 0.5]]},
+{"s": "crust", "t": "Vì trên mặt hồ là lớp vỏ nguội bớt. Bên dưới, mới là phần nóng chảy.", "gap": 0.5, "fx": [["crunch", 0.6]]},
+{"s": "types", "t": "Không phải núi lửa nào cũng có hồ dung nham. Loại đó trên thế giới, chỉ có vài nơi.", "fx": [["ding", 0.6]]},
+{"s": "real", "t": "Thứ nguy hiểm hơn nhiều, là dòng khí và tro nóng tràn xuống sườn núi, nhanh hơn cả xe hơi.", "gap": 0.6, "fx": [["whoosh", 0.5], ["alarm", 0.8]]},
+{"s": "fix", "t": "Nên nếu đi ngắm núi lửa, hãy theo hướng dẫn viên, đứng sau rào chắn, và nghe cảnh báo.", "fx": [["ding", 0.6]]},
+{"s": "end", "t": "Và chụp hình thì, bước tới. Đừng bước lùi.", "gap": 0.7, "fx": [["cam", 0.5], ["laugh", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

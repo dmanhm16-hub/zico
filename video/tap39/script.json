@@ -1,0 +1,18 @@
+[
+{"s": "raft", "t": "Tàu chìm. Tí dạt vào một hòn đảo, không một bóng người.", "fx": [["splash", 0.4], ["thud", 0.8]]},
+{"s": "raft2", "t": "Không trường học, không sếp, không deadline. Thiên đường.", "gap": 0.6, "fx": [["win", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn sống một mình trên đảo?", "gap": 0.8, "fx": [["splash", 0.6]]},
+{"s": "three", "t": "Đầu tiên hãy nhớ, quy tắc số 3. Khoảng 3 ngày không nước, 3 tuần không ăn, là nguy.", "fx": [["ding", 0.6]]},
+{"s": "sea", "t": "Nước biển thì đừng uống. Càng uống, cơ thể càng mất nước.", "gap": 0.6, "fx": [["gulp", 0.4], ["alarm", 0.7]]},
+{"s": "rain", "t": "Hãy hứng nước mưa, tìm suối, và đun sôi trước khi uống.", "gap": 0.5, "fx": [["splash", 0.4], ["win", 0.8]]},
+{"s": "coco", "t": "Tí kiếm được dừa. À không. Dừa kiếm được Tí.", "fx": [["thud", 0.6]]},
+{"s": "fire", "t": "Sau 4 tiếng, Tí nhóm được lửa. Và cháy luôn, cái chòi.", "gap": 0.6, "fx": [["zap", 0.4], ["win", 0.8]]},
+{"s": "sel", "t": "Chuyện này có thật. Ông Alexander Selkirk từng sống một mình trên đảo, 4 năm 4 tháng.", "fx": [["ding", 0.5]]},
+{"s": "sel2", "t": "Ông rượt dê bằng chân không, và nuôi mèo để đuổi chuột.", "gap": 0.6, "fx": [["squeak", 0.5]]},
+{"s": "sel3", "t": "Khi được cứu, người ta kể ông nói lắp bắp. Vì lâu quá không nói với ai.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "ball", "t": "Thứ khó chịu nhất không phải đói. Mà là cô đơn. Nên Tí kết bạn, với một trái dừa.", "fx": [["pop", 0.4]]},
+{"s": "ball2", "t": "Hôm qua hai đứa cãi nhau. Tí ngủ ngoài bãi biển.", "gap": 0.6, "fx": [["boing", 0.7]]},
+{"s": "fix", "t": "Muốn được cứu, hãy đốt 3 đống lửa, hoặc xếp chữ S O S thật lớn.", "fx": [["ding", 0.5]]},
+{"s": "end", "t": "Tàu tới rồi! Tí lên tàu. Và, 5 phút sau, đòi về lại đảo.", "gap": 0.7, "fx": [["horn", 0.4], ["laugh", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

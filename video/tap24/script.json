@@ -1,0 +1,17 @@
+[
+{"s": "wake", "t": "7 giờ sáng, Tí đeo tai nghe vào. 11 giờ đêm mới tháo ra.", "fx": [["click", 0.4]]},
+{"s": "wake2", "t": "Không ai biết giọng thật của mẹ Tí nghe như thế nào nữa.", "gap": 0.6, "fx": [["thud", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn đeo tai nghe cả ngày?", "gap": 0.8, "fx": [["buzz", 0.6]]},
+{"s": "hair", "t": "Sâu trong tai bạn, có hàng nghìn tế bào có lông tí hon, nhảy theo âm thanh.", "fx": [["magic", 0.4]]},
+{"s": "hair2", "t": "Nghe nhỏ thì chúng nhún nhảy. Mở hết cỡ thì, chúng bị quật ngã.", "gap": 0.5, "fx": [["buzz", 0.3], ["buzz", 0.6]]},
+{"s": "dead", "t": "Và khi đã chết, chúng không mọc lại. Bạn mất chúng mãi mãi.", "gap": 0.7, "fx": [["sad", 0.6]]},
+{"s": "who", "t": "Tổ chức Y tế Thế giới khuyên nghe ở mức 80 đê xi ben, thì tối đa 40 tiếng một tuần.", "fx": [["ding", 0.6]]},
+{"s": "who2", "t": "Còn mở tới 100 đê xi ben, chỉ khoảng 20 phút là hết phần của cả tuần.", "gap": 0.6, "fx": [["alarm", 0.6]]},
+{"s": "eee", "t": "Dấu hiệu đầu tiên, là tiếng o o trong tai, khi mọi thứ đã im lặng.", "fx": [["beep", 0.2], ["beep", 0.4], ["beep", 0.6]]},
+{"s": "billion", "t": "Ước tính khoảng 1 tỷ người trẻ trên thế giới đang có nguy cơ giảm thính lực.", "gap": 0.5, "fx": [["ding", 0.6]]},
+{"s": "wax", "t": "Đeo suốt còn làm tai bí, ẩm, và đẩy ráy tai vào sâu hơn.", "fx": [["squeak", 0.6]]},
+{"s": "road", "t": "Nguy nhất là khi ra đường. Vì Tí không nghe được tiếng còi xe.", "gap": 0.6, "fx": [["horn", 0.6], ["thud", 0.9]]},
+{"s": "fix", "t": "Hãy nhớ quy tắc 60 60. Âm lượng 60 phần trăm, và nghỉ sau 60 phút.", "fx": [["ding", 0.4], ["ding", 0.8]]},
+{"s": "fix2", "t": "Để sau này 60 tuổi, bạn vẫn còn nghe được cháu mình kể chuyện.", "gap": 0.7, "fx": [["win", 0.6]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "s": "throne",
+  "t": "Tí tuyên bố, từ hôm nay chỉ ăn thịt. Rau là kẻ thù.",
+  "fx": [
+   [
+    "horn",
+    0.3
+   ]
+  ]
+ },
+ {
+  "s": "veg",
+  "t": "Đĩa rau muống xách vali, bỏ nhà ra đi trong đêm.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "sad",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "title",
+  "t": "Điều gì sẽ xảy ra, nếu bạn chỉ ăn thịt?",
+  "gap": 0.8,
+  "fx": [
+   [
+    "crunch",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "first",
+  "t": "Tuần đầu, Tí thấy no lâu, và sung sướng.",
+  "fx": [
+   [
+    "win",
+    0.4
+   ],
+   [
+    "crunch",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "gut",
+  "t": "Nhưng thịt không có chất xơ. Nên trong ruột, bắt đầu kẹt xe.",
+  "fx": [
+   [
+    "horn",
+    0.4
+   ],
+   [
+    "buzz",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "wc",
+  "t": "Tí ngồi trong nhà vệ sinh, đủ lâu để đọc hết một bộ truyện.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "thud",
+    0.4
+   ],
+   [
+    "tick",
+    0.7
+   ],
+   [
+    "tick",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "rabbit",
+  "t": "Nếu chỉ ăn thịt nạc thì còn nguy hơn. Nó có tên là, chết đói vì thịt thỏ.",
+  "fx": [
+   [
+    "pop",
+    0.3
+   ],
+   [
+    "boing",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "rabbit2",
+  "t": "Quá nhiều đạm, quá ít mỡ, gan xử lý không kịp.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "buzz",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "rabbit3",
+  "t": "Chỉ khoảng một tuần là tiêu chảy, và kiệt sức.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "splash",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "man1928",
+  "t": "Vậy mà năm 1928, một nhà thám hiểm đã ăn toàn thịt suốt một năm.",
+  "fx": [
+   [
+    "tick",
+    0.3
+   ],
+   [
+    "ding",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "man2",
+  "t": "Ông ấy vẫn khỏe, vì ăn rất nhiều mỡ, và được bác sĩ theo dõi sát.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "ding",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "heart",
+  "t": "Nhưng nhiều mỡ bão hòa thì mỡ máu xấu dễ tăng lên.",
+  "fx": [
+   [
+    "heart",
+    0.4
+   ],
+   [
+    "buzz",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "heart2",
+  "t": "Và về lâu dài, tim là người trả hóa đơn.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "thud",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "back",
+  "t": "Thôi thì, mời rau muống về nhà đi.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "win",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "sub",
+  "t": "À mà khoan. Bấm follow trước đã.",
+  "gap": 3.0
+ }
+]

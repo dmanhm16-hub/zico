@@ -1,0 +1,18 @@
+[
+{"s": "pho", "t": "Tí ngồi trước tô phở nóng hổi. Hít một hơi thật sâu.", "fx": [["magic", 0.4]]},
+{"s": "pho2", "t": "Và, không có gì cả.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn mất khứu giác?", "gap": 0.8, "fx": [["sad", 0.7]]},
+{"s": "tongue", "t": "Lưỡi chỉ biết 5 vị cơ bản. Ngọt, mặn, chua, đắng, và umami.", "fx": [["ding", 0.6]]},
+{"s": "nose", "t": "Còn mùi phở, mùi dâu, mùi cà phê, đều là công của mũi.", "gap": 0.6, "fx": [["magic", 0.5]]},
+{"s": "apple", "t": "Nên khi mất mùi, Tí cắn trái táo với củ hành tây, mà thấy na ná nhau.", "fx": [["crunch", 0.3], ["crunch", 0.6], ["boing", 0.8]]},
+{"s": "gas", "t": "Rồi chuyện nguy hiểm hơn. Bếp rò gas, Tí không biết.", "fx": [["wind", 0.3], ["alarm", 0.7]]},
+{"s": "burn", "t": "Cơm khét, Tí không biết. Sữa hư, Tí uống luôn.", "gap": 0.5, "fx": [["buzz", 0.5]]},
+{"s": "twice", "t": "Người mất khứu giác, gặp tình huống nguy hiểm nhiều gấp khoảng 2 lần người khác.", "gap": 0.6, "fx": [["alarm", 0.6]]},
+{"s": "self", "t": "Tí cũng không biết mình có mùi hay không. Nên, lúc nào cũng lo.", "fx": [["boing", 0.6]]},
+{"s": "mood", "t": "Mất mùi, là mất luôn mùi áo mẹ, mùi mưa, mùi nhà. Nhiều người buồn tới trầm cảm.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "why", "t": "Nguyên nhân thường gặp là cảm cúm, Covid, viêm xoang, hoặc chấn thương đầu.", "fx": [["ding", 0.6]]},
+{"s": "train", "t": "Tin vui là, nhiều trường hợp hồi phục được. Bác sĩ có thể cho bạn tập ngửi lại.", "gap": 0.6, "fx": [["magic", 0.4], ["magic", 0.7]]},
+{"s": "fix", "t": "Trong lúc chờ, hãy gắn máy báo khói, báo gas, và coi kỹ hạn sử dụng.", "fx": [["ding", 0.5]]},
+{"s": "end", "t": "Còn bạn, ngửi thử xem quanh mình có mùi gì. Đó là siêu năng lực đó.", "gap": 0.7, "fx": [["magic", 0.6]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

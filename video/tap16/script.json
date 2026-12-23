@@ -1,0 +1,18 @@
+[
+{"s": "tired", "t": "11 giờ đêm. Tí buồn ngủ quá, và bỏ qua việc đánh răng.", "fx": [["thud", 0.7]]},
+{"s": "brush", "t": "Bàn chải đứng trong ly, nhìn theo rất lâu.", "gap": 0.6, "fx": [["sad", 0.5]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ đánh răng?", "gap": 0.8, "fx": [["crunch", 0.6]]},
+{"s": "day1", "t": "Chỉ sau 1 ngày, vi khuẩn đã trải một tấm thảm dính lên răng Tí.", "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
+{"s": "day1b", "t": "Đó là mảng bám. Và chúng gọi đó là, nhà.", "gap": 0.5, "fx": [["win", 0.6]]},
+{"s": "tar", "t": "Sau vài ngày, tấm thảm cứng lại, thành cao răng.", "fx": [["thud", 0.4], ["thud", 0.6], ["thud", 0.8]]},
+{"s": "tar2", "t": "Lúc này, có chà cỡ nào cũng không ra. Phải nhờ nha sĩ.", "gap": 0.5, "fx": [["crunch", 0.6]]},
+{"s": "smell", "t": "Tí mở miệng chào buổi sáng. Chậu cây gục xuống.", "fx": [["boing", 0.7]]},
+{"s": "gum", "t": "Vài tuần sau, nướu sưng đỏ, và chảy máu.", "gap": 0.6, "fx": [["splash", 0.6]]},
+{"s": "gum2", "t": "Điều đáng sợ là nó thường không đau. Nên nhiều người bỏ qua.", "gap": 0.5, "fx": [["alarm", 0.6]]},
+{"s": "hole", "t": "Axit đục men răng, rồi đục tới tủy. Và lúc đó thì, đau thật.", "fx": [["buzz", 0.2], ["buzz", 0.5]]},
+{"s": "bone", "t": "Để lâu hơn, xương quanh răng tiêu dần. Răng bắt đầu lung lay.", "gap": 0.6, "fx": [["rumble", 0.4], ["thud", 0.8]]},
+{"s": "fall", "t": "Rồi từng chiếc, xin nghỉ việc.", "gap": 0.7, "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
+{"s": "back", "t": "Mà răng người lớn, thì không mọc lại lần nữa.", "gap": 0.5, "fx": [["sad", 0.5]]},
+{"s": "fix", "t": "2 phút, 2 lần một ngày. Rẻ hơn làm răng giả nhiều.", "gap": 0.7, "fx": [["win", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

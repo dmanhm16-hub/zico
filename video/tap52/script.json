@@ -1,0 +1,19 @@
+[
+{"s": "kite", "t": "Trời sắp mưa. Tí cầm cây dù sắt, đứng giữa cánh đồng. Rất tự tin.", "fx": [["rumble", 0.5]]},
+{"s": "kite2", "t": "Đùng!", "gap": 0.6, "fx": [["zap", 0.5], ["boom", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn bị sét đánh?", "gap": 0.8, "fx": [["zap", 0.7]]},
+{"s": "hot", "t": "Tia sét có thể nóng gấp khoảng 5 lần, bề mặt của Mặt Trời.", "fx": [["zap", 0.5]]},
+{"s": "hot2", "t": "Nhưng nó xảy ra cực nhanh. Nên phần lớn dòng điện, lướt qua ngoài da.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "sweat", "t": "Mồ hôi bốc hơi ngay lập tức. Có khi, làm bung cả giày và áo.", "gap": 0.5, "fx": [["whoosh", 0.6]]},
+{"s": "heart", "t": "Nguy hiểm nhất là tim và hơi thở. Cú điện có thể làm chúng ngừng lại.", "fx": [["heart", 0.3], ["thud", 0.7]]},
+{"s": "surv", "t": "Bất ngờ là, khoảng 9 trên 10 người bị sét đánh, vẫn sống sót.", "gap": 0.6, "fx": [["win", 0.6]]},
+{"s": "after", "t": "Nhưng nhiều người mang di chứng lâu dài. Đau đầu, mất ngủ, hay quên, ù tai.", "gap": 0.5, "fx": [["sad", 0.6]]},
+{"s": "fern", "t": "Có người còn nổi hình như lá dương xỉ trên da. Vài ngày thì biến mất.", "gap": 0.6, "fx": [["magic", 0.6]]},
+{"s": "roy", "t": "Kỷ lục thuộc về ông Roy Sullivan, kiểm lâm người Mỹ. Bị sét đánh, 7 lần.", "fx": [["ding", 0.4], ["zap", 0.8]]},
+{"s": "roy2", "t": "Người ta kể, bạn bè thấy mây đen là tránh xa ông.", "gap": 0.6, "fx": [["laugh", 0.6]]},
+{"s": "fix", "t": "Nghe tiếng sấm, là vào nhà, hoặc xe hơi đóng kín. Chờ 30 phút sau tiếng sấm cuối cùng, mới ra.", "fx": [["alarm", 0.5]]},
+{"s": "fix2", "t": "Đừng trú dưới gốc cây, và đừng nằm xuống đất.", "gap": 0.6, "fx": [["ding", 0.5]]},
+{"s": "help", "t": "Nếu có người bị sét đánh, chạm vào họ không bị giật đâu. Hãy gọi 115, và ép tim ngay nếu họ ngừng thở.", "fx": [["heart", 0.6]]},
+{"s": "end", "t": "Còn Tí? Tí ổn. Điện thoại đầy pin luôn rồi.", "gap": 0.7, "fx": [["zap", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

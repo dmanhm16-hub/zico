@@ -1,0 +1,18 @@
+[
+{"s": "start", "t": "Tí ăn miếng bánh hơi vội. Và, hức.", "fx": [["boing", 0.6]]},
+{"s": "start2", "t": "Cả lớp cười. Tí cũng cười. Hức. Rồi Tí hết cười.", "gap": 0.6, "fx": [["boing", 0.3], ["boing", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn bị nấc cụt cả năm?", "gap": 0.8, "fx": [["boing", 0.8]]},
+{"s": "how", "t": "Dưới phổi có cơ hoành. Nó đang làm việc ngoan ngoãn, thì tự nhiên giật một phát.", "fx": [["rumble", 0.4]]},
+{"s": "how2", "t": "Không khí ùa vào, dây thanh đóng sập lại. Và thế là, hức.", "gap": 0.5, "fx": [["thud", 0.5], ["boing", 0.9]]},
+{"s": "tricks", "t": "Tí thử nín thở, uống nước lạnh, và nhờ người hù.", "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
+{"s": "tricks2", "t": "Mẹo nào cũng có người khen. Nhưng khoa học chưa chứng minh được mẹo nào ăn chắc.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "week", "t": "Một tuần sau, Tí ăn không yên, ngủ không yên. Hức.", "fx": [["boing", 0.3], ["boing", 0.6]]},
+{"s": "date", "t": "Tí tỏ tình. Anh yêu, hức, em. Thất bại.", "gap": 0.6, "fx": [["heart", 0.3], ["boing", 0.8]]},
+{"s": "man", "t": "Nhưng kỷ lục thế giới thì, ông Charles Osborne ở Mỹ. Bắt đầu nấc từ năm 1922.", "fx": [["ding", 0.5]]},
+{"s": "man2", "t": "Lúc đó ông đang cân một con heo. Và ông nấc suốt, 68 năm.", "gap": 0.5, "fx": [["boing", 0.3], ["boing", 0.5], ["boing", 0.7]]},
+{"s": "man3", "t": "Ông vẫn cưới vợ, có con, và làm việc bình thường. Tới năm 1990 thì tự nhiên hết.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "doc", "t": "Nấc vài phút là chuyện nhỏ. Nhưng nếu quá 2 ngày, hãy đi khám.", "fx": [["alarm", 0.6]]},
+{"s": "doc2", "t": "Vì nấc dai có thể là dấu hiệu, của một bệnh khác bên trong.", "gap": 0.5, "fx": [["ding", 0.6]]},
+{"s": "end", "t": "Còn Tí thì, cuối cùng cũng hết rồi. Hức.", "gap": 0.7, "fx": [["boing", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

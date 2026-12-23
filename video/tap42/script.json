@@ -1,0 +1,18 @@
+[
+{"s": "zero", "t": "Mùng một đầu tháng. Tí mở ví ra. Và, một con bướm bay lên.", "fx": [["coin", 0.5], ["sad", 0.8]]},
+{"s": "zero2", "t": "Còn 30 ngày nữa mới có lương.", "gap": 0.6, "fx": [["alarm", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không có tiền suốt 1 tháng?", "gap": 0.8, "fx": [["coin", 0.7]]},
+{"s": "w1", "t": "Tuần đầu, vẫn ổn. Tủ lạnh còn trứng, còn cơm nguội, và nửa chai tương ớt.", "fx": [["pop", 0.3], ["pop", 0.6]]},
+{"s": "w2", "t": "Tuần thứ 2. Chỉ còn tương ớt.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "wifi", "t": "Rồi, tiền điện, tiền nước, tiền mạng. Tất cả cùng tới một lượt.", "gap": 0.5, "fx": [["zap", 0.4], ["down", 0.8]]},
+{"s": "tunnel", "t": "Điều ít ai ngờ, là thiếu tiền làm não bạn cũng mệt theo.", "fx": [["ding", 0.6]]},
+{"s": "study", "t": "Nhà nghiên cứu cho nông dân trồng mía làm bài kiểm tra, trước và sau mùa thu hoạch.", "gap": 0.5, "fx": [["down", 0.7]]},
+{"s": "study2", "t": "Cùng một người, mà lúc túng tiền làm kém hơn hẳn. Vì đầu óc bận lo.", "gap": 0.6, "fx": [["win", 0.7]]},
+{"s": "notlazy", "t": "Nên người nghèo không phải kém thông minh. Họ đang phải gánh nhiều hơn.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "trap", "t": "Lúc này, nguy hiểm nhất là vay nóng. Lãi chồng lãi, trả hoài không hết.", "fx": [["alarm", 0.5]]},
+{"s": "help", "t": "Hãy nói thật với gia đình, bạn bè, hoặc xin chủ nhà cho trả chậm. Đừng giấu một mình.", "gap": 0.6, "fx": [["heart", 0.6]]},
+{"s": "sell", "t": "Tí bán đồ cũ, nhận việc thêm, và phát hiện, rau muống ngon hơn mình tưởng.", "gap": 0.5, "fx": [["coin", 0.4], ["coin", 0.7]]},
+{"s": "fix", "t": "Sau này, hãy để dành từng chút, cho tới khi đủ sống khoảng 3 tháng.", "fx": [["coin", 0.4], ["win", 0.8]]},
+{"s": "end", "t": "Lương về rồi! Tí vui quá. Tí mua ngay, 10 ly trà sữa.", "gap": 0.7, "fx": [["coin", 0.3], ["boing", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

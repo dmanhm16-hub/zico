@@ -1,0 +1,18 @@
+[
+{"s": "game", "t": "Tí đang chơi game thì, bàng quang gửi tin nhắn.", "fx": [["tick", 0.3], ["alarm", 0.6]]},
+{"s": "game2", "t": "Tí trả lời. Đợi xíu.", "gap": 0.6, "fx": [["buzz", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn nhịn tiểu quá lâu?", "gap": 0.8, "fx": [["alarm", 0.7]]},
+{"s": "bag", "t": "Bàng quang giống như một quả bóng nước, chứa khoảng 400 tới 500 mililit.", "fx": [["splash", 0.3], ["boing", 0.7]]},
+{"s": "half", "t": "Mới đầy một phần, nó đã bắt đầu nhắc bạn.", "gap": 0.5, "fx": [["ding", 0.6]]},
+{"s": "full", "t": "Khi gần đầy, nó không nhắc nữa. Nó hét.", "fx": [["alarm", 0.3], ["alarm", 0.6]]},
+{"s": "dance", "t": "Và Tí bắt đầu một điệu nhảy, mà ai nhìn cũng hiểu.", "gap": 0.6, "fx": [["squeak", 0.3], ["squeak", 0.5], ["squeak", 0.7]]},
+{"s": "door", "t": "Cơ vòng là người gác cổng cuối cùng. Và nó đang rất mỏi.", "fx": [["heart", 0.4], ["heart", 0.7]]},
+{"s": "burst", "t": "Vậy bàng quang có nổ không? Ở người khỏe, gần như không bao giờ.", "fx": [["boom", 0.4]]},
+{"s": "burst2", "t": "Vì trước khi nổ, bạn đã tè ra quần rồi.", "gap": 0.6, "fx": [["splash", 0.7]]},
+{"s": "germ", "t": "Nhưng nếu nhịn thường xuyên, vi khuẩn có thêm thời gian sinh sôi.", "fx": [["pop", 0.4], ["pop", 0.6]]},
+{"s": "germ2", "t": "Dễ nhiễm trùng hơn. Tiểu buốt, tiểu rắt, rất khó chịu.", "gap": 0.5, "fx": [["buzz", 0.6]]},
+{"s": "stretch", "t": "Lâu dài, bàng quang có thể giãn ra, và làm việc kém đi.", "gap": 0.6, "fx": [["down", 0.6]]},
+{"s": "fix", "t": "Trung bình, cứ 3 tới 4 tiếng nên đi một lần.", "fx": [["ding", 0.7]]},
+{"s": "fix2", "t": "Game có thể đợi. Bàng quang thì không.", "gap": 0.7, "fx": [["win", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

@@ -1,0 +1,18 @@
+[
+{"s": "move", "t": "Tí chán hàng xóm ồn ào. Nên Tí dọn nhà, xuống biển.", "fx": [["splash", 0.4]]},
+{"s": "move2", "t": "Hàng xóm mới là một con cá. Nó nhìn Tí cả ngày.", "gap": 0.6, "fx": [["boing", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn sống dưới đáy biển?", "gap": 0.8, "fx": [["splash", 0.7]]},
+{"s": "real", "t": "Có người làm thật rồi. Năm 2023, ông Joseph Dituri sống dưới nước, 100 ngày.", "fx": [["ding", 0.5]]},
+{"s": "real2", "t": "Rồi đầu năm 2025, ông Rüdiger Koch, người Đức, phá kỷ lục, với 120 ngày.", "gap": 0.6, "fx": [["win", 0.6]]},
+{"s": "depth", "t": "Nhưng 2 người đó, chỉ ở độ sâu chừng 10 mét. Còn đáy biển sâu thì, chuyện khác.", "gap": 0.6, "fx": [["boing", 0.6]]},
+{"s": "press", "t": "Cứ xuống thêm 10 mét, là áp suất tăng thêm bằng cả một bầu khí quyển.", "fx": [["rumble", 0.4], ["crunch", 0.8]]},
+{"s": "press2", "t": "Ở chỗ sâu nhất đại dương, gần 11 cây số, áp suất gấp hơn 1 nghìn lần trên mặt nước.", "gap": 0.6, "fx": [["crunch", 0.6]]},
+{"s": "press3", "t": "Cái ly xốp thả xuống đó, sẽ teo lại, còn bé xíu.", "gap": 0.5, "fx": [["crunch", 0.7]]},
+{"s": "dark", "t": "Từ 1 nghìn mét trở xuống, ánh sáng mặt trời không tới được. Tối om, và lạnh như tủ lạnh.", "fx": [["click", 0.5]]},
+{"s": "fish", "t": "Con vật ở đó tự phát sáng. Trông dễ thương. Cho tới khi, bạn thấy phần còn lại.", "gap": 0.6, "fx": [["zap", 0.5], ["boing", 0.8]]},
+{"s": "up", "t": "Muốn đi lên cũng không được vội. Lên quá nhanh, khí trong máu sủi bọt, như chai nước ngọt bị lắc.", "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
+{"s": "up2", "t": "Thợ lặn ở sâu lâu ngày, có khi phải chờ nhiều ngày, mới được ra ngoài.", "gap": 0.6, "fx": [["tick", 0.4], ["tick", 0.7]]},
+{"s": "daily", "t": "Còn sinh hoạt thì sao? Quần áo không bao giờ khô. Và, không có ai giao trà sữa.", "fx": [["splash", 0.4]]},
+{"s": "end", "t": "Tí về lại đất liền. Con cá thì, buồn mất 3 giây.", "gap": 0.7, "fx": [["splash", 0.5], ["laugh", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

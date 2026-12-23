@@ -1,0 +1,17 @@
+[
+{"s": "dream", "t": "Ước mơ của Tí rất đơn giản. Ngủ.", "fx": [["magic", 0.5]]},
+{"s": "dream2", "t": "Không phải 8 tiếng. Mà là 15 tiếng.", "gap": 0.6, "fx": [["thud", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn ngủ 15 tiếng một ngày?", "gap": 0.8, "fx": [["sad", 0.6]]},
+{"s": "wake", "t": "Tí thức dậy lúc 2 giờ chiều, và không biết hôm nay là năm nào.", "fx": [["alarm", 0.2], ["boing", 0.7]]},
+{"s": "inertia", "t": "Ngủ quá lâu làm não khởi động chậm. Người lờ đờ, như máy tính cũ.", "gap": 0.6, "fx": [["down", 0.6]]},
+{"s": "head", "t": "Đầu thì nặng. Lưng thì mỏi. Bụng thì réo.", "fx": [["thud", 0.4], ["thud", 0.7]]},
+{"s": "friend", "t": "Điện thoại có 37 cuộc gọi nhỡ. Và một cuộc tình, cũng lỡ.", "gap": 0.6, "fx": [["pop", 0.3], ["pop", 0.5], ["sad", 0.8]]},
+{"s": "math", "t": "15 tiếng một ngày. Tức là mỗi năm Tí ngủ hết 228 ngày.", "fx": [["tick", 0.3], ["tick", 0.6]]},
+{"s": "night", "t": "Tới 11 giờ đêm thì tỉnh như sáo. Và mọi thứ lặp lại.", "gap": 0.6, "fx": [["boing", 0.7]]},
+{"s": "study", "t": "Nhiều nghiên cứu thấy người ngủ hơn 9 tiếng mỗi đêm, có nguy cơ sức khỏe cao hơn.", "fx": [["ding", 0.5]]},
+{"s": "study2", "t": "Nhưng chưa chắc ngủ nhiều gây bệnh. Có khi, bệnh mới làm bạn ngủ nhiều.", "gap": 0.6, "fx": [["boing", 0.7]]},
+{"s": "sign", "t": "Nếu ngủ rất lâu mà vẫn mệt, có thể là ngưng thở khi ngủ, thiếu máu, hoặc trầm cảm.", "gap": 0.6, "fx": [["alarm", 0.5]]},
+{"s": "doc", "t": "Lúc đó, thứ bạn cần không phải cái gối. Mà là bác sĩ.", "fx": [["ding", 0.6]]},
+{"s": "fix", "t": "Còn với đa số người lớn, 7 tới 9 tiếng là vừa đẹp.", "gap": 0.7, "fx": [["win", 0.6]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

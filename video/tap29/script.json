@@ -1,0 +1,17 @@
+[
+{"s": "crack", "t": "Rắc rắc rắc. Tí bẻ khớp tay, và cả lớp rùng mình.", "fx": [["crunch", 0.5], ["crunch", 0.6], ["crunch", 0.7]]},
+{"s": "mom", "t": "Bà ngoại cảnh báo. Bẻ hoài, về già tay run, xương to.", "gap": 0.6, "fx": [["alarm", 0.5]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn bẻ khớp tay mỗi ngày?", "gap": 0.8, "fx": [["crunch", 0.7]]},
+{"s": "what", "t": "Trước hết, tiếng rắc đó không phải xương gãy, hay xương cọ vào nhau.", "fx": [["ding", 0.6]]},
+{"s": "bubble", "t": "Trong khớp có chất lỏng. Khi kéo giãn ra, một bong bóng khí bất ngờ hình thành.", "gap": 0.6, "fx": [["pop", 0.3], ["crunch", 0.7]]},
+{"s": "mri", "t": "Năm 2015, các nhà khoa học đã quay được cảnh này, bằng máy chụp cộng hưởng từ.", "gap": 0.5, "fx": [["cam", 0.5]]},
+{"s": "unger", "t": "Vậy có bị viêm khớp không? Một bác sĩ tên Unger đã quyết định thử.", "fx": [["ding", 0.4]]},
+{"s": "unger2", "t": "Ông bẻ khớp tay trái mỗi ngày, còn tay phải thì để yên. Suốt 50 năm.", "gap": 0.6, "fx": [["crunch", 0.3], ["crunch", 0.5], ["boing", 0.8]]},
+{"s": "count", "t": "Tay trái bị bẻ khoảng 36 nghìn 500 lần.", "fx": [["up", 0.4], ["crunch", 0.7]]},
+{"s": "result", "t": "Kết quả? Cả hai tay đều không bị viêm khớp. Giống hệt nhau.", "gap": 0.6, "fx": [["win", 0.7]]},
+{"s": "ig", "t": "Ông được trao giải Ig Nobel, giải thưởng cho những nghiên cứu buồn cười.", "gap": 0.6, "fx": [["win", 0.5]]},
+{"s": "small", "t": "Tất nhiên, đó chỉ là một người. Nhưng nghiên cứu trên hơn 200 người, cũng ra kết quả tương tự.", "fx": [["ding", 0.6]]},
+{"s": "warn", "t": "Có điều, nếu bẻ mà thấy đau hoặc sưng, thì dừng lại, và đi khám.", "gap": 0.5, "fx": [["buzz", 0.6]]},
+{"s": "end", "t": "Còn không thì, thứ duy nhất bạn làm hỏng, là tai của người ngồi cạnh.", "gap": 0.7, "fx": [["crunch", 0.4], ["laugh", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

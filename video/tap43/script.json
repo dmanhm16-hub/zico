@@ -1,0 +1,18 @@
+[
+{"s": "lost", "t": "8 giờ sáng. Cục wifi nhà Tí tắt. Rồi, cả thành phố. Rồi, cả thế giới.", "fx": [["beep", 0.4], ["down", 0.7]]},
+{"s": "lost2", "t": "Tí rút ra cắm lại 47 lần. Không ăn thua.", "gap": 0.6, "fx": [["click", 0.3], ["click", 0.5], ["click", 0.7]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu cả thế giới không có Internet?", "gap": 0.8, "fx": [["down", 0.7]]},
+{"s": "h1", "t": "Giờ đầu tiên. Mọi người ngẩng đầu lên. Và thấy, à, nhà mình có thêm em gái.", "fx": [["tick", 0.4], ["boing", 0.7]]},
+{"s": "work", "t": "Văn phòng ngừng làm việc. Lúc đầu ai cũng vui. Tới khi, không chuyển được lương.", "gap": 0.6, "fx": [["win", 0.4], ["thud", 0.8]]},
+{"s": "bank", "t": "Quét mã không được, thẻ không quẹt được. Tiền mặt lên ngôi.", "gap": 0.5, "fx": [["alarm", 0.5]]},
+{"s": "ship", "t": "Máy bay, bệnh viện, siêu thị, kho hàng, đều phải quay về giấy bút, và chậm đi rất nhiều.", "fx": [["horn", 0.5]]},
+{"s": "gps", "t": "GPS thì vẫn sống, vì nó lấy tín hiệu từ vệ tinh. Nhưng bản đồ trên mạng thì không tải được.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "cable", "t": "Mà bạn biết không? Hơn 99 phần trăm dữ liệu quốc tế, đi qua cáp nằm dưới đáy biển.", "fx": [["splash", 0.4], ["ding", 0.8]]},
+{"s": "cable2", "t": "Khoảng 500 tuyến cáp, dài hơn 1 triệu 700 nghìn cây số. Có khi đứt, chỉ vì một cái mỏ neo.", "gap": 0.6, "fx": [["crunch", 0.6]]},
+{"s": "all", "t": "May là có nhiều tuyến dự phòng. Nên cả thế giới mất mạng cùng lúc, là chuyện rất khó xảy ra.", "gap": 0.6, "fx": [["ding", 0.6]]},
+{"s": "good", "t": "Tới tối, hàng xóm mang đàn ra. Trẻ con đá banh. Tí đọc hết một cuốn sách.", "fx": [["magic", 0.5]]},
+{"s": "good2", "t": "Và Tí nhận ra, không có mạng thì buồn. Nhưng không có ai bên cạnh, mới buồn hơn.", "gap": 0.6, "fx": [["heart", 0.6]]},
+{"s": "fix", "t": "Mẹo nhỏ. Hãy giữ sẵn ít tiền mặt, vài số điện thoại quan trọng, và bản đồ tải sẵn.", "fx": [["ding", 0.6]]},
+{"s": "end", "t": "Có mạng lại rồi! Và cả nhà, lại cúi đầu xuống.", "gap": 0.7, "fx": [["beep", 0.4], ["win", 0.7]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

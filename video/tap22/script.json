@@ -1,0 +1,17 @@
+[
+{"s": "clip", "t": "Tí làm mất cái bấm móng tay. Và thấy cũng không sao.", "fx": [["tick", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ cắt móng tay?", "gap": 0.8, "fx": [["up", 0.7]]},
+{"s": "grow", "t": "Móng tay dài ra khoảng 3 milimet rưỡi mỗi tháng.", "fx": [["up", 0.4]]},
+{"s": "year", "t": "1 năm, hơn 4 centimet. Tí bắt đầu trông giống con mèo.", "gap": 0.6, "fx": [["up", 0.3], ["up", 0.7]]},
+{"s": "phone", "t": "Nhắn tin trở thành một môn thể thao. Mỗi chữ, sai 3 lần.", "fx": [["tick", 0.2], ["tick", 0.3], ["tick", 0.4], ["buzz", 0.7]]},
+{"s": "nose", "t": "Và tuyệt đối, không được ngoáy mũi.", "gap": 0.6, "fx": [["alarm", 0.5]]},
+{"s": "germ", "t": "Dưới móng là chỗ trốn yêu thích của đất, vi khuẩn, và trứng giun.", "fx": [["pop", 0.3], ["pop", 0.5]]},
+{"s": "germ2", "t": "Tí cầm bánh ăn. Và chúng, đi theo luôn.", "gap": 0.5, "fx": [["gulp", 0.7]]},
+{"s": "curl", "t": "Khi quá dài, móng cong lại, xoắn như cái lò xo.", "fx": [["boing", 0.6]]},
+{"s": "record", "t": "Người giữ kỷ lục Guinness, bộ móng dài tổng cộng hơn 13 mét.", "fx": [["win", 0.7]]},
+{"s": "record2", "t": "Bà ấy không cắt móng từ năm 1997.", "gap": 0.6, "fx": [["tick", 0.6]]},
+{"s": "break", "t": "Nhưng với Tí, một lần kẹt cửa là đủ để hối hận.", "fx": [["crunch", 0.6]]},
+{"s": "foot", "t": "Còn móng chân dài thì chọc thủng vớ, và dễ mọc ngược vào thịt.", "gap": 0.5, "fx": [["buzz", 0.7]]},
+{"s": "fix", "t": "Mỗi tuần một lần, tách tách tách, là xong.", "gap": 0.7, "fx": [["crunch", 0.4], ["crunch", 0.6], ["ding", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

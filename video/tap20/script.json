@@ -1,0 +1,17 @@
+[
+{"s": "shoe", "t": "Tí mua một đôi giày mới, và một mục tiêu mới.", "fx": [["ding", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn đi bộ 10 nghìn bước mỗi ngày?", "gap": 0.8, "fx": [["up", 0.7]]},
+{"s": "dist", "t": "10 nghìn bước là khoảng 7 cây số. Tức là hơn 1 tiếng rưỡi đi bộ.", "fx": [["tick", 0.3], ["tick", 0.5], ["thud", 0.8]]},
+{"s": "w1", "t": "Tuần đầu, chân Tí biểu tình.", "gap": 0.5, "fx": [["thud", 0.4], ["thud", 0.7]]},
+{"s": "w2", "t": "Vài tuần sau, tim khỏe hơn, Tí leo cầu thang mà vẫn nói chuyện được.", "fx": [["heart", 0.3], ["heart", 0.6], ["win", 0.8]]},
+{"s": "sleep", "t": "Ngủ ngon hơn, đầu óc nhẹ hơn, và bớt cáu.", "gap": 0.5, "fx": [["magic", 0.5]]},
+{"s": "origin", "t": "Nhưng con số 10 nghìn từ đâu ra? Không phải từ bác sĩ.", "fx": [["boing", 0.7]]},
+{"s": "japan", "t": "Mà từ quảng cáo một chiếc máy đếm bước ở Nhật, khoảng năm 1965.", "gap": 0.6, "fx": [["coin", 0.7]]},
+{"s": "study", "t": "Năm 2025, các nhà khoa học gộp dữ liệu của hơn 160 nghìn người.", "fx": [["ding", 0.5]]},
+{"s": "study2", "t": "Chỉ 7 nghìn bước một ngày, nguy cơ chết sớm đã thấp hơn 47 phần trăm.", "gap": 0.6, "fx": [["win", 0.7]]},
+{"s": "plateau", "t": "Đi thêm nữa vẫn tốt, nhưng lợi ích tăng chậm lại.", "gap": 0.5, "fx": [["up", 0.3]]},
+{"s": "zero", "t": "Và nếu bạn đang ở mức 2 nghìn bước, thì thêm một chút thôi cũng đáng.", "fx": [["ding", 0.7]]},
+{"s": "weight", "t": "Có giảm cân không? Có, miễn là đừng thưởng cho mình ly trà sữa.", "gap": 0.6, "fx": [["boing", 0.7]]},
+{"s": "fix", "t": "Quên con số đi. Hôm nay cứ đi nhiều hơn hôm qua.", "gap": 0.7, "fx": [["win", 0.6]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

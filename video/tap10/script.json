@@ -1,0 +1,201 @@
+[
+ {
+  "s": "eat",
+  "t": "Tí bỏ 12 trái ớt vào tô bún. Và ăn.",
+  "fx": [
+   [
+    "thud",
+    0.3
+   ],
+   [
+    "zap",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "fire",
+  "t": "Và rồi, 3 giây sau.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "boom",
+    0.4
+   ],
+   [
+    "alarm",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "title",
+  "t": "Điều gì sẽ xảy ra, nếu bạn ăn cay mỗi ngày?",
+  "gap": 0.8,
+  "fx": [
+   [
+    "zap",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "trick",
+  "t": "Sự thật là, cay không phải là một vị. Nó là một cú lừa.",
+  "fx": [
+   [
+    "ding",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "trick2",
+  "t": "Chất cay đánh lừa bộ phận cảm nhận nóng. Nên não tưởng, miệng bạn đang cháy.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "alarm",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "sweat",
+  "t": "Não liền xịt nước. Mồ hôi, nước mắt, nước mũi, đủ combo.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "splash",
+    0.4
+   ]
+  ]
+ },
+ {
+  "s": "milk",
+  "t": "Đừng uống nước lọc. Hãy uống sữa, vì sữa kéo chất cay đi.",
+  "fx": [
+   [
+    "gulp",
+    0.5
+   ],
+   [
+    "gulp",
+    0.7
+   ],
+   [
+    "boing",
+    0.9
+   ]
+  ]
+ },
+ {
+  "s": "happy",
+  "t": "Rồi cơ thể tiết ra chất giảm đau, làm Tí thấy sướng.",
+  "fx": [
+   [
+    "win",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "happy2",
+  "t": "Đó là lý do bạn vừa khóc, vừa gắp thêm miếng nữa.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "boing",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "level",
+  "t": "Ăn cay đều đặn, dây thần kinh quen dần, và Tí lên cấp.",
+  "fx": [
+   [
+    "up",
+    0.4
+   ],
+   [
+    "up",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "ulcer",
+  "t": "Còn viêm loét dạ dày? Thủ phạm chính thường là vi khuẩn, không phải ớt.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "buzz",
+    0.5
+   ],
+   [
+    "ding",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "ulcer2",
+  "t": "Nhưng nếu dạ dày bạn đang đau, hay hay bị trào ngược, thì ớt làm khổ thêm.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "rumble",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "china",
+  "t": "Một nghiên cứu gần nửa triệu người ở Trung Quốc còn thấy điều lạ.",
+  "fx": [
+   [
+    "ding",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "china2",
+  "t": "Người ăn cay gần như mỗi ngày, có nguy cơ tử vong thấp hơn 14 phần trăm.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "win",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "caveat",
+  "t": "Nhưng đó mới là mối liên hệ, chưa chắc là nhờ ớt.",
+  "gap": 0.5,
+  "fx": [
+   [
+    "tick",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "wc",
+  "t": "Và nhớ nhé. Ớt cay hai lần. Lần hai là ở nhà vệ sinh.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "boom",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "sub",
+  "t": "À mà khoan. Bấm follow trước đã.",
+  "gap": 3.0
+ }
+]

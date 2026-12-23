@@ -1,0 +1,18 @@
+[
+{"s": "movie", "t": "Cả rạp khóc sướt mướt. Chỉ có Tí, nhai bắp rang.", "fx": [["sad", 0.5]]},
+{"s": "movie2", "t": "Tí tuyên bố. Từ nay, tôi không bao giờ khóc nữa.", "gap": 0.6, "fx": [["win", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ khóc?", "gap": 0.8, "fx": [["sad", 0.7]]},
+{"s": "three", "t": "Trước hết, bạn có tới 3 loại nước mắt.", "fx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]]},
+{"s": "one", "t": "Loại một, luôn có sẵn, để mắt không bị khô.", "gap": 0.5, "fx": [["ding", 0.5]]},
+{"s": "two", "t": "Loại hai, chảy ra khi cắt hành, hay bị bụi bay vào.", "gap": 0.5, "fx": [["splash", 0.6]]},
+{"s": "tri", "t": "Loại ba, là nước mắt cảm xúc. Theo các nhà khoa học, chỉ con người mới có.", "gap": 0.5, "fx": [["sad", 0.6]]},
+{"s": "dry", "t": "Nếu mất cả 3 loại, mắt bạn khô rát, và rất dễ bị tổn thương.", "fx": [["crunch", 0.6]]},
+{"s": "hold", "t": "Còn nếu chỉ nhịn khóc? Nước mắt thì hết, nhưng nỗi buồn vẫn ở trong đó.", "gap": 0.6, "fx": [["rumble", 0.6]]},
+{"s": "hold2", "t": "Nghiên cứu cho thấy, việc luôn đè nén cảm xúc, có liên quan tới căng thẳng, và cả bệnh tim mạch.", "gap": 0.6, "fx": [["rumble", 0.4], ["boom", 0.8]]},
+{"s": "signal", "t": "Nước mắt còn là một tín hiệu. Nó nói thay bạn, rằng, tôi cần giúp.", "fx": [["ding", 0.5]]},
+{"s": "signal2", "t": "Không khóc, thì có khi chẳng ai biết, mà tới ôm Tí.", "gap": 0.6, "fx": [["heart", 0.6]]},
+{"s": "fact", "t": "Trung bình phụ nữ khóc vài lần mỗi tháng. Đàn ông thì ít hơn. Hoặc, họ khai ít hơn.", "fx": [["ding", 0.5]]},
+{"s": "fix", "t": "Nên muốn khóc thì cứ khóc. Khóc không phải yếu đuối. Đó là vệ sinh cảm xúc.", "gap": 0.6, "fx": [["heart", 0.6]]},
+{"s": "end", "t": "Còn Tí? Tí đâu có khóc. Tại, ai đang cắt hành thôi.", "gap": 0.7, "fx": [["splash", 0.5]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

@@ -1,0 +1,17 @@
+[
+{"s": "bed", "t": "Cái giường của Tí. Êm, thơm, và đã 6 tháng chưa giặt.", "fx": [["magic", 0.6]]},
+{"s": "bed2", "t": "Chính xác hơn thì, đã từng thơm.", "gap": 0.6, "fx": [["boing", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn không bao giờ giặt chăn gối?", "gap": 0.8, "fx": [["thud", 0.7]]},
+{"s": "skin", "t": "Mỗi ngày, da bạn rụng khoảng 1 gam rưỡi tế bào chết.", "fx": [["pop", 0.4], ["pop", 0.6]]},
+{"s": "skin2", "t": "Và phần lớn thời gian bạn nằm yên, là ở trên giường. Tiệc bắt đầu.", "gap": 0.5, "fx": [["win", 0.7]]},
+{"s": "mite", "t": "Đây là mạt bụi. Nhỏ tới mức bạn không nhìn thấy, và rất thích ăn da chết.", "fx": [["squeak", 0.3], ["squeak", 0.6]]},
+{"s": "mite2", "t": "Chúng không cắn bạn đâu. Chúng chỉ ăn, đẻ, và đi vệ sinh trên gối của bạn.", "gap": 0.6, "fx": [["laugh", 0.7]]},
+{"s": "sneeze", "t": "Và chính phân của chúng, mới làm bạn hắt hơi, ngứa mũi, và ho.", "fx": [["boom", 0.7]]},
+{"s": "asthma", "t": "Ai bị hen hay viêm mũi dị ứng, thì khổ hơn nhiều.", "gap": 0.5, "fx": [["buzz", 0.6]]},
+{"s": "face", "t": "Vỏ gối còn giữ mồ hôi, dầu, nước miếng. Nên mụn cũng dễ ghé thăm.", "fx": [["splash", 0.4], ["pop", 0.7]]},
+{"s": "yellow", "t": "Còn vệt vàng trên gối? Đó là bản đồ các giấc mơ của Tí.", "gap": 0.6, "fx": [["sad", 0.6]]},
+{"s": "mom", "t": "Rồi một ngày, mẹ bước vào phòng.", "fx": [["alarm", 0.4], ["thud", 0.8]]},
+{"s": "fix", "t": "Hãy giặt ga gối khoảng mỗi tuần một lần, bằng nước nóng thì càng tốt.", "fx": [["splash", 0.3], ["win", 0.7]]},
+{"s": "fix2", "t": "Mạt bụi sẽ rất buồn. Nhưng cái mũi của bạn thì không.", "gap": 0.7, "fx": [["sad", 0.4], ["ding", 0.8]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

@@ -1,0 +1,17 @@
+[
+{"s": "lib", "t": "Thư viện. Yên lặng tuyệt đối. Và mũi Tí bắt đầu ngứa.", "fx": [["tick", 0.3], ["tick", 0.5]]},
+{"s": "lib2", "t": "Tí bịt mũi, ngậm miệng. Nhất định không hắt.", "gap": 0.6, "fx": [["buzz", 0.6]]},
+{"s": "title", "t": "Điều gì sẽ xảy ra, nếu bạn nhịn hắt hơi?", "gap": 0.8, "fx": [["boom", 0.8]]},
+{"s": "job", "t": "Hắt hơi là cách mũi đuổi khách không mời. Bụi, phấn hoa, vi rút.", "fx": [["ding", 0.6]]},
+{"s": "blast", "t": "Phổi nén khí lại, rồi bắn tất cả ra ngoài, trong chớp mắt.", "gap": 0.5, "fx": [["boom", 0.4], ["whoosh", 0.7]]},
+{"s": "trap", "t": "Nếu bạn chặn cả hai cửa, áp suất đó phải đi đâu đó.", "fx": [["rumble", 0.4], ["rumble", 0.7]]},
+{"s": "trap2", "t": "Nó dồn lên tai, lên xoang, và lên mắt. Tí nghe tai mình kêu bụp.", "gap": 0.6, "fx": [["pop", 0.3], ["pop", 0.6]]},
+{"s": "man", "t": "Năm 2018, báo y khoa Anh kể về một người đàn ông 34 tuổi.", "fx": [["ding", 0.5]]},
+{"s": "man2", "t": "Anh ấy bịt mũi, ngậm miệng khi hắt hơi. Và bị rách cổ họng.", "gap": 0.5, "fx": [["crunch", 0.7]]},
+{"s": "man3", "t": "Cổ anh sưng lên, sờ vào nghe lạo xạo, vì có bong bóng khí dưới da.", "gap": 0.6, "fx": [["crunch", 0.3], ["crunch", 0.5], ["crunch", 0.7]]},
+{"s": "man4", "t": "Phải nằm viện, ăn qua ống. Nhưng may là sau đó anh khỏi hẳn.", "gap": 0.6, "fx": [["ding", 0.7]]},
+{"s": "rare", "t": "Chuyện này rất hiếm. Nhưng bác sĩ khuyên, đừng chặn cả mũi lẫn miệng.", "fx": [["boing", 0.6]]},
+{"s": "fix", "t": "Hãy cứ hắt hơi. Nhưng hắt vào khăn giấy, hoặc khuỷu tay.", "fx": [["ding", 0.6]]},
+{"s": "fix2", "t": "Còn trong thư viện thì, xin lỗi mọi người trước.", "gap": 0.7, "fx": [["boom", 0.5]]},
+{"s": "sub", "t": "À mà khoan. Bấm follow trước đã.", "gap": 3.0}
+]

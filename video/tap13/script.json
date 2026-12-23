@@ -1,0 +1,176 @@
+[
+ {
+  "s": "find",
+  "t": "Tí tìm thấy hộp sữa chua, ở tận cùng tủ lạnh.",
+  "fx": [
+   [
+    "magic",
+    0.5
+   ],
+   [
+    "thud",
+    0.9
+   ]
+  ]
+ },
+ {
+  "s": "find2",
+  "t": "Hạn sử dụng là năm ngoái. Nó đã mọc tóc.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "alarm",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "title",
+  "t": "Điều gì sẽ xảy ra, nếu bạn ăn đồ hết hạn?",
+  "gap": 0.8,
+  "fx": [
+   [
+    "crunch",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "two",
+  "t": "Trước hết, trên bao bì có hai loại ngày. Và chúng khác hẳn nhau.",
+  "fx": [
+   [
+    "ding",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "best",
+  "t": "Loại một, dùng tốt nhất trước ngày. Quá hạn thì chủ yếu là kém ngon.",
+  "fx": [
+   [
+    "ding",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "use",
+  "t": "Loại hai, hạn sử dụng. Quá ngày này là chuyện an toàn, đừng thử.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "alarm",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "smell",
+  "t": "Tí ngửi thử. Thơm mà. Nhưng cái mũi có thể bị lừa.",
+  "fx": [
+   [
+    "boing",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "smell2",
+  "t": "Vì nhiều vi khuẩn gây bệnh không có mùi, cũng không có màu.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "laugh",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "fridge",
+  "t": "Có loại còn sống được, và lớn lên từ từ ngay trong tủ lạnh.",
+  "fx": [
+   [
+    "wind",
+    0.4
+   ]
+  ]
+ },
+ {
+  "s": "eat",
+  "t": "Nếu xui, vài giờ tới vài ngày sau, bụng Tí sẽ lên tiếng.",
+  "fx": [
+   [
+    "crunch",
+    0.3
+   ],
+   [
+    "rumble",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "wc",
+  "t": "Đau bụng, nôn, tiêu chảy, và sốt. Trọn gói.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "splash",
+    0.5
+   ],
+   [
+    "thud",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "can",
+  "t": "Còn cái hộp nào bị phồng lên? Đừng mở, và đừng nếm thử.",
+  "fx": [
+   [
+    "boom",
+    0.6
+   ]
+  ]
+ },
+ {
+  "s": "can2",
+  "t": "Trong đó có thể chứa một chất độc gây liệt, rất hiếm nhưng rất nguy hiểm.",
+  "gap": 0.6,
+  "fx": [
+   [
+    "alarm",
+    0.5
+   ]
+  ]
+ },
+ {
+  "s": "doc",
+  "t": "Nếu sốt cao, ra máu, hoặc không uống nước nổi, hãy đi bác sĩ.",
+  "fx": [
+   [
+    "ding",
+    0.7
+   ]
+  ]
+ },
+ {
+  "s": "fix",
+  "t": "Còn quy tắc của Tí là. Nghi ngờ, thì vứt.",
+  "gap": 0.7,
+  "fx": [
+   [
+    "thud",
+    0.8
+   ]
+  ]
+ },
+ {
+  "s": "sub",
+  "t": "À mà khoan. Bấm follow trước đã.",
+  "gap": 3.0
+ }
+]
