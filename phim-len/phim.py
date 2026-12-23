@@ -130,7 +130,7 @@ class Film:
         for a, w in ((3.75, .36), (4.25, .4)): sq *= hop(t, a, w, 1)[1]
         s.ballat((p[0], p[1], float(gz(*p)) - .02 + z), 1, sq, ((-d[1], d[0], 0), u * L / s.R))
         g = np.linspace(K(t, (2.7, 0), (3.7, 1)), 1, 160) * u; q = s.A + (s.B - s.A) * g[:, None]; o = .16 * np.sin(g * 21) * np.minimum(1, (u - g) * 6); q = q + o[:, None] * [-d[1], d[0]]
-        P = np.column_stack([q, gz(q[:, 0], q[:, 1]) + .055 + (z + .02) * np.clip(1 - (u - g) * 9, 0, 1) ** 2])
+        P = np.column_stack([q, gz(q[:, 0], q[:, 1]) + .125 + (z + .02) * np.clip(1 - (u - g) * 9, 0, 1) ** 2])
         if t < 3.65: s.strand(P)
         a = p - [0, 0]; yaw = float(np.clip(np.arctan2(a[0], 2.6 - .4 * a[1]), -1.05, 0)); k = K(t, (3.2, 0), (3.6, 1)); hz = min(z, .6)
         s.b.show('shut' if 1.9 < t < 2.05 or 3.3 < t < 3.45 else 'open', 'smile' if t > 4.45 else 'o')
