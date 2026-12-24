@@ -42,7 +42,7 @@ M|happy|細長くて、{あんこ}を巻いた形。\nあれ、{里いも}に見
 Z|shock|いも！？||Khoai á!?
 @fx
 M||十五夜は、もともと{秋の収穫に感謝する}日。\n「{芋名月}」とも呼ばれるの|じゅうごやは、もともと、秋の収穫に感謝する日。いもめいげつとも呼ばれるの。|Rằm trung thu vốn là ngày tạ ơn mùa màng, còn gọi là “trăng khoai”.
-M||それから、{ススキ}は、{稲}のかわり。\nまだ、お米が実る前だからね||Còn cỏ lau thay cho bông lúa, vì lúa chưa chín.
+M||それから、{ススキ}は、{稲}のかわり。\nまだ、お米が実る前だからね|それから、ススキは、稲のかわり。まだ、おこめが、みのる前だからね。|Còn cỏ lau thay cho bông lúa, vì lúa chưa chín.
 Z|happy|見て楽しむ日じゃなくて、\n{食べものに感謝する日}なのだ！||Không phải ngày để ngắm mà là ngày cảm ơn thức ăn!
 @bg x03 star
 M|happy|しかも、おだんごを{盗んでもいい}、という\n地域もあるの。その名も「{お月見どろぼう}」||Có nơi còn được phép trộm bánh, gọi là “kẻ trộm đêm trăng”.

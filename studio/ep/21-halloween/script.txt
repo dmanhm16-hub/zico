@@ -48,7 +48,7 @@ M||それは、{ただ寝てる}だけ||Đó chỉ là đang ngủ thôi.
 @bg a03 ember
 @fx quiz ジャック・オー・ランタン。もとの野菜は？|にんじん|カブ
 M|point|ハロウィンのランタン。もともとは、\n{かぼちゃじゃなかった}の。なんだと思う？||Đèn lồng Halloween vốn không làm từ bí ngô. Đoán xem là gì?
-Z||オレンジ色だから……\n{にんじん}なのだ！||Màu cam nên… cà rốt!
+Z||オレンジ色だから……\n{にんじん}なのだ！|オレンジいろだから……にんじんなのだ！|Màu cam nên… cà rốt!
 @sfx reveal
 M|happy|答えは、{カブ}。\nアイルランドでは、カブをくりぬいていたの||Đáp án: củ cải turnip. Ở Ireland người ta khoét củ cải.
 @fx
@@ -65,6 +65,12 @@ M||お菓子をもらう習わしにも、もとがあるの。\n中世のヨー
 M||貧しい人たちが家をまわって、\n{亡くなった家族のために祈ります}、と言う||Người nghèo đi từng nhà, hứa cầu nguyện cho người thân đã khuất.
 M|happy|お礼にもらったのが、「{ソウルケーキ}」。\n{魂のケーキ}という名前の、丸いお菓子よ||Đáp lại, họ được tặng “soul cake”, bánh tròn mang tên “bánh linh hồn”.
 Z||ちゃんと、\n{働いて}もらってたのだ||Hóa ra phải làm việc mới được nhận.
+M||食べものの話を、もうひとつ。\nアイルランドの定番は、{バームブラック}というパン|食べものの話を、もうひとつ。アイルランドの定番は、バームブラック、というパン。|Thêm một chuyện đồ ăn: ở Ireland có bánh mì nho khô tên là barmbrack.
+M|happy|中に、小さな{指輪}が入っているの。当たった人は、\n{もうすぐ結婚できる}、という占いよ|中に、小さな指輪が入っているの。当たった人は、もうすぐ、結婚できる、という占いよ。|Bên trong giấu chiếc nhẫn nhỏ. Ai trúng thì sắp được kết hôn, một kiểu bói vui.
+Z|shock|当たった人は、\n{歯が折れる}のだ！|当たった人は、歯が、おれるのだ！|Ai trúng thì gãy răng mất!
+M||……{ゆっくり}、\nかむのよ|ゆっくり、かむのよ。|…Nhai từ từ thôi.
+M||水にうかべた{りんご}を、\n{口だけ}でとる遊びもあるわ。手は、使っちゃダメ|水にうかべた、りんごを、口だけで、とる遊びもあるわ。手は、使っちゃダメ。|Còn có trò lấy táo nổi trên nước chỉ bằng miệng. Không được dùng tay.
+Z|happy|ボク、毎日\n{その食べ方}なのだ！|ボク、毎日、その食べ方なのだ！|Ngày nào tớ chẳng ăn kiểu đó!
 M||今の形が広まったのは、{20世紀のアメリカ}。\n「お菓子か、いたずらか」と、軽い言葉になったの|今の形が広まったのは、にじゅっせいきのアメリカ。お菓子か、いたずらか、と、軽い言葉になったの。|Dạng ngày nay phổ biến ở Mỹ thế kỷ 20, thành câu nói nhẹ nhàng “kẹo hay bị ghẹo”.
 Z|happy|じゃあ、ボクも祈るのだ。\n先生の{プリンのために}！||Vậy tớ cũng cầu nguyện, cho pudding của cô!
 M|scary|……まだ、\n{生きてる}わよ、プリン||…Pudding vẫn còn “sống” mà.
@@ -121,7 +127,7 @@ M||コウモリ、{以下}ね||Thua cả dơi.
 @bg a10 ember
 M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
 @fx quiz かざり用のかぼちゃは、食べてもおいしい|○|×
-M|point|第1問。かざり用の{オレンジ色のかぼちゃ}は、\n食べても{おいしい}|だいいちもん。かざり用の、オレンジ色のかぼちゃは、食べてもおいしい。まるか、ばつか。|Câu 1: bí ngô cam để trang trí ăn cũng ngon.
+M|point|第1問。かざり用の{オレンジ色のかぼちゃ}は、\n食べても{おいしい}|だいいちもん。かざり用の、オレンジいろのかぼちゃは、食べてもおいしい。まるか、ばつか。|Câu 1: bí ngô cam để trang trí ăn cũng ngon.
 Z||かぼちゃは、ぜんぶおいしいのだ。{○}！|かぼちゃは、ぜんぶおいしいのだ。まる！|Bí nào chẳng ngon. Đúng!
 @sfx reveal
 M|happy|{×}。水っぽくて、{甘みが少ない}の。\n食べるなら、いつもの{緑のかぼちゃ}がおすすめ|ばつ。水っぽくて、甘みが少ないの。食べるなら、いつもの、緑のかぼちゃがおすすめ。|Sai. Nhiều nước, ít ngọt. Muốn ăn thì chọn bí xanh quen thuộc.

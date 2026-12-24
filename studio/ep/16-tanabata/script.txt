@@ -14,7 +14,7 @@ N||最後は、焼け野原の町に立った、\n{52本の竹飾り}の話|最�
 @title v01 star
 @music lullaby
 @bg lab2 star
-Z|happy|先生！ 短冊、書けたのだ！\n「{プリンが雨のように降りますように}」！|先生！たんざく、書けたのだ！プリンが、雨のように降りますように！|Cô ơi! Tớ viết điều ước rồi! “Mong pudding rơi như mưa”!
+Z|happy|先生！ 短冊、書けたのだ！\n「{プリンが雨のように降りますように}」！|先生！たんざく、書けたのだ！プリンが、雨のように、ふりますように！|Cô ơi! Tớ viết điều ước rồi! “Mong pudding rơi như mưa”!
 M||……{大災害}よ、それ||…Thảm họa đấy.
 Z|happy|じゃあ、こっちは？\n「{宿題が、消えますように}」！||Thế cái này? “Mong bài tập biến mất”!
 M|happy|それは、{あなたがやれば}\n消えるわね||Cái đó em làm là nó biến mất.
@@ -31,7 +31,7 @@ Z||{親の反対}なのだ。\nドラマで見たのだ||Bố mẹ phản đối
 M|happy|答えは、{仕事をサボったから}。\n楽しすぎて、まったく働かなくなったの||Đáp án: vì trốn việc. Vui quá nên chẳng làm gì nữa.
 Z|shock|{ボク}の話なのだ！？||Chuyện của tớ à!?
 @fx
-M||怒った神さまが、ふたりを{天の川の両岸}に。\n「まじめに働けば、{年に1度}会わせてやる」|怒った神さまが、ふたりを、あまのがわの両岸に。まじめに働けば、ねんにいちど、会わせてやる。|Trời nổi giận đẩy hai người ra hai bờ Ngân Hà: “Chăm chỉ làm thì mỗi năm cho gặp một lần.”
+M||怒った神さまが、ふたりを{天の川の両岸}に。\n「まじめに働けば、{年に1度}会わせてやる」|怒った神さまが、ふたりを、あまのがわの、りょうぎしに。まじめに働けば、ねんにいちど、会わせてやる。|Trời nổi giận đẩy hai người ra hai bờ Ngân Hà: “Chăm chỉ làm thì mỗi năm cho gặp một lần.”
 Z||つまり七夕は、\n{働きすぎの話}ではなく……||Tức Thất tịch không phải chuyện làm việc quá sức mà…
 M|happy|{働かなさすぎ}の話ね||…là chuyện lười quá mức.
 @chapter 2|「たなばた」と読む、ふしぎ|v04|dust
@@ -50,7 +50,7 @@ Z|happy|{コラボ企画}\nなのだ！||Dự án hợp tác!
 @bg v05 dust
 M||短冊を書くお祭りは、もともと「{布を織るのが}\n{上手になりますように}」と願うものだったの|たんざくを書くお祭りは、もともと、布を織るのが、上手になりますように、と願うものだったの。|Lễ viết tanzaku vốn là để cầu cho dệt vải khéo hơn.
 M||それが、{字}や{習いごと}にも広がった。\n江戸時代には、寺子屋の子どもたちが書いたのよ|それが、字や、習いごとにも広がった。江戸時代には、てらこやの子どもたちが書いたのよ。|Rồi mở rộng sang chữ viết và các môn học. Thời Edo, trẻ ở trường làng cũng viết.
-M|point|だから、{「〇〇がほしい」}より、\n{「〇〇が上手になりますように」}が、もとの形なの|だから、何々がほしい、より、何々が上手になりますように、が、もとの形なの。|Vì vậy dạng gốc là “mong giỏi … hơn” chứ không phải “muốn có …”.
+M|point|だから、{「〇〇がほしい」}より、\n{「〇〇が上手になりますように」}が、もとの形なの|だから、なになにがほしい、より、なになにが上手になりますように、が、もとの形なの。|Vì vậy dạng gốc là “mong giỏi … hơn” chứ không phải “muốn có …”.
 Z|happy|じゃあ、\n「{プリンを食べるのが上手になりますように}」！||Vậy “mong ăn pudding giỏi hơn”!
 M||もう{世界レベル}でしょ||Đẳng cấp thế giới rồi còn gì.
 @fx cards 短冊の5色|「五行」という考え方がもと。黒のかわりに紫も使います|0+0.6>青（緑）;木|0+1.4>赤;火|0+2.2>黄;土|0+3>白;金|0+3.8>黒（紫）;水
@@ -82,7 +82,7 @@ M||その日の月は、{細くて早くしずむ}の。\nだから、{天の川
 M||{東の空の高い所}に、明るい星が3つ。\n「{夏の大三角}」のうちの2つが、織姫と彦星よ|東の空の高い所に、明るい星が、みっつ。夏のだいさんかくの、うちのふたつが、おりひめと、ひこぼしよ。|Trên cao phía đông có ba sao sáng: Tam giác mùa hè. Hai trong số đó là Chức Nữ và Ngưu Lang.
 Z||残りの1つは？|残りのひとつは？|Còn sao thứ ba?
 M|happy|「{デネブ}」。はくちょう座の星。\nふたりの間を飛ぶ、{白鳥}ね|デネブ。はくちょうざの星。ふたりの間を飛ぶ、はくちょうね。|Deneb, chòm Thiên Nga, con thiên nga bay giữa hai người.
-Z||……{おじゃま虫}なのだ||…Kỳ đà cản mũi.
+Z||……{おじゃま虫}なのだ|……おじゃまむしなのだ。|…Kỳ đà cản mũi.
 @chapter 6|七夕に食べるのは、そうめん|v08|dust
 @music wa_play
 @bg v08 dust
@@ -92,7 +92,7 @@ M||昔は「{索餅}」という、小麦の{お菓子}を食べて、\n病気�
 M|happy|細い麺を、{天の川}や{織姫の糸}に\n見立てた、ともいわれるわ|細い麺を、あまのがわや、おりひめの糸に、見立てた、ともいわれるわ。|Cũng có thuyết sợi mì mảnh được ví như Ngân Hà hay sợi chỉ của Chức Nữ.
 Z|happy|{流しそうめん}は、\n流れ星なのだ！||Mì trôi máng tre là sao băng!
 @bg v09 star
-M||北海道の一部では、七夕の夜に、子どもたちが\n家をまわるの。「{ろうそく出せ}」と歌いながら||Ở vài nơi tại Hokkaidō, đêm Thất tịch trẻ em đi từng nhà hát “đưa nến đây”.
+M||北海道の一部では、七夕の夜に、子どもたちが\n家をまわるの。「{ろうそく出せ}」と歌いながら|北海道の一部では、七夕の夜に、子どもたちが、家をまわるの。ろうそく、だせ、と歌いながら。|Ở vài nơi tại Hokkaidō, đêm Thất tịch trẻ em đi từng nhà hát “đưa nến đây”.
 Z|happy|日本の{ハロウィン}\nなのだ！！||Halloween của Nhật!!
 @chapter 7|願いごとの、かなえ方|v05|dust
 @music wonder

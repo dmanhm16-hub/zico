@@ -14,7 +14,7 @@ N||最後は、{嵐の海}で始まり、\n{95年後の空}に続いた話|最�
 @title w01 sun
 @music galop
 @bg lab2 dust
-Z|happy|先生！ 夏休みなのだ！\n{海}か、{山}か、それが問題なのだ！||Cô ơi! Nghỉ hè rồi! Biển hay núi, đó là vấn đề!
+Z|happy|先生！ 夏休みなのだ！\n{海}か、{山}か、それが問題なのだ！|先生！夏休みなのだ！海か、やまか、それが、問題なのだ！|Cô ơi! Nghỉ hè rồi! Biển hay núi, đó là vấn đề!
 M|happy|あなたは、\nどっちに行きたいの？|あなたは、どっちに、いきたいの？|Em muốn đi đâu?
 Z||海は、{ぬれる}のだ。\n山は、{つかれる}のだ||Biển thì ướt. Núi thì mệt.
 M||……じゃあ、{どこ}なら\nいいの？||…Thế chỗ nào mới được?
@@ -142,7 +142,7 @@ M|point|最後。{エベレスト}の頂上近くからは、\n{海の生き物�
 Z||魚が{登山}するわけないのだ。{×}！|魚が、とざんするわけないのだ。ばつ！|Cá nào leo núi được. Sai!
 @sfx reveal
 M|happy|{○}！ あそこは昔、{海の底}だったの。\n大地が押し合って、盛り上がったのよ|まる！あそこは昔、海の底だったの。大地が押し合って、盛り上がったのよ。|Đúng! Xưa nơi đó là đáy biển, các mảng đất xô nhau mà nhô lên.
-Z|happy|{海か、山か}じゃなくて、\n海が、{山になった}のだ！！||Không phải biển hay núi, mà biển đã thành núi!!
+Z|happy|{海か、山か}じゃなくて、\n海が、{山になった}のだ！！|海か、やまか、じゃなくて、海が、山になったのだ！！|Không phải biển hay núi, mà biển đã thành núi!!
 @fx
 @chapter 10|嵐の海から、95年後の空へ|w12|rain
 @music kojo
