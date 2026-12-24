@@ -17,14 +17,14 @@ Which one is most like YOUR family? Tell me in the comments 👇
 🎄 CHAPTERS
 0:00 A Very Stupid Christmas
 0:10 #1 The Lights
-0:30 #2 The Cat
-0:54 #3 Santa Is Stuck
+0:28 #2 The Cat
+0:53 #3 Santa Is Stuck
 1:20 #4 The Naughty List
-1:55 #5 Grandma's Gift
-2:18 #6 The Turkey
-2:41 #7 Mistletoe
-3:00 #8 The Snowman
-3:24 #9 The Carol
+1:53 #5 Grandma's Gift
+2:16 #6 The Turkey
+2:39 #7 Mistletoe
+2:58 #8 The Snowman
+3:21 #9 The Carol
 
 Subscribe for more bad decisions. Kevin is watching.
 
