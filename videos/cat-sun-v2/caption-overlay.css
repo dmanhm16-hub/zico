@@ -1,0 +1,121 @@
+/* Goopie Style — Dynamic Lowercase Yellow Captions & Signature Overlays (1080x1920) */
+:root {
+  --cap-yellow: #e3ff0f;
+  --cap-stroke: #111111;
+  --score-green: #22c55e;
+  --score-red: #ef4444;
+  --gold-frame-a: #f5d061;
+  --gold-frame-b: #9e6d14;
+  --font-story: 'Fredoka', 'Montserrat', 'Poppins', system-ui, sans-serif;
+}
+
+.hud {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 10;
+}
+
+/* Signature Single-Word Neon-Yellow Caption (1080p audited: y = 67.0%, #e3ff0f!) */
+#caption-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 67.0%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 54px;
+  z-index: 30;
+}
+
+#caption-word {
+  font-family: var(--font-story);
+  font-weight: 700;
+  font-size: 62px;
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+  text-align: center;
+  color: var(--cap-yellow);
+  -webkit-text-stroke: 10px var(--cap-stroke);
+  paint-order: stroke fill;
+  text-shadow: 0 5px 14px rgba(0, 0, 0, 0.72);
+  transform-origin: center center;
+}
+
+/* Dynamic Importance-Scale Tiers */
+#caption-word.tier-hero { font-size: 74px; }
+#caption-word.tier-mid  { font-size: 56px; }
+#caption-word.tier-tiny { font-size: 30px; -webkit-text-stroke: 6px var(--cap-stroke); }
+
+/* Floating Diegetic Overhead Status Counter (+99,000 / 0 / -5,000) */
+.floating-score {
+  position: absolute;
+  left: 50%;
+  top: 29%;
+  transform: translate(-50%, -50%) scale(0);
+  font-family: var(--font-story);
+  font-weight: 700;
+  font-size: 68px;
+  line-height: 1;
+  -webkit-text-stroke: 10px #111111;
+  paint-order: stroke fill;
+  text-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  z-index: 26;
+}
+.floating-score.pos  { color: var(--score-green); }
+.floating-score.neg  { color: var(--score-red); }
+.floating-score.zero { color: #ffffff; }
+
+/* Golden Ornate Picture-Frame Flashback Bezel ("300 years ago...") */
+#gold-frame {
+  position: absolute;
+  inset: 58px 46px;
+  border: 34px solid transparent;
+  border-image: linear-gradient(135deg, var(--gold-frame-a), #d49b27, var(--gold-frame-b), var(--gold-frame-a)) 1;
+  box-shadow:
+    inset 0 0 0 6px rgba(68, 42, 4, 0.85),
+    inset 0 0 55px rgba(0, 0, 0, 0.45),
+    0 0 0 46px rgba(32, 8, 8, 0.92);
+  opacity: 0;
+  z-index: 22;
+}
+
+/* White Radial Anime Speed-Lines Canvas */
+#fx-canvas {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  z-index: 24;
+  pointer-events: none;
+}
+
+/* Full-Frame White Flash Burst */
+#white-flash {
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  opacity: 0;
+  z-index: 28;
+}
+
+/* Optional Horizontal Triple Split-Screen Divider Bands */
+.triple-split {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  z-index: 20;
+}
+.triple-split > div {
+  flex: 1;
+  border-bottom: 8px solid #ffffff;
+}
+.triple-split > div:last-child { border-bottom: none; }
