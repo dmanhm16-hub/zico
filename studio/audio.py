@@ -1,7 +1,7 @@
 """[chạy trong thư mục tập] Soạn nhạc bằng code -> FluidSynth (nhạc cụ thật, FluidR3 GM) + hiệu ứng, trộn với giọng -> build/mix.wav"""
 import json,os,random,subprocess,wave,numpy as np,mido
 from concurrent.futures import ThreadPoolExecutor
-EPN=os.path.basename(os.getcwd());NO=int(EPN.split('-')[0]);SHIFT={1:0,2:0,3:-3,4:2,5:0}.get(NO,[0,-2,2,-1,1][NO%5]);SEED=0 if NO<6 else NO*100 # mỗi tập một giai điệu riêng;SR=48000;SF='/usr/share/sounds/sf2/FluidR3_GM.sf2';os.makedirs('build/mid',exist_ok=True)
+EPN=os.path.basename(os.getcwd());NO=int(EPN.split('-')[0]);SHIFT={1:0,2:0,3:-3,4:2,5:0}.get(NO,[0,-2,2,-1,1][NO%5]);SEED=0 if NO<6 else NO*100;SR=48000;SF='/usr/share/sounds/sf2/FluidR3_GM.sf2';os.makedirs('build/mid',exist_ok=True)    # mỗi tập một giai điệu riêng
 TL=json.load(open('build/timeline.json'));DUR=TL['dur'];N=int(DUR*SR)
 class Song:
     def __init__(s,bpm):s.bpm=bpm;s.ev=[];s.ch={}
