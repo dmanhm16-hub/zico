@@ -2,7 +2,7 @@
 """『あめふり郵便局』第十三話「きらい、のほんとうの名前」(母の日). Same format as ../story.py"""
 SHOTS = [
  ("village", 2.6, .7, [
-  ("N", "五月の、第二日曜日。母の日。町は、しずかな雨でした。", "Chủ nhật thứ hai của tháng 5, Ngày của Mẹ. Thị trấn chìm trong cơn mưa lặng lẽ.", {"say": "五月の、だいに、にちようび。母の日。町は、しずかな雨でした。", "gap": .8}),
+  ("N", "五月の、第二日曜日。母の日。町は、しずかな雨でした。", "Chủ nhật thứ hai của tháng 5, Ngày của Mẹ. Thị trấn chìm trong cơn mưa lặng lẽ.", {"say": "五月の、だいに、にちようび。母の日。町は、しずかな雨でした。", "gap": .5}),
   ("YU", "お母さんなんか、きらい！", "Con ghét mẹ!", {"st": "Angry", "sw": .6, "fe": "pop"}),
  ]),
  ("fling", .4, 1.0, [
