@@ -1,8 +1,9 @@
 """Bối cảnh và nhân vật."""
-import os, bpy, numpy as np
+import os, sys, bpy, numpy as np
 from math import pi
 from mathutils import Vector
 from len import *
+len_ = sys.modules['len']
 
 BEAR = np.array([.50, .215, .068]); CREAM = np.array([.95, .69, .45]); RED = np.array([.68, .022, .03])
 SNOW = np.array([.86, .88, .92]); SKY = np.array([.10, .27, .42]); PINE = np.array([.035, .19, .13])
@@ -17,6 +18,7 @@ ROSE = np.array([.84, .33, .35])
 class Puppet:
     """Búp bê len có khớp: 'gau' (Nâu) hoặc 'tho' (Thỏ Hồng)."""
     def __init__(s, kind='gau'):
+        len_.TL = .76 if len_.NET else 1.
         s.kind = kind; tho = kind == 'tho'; s.k = .74 if tho else 1.; BEAR = ROSE if tho else globals()['BEAR']
         s.H = np.array([.61, .55, .55]) if tho else np.array([.68, .58, .56]); qh = s.H / np.array([.68, .58, .56])   # bán trục của đầu
         s.root = empty('root'); s.body = empty('body', s.root, (0, 0, .42)); s.head = empty('head', s.body, (0, -.02, .80))
@@ -66,7 +68,9 @@ class Puppet:
             # đốm sáng khâu trên mắt
             bpy.ops.mesh.primitive_uv_sphere_add(radius=.025, segments=16, ring_count=10); g = bpy.context.object
             g.location = (-.034, -.056, .044); g.scale = (1, .4, 1); g.parent = e; bpy.ops.object.shade_smooth(); g.data.materials.append(plain('glint', (.95, .95, .95), .4))
-            s.eyes['open'].append((e, b, g))
+            g2 = ()
+            if len_.NET: c = g.copy(); c.location = (.032, -.054, -.046); c.scale = (.52, .25, .52); bpy.context.collection.objects.link(c); g2 = (c,)
+            s.eyes['open'].append((e, b, g, *g2))
             for nm, k in (('happy', -1), ('shut', 1)):
                 q = yarn(nm, np.stack([.10 * t, .02 * t ** 2 - .078, k * (.075 * t ** 2 - .04)], 1), .025, DARK, (0, -1, 0), e, plies=2); s.eyes[nm].append((q,))
             w = empty('may', hd, (sg * .28 * qh[0], -.575 * qh[1], .235)); w.rotation_euler = (0, 0, sg * .3); s.brows.append(w)
@@ -102,6 +106,7 @@ class Puppet:
             fr = empty('tua', tl); s.scarf.append(fr)
             for q in np.linspace(-1.6, 1.6, 7) * sw:
                 yarn('tua', [(q + .012 * np.sin(t * 5 + q * 90), -.11, -(L - .3) * .055 - .13 * t) for t in np.linspace(0, 1, 14)], .015, RED, (0, -1, 0), fr, plies=2, fuzz=40)
+        len_.TL = 1.
 
     def show(s, eye='open', mouth='smile', scarf=0, on=True):
         for o in s.root.children_recursive: o.hide_render = not on
@@ -235,5 +240,6 @@ def setup(w=1280, h=720, spp=7):
     c = s.cycles; c.samples = spp; c.use_adaptive_sampling = True; c.adaptive_threshold = .06; c.use_denoising = True
     c.max_bounces = 2; c.diffuse_bounces = 1; c.use_fast_gi = True; c.fast_gi_method = 'REPLACE'; c.ao_bounces_render = 1; c.denoising_prefilter = 'FAST'; c.denoising_quality = 'BALANCED'; c.glossy_bounces = 2; c.transmission_bounces = 0; c.caustics_reflective = False; c.sample_clamp_indirect = 3
     s.cycles_curves.shape = 'RIBBONS'
+    if len_.NET: c.use_fast_gi = False; c.max_bounces = 3; c.diffuse_bounces = 2; c.denoising_prefilter = 'ACCURATE'; c.denoising_quality = 'HIGH'; c.adaptive_threshold = .03; s.view_settings.exposure = .08
     s.view_settings.view_transform = 'AgX'; s.view_settings.look = 'AgX - Medium High Contrast'; s.view_settings.exposure = .35
     r.image_settings.file_format = 'PNG'

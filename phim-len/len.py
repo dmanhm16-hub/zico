@@ -1,5 +1,5 @@
 """Bộ dựng hình len: mỗi mũi đan, sợi xe và lông tơ đều là hình khối thật."""
-import bpy, numpy as np
+import os, bpy, numpy as np
 from math import pi
 
 rng = np.random.default_rng(7)
@@ -29,6 +29,8 @@ def empty(name, parent=None, loc=(0, 0, 0)):
     o = link(name, None, parent); o.location = loc; return o
 
 _m = {}
+NET = os.environ.get('NET') == '1'      # bản nét: sợi có thớ, lông tơ mịn và dày, mũi nhỏ hơn trên nhân vật
+TL = 1.                                 # tỉ lệ cỡ mũi khi dựng nhân vật
 def wool():
     if 'wool' in _m: return _m['wool']
     m = bpy.data.materials.new('wool'); m.use_nodes = True
@@ -39,6 +41,12 @@ def wool():
     b.inputs['Specular IOR Level'].default_value = .1
     b.inputs['Sheen Weight'].default_value = .35
     b.inputs['Sheen Roughness'].default_value = .5
+    if NET:                             # thớ sợi li ti và màu len pha không đều
+        N = nt.nodes.new; k = nt.links.new; tc = N('ShaderNodeTexCoord'); n1 = N('ShaderNodeTexNoise'); n1.inputs['Scale'].default_value = 170; n1.inputs['Detail'].default_value = 1; n1.inputs['Distortion'].default_value = 1.5
+        k(tc.outputs['Object'], n1.inputs['Vector']); bp = N('ShaderNodeBump'); bp.inputs['Strength'].default_value = .55; bp.inputs['Distance'].default_value = .006; k(n1.outputs[0], bp.inputs['Height']); k(bp.outputs[0], b.inputs['Normal'])
+        mr = N('ShaderNodeMapRange'); mr.inputs['From Min'].default_value = .3; mr.inputs['From Max'].default_value = .7; mr.inputs['To Min'].default_value = .74; mr.inputs['To Max'].default_value = 1.2; k(n1.outputs[0], mr.inputs['Value'])
+        vm = N('ShaderNodeVectorMath'); vm.operation = 'SCALE'; k(at.outputs['Color'], vm.inputs[0]); k(mr.outputs[0], vm.inputs['Scale']); k(vm.outputs[0], b.inputs['Base Color'])
+        b.inputs['Sheen Weight'].default_value = .3; b.inputs['Sheen Roughness'].default_value = .35
     _m['wool'] = m; return m
 
 def shine(o, k, name='glow'):
@@ -126,6 +134,7 @@ def stitches(name, P, X, Y, sw, sh, C, parent=None, tpl=T_HI, fuzz=0, fl=.75, de
     C = np.asarray(C) * (1 + .07 * rng.standard_normal((m, 1)))
     o = mesh_obj(name, V.reshape(-1, 3), F, np.repeat(np.clip(C, 0, 1), len(TV), 0), wool(), parent)
     if fuzz:
+        if NET: fuzz = int(fuzz * 2.6); rad *= .55; fl *= .82
         q = rng.integers(0, m, fuzz * m); i = rng.integers(0, len(TV), fuzz * m)
         nn = N[q] + .8 * X[q] * TV[i, :1] * 2
         hairs(name + '_f', V[q, i], nn, C[q], float(sw.mean()) * fl, o, rad=rad)
@@ -133,7 +142,7 @@ def stitches(name, P, X, Y, sw, sh, C, parent=None, tpl=T_HI, fuzz=0, fl=.75, de
 
 def revolve(name, prof, sw, col, ky=1., parent=None, tpl=T_HI, fuzz=20, asp=.82, bend=None, colfn=None, fl=.75):
     """Khối tròn xoay đan len. prof: các điểm (r,z) từ dưới lên."""
-    prof = np.asarray(prof, float); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(prof, axis=0), axis=1))]
+    sw = sw * TL; prof = np.asarray(prof, float); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(prof, axis=0), axis=1))]
     rows = max(3, round(s[-1] / (sw * asp))); sh = s[-1] / rows
     r = lambda q: np.interp(q, s, prof[:, 0]); z = lambda q: np.interp(q, s, prof[:, 1])
     def S(th, q):

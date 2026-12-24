@@ -1,6 +1,7 @@
 """MV len theo nhạc "Một bước yêu vạn dặm đau" (đoạn 60 giây), 12 hình/giây.
 Dùng: python mv.py <thư mục ra> <đầu> <cuối> [bước] [rộng] [spp]"""
 import sys, os
+os.environ.setdefault('NET', '1')                           # bản nét
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'phim-len'))
 import numpy as np, canh
 from canh import sm
@@ -49,8 +50,16 @@ class MV(Film):
         world(); s.L, s.bg = lights(); s.cam = camera(); s.b = Puppet('gau'); s.r = Puppet('tho')
         s.br = empty('bong'); s.bl = ball('cuon', s.R, .03, RED, s.br); s.bl.rotation_mode = 'QUATERNION'; s.bl.location = (0, 0, s.R)
         g = np.random.default_rng(3); p = pompom('bt', .062, SNOW * 1.08, 520, .0042); s.fl = []
+        # bông tuyết móc sáu cánh
+        from canh import sweep, mesh_obj, wool; V, F, m = [], [], 0; shine(p, .22, 'tuyetroi')
+        for a in np.arange(6) * pi / 3:
+            d, e = np.array([np.cos(a), 0, np.sin(a)]), np.array([-np.sin(a), 0, np.cos(a)]); w = np.linspace(0, 1, 9)[:, None]; L = [w * d * .135]
+            for r in (.055, .092):
+                for sg in (-1, 1): L.append(d * r + w * (d * .6 + e * sg) * (.046 if r < .06 else .032))
+            for P in L: v, q = sweep(P + 0., .0075, (0, -1, 0), plies=2, sides=5); V.append(v); F.append(q + m); m += len(v)
+        fk = mesh_obj('hoatuyet', np.concatenate(V), np.concatenate(F), np.tile(SNOW * 1.1, (m, 1)), wool()); shine(fk, .22, 'tuyetroi'); fk.location = (0, 0, -90)
         while len(s.fl) < 170:
-            x, y = g.uniform(-9, 9), g.uniform(-5.5, 8); o = p if not s.fl else link('bt', p.data); o.scale = (g.uniform(.5, 1.15),) * 3; s.fl.append((o, x, y, g.uniform(0, 7.5), g.uniform(.42, .8), g.uniform(0, 6)))
+            x, y = g.uniform(-9, 9), g.uniform(-5.5, 8); o = p if not s.fl else link('bt', (fk if len(s.fl) % 5 < 3 else p).data); o.scale = (g.uniform(.65, 1.2) if len(s.fl) % 5 < 3 else g.uniform(.3, .75),) * 3; s.fl.append((o, x, y, g.uniform(0, 7.5), g.uniform(.42, .8), g.uniform(0, 6)))
         s.puffs = [link('bui', p.data) for _ in range(44)]; q = pompom('khoi', .2, SNOW * .95, 1500, .009); s.smoke = [q] + [link('khoi', q.data) for _ in range(5)]; s.st = []; s.np = 0
         # mây trong khe núi
         s.fog = []; pr = [revolve('suong', ell(.62, .36), .125, SNOW * c, .8, empty('sg', None, (0, 0, -50)), T_LO, 6) for c in ([.80, .88, 1.0], [.90, .95, 1.03])]
@@ -105,7 +114,7 @@ class MV(Film):
         t = f / FPS; s.clear(); n, t0 = [c for c in CUTS if c[1] <= t + 1e-6][-1]; night = t > 31.05
         Tf = t if t < 31.05 else 31.05 + max(0, t - 33.6) * .7                     # tuyết đứng yên khi sợi tơ đứt
         for o, x, y, z0, v, ph in s.fl:
-            z = (z0 - v * Tf) % 7.5; X = x + .22 * np.sin(Tf * 1.1 + ph); gap = abs(X) < 1.6; o.location = (X, y, float(gz(x, y)) + z - .05 - 1.6 * gap); o.rotation_euler = (Tf + ph, ph, Tf * .6)
+            z = (z0 - v * Tf) % 7.5; X = x + .22 * np.sin(Tf * 1.1 + ph); gap = abs(X) < 1.6; o.location = (X, y, float(gz(x, y)) + z - .05 - 1.6 * gap); o.rotation_euler = (.5 * np.sin(Tf + ph), ph + Tf * .5, .7 * np.sin(Tf * .6 + ph))
             hx = {'k': -2.2, 'l': 2.2, 'd': 0, 'g': .4, 'e': 2.2, 'i': 0}.get(n); o.hide_render = bool((n == 'h' and y < 3.5) or y < 1 and ((abs(abs(X) - 2.2) < 1.3) if hx is None else abs(X - hx) < 1.9))
         for i, o in enumerate(s.smoke):
             q = (Tf * .28 + i / 6) % 1; hx, hy = canh.HOUSE; o.location = (hx + .62 + .5 * q + .12 * np.sin(q * 9), hy + .1, float(gz(hx, hy)) + 2.25 + 2.3 * q); o.scale = ((.35 + 1.0 * q) * (1 - q ** 5),) * 3
@@ -114,17 +123,17 @@ class MV(Film):
         for k, e in enumerate(s.la): e.rotation_euler = (0, .13 * sw + .05 * np.sin(t * 5 + k * 2) + (-.5 * K(t, (19.5, 0), (20.4, 1)) if n == 'g' else 0), 0); e.scale = (1, 1, 1 + (.35 * K(t, (12.9, 0), (14.6, 1), (15.2, 1), (15.8, 0)) if n == 'd' and k == 0 else 0))
         s.co.location.z = -50 if n in 'khl' else float(gz(*s.CO)) - .04
         W = K(t, (19.2, 0), (20.2, 1)) if n == 'g' else 0
-        for i, (o, x, y, z, v, k) in enumerate(s.bao): o.hide_render = bool(n != 'g' or i > 230 * W); o.location = ((x - v * t) % 12 - 6 - .8, y, z + .22 * np.sin(t * 4 + i) + .02 * ((x - v * t) % 12)); o.scale = (1.9 * k, .75 * k, .75 * k); o.rotation_euler = (0, .16, 0)
+        for i, (o, x, y, z, v, k) in enumerate(s.bao): o.hide_render = bool(n != 'g' or i > 230 * W); o.location = ((x - v * t) % 12 - 6 - .8, y, z + .22 * np.sin(t * 4 + i) + .02 * ((x - v * t) % 12)); o.scale = (1.5 * k, .55 * k, .55 * k); o.rotation_euler = (0, .16, 0)
         for l in s.lamp: l.energy = 0 if not night else 46 * K(t, (31.6, 0), (33.0, 1)) * (1 + .05 * np.sin(t * 13) + .03 * np.sin(t * 31))
         power('den', .12 if not night else K(t, (31.6, .12), (33, 1.5)))
         s.vis(False); s.bridge(0); s.b.show(); s.r.show(); getattr(s, 'c_' + n)(t, t - t0, f)
-        if n == 'g':                                          # tuyết bão không che mặt
+        if n != 'i':                                          # tuyết không che mặt
             bpy.context.view_layer.update(); c = np.array(s.cam.location)
             for b in (s.b, s.r):
                 h = np.array(b.head.matrix_world.translation); d = h - c; L = np.linalg.norm(d); d /= L
-                for q in s.bao:
+                for q in (s.bao if n == 'g' else []) + s.fl:
                     v = np.array(q[0].location) - c; k = v @ d
-                    if 0 < k < L + .3 and np.linalg.norm(v - k * d) < .72 * k / L: q[0].hide_render = True
+                    if 0 < k < L + .3 and np.linalg.norm(v - k * d) < (.72 + .1) * k / L: q[0].hide_render = True
 
     BX, RX, Y0 = -2.42, 2.36, -.2
     def nau(s, f, **k): s.pose(s.b, f, **{**dict(x=s.BX, y=s.Y0), **k})
