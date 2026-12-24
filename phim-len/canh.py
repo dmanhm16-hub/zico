@@ -229,7 +229,7 @@ def setup(w=1280, h=720, spp=7):
     for o in list(bpy.data.objects): bpy.data.objects.remove(o)
     s = bpy.context.scene; r = s.render; r.engine = 'CYCLES'; r.resolution_x, r.resolution_y = w, h; r.use_persistent_data = True; r.threads_mode = 'FIXED'; r.threads = int(os.environ.get('LUONG', os.cpu_count()))
     c = s.cycles; c.samples = spp; c.use_adaptive_sampling = True; c.adaptive_threshold = .06; c.use_denoising = True
-    c.max_bounces = 2; c.diffuse_bounces = 1; c.use_fast_gi = True; c.fast_gi_method = 'REPLACE'; c.ao_bounces_render = 1; c.denoising_prefilter = 'FAST'; c.glossy_bounces = 2; c.transmission_bounces = 0; c.caustics_reflective = False; c.sample_clamp_indirect = 3
+    c.max_bounces = 2; c.diffuse_bounces = 1; c.use_fast_gi = True; c.fast_gi_method = 'REPLACE'; c.ao_bounces_render = 1; c.denoising_prefilter = 'FAST'; c.denoising_quality = 'BALANCED'; c.glossy_bounces = 2; c.transmission_bounces = 0; c.caustics_reflective = False; c.sample_clamp_indirect = 3
     s.cycles_curves.shape = 'RIBBONS'
     s.view_settings.view_transform = 'AgX'; s.view_settings.look = 'AgX - Medium High Contrast'; s.view_settings.exposure = .35
     r.image_settings.file_format = 'PNG'

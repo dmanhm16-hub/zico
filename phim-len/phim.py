@@ -153,9 +153,9 @@ class Film:
     # 2. Run cầm cập, hắt xì
     def c2(s, t, f):
         mood(s.L, s.bg, 'lanh'); S = 3.55; inh = K(t, (2.5, 0), (3.45, 1)) * (t < S); out = float(np.exp(-(t - S) * 5)) if t >= S else 0; rec = K(t, (4.2, 0), (4.6, 1))
-        h = s.shiver(f, .02 * (1 - inh) * (1 - .6 * rec)); s.puff(t, S, (.0, -.95, 1.55), 22, 2.6, (.1, -1, .15), 4, .8); s.puff(t, S, (0, -.3, .1), 8, 1.2, (0, 0, 1), 9)
+        h = s.shiver(f, .02 * (1 - inh) * (1 - .6 * rec)); s.puff(t, S - .01, (.0, -1.0, 1.02), 13, 3.0, (-.9, -.9, .1), 4, .8); s.puff(t, S - .01, (.0, -1.0, 1.02), 13, 3.0, (.9, -.9, .1), 5, .8); s.puff(t, S, (0, -.3, .1), 8, 1.2, (0, 0, 1), 9)
         s.b.show('shut' if 2.9 < t < 4.05 or s.blink(t, .9, 4.55, 4.85) else 'open', 'o' if 2.7 < t < S + .25 else 'sad')
-        s.pose(s.b, f, x=h * .6, y=-.05 * out, z=.05 * out, sq=1 + .05 * inh - .13 * out, look=(.16 - .55 * inh + .55 * out - .06 * rec, h * 1.6 + .10 * rec, -.12 * rec), lean=.05 - .14 * inh + .26 * out,
+        s.pose(s.b, f, x=h * .6, y=-.05 * out, z=.05 * out, sq=1 + .05 * inh - .13 * out, look=(.16 - .55 * inh + .30 * out - .06 * rec, h * 1.6 + .10 * rec, -.12 * rec), lean=.05 - .14 * inh + .26 * out,
                L=(-.42 + .3 * inh + .5 * out, 1.15 - .5 * inh), R=(-.42 + .3 * inh + .5 * out, 1.02 - .5 * inh), brow=(.42 - .1 * rec, .02 + .06 * inh), side=h, ear=-.5 * out + .25 * inh)
         aim(s.cam, (K(t, (0, .9), (5.5, .35)), K(t, (0, -6.0), (5.5, -5.1)), 1.8), (-.02, 0, 1.38), 50, 1.3, (0, -.6, 1.6))
     # 3. Cuộn len lăn tới
@@ -283,7 +283,7 @@ class Film:
         aim(s.cam, (K(t, (0, .5), (9, 0)), K(t, (0, -6.0), (2.6, -6.6), (3.9, -9.3), (9, -10.8)), K(t, (0, 1.5), (3.9, 2.0), (9, 2.3))), (0, 0, K(t, (0, .95), (2.6, 1.05), (3.9, 1.9), (9, 1.85))), 42, 1.5, (0, -.35, 1.1))
 
 if __name__ == '__main__':
-    out, a, b = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); step, w, spp = [int(x) for x in (sys.argv[4:] + ['1', '1920', '5'][len(sys.argv) - 4:])]
+    out, a, b = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); step, w, spp = [int(x) for x in (sys.argv[4:] + ['1', '1920', '2'][len(sys.argv) - 4:])]
     os.makedirs(out, exist_ok=True); cur = None
     for f in range(a, min(b, TOTAL), step):
         fn = f'{out}/{f:04d}.png'
@@ -295,4 +295,5 @@ if __name__ == '__main__':
         kind = n if n in ('title', 'end') else 'film'
         if kind != cur: setup(w, w * 9 // 16, spp); S = Film() if kind == 'film' else Card(kind); cur = kind
         S.frame(t, f) if kind != 'film' else S.frame(n, t, f)
+        bpy.context.scene.cycles.samples = spp + (n == 'c10')
         bpy.context.scene.render.filepath = fn; bpy.ops.render.render(write_still=True); print('OK', f, flush=True)
