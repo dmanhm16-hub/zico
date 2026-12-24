@@ -1,0 +1,891 @@
+{
+"duration": 55.18,
+"segs": [
+{
+"id": "hook",
+"s": 0.12,
+"e": 2.268,
+"text": "In this town, a giant cat plays with the sun."
+},
+{
+"id": "swipe1",
+"s": 2.488,
+"e": 3.455,
+"text": "One swipe, morning."
+},
+{
+"id": "swipe2",
+"s": 3.615,
+"e": 4.543,
+"text": "One swipe, night."
+},
+{
+"id": "years",
+"s": 4.843,
+"e": 6.732,
+"text": "For 300 years, he has never missed."
+},
+{
+"id": "guy",
+"s": 7.072,
+"e": 7.781,
+"text": "See that guy?"
+},
+{
+"id": "blink",
+"s": 7.941,
+"e": 8.816,
+"text": "He blinked once."
+},
+{
+"id": "tuesday",
+"s": 9.035,
+"e": 10.184,
+"text": "He missed all of Tuesday."
+},
+{
+"id": "nico",
+"s": 10.564,
+"e": 11.47,
+"text": "My name is Nico."
+},
+{
+"id": "waffles",
+"s": 11.59,
+"e": 12.468,
+"text": "This is Waffles."
+},
+{
+"id": "school",
+"s": 12.888,
+"e": 14.666,
+"text": "Our school opens when the cat wakes up."
+},
+{
+"id": "never",
+"s": 14.906,
+"e": 15.567,
+"text": "So, never."
+},
+{
+"id": "knits",
+"s": 15.927,
+"e": 16.925,
+"text": "Grandma just knits."
+},
+{
+"id": "winter",
+"s": 17.105,
+"e": 18.29,
+"text": "She says winter is coming."
+},
+{
+"id": "notice",
+"s": 18.63,
+"e": 20.086,
+"text": "But last week, I noticed something."
+},
+{
+"id": "smaller",
+"s": 20.286,
+"e": 21.495,
+"text": "The sun was getting smaller."
+},
+{
+"id": "swiped",
+"s": 21.895,
+"e": 23.023,
+"text": "Then one night, he swiped."
+},
+{
+"id": "missed",
+"s": 23.773,
+"e": 24.547,
+"text": "But he missed."
+},
+{
+"id": "nomorning",
+"s": 25.347,
+"e": 26.448,
+"text": "The morning never came."
+},
+{
+"id": "cold",
+"s": 26.748,
+"e": 28.438,
+"text": "Everyone froze. Even that guy."
+},
+{
+"id": "saw",
+"s": 28.838,
+"e": 29.666,
+"text": "Then I saw it."
+},
+{
+"id": "thread",
+"s": 29.886,
+"e": 31.719,
+"text": "A thread. Thin. Golden. Still warm."
+},
+{
+"id": "follow",
+"s": 31.999,
+"e": 34.223,
+"text": "So I followed it. Over the roofs. Through the snow."
+},
+{
+"id": "house",
+"s": 34.423,
+"e": 35.693,
+"text": "Straight to Grandma's house."
+},
+{
+"id": "fire",
+"s": 36.643,
+"e": 38.221,
+"text": "The sun was never a ball of fire."
+},
+{
+"id": "yarn",
+"s": 38.481,
+"e": 39.599,
+"text": "It was a ball of yarn."
+},
+{
+"id": "all",
+"s": 39.939,
+"e": 41.651,
+"text": "And Grandma was knitting the whole thing."
+},
+{
+"id": "lookedcold",
+"s": 42.051,
+"e": 43.268,
+"text": "\"He looked cold,\" she said."
+},
+{
+"id": "wears",
+"s": 43.768,
+"e": 45.179,
+"text": "So now, the cat wears the sun."
+},
+{
+"id": "fluffy",
+"s": 45.539,
+"e": 46.794,
+"text": "Mornings are very fluffy."
+},
+{
+"id": "clue",
+"s": 47.194,
+"e": 49.191,
+"text": "That thread was there from the very first shot."
+},
+{
+"id": "check",
+"s": 49.391,
+"e": 50.342,
+"text": "Go back and check."
+},
+{
+"id": "moon",
+"s": 50.762,
+"e": 54.28,
+"text": "But hurry. Grandma just finished. And she keeps looking at the moon."
+}
+],
+"words": [
+[
+0.12,
+"In"
+],
+[
+0.18,
+"this"
+],
+[
+0.28,
+"town,"
+],
+[
+0.76,
+"a"
+],
+[
+0.82,
+"giant"
+],
+[
+1.02,
+"cat"
+],
+[
+1.3,
+"plays"
+],
+[
+1.58,
+"with"
+],
+[
+1.78,
+"the"
+],
+[
+1.88,
+"sun."
+],
+[
+2.488,
+"One"
+],
+[
+2.588,
+"swipe,"
+],
+[
+2.788,
+"morning."
+],
+[
+3.615,
+"One"
+],
+[
+3.735,
+"swipe,"
+],
+[
+4.075,
+"night."
+],
+[
+4.843,
+"For"
+],
+[
+4.903,
+"300"
+],
+[
+5.143,
+"years,"
+],
+[
+5.903,
+"he"
+],
+[
+5.963,
+"has"
+],
+[
+6.043,
+"never"
+],
+[
+6.283,
+"missed."
+],
+[
+7.072,
+"See"
+],
+[
+7.172,
+"that"
+],
+[
+7.312,
+"guy?"
+],
+[
+7.941,
+"He"
+],
+[
+8.001,
+"blinked"
+],
+[
+8.161,
+"once."
+],
+[
+9.035,
+"He"
+],
+[
+9.096,
+"missed"
+],
+[
+9.196,
+"all"
+],
+[
+9.395,
+"of"
+],
+[
+9.496,
+"Tuesday."
+],
+[
+10.564,
+"My"
+],
+[
+10.644,
+"name"
+],
+[
+10.744,
+"is"
+],
+[
+10.904,
+"Nico."
+],
+[
+11.59,
+"This"
+],
+[
+11.69,
+"is"
+],
+[
+11.77,
+"Waffles."
+],
+[
+12.888,
+"Our"
+],
+[
+12.948,
+"school"
+],
+[
+13.128,
+"opens"
+],
+[
+13.488,
+"when"
+],
+[
+13.708,
+"the"
+],
+[
+13.788,
+"cat"
+],
+[
+13.968,
+"wakes"
+],
+[
+14.168,
+"up."
+],
+[
+14.906,
+"So,"
+],
+[
+14.986,
+"never."
+],
+[
+15.927,
+"Grandma"
+],
+[
+16.227,
+"just"
+],
+[
+16.407,
+"knits."
+],
+[
+17.105,
+"She"
+],
+[
+17.165,
+"says"
+],
+[
+17.305,
+"winter"
+],
+[
+17.505,
+"is"
+],
+[
+17.765,
+"coming."
+],
+[
+18.63,
+"But"
+],
+[
+18.69,
+"last"
+],
+[
+18.83,
+"week,"
+],
+[
+19.07,
+"I"
+],
+[
+19.23,
+"noticed"
+],
+[
+19.39,
+"something."
+],
+[
+20.286,
+"The"
+],
+[
+20.346,
+"sun"
+],
+[
+20.446,
+"was"
+],
+[
+20.626,
+"getting"
+],
+[
+20.766,
+"smaller."
+],
+[
+21.895,
+"Then"
+],
+[
+21.975,
+"one"
+],
+[
+22.075,
+"night,"
+],
+[
+22.255,
+"he"
+],
+[
+22.435,
+"swiped."
+],
+[
+23.773,
+"But"
+],
+[
+23.853,
+"he"
+],
+[
+23.913,
+"missed."
+],
+[
+25.347,
+"The"
+],
+[
+25.406,
+"morning"
+],
+[
+25.507,
+"never"
+],
+[
+25.827,
+"came."
+],
+[
+26.748,
+"Everyone"
+],
+[
+27.048,
+"froze."
+],
+[
+27.308,
+"Even"
+],
+[
+27.668,
+"that"
+],
+[
+27.908,
+"guy."
+],
+[
+28.838,
+"Then"
+],
+[
+28.938,
+"I"
+],
+[
+29.018,
+"saw"
+],
+[
+29.218,
+"it."
+],
+[
+29.886,
+"A"
+],
+[
+29.946,
+"thread."
+],
+[
+30.166,
+"Thin."
+],
+[
+30.506,
+"Golden."
+],
+[
+30.846,
+"Still"
+],
+[
+31.126,
+"warm."
+],
+[
+31.999,
+"So"
+],
+[
+32.079,
+"I"
+],
+[
+32.179,
+"followed"
+],
+[
+32.459,
+"it."
+],
+[
+32.679,
+"Over"
+],
+[
+32.879,
+"the"
+],
+[
+33.019,
+"roofs."
+],
+[
+33.219,
+"Through"
+],
+[
+33.539,
+"the"
+],
+[
+33.699,
+"snow."
+],
+[
+34.423,
+"Straight"
+],
+[
+34.583,
+"to"
+],
+[
+34.723,
+"Grandma's"
+],
+[
+35.183,
+"house."
+],
+[
+36.643,
+"The"
+],
+[
+36.703,
+"sun"
+],
+[
+36.863,
+"was"
+],
+[
+37.043,
+"never"
+],
+[
+37.303,
+"a"
+],
+[
+37.403,
+"ball"
+],
+[
+37.583,
+"of"
+],
+[
+37.703,
+"fire."
+],
+[
+38.481,
+"It"
+],
+[
+38.541,
+"was"
+],
+[
+38.621,
+"a"
+],
+[
+38.701,
+"ball"
+],
+[
+38.881,
+"of"
+],
+[
+39.061,
+"yarn."
+],
+[
+39.939,
+"And"
+],
+[
+39.999,
+"Grandma"
+],
+[
+40.238,
+"was"
+],
+[
+40.658,
+"knitting"
+],
+[
+40.819,
+"the"
+],
+[
+41.018,
+"whole"
+],
+[
+41.158,
+"thing."
+],
+[
+42.051,
+"He"
+],
+[
+42.111,
+"looked"
+],
+[
+42.231,
+"cold,"
+],
+[
+42.711,
+"she"
+],
+[
+42.791,
+"said."
+],
+[
+43.768,
+"So"
+],
+[
+43.828,
+"now,"
+],
+[
+43.968,
+"the"
+],
+[
+44.148,
+"cat"
+],
+[
+44.308,
+"wears"
+],
+[
+44.528,
+"the"
+],
+[
+44.728,
+"sun."
+],
+[
+45.539,
+"Mornings"
+],
+[
+45.719,
+"are"
+],
+[
+45.919,
+"very"
+],
+[
+46.099,
+"fluffy."
+],
+[
+47.194,
+"That"
+],
+[
+47.274,
+"thread"
+],
+[
+47.454,
+"was"
+],
+[
+47.634,
+"there"
+],
+[
+47.834,
+"from"
+],
+[
+48.034,
+"the"
+],
+[
+48.134,
+"very"
+],
+[
+48.314,
+"first"
+],
+[
+48.574,
+"shot."
+],
+[
+49.391,
+"Go"
+],
+[
+49.47,
+"back"
+],
+[
+49.631,
+"and"
+],
+[
+49.771,
+"check."
+],
+[
+50.762,
+"But"
+],
+[
+50.842,
+"hurry."
+],
+[
+51.342,
+"Grandma"
+],
+[
+51.562,
+"just"
+],
+[
+51.962,
+"finished."
+],
+[
+52.782,
+"And"
+],
+[
+52.862,
+"she"
+],
+[
+52.982,
+"keeps"
+],
+[
+53.202,
+"looking"
+],
+[
+53.482,
+"at"
+],
+[
+53.702,
+"the"
+],
+[
+53.782,
+"moon."
+]
+]
+}

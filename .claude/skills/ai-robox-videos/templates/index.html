@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Goopie Style — Surreal Miniature-Town 3D Starter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="caption-overlay.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #3673bb; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+      #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 1; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+      <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+
+      <div class="hud">
+        <canvas id="fx-canvas" width="1080" height="1920"></canvas>
+        <div id="gold-frame"></div>
+        <div id="white-flash"></div>
+
+        <!-- Diegetic Overhead Score Counter (+99,000 / -5,000) -->
+        <div id="score-pill" class="floating-score pos">+1,000,000</div>
+
+        <!-- Signature Neon-Yellow (#e3ff0f) Dynamic-Scale Caption (audited y = 67.0%) -->
+        <div id="caption-wrap"><div id="caption-word" class="tier-mid">town</div></div>
+      </div>
+
+      <!-- Audio routing: ElevenLabs connector -> assets/audio/vo.mp3 (or ready-to-record script if disconnected), Epidemic Sound connector -> bed.mp3 & SFX (-14.1 LUFS / -17.3dB RMS, 16.6dB DR, ~7.1 SFX/10s):
+      <audio id="vo" class="clip" src="assets/audio/vo.mp3" data-start="0" data-duration="10" data-volume="1" data-track-index="2"></audio>
+      <audio id="bed" class="clip" src="assets/audio/bed.mp3" data-start="0" data-duration="10" data-volume="0.26" data-fade-in="0.25" data-fade-out="0.8" data-track-index="3"></audio>
+      -->
+    </div>
+
+    <script type="module">
+      import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+      import {
+        createBlockyCharacter,
+        createFrogMascot,
+        applyMood,
+        drawSpeedLines,
+        clamp01, lerp, easeOutBack, easeInOutCubic,
+      } from './world-3d.js';
+
+      // --- 1. SCENE + HYPER-SATURATED TOY-BOX LIGHTING ---
+      const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl-canvas'), antialias: true, preserveDrawingBuffer: true });
+      renderer.setSize(1080, 1920, false);
+      renderer.shadowMap.enabled = true;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.06;
+
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x3673bb);
+      scene.fog = new THREE.Fog(0x6ea3de, 24, 90);
+
+      const camera = new THREE.PerspectiveCamera(44, 1080 / 1920, 0.1, 160);
+      const hemi = new THREE.HemisphereLight(0xd9ecff, 0x66aa44, 1.0);
+      scene.add(hemi);
+      const sun = new THREE.DirectionalLight(0xfff8e6, 1.45);
+      sun.position.set(10, 22, 12);
+      sun.castShadow = true;
+      scene.add(sun);
+
+      // --- 2. MINIATURE TOY-BOX TOWN + IMPOSSIBLE GIANT MONUMENT ---
+      const ground = new THREE.Mesh(
+        new THREE.PlaneGeometry(120, 120),
+        new THREE.MeshStandardMaterial({ color: 0x56c146, roughness: 0.78 })
+      );
+      ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true;
+      scene.add(ground);
+
+      // Cobblestone plaza tile strip
+      const path = new THREE.Mesh(
+        new THREE.BoxGeometry(10, 0.08, 36),
+        new THREE.MeshStandardMaterial({ color: 0xc9c4b8, roughness: 0.7 })
+      );
+      path.position.set(0, 0.04, 0); path.receiveShadow = true; scene.add(path);
+
+      // Tiny colorful houses for extreme scale contrast
+      const houseColors = [0xff6b6b, 0x4dabf7, 0xffd43b, 0xa78bfa, 0xf8f9fa];
+      const mkHouse = (x, z, col) => {
+        const hg = new THREE.Group();
+        const wall = new THREE.Mesh(new THREE.BoxGeometry(3.2, 2.5, 3.0), new THREE.MeshStandardMaterial({ color: col, roughness: 0.45 }));
+        wall.position.y = 1.25; wall.castShadow = true; hg.add(wall);
+        const roof = new THREE.Mesh(new THREE.ConeGeometry(2.6, 1.5, 4), new THREE.MeshStandardMaterial({ color: 0xb9382c, roughness: 0.5 }));
+        roof.position.y = 3.2; roof.rotation.y = Math.PI / 4; hg.add(roof);
+        hg.position.set(x, 0, z); scene.add(hg);
+      };
+      mkHouse(-6.5, -5, houseColors[0]); mkHouse(6.5, -5, houseColors[1]);
+      mkHouse(-7.2, -11, houseColors[2]); mkHouse(7.2, -11, houseColors[3]);
+      mkHouse(-4.5, -16, houseColors[4]); mkHouse(4.8, -16, houseColors[0]);
+
+      // Impossible giant golden monument rising behind the village!
+      const megaObj = new THREE.Mesh(
+        new THREE.ConeGeometry(9.5, 28, 24),
+        new THREE.MeshStandardMaterial({ color: 0xddb953, roughness: 0.65 })
+      );
+      megaObj.position.set(0, 14, -28);
+      scene.add(megaObj);
+
+      // Glowing golden needle / treasure accent
+      const relic = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.18, 0.04, 4.2, 12),
+        new THREE.MeshStandardMaterial({ color: 0xffd93b, emissive: 0xd97706, emissiveIntensity: 0.85, metalness: 0.9, roughness: 0.15 })
+      );
+      relic.position.set(0, 3.6, -2.2);
+      relic.visible = false;
+      scene.add(relic);
+
+      // Fluffy white low-poly clouds
+      const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.95 });
+      for (const [cx, cy, cz] of [[-8, 20, -34], [7, 23, -38], [0, 26, -42]]) {
+        const cl = new THREE.Group();
+        for (const [dx, dy, r] of [[-1.6, 0, 1.4], [0, 0.5, 1.9], [1.7, 0.1, 1.5]]) {
+          const sp = new THREE.Mesh(new THREE.SphereGeometry(r, 12, 10), cloudMat);
+          sp.position.set(dx, dy, 0); cl.add(sp);
+        }
+        cl.position.set(cx, cy, cz); scene.add(cl);
+      }
+
+      // --- 3. RECURRING CAST: HERO + FROG MASCOT ---
+      const hero = createBlockyCharacter(THREE);
+      hero.root.position.set(0, 0, 1.5);
+      hero.root.scale.setScalar(0.88);
+      scene.add(hero.root);
+
+      const frog = createFrogMascot(THREE, { crown: true });
+      frog.position.set(-1.15, 2.95, 0.15);
+      hero.root.add(frog);
+
+      // --- 4. DYNAMIC LOWERCASE YELLOW WORD SCRIPT ---
+      const WORDS = [
+        [0.0, 'in', 'tier-tiny'], [0.22, 'this', 'tier-tiny'], [0.45, 'town,', 'tier-hero'],
+        [1.1, 'there’s', 'tier-tiny'], [1.4, 'a', 'tier-tiny'], [1.6, 'mountain', 'tier-hero'],
+        [2.35, '300', 'tier-hero'], [2.85, 'years', 'tier-mid'], [3.3, 'old.', 'tier-mid'],
+        [4.0, 'one', 'tier-mid'], [4.4, 'golden', 'tier-hero'], [4.95, 'needle.', 'tier-hero'],
+        [5.75, 'see', 'tier-tiny'], [6.05, 'that', 'tier-tiny'], [6.3, 'guy?', 'tier-hero'],
+        [7.05, 'nobody', 'tier-hero'], [7.65, 'found', 'tier-mid'], [8.1, 'it.', 'tier-tiny'],
+        [8.65, 'until', 'tier-mid'], [9.15, 'tonight.', 'tier-hero'],
+      ];
+
+      const fxCtx = document.getElementById('fx-canvas').getContext('2d');
+      const capEl = document.getElementById('caption-word');
+      const goldFrame = document.getElementById('gold-frame');
+      const flashEl = document.getElementById('white-flash');
+      const scoreEl = document.getElementById('score-pill');
+
+      // --- 5. DETERMINISTIC RENDER FUNCTION ---
+      function renderAt(t) {
+        // Dynamic word-importance lowercase yellow caption
+        let active = WORDS[0];
+        for (const w of WORDS) if (t >= w[0]) active = w;
+        capEl.textContent = active[1];
+        capEl.className = active[2];
+        const dtW = clamp01((t - active[0]) / 0.11);
+        capEl.style.transform = `scale(${lerp(0.75, 1.0, easeOutBack(dtW))})`;
+
+        // Mood shift: bright cobalt day -> warm sunset climax twist at t >= 7.2s!
+        applyMood(THREE, scene, hemi, sun, t >= 7.2 ? 'sunset' : 'day');
+
+        // Golden ornate picture-frame flashback ("300 years ago") from t=2.2 to 5.4s
+        const inFrame = t >= 2.2 && t < 5.4;
+        goldFrame.style.opacity = inFrame ? String(clamp01(Math.min((t - 2.2) / 0.18, (5.4 - t) / 0.18))) : '0';
+        relic.visible = inFrame;
+        if (inFrame) {
+          relic.rotation.y = t * 2.5;
+          relic.position.y = 3.6 + Math.sin(t * 4) * 0.25;
+        }
+
+        // Speed-lines burst during transition 1.6-2.2s and 5.2-5.7s
+        const sl = (t >= 1.6 && t < 2.2) ? Math.sin(((t - 1.6) / 0.6) * Math.PI)
+                 : (t >= 5.2 && t < 5.7) ? Math.sin(((t - 5.2) / 0.5) * Math.PI) : 0;
+        drawSpeedLines(fxCtx, sl, t);
+
+        // Quick white flash cut at t=7.2s (mood shift hit!)
+        flashEl.style.opacity = (t >= 7.15 && t < 7.45) ? String(1 - (t - 7.15) / 0.30) : '0';
+
+        // Floating diegetic score badge
+        const showScore = t >= 5.8 && t < 7.2;
+        scoreEl.style.opacity = showScore ? '1' : '0';
+        scoreEl.style.transform = `translate(-50%, -50%) scale(${showScore ? easeOutBack(clamp01((t - 5.8) / 0.2)) : 0})`;
+
+        // Camera: never static!
+        if (t < 2.2) {
+          const p = easeInOutCubic(t / 2.2);
+          camera.position.set(0, lerp(11.5, 4.6, p), lerp(20.5, 11.2, p));
+          camera.lookAt(0, 5.2, -16);
+        } else if (t < 5.4) {
+          camera.position.set(Math.sin(t * 0.8) * 1.1, 3.8, 3.2 - (t - 2.2) * 0.35);
+          camera.lookAt(0, 3.4, -2.2);
+        } else {
+          const p = clamp01((t - 5.4) / 4.6);
+          camera.position.set(lerp(0.6, 0.0, p), 3.35 + Math.sin(t * 1.2) * 0.08, lerp(8.8, 6.2, p));
+          camera.lookAt(0, 2.95, 1.5);
+        }
+
+        // Hero acting + swappable 2D comic faces
+        hero.root.visible = !inFrame;
+        hero.armR.rotation.z = t > 5.7 && t < 7.2 ? -2.4 + Math.sin(t * 8) * 0.15 : -0.15;
+        hero.armL.rotation.z = 0.15;
+        if (t < 7.2) hero.setFace('smile');
+        else if (t < 8.4) hero.setFace('gasp');
+        else hero.setFace('shock');
+
+        renderer.render(scene, camera);
+      }
+
+      const state = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.to(state, { t: 10, duration: 10, ease: 'none', onUpdate: () => renderAt(state.t) });
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = tl;
+      renderAt(0);
+    </script>
+  </body>
+</html>

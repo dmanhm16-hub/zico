@@ -1,0 +1,23 @@
+@font-face { font-family: 'Fredoka'; font-weight: 700; src: url('assets/fonts/Fredoka-700.woff2') format('woff2'); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #2a0d0d; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Fredoka', sans-serif; font-weight: 700; }
+#root > * { position: absolute; }
+#gl, #fx { inset: 0; width: 1080px; height: 1920px; }
+#flash { inset: 0; background: #fff; opacity: 0; }
+/* captions: single word, #e3ff0f, y = 67% */
+#capwrap { left: 0; right: 0; top: 67%; transform: translateY(-50%); display: flex; justify-content: center; }
+#cap { font-size: 64px; line-height: 1.05; letter-spacing: -.01em; color: #e3ff0f; -webkit-text-stroke: 12px #111; paint-order: stroke fill; text-shadow: 0 6px 14px rgba(0,0,0,.6); white-space: nowrap; }
+#cap.hero { font-size: 104px; -webkit-text-stroke-width: 16px; }
+#cap.mid { font-size: 76px; }
+#cap.tiny { font-size: 52px; -webkit-text-stroke-width: 10px; }
+.score { left: 50%; font-size: 120px; line-height: 1; opacity: 0; -webkit-text-stroke: 18px #111; paint-order: stroke fill; white-space: nowrap; text-shadow: 0 8px 16px rgba(0,0,0,.45); }
+.score.neg { color: #ef4444; } .score.pos { color: #22c55e; }
+/* gilded museum frame */
+#gold { inset: 0; opacity: 0; border: 64px solid #2a0d0d; }
+#gold::before { content: ''; position: absolute; inset: 0; border: 44px solid; border-image: linear-gradient(135deg, #fff0a8, #d49b27 22%, #8a5a10 48%, #f5d061 70%, #a87418) 1; box-shadow: inset 0 0 0 6px #5b3606, inset 0 0 90px rgba(40,16,0,.65), 0 0 0 8px #5b3606; }
+#gold::after { content: ''; position: absolute; inset: 44px; border: 10px double #ffe89a; box-shadow: inset 0 0 160px rgba(60,28,0,.55); }
+#split { inset: 0; opacity: 0; display: flex; flex-direction: column; }
+#split > div { flex: 1; border-bottom: 12px solid #fff; padding: 26px 0 0 40px; }
+#split > div:last-child { border: 0; }
+#split span { font-size: 82px; color: #fff; -webkit-text-stroke: 14px #111; paint-order: stroke fill; }

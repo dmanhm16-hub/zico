@@ -1,0 +1,194 @@
+[
+ {
+  "id": "hook",
+  "t": "In this town, a giant cat plays with the sun.",
+  "sp": 1.06,
+  "gap": 0.22
+ },
+ {
+  "id": "swipe1",
+  "t": "One swipe, morning.",
+  "sp": 1.08,
+  "gap": 0.16
+ },
+ {
+  "id": "swipe2",
+  "t": "One swipe, night.",
+  "sp": 1.05,
+  "gap": 0.3
+ },
+ {
+  "id": "years",
+  "t": "For 300 years, he has never missed.",
+  "sp": 1.05,
+  "gap": 0.34
+ },
+ {
+  "id": "guy",
+  "t": "See that guy?",
+  "sp": 1.05,
+  "gap": 0.16
+ },
+ {
+  "id": "blink",
+  "t": "He blinked once.",
+  "sp": 0.95,
+  "gap": 0.22
+ },
+ {
+  "id": "tuesday",
+  "t": "He missed all of Tuesday.",
+  "sp": 1.0,
+  "gap": 0.38
+ },
+ {
+  "id": "nico",
+  "t": "My name is Nico.",
+  "sp": 1.06,
+  "gap": 0.12
+ },
+ {
+  "id": "waffles",
+  "t": "This is Waffles.",
+  "sp": 1.05,
+  "gap": 0.42
+ },
+ {
+  "id": "school",
+  "t": "Our school opens when the cat wakes up.",
+  "sp": 1.08,
+  "gap": 0.24
+ },
+ {
+  "id": "never",
+  "t": "So, never.",
+  "sp": 0.98,
+  "gap": 0.36
+ },
+ {
+  "id": "knits",
+  "t": "Grandma just knits.",
+  "sp": 1.02,
+  "gap": 0.18
+ },
+ {
+  "id": "winter",
+  "t": "She says winter is coming.",
+  "sp": 1.04,
+  "gap": 0.34
+ },
+ {
+  "id": "notice",
+  "t": "But last week, I noticed something.",
+  "sp": 1.04,
+  "gap": 0.2
+ },
+ {
+  "id": "smaller",
+  "t": "The sun was getting smaller.",
+  "sp": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "swiped",
+  "t": "Then one night, he swiped.",
+  "sp": 0.98,
+  "gap": 0.75
+ },
+ {
+  "id": "missed",
+  "t": "But he missed.",
+  "sp": 0.92,
+  "gap": 0.8
+ },
+ {
+  "id": "nomorning",
+  "t": "The morning never came.",
+  "sp": 0.95,
+  "gap": 0.3
+ },
+ {
+  "id": "cold",
+  "t": "Everyone froze. Even that guy.",
+  "sp": 1.0,
+  "gap": 0.4
+ },
+ {
+  "id": "saw",
+  "t": "Then I saw it.",
+  "sp": 0.98,
+  "gap": 0.22
+ },
+ {
+  "id": "thread",
+  "t": "A thread. Thin. Golden. Still warm.",
+  "sp": 0.94,
+  "gap": 0.28
+ },
+ {
+  "id": "follow",
+  "t": "So I followed it. Over the roofs. Through the snow.",
+  "sp": 1.06,
+  "gap": 0.2
+ },
+ {
+  "id": "house",
+  "t": "Straight to Grandma's house.",
+  "sp": 0.98,
+  "gap": 0.95
+ },
+ {
+  "id": "fire",
+  "t": "The sun was never a ball of fire.",
+  "sp": 1.0,
+  "gap": 0.26
+ },
+ {
+  "id": "yarn",
+  "t": "It was a ball of yarn.",
+  "sp": 0.94,
+  "gap": 0.34
+ },
+ {
+  "id": "all",
+  "t": "And Grandma was knitting the whole thing.",
+  "sp": 1.02,
+  "gap": 0.4
+ },
+ {
+  "id": "lookedcold",
+  "t": "\"He looked cold,\" she said.",
+  "sp": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "wears",
+  "t": "So now, the cat wears the sun.",
+  "sp": 1.02,
+  "gap": 0.36
+ },
+ {
+  "id": "fluffy",
+  "t": "Mornings are very fluffy.",
+  "sp": 1.02,
+  "gap": 0.4
+ },
+ {
+  "id": "clue",
+  "t": "That thread was there from the very first shot.",
+  "sp": 1.02,
+  "gap": 0.2
+ },
+ {
+  "id": "check",
+  "t": "Go back and check.",
+  "sp": 1.02,
+  "gap": 0.42
+ },
+ {
+  "id": "moon",
+  "t": "But hurry. Grandma just finished. And she keeps looking at the moon.",
+  "sp": 0.94,
+  "gap": 0.9
+ }
+]

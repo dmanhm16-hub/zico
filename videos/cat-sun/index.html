@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>The Cat and the Sun</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/vendor/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="55.18" data-width="1080" data-height="1920" data-fps="30">
+      <canvas id="gl" width="1080" height="1920"></canvas>
+      <div id="gold"></div>
+      <div id="split"><div><span>MON</span></div><div><span>WED</span></div><div><span>FRI</span></div></div>
+      <canvas id="fx" width="1080" height="1920"></canvas>
+      <div id="score" class="score"></div>
+      <div id="flash"></div>
+      <div id="capwrap"><div id="cap"></div></div>
+      <audio id="mix" class="clip" src="assets/audio/mix.wav" data-start="0" data-duration="55.18" data-volume="1" data-track-index="2"></audio>
+    </div>
+    <script type="module">
+      import { initFilm, DUR } from './film.js';
+      const film = await initFilm();
+      window.film = film;
+      const st = { t: 0 }, tl = gsap.timeline({ paused: true });
+      tl.to(st, { t: DUR, duration: DUR, ease: 'none', onUpdate: () => film.renderAt(st.t) });
+      film.renderAt(0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines.main = tl;
+    </script>
+  </body>
+</html>
