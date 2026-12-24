@@ -359,7 +359,7 @@ Chiếc túi mới... vẫn còn trống nguyên.
 Bưu điện Ngày Mưa. Việc giao thư của năm nay đến đây là hết.
 
 91
-00:08:51,931 --> 00:08:53,573
+00:08:51,931 --> 00:08:53,823
 Chúc mọi người đón năm mới tốt lành!
 
 92
