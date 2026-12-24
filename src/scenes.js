@@ -436,3 +436,4 @@ module.exports = [open,
   card(7, ['MISTLETOE'], '#e85d8a', '#f0739c', t => sticker(() => heart(0, 0, 130 + Math.sin(t * 14) * 12))), mistle,
   card(8, ['THE', 'SNOWMAN'], '#2b8fd6', '#3fa2e6', t => at(-60, 0, () => sticker(() => carrot(2)), { sx: 1.5, rot: Math.sin(t * 10) * .15 })), sman,
   card(9, ['THE CAROL'], '#e08a00', '#f09c12', t => at(0, 0, () => sticker(book), { sx: 2.2, rot: Math.sin(t * 10) * .08 })), carol, end];
+module.exports.kit = { room, garland, decoTree, brick, boot, santaLegs, puff, lines, star, sofa, stink, GY }; // used by thumbs.js
