@@ -41,6 +41,17 @@ def wool():
     b.inputs['Sheen Roughness'].default_value = .5
     _m['wool'] = m; return m
 
+def shine(o, k, name='glow'):
+    """Đổi sang len tự phát sáng (cửa sổ, lửa, sao)."""
+    if name not in _m:
+        m = wool().copy(); m.name = name; nt = m.node_tree; b = nt.nodes['Principled BSDF']; a = [n for n in nt.nodes if n.type == 'ATTRIBUTE'][0]
+        nt.links.new(a.outputs['Color'], b.inputs['Emission Color']); _m[name] = m
+    _m[name].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = k
+    for q in [o] + list(o.children_recursive):
+        if q.data and hasattr(q.data, 'materials'): q.data.materials.clear(); q.data.materials.append(_m[name])
+    return o
+def power(name, k): _m[name].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = k
+
 def plain(name, col, rough=.8, coat=0., spec=.5):
     if name in _m: return _m[name]
     m = bpy.data.materials.new(name); m.use_nodes = True
@@ -103,7 +114,7 @@ def template(seg=9, sides=5, plies=2, fat=.31):
         V.append(v); F.append(f + n); n += len(v)
     return np.concatenate(V), np.concatenate(F)
 
-T_HI, T_LO = template(), template(6, 4, 2)
+T_HI, T_MID, T_LO = template(10, 5, 3), template(7, 5, 2), template(6, 4, 2)
 
 def stitches(name, P, X, Y, sw, sh, C, parent=None, tpl=T_HI, fuzz=0, fl=.75, depth=1., rad=.0016):
     """Đặt mũi đan tại P; X: hướng ngang, Y: hướng cột mũi. sw/sh: rộng/cao."""
@@ -120,7 +131,7 @@ def stitches(name, P, X, Y, sw, sh, C, parent=None, tpl=T_HI, fuzz=0, fl=.75, de
         hairs(name + '_f', V[q, i], nn, C[q], float(sw.mean()) * fl, o, rad=rad)
     return o
 
-def revolve(name, prof, sw, col, ky=1., parent=None, tpl=T_HI, fuzz=14, asp=.82, bend=None, colfn=None, fl=.75):
+def revolve(name, prof, sw, col, ky=1., parent=None, tpl=T_HI, fuzz=20, asp=.82, bend=None, colfn=None, fl=.75):
     """Khối tròn xoay đan len. prof: các điểm (r,z) từ dưới lên."""
     prof = np.asarray(prof, float); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(prof, axis=0), axis=1))]
     rows = max(3, round(s[-1] / (sw * asp))); sh = s[-1] / rows
