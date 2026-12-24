@@ -1,13 +1,13 @@
 {
  "cast": {
-  "bob": {"voice": "am_puck", "pitch": 1.14, "speed": 0.9, "color": "#ffd23f"},
-  "steve": {"voice": "bm_george", "pitch": 0.94, "speed": 0.88, "color": "#7be08a"},
-  "santa": {"voice": "am_santa", "pitch": 0.95, "speed": 0.95, "color": "#ff7b6b"},
-  "grandma": {"voice": "bf_emma", "pitch": 1.22, "speed": 0.9, "color": "#d9a5ff"},
-  "jenny": {"voice": "af_bella", "pitch": 1.03, "speed": 0.92, "color": "#ff9fd0"},
-  "snowman": {"voice": "am_fenrir", "pitch": 1.38, "speed": 0.86, "color": "#8fe3ff"},
-  "narr": {"voice": "bm_fable", "pitch": 0.93, "speed": 0.92, "color": "#ffffff"},
-  "kevin": {"voice": "bm_lewis", "pitch": 0.84, "speed": 0.9, "color": "#ffa94d"}
+  "bob": {"voice": "am_puck", "pitch": 1.14, "speed": 0.9, "color": "#ffd23f", "act": {"ref": "Oh my gosh, oh my gosh! This is going to be the best Christmas ever! Wait, what is that? No, no, no! Ha! I totally meant to do that!", "ex": 1.1, "post": 1.1, "wide": 1.9, "up": 1.1}},
+  "steve": {"voice": "bm_george", "pitch": 0.94, "speed": 0.88, "color": "#7be08a", "act": {"ref": "Oh, brilliant. Absolutely brilliant. Well done, Bob. No, really! What could possibly go wrong? I'll get the fire extinguisher, shall I?", "ex": 0.65, "wide": 1.3}},
+  "santa": {"voice": "am_santa", "pitch": 0.95, "speed": 0.95, "color": "#ff7b6b", "act": {"ref": "Ho ho ho! Merry Christmas! Oh, what a wonderful night! Who ate all of my cookies? Ho ho! Hold on tight, Rudolph!", "ex": 1.1, "post": 0.95, "wide": 1.5}},
+  "grandma": {"voice": "bf_emma", "pitch": 1.22, "speed": 0.9, "color": "#d9a5ff", "act": {"ref": "Oh, sweetie! Come here and give your grandma a big hug! Look at you! Goodness gracious, you are so skinny! Eat something!", "ex": 1.05, "post": 1.16, "wide": 1.9}},
+  "jenny": {"voice": "af_bella", "pitch": 1.03, "speed": 0.92, "color": "#ff9fd0", "act": {"ref": "Oh my God, are you serious right now? That is hilarious! Wait, wait, do it again! I cannot believe you actually did that!", "ex": 1.0, "post": 1.04, "wide": 1.9, "up": 1.06}},
+  "snowman": {"voice": "am_fenrir", "pitch": 1.38, "speed": 0.86, "color": "#8fe3ff", "act": {"ref": "Wow! Look at me! I have arms! I have a hat! This is amazing! Wait, is that the sun? Oh no! Oh no, no, no!", "ex": 1.2, "post": 1.28, "wide": 1.8}},
+  "narr": {"voice": "bm_fable", "pitch": 0.93, "speed": 0.92, "color": "#ffffff", "act": {"ref": "In a world full of snow, one man will make every possible mistake! This Christmas, hold on to your turkey! It is going to get ugly!", "ex": 0.95, "post": 0.95, "wide": 1.6}},
+  "kevin": {"voice": "bm_lewis", "pitch": 0.84, "speed": 0.9, "color": "#ffa94d", "act": {"ref": "Good evening. I have been watching you for a very long time. You are, without a doubt, a complete and utter disappointment.", "ex": 0.75, "post": 0.9, "wide": 1.5}}
  },
  "lines": {
   "n1": ["narr", "Christmas. A time of peace, love,"],
@@ -87,5 +87,37 @@
   "m6": ["jenny", "This is going on the internet!"],
   "w8": ["snowman", "Oh, come on!", 0.85],
   "c4": ["kevin", "I need a new family.", 0.82]
+ },
+ "act": {
+  "l1": {"say": "Untangling the lights? Easy! Two minutes!"},
+  "l5": {"say": "Test... them?!"},
+  "l6": {"say": "Aah! Aya-ya-ya-ya-ya-ya-ya!", "hear": "ayayayayayaya"},
+  "s9": {"say": "Ho ho ho, hooooo!", "hear": "ho ho ho ho"},
+  "s8": {"say": "Uh oh!"},
+  "c1": {"say": "Look ouuuut!", "hear": "look out"},
+  "s4": {"say": "Yes..."},
+  "s6": {"say": "Oh no! It smells like old cheese!"},
+  "s5": {"say": "Hold on! I'll pull you out!"},
+  "g2": {"say": "Grandma! It has... three arms!"},
+  "g4": {"say": "I... love it!"},
+  "g7": {"say": "Don't!"},
+  "m5": {"say": "I knew that!"},
+  "m4": {"say": "Bob! That's broccoli!"},
+  "m1": {"say": "Any minute now!"},
+  "k3": {"say": "Kevin! No!"},
+  "k7": {"say": "No! No, no, no, no!"},
+  "k9": {"say": "You can talk?!"},
+  "k2": {"say": "Meow."},
+  "p2": {"say": "Bob."},
+  "p3": {"say": "And?!"},
+  "p8": {"say": "Worf it!", "hear": "worth it"},
+  "p14": {"say": "I quit!"},
+  "p10": {"say": "We do not! Talk! About that!"},
+  "t5": {"say": "Dinner is ready!"},
+  "c3": {"say": "Ow!"},
+  "w4": {"say": "Now I smell nothing!"},
+  "w6": {"say": "Bob! This is a fish!"},
+  "w8": {"say": "Oh, come on!"},
+  "n2": {"say": "And terrible decisions!"}
  }
 }

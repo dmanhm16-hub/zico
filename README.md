@@ -11,8 +11,9 @@ Toàn bộ phim được tạo bằng code:
 
 | File | Việc |
 |---|---|
-| `src/script.json` | Lời thoại, giọng đọc, tốc độ, màu phụ đề |
-| `src/tts.py` | Lồng tiếng (Kokoro TTS) và phần hát (WORLD vocoder) |
+| `src/script.json` | Lời thoại, dàn giọng, mức cảm xúc, màu phụ đề |
+| `src/act.py` | Lồng tiếng thoại có cảm xúc (Chatterbox), tự chọn bản diễn tốt nhất |
+| `src/tts.py` | Phần hát và tiếng hét (Kokoro + WORLD vocoder) |
 | `src/ink.js`, `src/cast.js` | Nét vẽ tay và các nhân vật |
 | `src/scenes.js` | Cảnh phim: thời điểm, hành động, máy quay |
 | `src/mix.py` | Nhạc Giáng sinh, hiệu ứng âm thanh, trộn tiếng |
@@ -21,4 +22,4 @@ Toàn bộ phim được tạo bằng code:
 Dựng lại: `./build.sh` (thêm `SKIP_TTS=1` nếu không đổi lời thoại, `ONLY="cat turkey"` để chỉ xuất lại vài cảnh có độ dài không đổi). Cần node, python3, ffmpeg.
 
 Bản quyền: giai điệu là dân ca Giáng sinh thuộc phạm vi công cộng, nhạc và hiệu ứng tự tổng hợp.
-Giọng: Kokoro-82M (Apache-2.0). Font: Luckiest Guy (Apache-2.0).
+Giọng: Chatterbox (MIT) và Kokoro-82M (Apache-2.0), không nhái giọng người thật nào. Font: Luckiest Guy (Apache-2.0).

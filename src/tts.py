@@ -1,10 +1,10 @@
-"""Voices: Kokoro TTS -> pitch-shifted wavs + mouth envelopes; the carol is sung through the WORLD vocoder."""
+"""The carol (Kokoro TTS sung through the WORLD vocoder) and Bob's sledding scream. Dialogue lives in act.py."""
 import json, os, sys, numpy as np, soundfile as sf, pyworld as pw
 from scipy.signal import resample_poly
 from fractions import Fraction
 from kokoro_onnx import Kokoro
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODEL,VOICES,OUT,PART=sys.argv[1:5]  # PART: 0/3, 1/3, 2/3 (dialogue shards), sing, or merge
+MODEL,VOICES,OUT,PART=sys.argv[1:5]  # PART: sing, or merge (collects part_*.json into voices.json)
 os.makedirs(OUT,exist_ok=True)
 S=json.load(open(f"{ROOT}/src/script.json"));  SR=24000
 if PART=="merge":
@@ -29,17 +29,7 @@ def say(who,text,speed=None):
     x,_=K.create(text,voice=v,speed=(speed or c["speed"])/c["pitch"],lang="en-gb" if v[0]=="b" else "en-us")
     return trim(np.asarray(x,float))
 meta={}
-old=json.load(open(f"{OUT}/voices.json")) if os.path.exists(f"{OUT}/voices.json") else {}  # unchanged lines are reused
-items=[x for x in S["lines"].items() if x[0]!="b0"]  # b0 (the scream) is made in the sing part
-if PART!="sing": a,b=map(int,PART.split("/")); items=items[a::b]
-else: items=[]
-def done(): json.dump(meta,open(f"{OUT}/part_{PART.replace('/','_')}.json","w"))
-for k,(who,text,*sp) in items:
-    o=old.get(k)
-    if o and (o["who"],o["text"])==(who,text) and o.get("cfg",[*sp])==[*sp]: meta[k]={**o,"cfg":[*sp]}; continue
-    x=pitch(say(who,text,sp[0] if sp else None),S["cast"][who]["pitch"]); x=x/np.abs(x).max()*.9
-    sf.write(f"{OUT}/{k}.wav",x,SR); meta[k]=dict(who=who,text=text,cfg=[*sp],dur=len(x)/SR,env=env(x)); print(k,round(len(x)/SR,2),flush=True)
-if PART!="sing": done(); sys.exit()
+def done(): json.dump(meta,open(f"{OUT}/part_{PART}.json","w"))
 # ---- carol
 BEAT=60/168
 D,E,Fs,G,A,B,C5=62,64,66,67,69,71,72
