@@ -2,7 +2,7 @@
 const path = require('path');
 const WORK = process.env.WORK || path.join(__dirname, '..', 'work');
 const { createCanvas, GlobalFonts } = require(require.resolve('@napi-rs/canvas', { paths: [__dirname, WORK] }));
-for (const [f, n] of [['Kiwi', 'Kiwi'], ['Klee', 'Klee'], ['Yusei', 'Yusei'], ['Zen700', 'Zen'], ['Zen900', 'ZenB']])
+for (const [f, n] of [['Kiwi', 'Kiwi'], ['Klee', 'Klee'], ['Yusei', 'Yusei'], ['Zen700', 'Zen'], ['Zen900', 'ZenB'], ['Zen900', 'Maru'], ['Kiwi', 'KiwiB']])
   GlobalFonts.registerFromPath(path.join(WORK, 'fonts', f + '.ttf'), n);
 const W = 1920, H = 1080, TAU = Math.PI * 2;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
