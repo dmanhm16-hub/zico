@@ -14,6 +14,6 @@ File nhạc (ca khúc của Mr. Siro) **không** có trong kho vì là tác ph�
 | 23,5–27 | Câu 7: giấc mơ trên mây, Thỏ trôi xa, Nâu mở miệng rồi lại thôi |
 | 27–33 | Sợi tơ tước từng tao rồi đứt đúng lúc nhạc lặng |
 | 33–48 | Câu 8: đêm, mỗi bạn ôm một mẩu tơ |
-| 48–60 | Nhạc dâng: hai đầu tơ gặp nhau thành trái tim |
+| 48–60 | Nhạc dâng: hai đầu tơ bay lên tìm nhau, suýt chạm thì rơi xuống vực; hai bạn quay lưng đi hai phía, đèn tắt |
 
 Chạy: `python mv.py <thư mục ra> <hình đầu> <hình cuối> [bước] [rộng] [số mẫu]` (720 hình).

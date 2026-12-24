@@ -210,9 +210,9 @@ class MV(Film):
                 D = Q[m].copy(); dd = np.clip(1 - np.abs(w[m] - .5 + sg * c) / .06, 0, 1) ** 2; D[:, 2] += (.10 * np.sin(i * 2 + 1) - .05) * dd; D[:, 1] -= .06 * dd; s.strand(D, .0125, (0, -1, .2))
         aim(s.cam, (K(u, (0, -.5), (3.9, .12)), K(u, (0, -6.6), (2.4, -3.3), (3.9, -2.5)), K(u, (0, 1.6), (3.9, 1.15))), (0, -.4, K(u, (0, 1.1), (2.4, .93), (3.9, .93))), 42, K(u, (0, 1.6), (3, .8)), (0, float(P[250][1]), float(P[250][2])))
     # Lặng: sợi tơ đứt, tuyết đứng yên giữa không trung
-    def drape(s, h, o, sg, q):
+    def drape(s, h, o, sg, q, slip=0.):
         """Sợi từ tay rơi dần, vắt qua mép vực. q: 0 căng ngang .. 1 buông."""
-        L = np.linalg.norm(o - h) / 2; w = np.linspace(0, 1, 120) * L; g0 = float(gz(sg * 1.9, -.4)) + .11; edge = sg * -1; xe = sg * (E_ - .10)
+        L = np.linalg.norm(o - h) / 2; w = np.linspace(0, 1, 120) * L + slip; g0 = float(gz(sg * 1.9, -.4)) + .11; edge = sg * -1; xe = sg * (E_ - .10)
         A = h + (o - h) * (w / (2 * L) * .97)[:, None]; d1 = np.hypot(xe - h[0], h[2] - g0 - .05)
         x = np.where(w < d1, h[0] + (xe - h[0]) * w / d1, xe + edge * .10 * np.minimum((w - d1) * 4, 1)); z = np.where(w < d1, h[2] + (g0 + .05 - h[2]) * (w / d1) ** .8, g0 + .05 - (w - d1)); C = np.stack([x, h[1] - .25 * np.minimum(w, 1), z], 1)
         e = np.clip(q * 1.6 - .6 * (1 - w / L), 0, 1)[:, None]; e = e * e * (3 - 2 * e); return A * (1 - e) + C * e + np.stack([0 * w, 0 * w, .25 * np.sin(pi * e[:, 0]) * w / L], 1)
@@ -224,45 +224,53 @@ class MV(Film):
         aim(s.cam, (0, K(u, (0, -8.6), (2.25, -9.3)), K(u, (0, 3.2), (2.25, 3.6))), (0, 0, .8), 38, 2.2, (-2, -.4, 1.2))
     # Đêm: Nâu ngồi bên bờ vực, ôm mẩu tơ, khẽ nói
     def c_k(s, t, u, f):
-        mood(s.L, s.bg, 'dem'); say = any(a < t < a + .3 for a in (33.2, 33.6, 34.1)); s.b.show('shut' if s.blink(t, 33.3, 35.3) or 36.3 < t < 37.3 else 'open', 'o' if say else 'sad' if t < 37.4 else 'smile'); s.r.show('shut', 'sad')
-        hg = K(t, (35.8, 0), (36.5, 1)); s.nau(f, x=-2.25, sit=1, rz=.22, look=(K(t, (33.3, .02), (35.2, .0), (35.9, .38), (37.2, .30), (38, -.12)), .05 + .08 * hg, K(t, (33.3, .42), (35.2, .42), (35.9, .05), (37.3, .05), (38, .3))), L=(-.30 - .05 * hg, .95 + .12 * hg), R=(-.32 - .05 * hg, .92 + .12 * hg), brow=(.42, .03), lean=.03 + .05 * hg, sq=1 + .015 * np.sin(u * 2.4))
+        mood(s.L, s.bg, 'dem'); say = any(a < t < a + .3 for a in (33.2, 33.6, 34.1)); s.b.show('shut' if s.blink(t, 33.3, 35.3) or 36.3 < t < 37.3 else 'open', 'o' if say else 'sad'); s.r.show('shut', 'sad')
+        hg = K(t, (35.8, 0), (36.5, 1)); s.nau(f, x=-2.25, sit=1, rz=.22, look=(K(t, (33.3, .02), (35.2, .0), (35.9, .38), (37.2, .30), (38, .04)), .05 + .08 * hg, K(t, (33.3, .42), (35.2, .42), (35.9, .05), (37.3, .05), (38, .3))), L=(-.30 - .05 * hg, .95 + .12 * hg), R=(-.32 - .05 * hg, .92 + .12 * hg), brow=(.42, .03), lean=.03 + .05 * hg, sq=1 + .015 * np.sin(u * 2.4))
         s.tho(f, x=2.2, sit=1, rz=-.3, look=(.35, 0, 0), L=(-.3, .9), R=(-.3, .9), ear=.9); s.loop(s.b); s.tear(s.b, (t - 35.6) / 1.7, 1)
         aim(s.cam, (K(u, (0, -1.5), (5, -1.85)), K(u, (0, -5.0), (5, -4.2)), 1.45), (-2.18, 0, K(u, (0, 1.12), (5, 1.18))), 44, 1.3, (-2.25, -.7, 1.3))
     # Thỏ ở bờ bên kia
     def c_l(s, t, u, f):
         mood(s.L, s.bg, 'dem'); s.b.show('shut', 'sad'); s.nau(f, x=-2.25, sit=1, rz=.3, look=(.3, 0, 0), L=(-.3, .95), R=(-.3, .95), brow=(.4, .03)); hg = K(t, (40.0, 0), (40.7, 1)); h = .004 * np.sin(t * 40) * (t < 41)
-        s.r.show('shut' if s.blink(t, 39.2) or 40.3 < t < 41.6 else 'open', 'sad' if t < 42.2 else 'smile'); s.tho(f, x=2.2 + h, sit=1, rz=-.22, look=(K(t, (38.4, .22), (39.8, .1), (40.5, .36), (41.6, .3), (42.5, -.18)), -.05 - .10 * hg, K(t, (38.4, -.05), (39.0, -.42), (40, -.42), (40.6, -.05), (42.4, -.25))), L=(-.30, .92 + .12 * hg), R=(-.32, .95 + .12 * hg), brow=(.5, .03), lean=.03 + .06 * hg, ear=K(t, (38.4, .95), (42, .8), (42.6, .45)), sq=1 + .015 * np.sin(u * 2.4))
+        s.r.show('shut' if s.blink(t, 39.2) or 40.3 < t < 41.6 else 'open', 'sad'); s.tho(f, x=2.2 + h, sit=1, rz=-.22, look=(K(t, (38.4, .22), (39.8, .1), (40.5, .36), (41.6, .3), (42.5, .05)), -.05 - .10 * hg, K(t, (38.4, -.05), (39.0, -.42), (40, -.42), (40.6, -.05), (42.4, -.25))), L=(-.30, .92 + .12 * hg), R=(-.32, .95 + .12 * hg), brow=(.5, .03), lean=.03 + .06 * hg, ear=K(t, (38.4, .95), (42, .8), (42.6, .7)), sq=1 + .015 * np.sin(u * 2.4))
         s.loop(s.r); s.tear(s.r, (t - 39.6) / 1.8); aim(s.cam, (K(u, (0, 1.5), (4.9, 1.85)), K(u, (0, -4.5), (4.9, -3.8)), 1.2), (2.16, 0, K(u, (0, .86), (4.9, .92))), 46, 1.2, (2.2, -.6, 1.0))
     # Toàn cảnh đêm, hai bờ
     def c_m(s, t, u, f):
-        mood(s.L, s.bg, 'dem'); up = K(t, (45.6, 0), (46.6, 1)); s.b.show('shut' if s.blink(t, 44.2, 47.0) else 'open', 'sad' if up < .5 else 'smile'); s.r.show('shut' if s.blink(t, 44.9) else 'open', 'sad' if up < .5 else 'smile'); br = .012 * np.sin(u * 2.2)
+        mood(s.L, s.bg, 'dem'); up = K(t, (45.6, 0), (46.6, 1)); s.b.show('shut' if s.blink(t, 44.2, 47.0) else 'open', 'sad'); s.r.show('shut' if s.blink(t, 44.9) else 'open', 'sad'); br = .012 * np.sin(u * 2.2)
         s.nau(f, x=-2.25, sit=1, rz=.4, look=(.22 - .6 * up, 0, .25), L=(-.3, .95), R=(-.32, .92), brow=(.38, .04), sq=1 + br); s.tho(f, x=2.2, sit=1, rz=-.4, look=(.22 - .6 * up, 0, -.25), L=(-.3, .92), R=(-.32, .95), brow=(.4, .04), ear=.75 - .4 * up, sq=1 - br); s.loop(s.b); s.loop(s.r)
         aim(s.cam, (K(u, (0, .5), (4.8, 0)), K(u, (0, -8.4), (4.8, -10.2)), K(u, (0, 3.6), (4.8, 2.6))), (0, 0, K(u, (0, .5), (4.8, 1.75))), 37, 1.9, (0, -.3, 1))
-    # Nhạc dâng: hai đầu tơ tự bay lên, tìm nhau
-    HZ = 2.62
-    def half(s, sg, q):
-        """Nửa trái tim. sg=-1 trái. q: 0 đáy .. 1 đỉnh lõm."""
-        q = np.asarray(q); a = pi + pi * q; x = 16 * np.sin(a) ** 3; z = 13 * np.cos(a) - 5 * np.cos(2 * a) - 2 * np.cos(3 * a) - np.cos(4 * a); return np.stack([-sg * x * .066, .2 + 0 * x, s.HZ + (z + 17) * .060], -1)
-    def tail(s, h, sg, k, t):
-        """Đường tơ từ tay tới đáy trái tim, vẽ tới phần k."""
-        w = np.linspace(0, 1, 140) * k; e = s.half(sg, 0.); c1 = h + [sg * .15, -.35, 1.25]; c2 = e + [sg * 1.25, 0, -1.15]; W = w[:, None]; P = (1 - W) ** 3 * h + 3 * (1 - W) ** 2 * W * c1 + 3 * (1 - W) * W * W * c2 + W ** 3 * e
+    # Nhạc dâng: hai đầu tơ tự bay lên tìm nhau, chỉ còn một chút mà không chạm được
+    def tail(s, h, sg, k, t, gap=.15):
+        """Đường tơ từ tay tới gần điểm giữa, vẽ tới phần k."""
+        w = np.linspace(0, 1, 120) * k; e = np.array([sg * gap, -.1, 2.55 + .03 * np.sin(t * 5 + sg)]); c1 = h + [sg * .15, -.35, 1.25]; c2 = e + [sg * 1.25, 0, -.75]; W = w[:, None]; P = (1 - W) ** 3 * h + 3 * (1 - W) ** 2 * W * c1 + 3 * (1 - W) * W * W * c2 + W ** 3 * e
         P[:, 0] += .16 * np.sin(w * 9 - t * 3.2) * w * (1 - w) * 2; P[:, 2] += .10 * np.sin(w * 12 - t * 4) * w * (1 - w) * 2; return P
-    def rise(s, t, kt, kh):
-        for b, i, sg in ((s.b, 1, -1), (s.r, 0, 1)):
-            P = s.tail(s.hand(b, i), sg, kt, t)
-            if kh > 0: P = np.concatenate([P, s.half(sg, np.linspace(0, kh, 160))[1:]])
-            m = len(s.st); s.strand(P, .036, (0, -1, .1))
-            if len(s.st) > m: shine(s.st[-1], .55 + .25 * bob(t), 'tim')
+    FALL, LET = 56.0, 57.0
+    def rise(s, t, k, gap=.15):
+        p, q = s.hand(s.b, 1), s.hand(s.r, 0); fl = K(t, (s.FALL, 0), (s.LET, 1))
+        if t > s.LET + .02: p, q = s.h0                      # tơ đã rời tay: neo ở chỗ tay cũ
+        else: s.h0 = (p, q)
+        for h, o, sg in ((p, q, -1), (q, p, 1)):
+            P = s.tail(h, sg, k, min(t, s.FALL), gap)
+            if fl > 0:
+                w = np.linspace(0, 1, 120); e = np.clip(fl * 1.5 - .5 * (1 - w), 0, 1)[:, None] ** 1.6; P = P * (1 - e) + s.drape(h, o, sg, 1, 3.2 * max(0, t - s.LET - .1) ** 1.7) * e
+            m = len(s.st); s.strand(P, .03, (0, -1, .1))
+            if len(s.st) > m: shine(s.st[-1], (.42 + .2 * bob(t)) * (1 - K(t, (s.FALL - .1, 0), (s.FALL + .5, 1))), 'tim')
     def c_n(s, t, u, f):
-        mood(s.L, s.bg, 'dem'); g = K(t, (48.3, 0), (52.8, 1)); st = K(t, (49.3, 0), (50.0, 1)); s.b.show('shut' if s.blink(t, 50.9) else 'open', 'o' if t < 51.4 else 'smile'); s.r.show('shut' if s.blink(t, 50.4) else 'open', 'o' if t < 51.8 else 'smile'); b = bob(t) * .03 * st
-        s.nau(f, x=-2.25, sit=1 - st, z=.12 * np.sin(pi * st) + b, rz=.45, look=(-.18 - .22 * g, .05 * np.sin(u * 2), .22), L=(.1, .5), R=(.35 + .75 * g, .85 + .2 * g), brow=(.2, .07)); s.tho(f, x=2.2, sit=1 - st, z=.12 * np.sin(pi * st) + b, rz=-.45, look=(-.22 - .22 * g, -.05 * np.sin(u * 2), -.22), L=(.35 + .75 * g, .85 + .2 * g), R=(.1, .5), brow=(.22, .07), ear=K(t, (48.3, .4), (50.5, .02)))
-        s.rise(t, max(g, .04), 0); aim(s.cam, (0, K(u, (0, -7.6), (5.2, -8.6)), K(u, (0, 1.5), (5.2, 1.9))), (0, 0, K(u, (0, 1.35), (5.2, 2.15))), 37, 1.9, (0, -.3, 1.5))
-    # Hai nửa trái tim gặp nhau trên trời sao
+        mood(s.L, s.bg, 'dem'); g = K(t, (48.3, 0), (53.6, .9)); st = K(t, (49.3, 0), (50.0, 1)); s.b.show('shut' if s.blink(t, 50.9) else 'open', 'o' if t < 51.4 else 'sad'); s.r.show('shut' if s.blink(t, 50.4) else 'open', 'o' if t < 51.8 else 'sad')
+        s.nau(f, x=-2.25, sit=1 - st, z=.12 * np.sin(pi * st), rz=.45, look=(-.18 - .18 * g, .04 * np.sin(u * 2), .22), L=(.1, .5), R=(.35 + .75 * g, .85 + .2 * g), brow=(.40, .06)); s.tho(f, x=2.2, sit=1 - st, z=.12 * np.sin(pi * st), rz=-.45, look=(-.22 - .18 * g, -.04 * np.sin(u * 2), -.22), L=(.35 + .75 * g, .85 + .2 * g), R=(.1, .5), brow=(.44, .06), ear=K(t, (48.3, .7), (50.5, .3)))
+        s.rise(t, max(g, .04)); aim(s.cam, (0, K(u, (0, -7.6), (5.2, -8.0)), K(u, (0, 1.5), (5.2, 1.8))), (0, 0, K(u, (0, 1.35), (5.2, 1.85))), 37, 1.9, (0, -.3, 1.5))
+    # Tơ rơi xuống vực; hai bạn quay lưng đi về hai phía, đèn tắt dần
     def c_o(s, t, u, f):
-        mood(s.L, s.bg, 'dem'); g = K(t, (53.2, .0), (57.38, 1)); j = K(t, (57.38, 0), (57.9, 1)); sw = np.sin(np.pi * (t - B0) / (2 * BEAT)); s.b.show('happy' if t > 57.4 else 'shut' if s.blink(t, 54.6) else 'open', 'smile' if t < 57.4 else 'big', 0); s.r.show('happy' if t > 57.6 else 'shut' if s.blink(t, 55.4) else 'open', 'smile' if t < 57.6 else 'big')
-        b = .03 * bob(t); z = hop(t, 57.4, .4, .28)[0]; s.nau(f, x=-2.25, z=b + z, rz=.45, look=(-.42 + .3 * j, .08 * sw * j, .22 + .1 * j), L=(.15 + 1.2 * j, .4), R=(1.1 + .3 * j, 1.05 - .5 * j), brow=(.2, .07), side=.05 * sw * j); s.tho(f, x=2.2, z=b + hop(t, 57.6, .4, .3)[0], rz=-.45, look=(-.45 + .3 * j, -.08 * sw * j, -.22 - .1 * j), L=(1.1 + .3 * j, 1.05 - .5 * j), R=(.15 + 1.2 * j, .4), brow=(.2, .07), side=-.05 * sw * j, ear=.03 + .1 * bob(t))
-        s.rise(t, 1, max(g, .01)); s.puff(t, 57.38, tuple(s.half(1, 1.)), 26, 2.0, (0, -.3, .3), 91, 1.1); s.puff(t, 57.38, tuple(s.half(1, 0.)), 14, 1.4, (0, -.3, .2), 92, 1.0)
-        aim(s.cam, (K(u, (0, 0), (6.8, .25)), K(u, (0, -8.6), (4.2, -10.4), (6.8, -11.2)), K(u, (0, 1.9), (6.8, 2.9))), (0, 0, K(u, (0, 2.15), (4.2, 2.35), (6.8, 2.15))), 41, 2.0, (0, -.1, 1.8))
+        mood(s.L, s.bg, 'dem'); k = K(t, (53.25, .86), (54.9, 1)); near = K(t, (54.6, 0), (55.5, 1)); d = K(t, (s.FALL, 0), (s.LET, 1)); tn = K(t, (57.25, 0), (57.95, 1)); wk = K(t, (57.75, 0), (60, 1)); wr = K(t, (57.95, 0), (60, .9)); st = K(t, (57.7, 0), (57.95, 1)); ph = np.pi * (t - B0) / BEAT
+        off = K(t, (57.8, 1), (59.5, .0))
+        for l in s.lamp: l.energy *= off
+        power('den', 1.5 * off + .06); power('cuaso', 2.6 * K(t, (58.3, 1), (59.6, .1)))
+        s.b.show('shut' if s.blink(t, 54.4) or 56.7 < t < 57.4 else 'open', 'o' if s.FALL < t < 56.5 else 'sad'); s.r.show('shut' if s.blink(t, 54.0) or 56.8 < t < 57.6 else 'open', 'o' if s.FALL < t < 56.5 else 'sad'); lf = 1.1 * (1 - d); tr = .02 * np.sin(t * 38) * near * (1 - d)
+        s.nau(f, x=-2.25 - 1.35 * wk, y=-.2 + 1.0 * wk, z=.05 * abs(np.sin(ph)) * st, rz=.45 - 2.65 * tn, lean=.12 * near * (1 - d) + .06 * tn, look=(-.36 + .72 * d, tr, .22 * (1 - tn)), L=(.15, .4 - .2 * d), R=(.15 + lf * .85, .3 + .75 * (1 - d) + tr), brow=(.45, .04), side=.05 * np.sin(ph) * st)
+        s.tho(f, x=2.2 + 1.3 * wr, y=-.2 + 1.0 * wr, z=.05 * abs(np.cos(ph)) * st, rz=-.45 + 2.65 * tn, lean=.12 * near * (1 - d) + .06 * tn, look=(-.40 + .76 * d, -tr, -.22 * (1 - tn)), L=(.15 + lf * .85, .3 + .75 * (1 - d) - tr), R=(.15, .4 - .2 * d), brow=(.48, .04), side=.05 * np.cos(ph) * st, ear=.3 + .65 * d)
+        for b, a in ((s.b, np.sin(ph)), (s.r, np.cos(ph))):
+            for l, m in zip(b.legs, (1, -1)): l.rotation_euler = (-.5 * m * a * st, 0, 0)
+        if t < 58.3: s.rise(t, k, .15 - .07 * near)
+        aim(s.cam, (0, K(u, (0, -8.0), (2.6, -7.2), (3.6, -7.6), (6.8, -11.2)), K(u, (0, 1.8), (2.6, 2.0), (6.8, 3.7))), (0, 0, K(u, (0, 1.85), (2.6, 1.95), (3.9, 1.35), (6.8, 1.0))), 37, 2.0, (0, -.1, 1.5))
 
 if __name__ == '__main__':
     out, a, b = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); step, w, spp = [int(x) for x in (sys.argv[4:] + ['1', '1920', '2'][len(sys.argv) - 4:])]
