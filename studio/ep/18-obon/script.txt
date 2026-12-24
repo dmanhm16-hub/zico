@@ -1,0 +1,171 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg q01 fly
+N||8月。{お盆}。\nなつかしい人が、帰ってくる季節|はちがつ。お盆。なつかしい人が、帰ってくる季節。|Tháng Tám, Obon, mùa những người thân yêu trở về.
+@bg q02 dust
+N||「お盆」という言葉。もとの意味は、\n{さかさづりの苦しみ}、だという説があります|お盆という言葉。もとの意味は、さかさづりの苦しみ、だという説があります。|Có thuyết nói nghĩa gốc của từ “Obon” là nỗi khổ bị treo ngược.
+@bg q05 ember
+N||みんなが楽しむ{盆踊り}は、\n{法律で禁止}されたことがありました||Điệu múa Bon mọi người yêu thích từng bị cấm.
+@bg q07 star
+N||{怪談}は、なぜ夏なのか。\nそれにも、ちゃんと理由があります||Vì sao chuyện ma lại kể vào mùa hè? Cũng có lý do hẳn hoi.
+@bg q13 ember
+N||最後は、夜空に咲く、\n{白い花火}の話||Cuối cùng là chuyện bông pháo hoa trắng nở trên trời đêm.
+@music title
+@title q01 fly
+@music koto
+@bg lab2 dust
+Z|happy|先生！ {お盆}なのだ！\nおばあちゃんの家に、行くのだ！|先生！お盆なのだ！おばあちゃんの家に、いくのだ！|Cô ơi! Obon rồi! Tớ sang nhà bà!
+M|happy|いいわね。\nお墓まいりも、するの？||Hay quá. Có đi thăm mộ không?
+Z|happy|もちろんなのだ！ それから、\n{スイカ}と、{とうもろこし}と、{かき氷}！||Tất nhiên! Rồi dưa hấu, bắp, đá bào!
+M||……{食べるほう}が、\n多くない？||…Phần ăn có vẻ nhiều hơn nhỉ?
+Z||ご先祖さまも、{よろこぶ}のだ。\nボクのご先祖だから、{食いしんぼう}なのだ||Tổ tiên cũng vui mà. Tổ tiên của tớ nên cũng ham ăn.
+M|point|ふふ、説得力あるわ。じゃあ、おみやげに、\n{お盆の話を10個}、持っていって|ふふ、説得力あるわ。じゃあ、おみやげに、お盆の話を、じゅっこ、持っていって。|Hì, thuyết phục đấy. Vậy mang theo 10 chuyện về Obon làm quà nhé.
+@chapter 1|「お盆」は、もともと外国語|q02|dust
+@music koto
+@bg q02 dust
+M||「お盆」は、短くした言葉。\n正しくは「{盂蘭盆}」というの|お盆は、短くした言葉。正しくは、うらぼんというの。|“Obon” là từ rút gọn, đầy đủ là “Urabon”.
+Z||うらぼん……。\n{おもてぼん}も、あるのだ？||Urabon… Thế có “Omote-bon” (mặt trước) không?
+M||ないわよ。もとは、昔のインドの言葉「{ウランバナ}」。\n「{さかさづりの苦しみ}」という意味、といわれるわ|ないわよ。もとは、昔のインドの言葉、ウランバナ。さかさづりの苦しみ、という意味、といわれるわ。|Không. Gốc là từ Ấn Độ cổ “Ullambana”, được cho là “nỗi khổ bị treo ngược”.
+Z|shock|こわいのだ！！\n{夏休みの言葉}じゃないのだ！||Sợ quá! Đâu phải từ của nghỉ hè!
+M||お釈迦さまの弟子が、苦しむ{亡きお母さん}を、\nみんなの祈りで{救った}。そんなお話が、もとなの|お釈迦さまの弟子が、苦しむ、なきお母さんを、みんなの祈りで救った。そんなお話が、もとなの。|Chuyện gốc: đệ tử Đức Phật nhờ lời cầu nguyện của mọi người mà cứu người mẹ đã khuất khỏi khổ đau.
+M|happy|それが、日本の「{ご先祖さまを迎える}」習わしと、\nひとつになったのね||Rồi hòa vào phong tục đón tổ tiên của Nhật.
+@chapter 2|お盆は、1年に3回ある？|q03|dust
+@music train
+@bg q03 dust
+M||次は、{日にち}の話。じつは、お盆の時期は、\n地域によって{3つ}もあるの|次は、日にちの話。じつは、お盆の時期は、地域によって、みっつもあるの。|Tiếp là chuyện ngày. Thật ra Obon có tới 3 thời điểm tùy vùng.
+@fx cards お盆の時期は、地域でちがう|同じ県の中でも、ちがうことがあります|0+1>7月15日ごろ;東京・金沢の一部など|0+2.2>8月15日ごろ;全国の多くの地域|0+3.4>旧暦7月15日;沖縄など
+Z||なんで、{ばらばら}なのだ？||Sao lại lung tung vậy?
+M||明治時代、{カレンダー}が変わったから。\nそのまま7月にすると、{畑仕事}のいそがしい時期だった|明治時代、カレンダーが変わったから。そのまましちがつにすると、畑仕事の、いそがしい時期だった。|Vì thời Minh Trị đổi lịch. Giữ nguyên tháng 7 thì trúng lúc nông vụ bận rộn.
+M|happy|それで、多くの地域が「{1か月おくれ}」にしたの。\nだから、8月のお盆は「月おくれの盆」|それで、多くの地域が、いっかげつおくれにしたの。だから、はちがつのお盆は、つきおくれのぼん。|Nên nhiều nơi lùi lại một tháng, gọi là “Obon trễ tháng”.
+Z|happy|{うまく回れば}、\n年に3回、スイカが食べられるのだ！|うまくまわれば、ねんにさんかい、スイカが食べられるのだ！|Khéo sắp xếp thì một năm được ăn dưa hấu ba lần!
+M||ご先祖さまも、\n{いそがしい}わね||Tổ tiên cũng bận rộn ghê.
+@fx
+@chapter 3|きゅうりは馬、なすは牛|q04|dust
+@music bossa
+@bg q04 dust
+@fx quiz 行きは「きゅうりの馬」。帰りは「なすの牛」。なぜ？|牛のほうが強いから|ゆっくり帰ってほしいから
+M|point|お盆にかざる、きゅうりの{馬}と、なすの{牛}。\n帰りが牛なのは、{なぜ}だと思う？|お盆にかざる、きゅうりの馬と、なすの牛。帰りが牛なのは、なぜだと思う？|Dịp Obon người ta bày ngựa dưa chuột và bò cà tím. Vì sao lúc về lại cưỡi bò?
+Z||帰りは、{おみやげが重い}のだ！\nだから、力持ちの牛！||Lúc về quà nặng! Nên cần bò khỏe!
+@sfx reveal
+M|happy|じつは、それも{半分正解}。\n「ゆっくり帰ってほしい」と、「{荷物をのせて}」と、両方いわれるの||Thật ra cũng đúng một nửa. Người ta nói cả “mong về chậm thôi” lẫn “để chở quà”.
+@fx
+M||来るときは、{早く会いたい}から、馬。\n帰るときは、{なごりおしい}から、牛||Khi đến thì cưỡi ngựa vì muốn gặp sớm. Khi về thì cưỡi bò vì lưu luyến.
+Z||……ボクのおばあちゃんも、帰るとき、\n{車に野菜をいっぱいのせてくる}のだ||…Bà tớ lúc tớ về cũng chất đầy rau lên xe.
+M|happy|ふふ。{同じ気持ち}ね||Hì. Cùng một tấm lòng nhỉ.
+M||最近は、きゅうりの{スポーツカー}や、\n{飛行機}を作る人もいるそうよ||Gần đây có người còn làm xe thể thao và máy bay bằng dưa chuột.
+Z|happy|ご先祖さま、\n{マッハで帰ってくる}のだ！||Tổ tiên về với tốc độ siêu thanh!
+@chapter 4|盆踊りは、禁止されていた|q05|ember
+@music wa_play
+@bg q05 ember
+M||夏祭りの{盆踊り}。もともとは、帰ってきた\nご先祖さまを、{なぐさめて送る踊り}、といわれるわ||Điệu múa Bon ở lễ hội hè vốn để an ủi và tiễn đưa tổ tiên.
+@fx tag 明治時代|各地で「盆踊り禁止令」
+M||ところが{明治時代}。\n各地で、盆踊りが{禁止}されてしまったの||Vậy mà thời Minh Trị, nhiều nơi cấm múa Bon.
+Z|shock|踊っちゃダメ！？\n{なんで}なのだ！？||Cấm nhảy múa!? Tại sao!?
+M||夜おそくまで、若い{男女}が集まる。\n「{風紀}がみだれる」と、考えられたのよ||Vì trai gái tụ tập đến khuya, bị cho là làm loạn thuần phong mỹ tục.
+M||{踊ったら罰金}、という所まであったそうよ||Nghe nói có nơi nhảy là bị phạt tiền.
+Z||……昔の盆踊りは、\n{出会いの場}だったのだ||…Hóa ra múa Bon xưa là nơi hẹn hò.
+M|happy|そう。それでも、{なくならなかった}。\nみんな、踊りたかったのね||Đúng. Dù vậy nó không biến mất. Ai cũng muốn nhảy mà.
+@fx
+@chapter 5|怪談は、なぜ夏？|q07|star
+@music mystery
+@bg q07 star
+Z||先生。{こわい話}って、\nなんで夏なのだ？||Cô ơi, sao chuyện ma lại kể vào mùa hè?
+M||ひとつは、{お盆}。亡くなった人が、\n帰ってくる季節だから||Một là vì Obon, mùa người đã khuất trở về.
+M||もうひとつは、{歌舞伎}の事情。江戸の夏は、\n{暑すぎて、お客さんが来ない}||Hai là chuyện của kịch kabuki. Mùa hè Edo nóng quá, khách không tới.
+M||人気役者は、お休み。残った若手が考えたのが、\n水や仕かけを使った、{おばけの芝居}だった、という説よ||Diễn viên nổi tiếng nghỉ. Lớp trẻ còn lại nghĩ ra kịch ma dùng nước và cơ quan, đó là một thuyết.
+Z|happy|{売れない時期}の、\n工夫だったのだ！||Hóa ra là sáng kiến mùa ế khách!
+@fx cards こわいと「ゾッ」とするのは？|体が、危険にそなえる反応です|0+1.2>皮ふの血管;キュッと縮む|0+2.6>手足;冷たくなる|0+4>鳥肌;毛が立つ
+M|point|しかも、こわいと体は、本当に{ヒヤッ}とするの。\n皮ふの{血管が縮んで}、手足が冷たくなるから||Mà khi sợ, cơ thể thật sự thấy lạnh: mạch máu dưới da co lại nên tay chân lạnh đi.
+Z|happy|じゃあ、ボクは毎日\n先生に怒られて、{すずしい}のだ！||Thế thì ngày nào bị cô mắng tớ cũng mát!
+M|scary|……もっと、\n{冷やしてあげましょうか}||…Cô làm cho mát hơn nhé?
+Z|shock|{じゅうぶん}なのだ！！||Đủ rồi ạ!!
+@fx
+@chapter 6|「お盆に海へ行くな」のわけ|q08|sun
+@music wonder
+@bg q08 sun
+M||「お盆をすぎたら、{海で泳ぐな}」。\nおばあちゃんに、言われたことない？||“Qua Obon thì đừng bơi biển.” Bà có dặn thế bao giờ chưa?
+Z||{足を引っぱられる}って、\n言われたのだ……||Bà bảo sẽ bị kéo chân…
+@fx cards お盆すぎの海が、あぶない理由|泳ぐ前に、天気と海の情報を確認しましょう|0+1>高い波;遠くの台風の「うねり」|0+2.4>クラゲ;数が増える
+M|point|じつは、ちゃんと{理由}があるの。遠くの台風から、\n大きな{うねり}がとどく。それに、{クラゲ}も増える||Thật ra có lý do: sóng lừng từ bão xa ập tới, sứa cũng nhiều lên.
+M||沖へ流される「{離岸流}」も、こわいわ。\nもし流されたら、{岸と平行}に泳ぐのよ|沖へ流される、りがんりゅうも、こわいわ。もし流されたら、岸と、平行に泳ぐのよ。|Dòng chảy xa bờ cũng đáng sợ. Nếu bị cuốn, hãy bơi song song với bờ.
+Z||昔の人は、{おばけの話}で、\n守ってくれてたのだ……||Người xưa đã bảo vệ mình bằng chuyện ma…
+M|happy|そう。{やさしい、おどかし}ね||Đúng. Một lời dọa đầy yêu thương.
+@fx
+@chapter 7|花火は、だれのため？|q09|ember
+@music koto
+@bg q09 ember
+M||夏の夜といえば、{花火}。この「花火大会」にも、\n{亡くなった人への祈り}が、こめられていることが多いの||Đêm hè là pháo hoa. Nhiều lễ hội pháo hoa cũng gửi gắm lời cầu nguyện cho người đã khuất.
+Z||きれいなだけじゃ、\nないのだ？||Không chỉ để đẹp thôi à?
+M||だから、お盆のころに{多い}のよ||Nên mới hay tổ chức vào dịp Obon.
+@fx num 花火の音が届くまで。3秒なら？|1|km|音は、1秒におよそ340m進みます|1+0.6
+M|happy|ちょっと科学の話も。光ってから{3秒}で音がしたら、\n花火まで、{およそ1キロ}。かけ算で、わかるわ|ちょっと科学の話も。光ってから、さんびょうで音がしたら、花火まで、およそいちキロ。かけ算で、わかるわ。|Thêm chút khoa học: nếu 3 giây sau khi lóe sáng mới nghe tiếng thì pháo hoa cách khoảng 1 km.
+Z|happy|{カミナリ}でも、\n使えるのだ！||Sấm sét cũng áp dụng được!
+@fx
+M||色のひみつは、{金属}。赤はストロンチウム、\n緑はバリウム、{青は銅}。燃やすと色が出るの||Bí mật của màu sắc là kim loại: đỏ là stronti, xanh lá là bari, xanh dương là đồng.
+Z||きれいな夜空は、\n{理科室}だったのだ||Bầu trời đêm đẹp đẽ hóa ra là phòng thí nghiệm.
+@chapter 8|においで、思い出すのはなぜ？|q02|dust
+@music wonder
+@bg q02 dust
+Z||先生。{お線香}のにおいをかぐと、\nおばあちゃんの家を、思い出すのだ||Cô ơi. Ngửi mùi nhang là tớ nhớ nhà bà.
+M|happy|すてきね。じつは、それ、\n{脳のしくみ}なのよ||Hay quá. Thật ra đó là cơ chế của não đấy.
+@fx quiz 思い出と、いちばん近いつながりがある感覚は？|見ること|におい
+M|point|クイズ。見る、聞く、かぐ。昔の思い出と、\nとくに{近いつながり}があるのは？||Đố nhé: nhìn, nghe, ngửi. Giác quan nào gắn gần nhất với ký ức xưa?
+Z||写真を{見る}と思い出すのだ。\n見ること！||Nhìn ảnh là nhớ. Nhìn!
+@sfx reveal
+M|happy|答えは、{におい}。鼻からの信号は、\n{気持ち}や{記憶}の場所に、とても近い道で届くの||Đáp án: mùi. Tín hiệu từ mũi tới vùng cảm xúc và ký ức bằng con đường rất gần.
+@fx tag プルースト効果|においで、昔の記憶がよみがえること
+M||小説の場面から、「{プルースト効果}」と呼ばれるわ。\nそれも、{子どものころ}の思い出が多いんですって||Gọi là “hiệu ứng Proust” theo một cảnh tiểu thuyết. Phần nhiều là ký ức thời thơ ấu.
+Z||畳のにおい。{蚊取り線香}。\nスイカ。……ぜんぶ、おばあちゃんなのだ|たたみのにおい。かとりせんこう。スイカ。ぜんぶ、おばあちゃんなのだ。|Mùi chiếu tatami, nhang muỗi, dưa hấu… tất cả đều là bà.
+M|happy|ええ。においは、\n{タイムマシン}なのかもね||Ừ. Có lẽ mùi hương là cỗ máy thời gian.
+@fx
+@chapter 9|1分で、○×クイズ！|q03|dust
+@music train
+@bg q03 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz お盆は、国民の祝日である|○|×
+M|point|第1問。{お盆}は、\n国が決めた、{祝日}である|だいいちもん。お盆は、国が決めた、祝日である。まるか、ばつか。|Câu 1: Obon là ngày lễ do nhà nước quy định.
+Z||みんな休んでるのだ。{○}！|みんな休んでるのだ。まる！|Ai cũng nghỉ mà. Đúng!
+@sfx reveal
+M|happy|{×}。じつは、{ふつうの平日}。\n会社やお店が、自分たちで休みにしているの|ばつ。じつは、ふつうのへいじつ。会社やお店が、自分たちで休みにしているの。|Sai. Thật ra là ngày thường, công ty và cửa hàng tự cho nghỉ.
+@bg q04 dust
+@fx quiz スイカは、野菜の仲間|*○|×
+M|point|第2問。畑で育つ{スイカ}は、\n{野菜}の仲間である|だいにもん。畑で育つスイカは、野菜の仲間である。まるか、ばつか。|Câu 2: dưa hấu trồng ngoài ruộng thuộc nhóm rau.
+Z||あんなに甘いのだ。{×}！|あんなに甘いのだ。ばつ！|Ngọt thế kia mà. Sai!
+@sfx reveal
+M|happy|{○}。農林水産省では、「{果実的野菜}」という\n野菜の仲間。{きゅうり}の親せきなのよ|まる。農林水産省では、かじつてき野菜という、野菜の仲間。きゅうりの親せきなのよ。|Đúng. Bộ Nông nghiệp xếp là “rau dạng quả”, họ hàng với dưa chuột.
+Z||じゃあ、{スイカの馬}も、\n作れるのだ！||Vậy làm được cả ngựa dưa hấu!
+M|happy|{重くて}、\n動けないわね||Nặng quá, không chạy nổi.
+@fx
+@chapter 10|夜空に咲く、白い花|q10|dust
+@music kojo
+@hide
+@bg q10 dust
+N||新潟県、{長岡}。\n日本でいちばん有名な花火の町のひとつです||Nagaoka, Niigata, một trong những thành phố pháo hoa nổi tiếng nhất Nhật.
+@bg q11 ember
+@fx tag 1945年8月1日|午後10時30分
+N||{1945年8月1日}、夜10時半。\n町は、空襲で焼かれました|せんきゅうひゃくよんじゅうごねん、はちがつついたち、夜、じゅうじはん。町は、空襲で焼かれました。|10 rưỡi đêm 1/8/1945, thành phố bị không kích thiêu cháy.
+N||{1400人}をこえる人が、\n亡くなりました|せんよんひゃくにんをこえる人が、なくなりました。|Hơn 1.400 người thiệt mạng.
+@fx
+@bg q12 dust
+N||ひとりの{花火師}がいました。\n{嘉瀬誠次}さん|ひとりの、はなびしがいました。かせ、せいじさん。|Có một nghệ nhân pháo hoa, ông Kase Seiji.
+N||戦争のあと、{シベリア}で、\nたくさんの{仲間}を亡くした人です|戦争のあと、シベリアで、たくさんの仲間をなくした人です。|Sau chiến tranh, ông mất nhiều đồng đội ở Siberia.
+N||嘉瀬さんは、仲間のために、\n{一輪の花}を作りました|かせさんは、仲間のために、いちりんの花を作りました。|Vì đồng đội, ông làm ra một bông hoa.
+@bg q13 ember
+@fx tag 白菊（しらぎく）|亡くなった人へ、ささげる花火
+N||{白菊}。\n色のない、{白だけの花火}です|しらぎく。色のない、白だけの花火です。|“Shiragiku”, cúc trắng, bông pháo hoa chỉ một màu trắng.
+N||今も、長岡では、毎年。\n8月1日の、{夜10時半}|今も、長岡では、毎年。はちがつついたちの、夜、じゅうじはん。|Đến nay ở Nagaoka, mỗi năm, vào 10 rưỡi đêm 1/8…
+@fx
+N||町のあかりの上に、\n{白い花}が、静かに咲きます||…bông hoa trắng lặng lẽ nở trên ánh đèn thành phố.
+@bg q14 fly
+N||きれいだ、と、思うこと。\n{会いたい}、と、思うこと||Thấy đẹp. Và thấy nhớ.
+N||お盆は、その両方を、\n{していい日}なのだと思います||Tôi nghĩ Obon là ngày ta được phép có cả hai cảm xúc đó.
+@show
+@music koto
+@bg lab2 dust
+Z||先生。ボク、おばあちゃんに、\n{おじいちゃんの話}を聞いてくるのだ||Cô ơi. Tớ sẽ nhờ bà kể chuyện về ông.
+M|happy|……ええ。\n{いちばんのお供え}ね||…Ừ. Đó là lễ vật quý nhất.
+Z|happy|{スイカ}を、\n食べながら！||Vừa nghe vừa ăn dưa hấu!
+M|happy|ふふ、やっぱりね||Hì, biết ngay mà.
+Z||みんなの町の{お盆}は、いつなのだ？\nコメントで教えてほしいのだ！||Obon ở chỗ bạn là khi nào? Bình luận nhé!
+Z|happy|{いい夏休み}を\nなのだー！！||Nghỉ hè vui vẻ nhé!!
+@end q01 fly

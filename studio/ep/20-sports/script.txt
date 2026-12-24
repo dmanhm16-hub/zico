@@ -1,0 +1,168 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg z01 sun
+N||10月。{スポーツの日}|じゅうがつ。スポーツの日。|Tháng Mười, Ngày Thể thao.
+@bg z03 sun
+N||{綱引き}は、昔、\n{オリンピックの種目}でした||Kéo co từng là môn thi Olympic.
+@bg z05 dust
+N||「1日{1万歩}」。じつは、\n{科学から生まれた数字ではありません}|いちにち、いちまんぽ。じつは、科学から生まれた数字ではありません。|“1 vạn bước mỗi ngày” thật ra không phải con số từ khoa học.
+@bg z08 sun
+N||日本で最初の運動会の、種目の名前は、\n「{すずめの巣立ち}」||Môn thi ở hội thao đầu tiên của Nhật có tên “Chim sẻ rời tổ”.
+@bg z13 sun
+N||最後は、{54年}かけて、\nゴールした人の話|最後は、ごじゅうよねんかけて、ゴールした人の話。|Cuối cùng là chuyện người mất 54 năm để về đích.
+@music title
+@title z01 sun
+@music galop
+@bg lab2 dust
+Z|happy|先生！ {スポーツの秋}なのだ！\nボクも、体をきたえるのだ！||Cô ơi! Mùa thu thể thao! Tớ cũng rèn luyện đây!
+M|happy|あら、すごい。\nなにを、始めたの？||Giỏi quá. Em bắt đầu môn gì?
+Z|happy|テレビで、\n{応援}を始めたのだ！||Cổ vũ qua ti vi!
+M||……使ってるの、\n{口だけ}じゃない||…Chỉ dùng mỗi cái miệng.
+Z|happy|ポップコーンを食べる、\n{うでの運動}もしてるのだ！||Còn vận động tay để ăn bắp rang nữa!
+M|point|じゃあ、うでを動かしながら聞いて。\n今日は、{スポーツの話を10個}よ|じゃあ、うでを動かしながら聞いて。今日は、スポーツの話を、じゅっこよ。|Vậy vừa vận động tay vừa nghe nhé, 10 chuyện thể thao.
+@chapter 1|「体育の日」が、名前を変えた|z02|sun
+@music march
+@bg z02 sun
+M||もとは「{体育の日}」。10月10日は、\n1964年の{東京オリンピック}が、始まった日なの|もとは、たいいくの日。じゅうがつとおかは、せんきゅうひゃくろくじゅうよねんの、東京オリンピックが、始まった日なの。|Vốn là “Ngày Thể dục”. 10/10 là ngày khai mạc Olympic Tokyo 1964.
+@fx cards 祝日の、うつりかわり|2027年は、10月11日（月）|0+1>1966年;体育の日（10月10日）|0+2.6>2000年;10月の第2月曜日へ|0+4.2>2020年;スポーツの日へ
+M||{2020年}から「{スポーツの日}」。\nカタカナの祝日は、これが{初めて}よ|にせんにじゅうねんから、スポーツの日。カタカナの祝日は、これが初めてよ。|Từ 2020 là “Ngày Supōtsu”, ngày lễ đầu tiên viết bằng katakana.
+Z||「体育」と「スポーツ」って、\n{ちがう}のだ？||“Thể dục” với “thể thao” khác nhau à?
+M|happy|「体育」は、{教育}の言葉。「スポーツ」のもとの意味は、\n{気晴らし}や、{楽しむこと}だったの||“Thể dục” là từ của giáo dục. “Sport” vốn có nghĩa là giải khuây, vui chơi.
+Z|happy|じゃあ、{楽しければ}、\nポップコーンもスポーツなのだ！||Vậy cứ vui thì ăn bắp rang cũng là thể thao!
+M||……{うまいこと}\n言うわね||…Khéo mồm ghê.
+@fx
+@chapter 2|消えた、オリンピックの種目|z03|sun
+@music galop
+@bg z03 sun
+@fx quiz 昔のオリンピックに、本当にあった種目は？|玉入れ|綱引き
+M|point|クイズ。昔のオリンピックに、\n{本当にあった}種目は、どっち？||Đố nhé: môn nào từng có thật ở Olympic?
+Z||{玉入れ}なのだ！\n世界大会で見たいのだ！||Ném bóng vào rổ! Muốn xem ở tầm thế giới!
+@sfx reveal
+M|happy|答えは、{綱引き}。\n1900年から1920年まで、{5回}も行われたの|答えは、つなひき。せんきゅうひゃくねんから、せんきゅうひゃくにじゅうねんまで、ごかいも行われたの。|Đáp án: kéo co. Từ 1900 đến 1920 được tổ chức tới 5 lần.
+Z|shock|お父さんたちに、\n{金メダル}のチャンスがあったのだ！！||Các ông bố từng có cơ hội giành huy chương vàng!!
+@fx
+M||しかも、昔は{芸術}も種目だった。\n絵や音楽で、{メダル}がもらえたのよ||Mà xưa nghệ thuật cũng là môn thi, vẽ tranh hay âm nhạc cũng được huy chương.
+M||日本の選手も、絵で{銅メダル}をとっているわ||Người Nhật cũng từng giành huy chương đồng môn hội họa.
+Z|happy|{昼寝}が種目なら、\nボクは、日本代表なのだ！||Nếu ngủ trưa là môn thi thì tớ là tuyển quốc gia!
+@chapter 3|日本で最初の運動会|z08|sun
+@music wa_play
+@bg z08 sun
+M||学校の{運動会}。日本で最初といわれるのは、\n{明治7年}、東京の海軍の学校で開かれたもの|学校の運動会。日本で最初といわれるのは、明治しちねん、東京の海軍の学校で開かれたもの。|Hội thao đầu tiên của Nhật được cho là năm Minh Trị 7, ở trường hải quân Tokyo.
+@fx rank 最初の運動会の、種目名|英語のプログラムを訳したもの|0+0.6>すずめの巣立ち … 短い徒競走|1+0.4>つばめの飛びならい … 幅とびなど
+M|happy|イギリス人の先生が考えた種目名が、おもしろいの。\n「{すずめの巣立ち}」「{つばめの飛びならい}」||Tên môn do thầy giáo người Anh nghĩ ra rất thú vị: “Chim sẻ rời tổ”, “Én tập bay”.
+Z|happy|{かわいすぎる}のだ！\n海軍なのに！||Dễ thương quá! Hải quân cơ mà!
+@fx
+M||それが学校に広まって、日本では\n{地域みんなのお祭り}になっていったのよ||Rồi lan ra trường học và trở thành lễ hội của cả cộng đồng.
+M||{お弁当}を広げて、家族で応援する。\nこの形は、世界でも{めずらしい}そうよ||Mở cơm hộp ra, cả nhà cổ vũ. Nghe nói kiểu này hiếm trên thế giới.
+Z||運動会は、{お弁当の日}なのだ。\nまちがいないのだ||Hội thao là ngày của cơm hộp. Không sai được.
+@chapter 4|「1日1万歩」の、正体|z05|dust
+@music mystery
+@bg z05 dust
+M||健康の目安「{1日1万歩}」。\nこの数字、{どこから}来たと思う？|健康の目安、いちにち、いちまんぽ。この数字、どこから来たと思う？|Chuẩn sức khỏe “1 vạn bước mỗi ngày”. Con số này từ đâu ra?
+Z||えらい{お医者さん}が、\n決めたのだ？||Bác sĩ giỏi quyết định à?
+@fx tag 1965年|「万歩計」という商品が、発売
+M|happy|じつは、{商品の名前}から広まったの。\n1965年に発売された、「{万歩計}」よ|じつは、商品の名前から広まったの。せんきゅうひゃくろくじゅうごねんに発売された、まんぽけいよ。|Thật ra lan ra từ tên sản phẩm: “Manpo-kei” (máy đếm vạn bước) bán năm 1965.
+Z|shock|また、\n{宣伝}なのだ！！||Lại là quảng cáo!!
+@fx
+M||もちろん、歩くのは体にいいわ。でも最近の研究では、\n{7000歩から8000歩}くらいでも、効果は十分大きいの|もちろん、歩くのは体にいいわ。でも最近の研究では、ななせんぽから、はっせんぽくらいでも、効果は十分大きいの。|Đi bộ dĩ nhiên tốt. Nhưng nghiên cứu gần đây cho thấy 7–8 nghìn bước đã hiệu quả nhiều rồi.
+M|point|それに、いちばん差が出るのは、{ほとんど歩かない人}が\n{少し歩く}ようになったとき。まずは、{あと1000歩}ね|それに、いちばん差が出るのは、ほとんど歩かない人が、少し歩くようになったとき。まずは、あとせんぽね。|Khác biệt lớn nhất là khi người gần như không đi bộ bắt đầu đi một chút. Thêm 1.000 bước trước đã nhé.
+Z|happy|{冷蔵庫まで10歩}だから……\n50往復なのだ！|冷蔵庫まで、じゅっぽだから、ごじゅうおうふくなのだ！|Tới tủ lạnh 10 bước… là 50 vòng!
+M||{食べて}帰ってきそうね||Chắc vừa đi vừa ăn.
+@chapter 5|ラジオ体操は、海をわたってきた|z06|sun
+@music morning
+@bg z06 sun
+M||日本人の体が、{勝手に動く}音楽といえば？||Nhạc nào làm người Nhật tự động cử động?
+Z|happy|{ラジオ体操}なのだ！||Thể dục theo radio!
+@fx tag 1928年|「国民保健体操」として、放送開始
+M||始まりは、{1928年}。\nヒントになったのは、{アメリカ}の放送なの|始まりは、せんきゅうひゃくにじゅうはちねん。ヒントになったのは、アメリカの放送なの。|Bắt đầu năm 1928, gợi ý từ chương trình phát thanh ở Mỹ.
+M||アメリカの{保険会社}が、\nラジオで体操を流していた。「{これはいい！}」とね||Một công ty bảo hiểm Mỹ phát bài thể dục trên radio. “Hay đấy!”
+Z||みんなが元気なら、\n{保険会社もうれしい}のだ||Mọi người khỏe thì công ty bảo hiểm cũng vui.
+@fx
+M|happy|たった{3分ほど}で、全身を動かせる。\nまじめにやると、{けっこう汗をかく}わよ|たった、さんぷんほどで、全身を動かせる。まじめにやると、けっこう汗をかくわよ。|Chỉ khoảng 3 phút mà vận động toàn thân. Làm nghiêm túc là đổ mồ hôi đấy.
+Z||ボクは、{スタンプ}が\n目当てだったのだ||Tớ chỉ đi vì con dấu.
+@chapter 6|トイレのマークは、日本から広まった|z07|dust
+@music bossa
+@bg z07 dust
+M||1964年のオリンピックが残したものは、\nもうひとつ。{絵のマーク}よ|せんきゅうひゃくろくじゅうよねんのオリンピックが残したものは、もうひとつ。絵のマークよ。|Olympic 1964 còn để lại một thứ nữa: biểu tượng hình.
+M||世界じゅうから、人が来る。でも、\n{日本語は読めない}。どうする？||Khách từ khắp thế giới tới mà không đọc được tiếng Nhật. Làm sao đây?
+@fx cards 絵だけで伝わる「ピクトグラム」|1964年の東京大会で、本格的に使われました|0+0.8>トイレ;人の形|0+2>食堂;ナイフとフォーク|0+3.2>競技;動きの形
+M|happy|若いデザイナーたちが、集まって考えた。\n「{見ただけで、わかる絵}にしよう」||Những nhà thiết kế trẻ cùng nhau nghĩ: “Hãy vẽ sao cho nhìn là hiểu.”
+M||この考え方は、そのあとの大会にも\n受けつがれて、{世界じゅう}に広まったのよ||Cách nghĩ ấy được các kỳ sau tiếp nối và lan khắp thế giới.
+Z|happy|言葉がなくても、\n{トイレは間に合う}のだ！||Không cần chữ vẫn kịp vào nhà vệ sinh!
+@fx
+@chapter 7|運動すると、頭もよくなる？|z09|dust
+@music wonder
+@bg z09 dust
+Z||でも、先生。ボクは、\n{頭脳派}なのだ||Nhưng cô ơi, tớ thuộc phái trí óc.
+M|happy|それなら、なおさらよ。軽く体を動かしたあとは、\n{集中しやすくなる}、という研究が、たくさんあるの||Vậy càng nên vận động. Nhiều nghiên cứu cho thấy sau vận động nhẹ dễ tập trung hơn.
+@fx num まずは、これだけでも|10|分|少し速く歩くだけで大丈夫。無理はしないで|0+0.6
+M||{10分}くらい、少し速く歩く。\nそれだけでも、{気分が明るくなる}そうよ|じゅっぷんくらい、少し速く歩く。それだけでも、気分が明るくなるそうよ。|Đi bộ hơi nhanh khoảng 10 phút là tâm trạng đã sáng hơn.
+M||それから、{座りっぱなし}に注意。\n30分に1回、{立ち上がる}だけでもいいの|それから、すわりっぱなしに注意。さんじゅっぷんに、いっかい、立ち上がるだけでもいいの。|Và chú ý đừng ngồi lì. 30 phút đứng dậy một lần cũng tốt rồi.
+@fx
+Z|happy|みんな、今、\n{立つ}のだ！ せーの！||Mọi người, đứng lên nào! Một hai ba!
+M|happy|……{あなた}が、\nいちばん最後に立ったわよ||…Em là người đứng lên cuối cùng đấy.
+@chapter 8|声を出すと、力が出る|z01|sun
+@music march
+@bg z01 sun
+Z||先生。重いものを持つとき、\n「{よいしょ}」って言っちゃうのだ||Cô ơi. Nhấc đồ nặng là tớ lại “hây dô”.
+M|happy|それ、{正しい}のよ。\n大きな声を出すと、力が{少し強くなる}の||Thế là đúng đấy. Hét to thì sức mạnh tăng lên một chút.
+@fx tag シャウト効果|声を出すと、ふだんより力が出やすい
+M||「{シャウト効果}」というの。やり投げの選手が、\nさけぶでしょう？ ちゃんと、わけがあるのね||Gọi là “hiệu ứng la hét”. Vận động viên ném lao hay hét đúng không? Có lý do cả.
+M||わたしたちは、ふだん、体がこわれないように、\n{力をおさえている}。声が、それを少しゆるめるの||Bình thường ta kìm lực để khỏi hỏng cơ thể. Tiếng hét nới lỏng điều đó một chút.
+Z|happy|よーし！ {プリーーーン！！}|よーし！プリーン！！|Được rồi! Puddinggg!!
+M|scary|……{夜}よ。\nご近所が、起きるわ||…Đêm rồi. Hàng xóm dậy bây giờ.
+@fx
+M|point|それから、{応援}も大事。だれかに見られていると、\n{得意なこと}は、もっとうまくいくの||Cổ vũ cũng quan trọng. Khi có người xem, việc mình giỏi sẽ làm tốt hơn.
+Z||苦手なことは？||Thế việc mình kém?
+M||……{もっと苦手}になることが、\nあるそうよ||…Có khi lại kém hơn nữa.
+Z|sad|だから、かけっこで\n{ころんだ}のだ……||Hèn gì chạy thi tớ bị ngã…
+M|happy|だいじょうぶ。\n{たくさん練習すれば}、応援は味方になるわ||Không sao. Tập nhiều vào thì cổ vũ sẽ thành đồng minh.
+@chapter 9|1分で、○×クイズ！|z10|dust
+@music train
+@bg z10 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz 金メダルは、ぜんぶ金でできている|○|×
+M|point|第1問。オリンピックの{金メダル}は、\n{ぜんぶ金}でできている|だいいちもん。オリンピックの金メダルは、ぜんぶ、きんでできている。まるか、ばつか。|Câu 1: huy chương vàng Olympic làm hoàn toàn bằng vàng.
+Z||{かむと味がする}らしいのだ。{○}！|かむと味がするらしいのだ。まる！|Nghe nói cắn có vị đấy. Đúng!
+@sfx reveal
+M|happy|{×}。中身は、ほとんど{銀}。\n表面に、金をぬってあるの|ばつ。中身は、ほとんど、ぎん。表面に、きんをぬってあるの。|Sai. Bên trong hầu như là bạc, chỉ mạ vàng bên ngoài.
+@bg z11 sun
+@fx quiz マラソンの42.195kmは、昔から決まっていた|○|×
+M|point|第2問。マラソンの距離は、\n最初から{42.195キロ}だった|だいにもん。マラソンの距離は、最初から、よんじゅうに、てん、いちきゅうごキロだった。まるか、ばつか。|Câu 2: cự ly marathon ngay từ đầu đã là 42,195 km.
+Z||そんな{細かい数字}、\n理由があるはずなのだ。{○}！|そんな細かい数字、理由があるはずなのだ。まる！|Số lẻ thế chắc có lý do. Đúng!
+@sfx reveal
+M|happy|{×}。最初は、{40キロほど}で、バラバラ。\nロンドン大会の距離が、あとで正式になったの|ばつ。最初は、よんじゅっキロほどで、バラバラ。ロンドン大会の距離が、あとで正式になったの。|Sai. Ban đầu khoảng 40 km, mỗi nơi một khác. Cự ly ở London sau này mới thành chính thức.
+@fx
+@chapter 10|54年かけた、ゴール|z12|sun
+@music kojo
+@hide
+@bg z12 sun
+@fx tag 1912年|ストックホルム・オリンピック
+N||{1912年}。日本が初めて出た、オリンピック。\n{金栗四三}さんは、マラソンの選手でした|せんきゅうひゃくじゅうにねん。日本が初めて出た、オリンピック。かなくりしそうさんは、マラソンの選手でした。|Năm 1912, kỳ Olympic đầu tiên Nhật tham dự. Kanakuri Shisō là vận động viên marathon.
+N||その日は、とても{暑い日}。\n金栗さんは、途中で、{たおれてしまいます}|その日は、とても暑い日。かなくりさんは、途中で、たおれてしまいます。|Hôm ấy rất nóng, ông gục ngã giữa đường.
+@fx
+N||近くの家の人に、助けられました。\nけれど、{棄権の届け}は、伝わらなかった||Ông được người dân gần đó cứu, nhưng tin bỏ cuộc không được báo lại.
+N||記録は……{「行方不明」}|記録は、ゆくえふめい。|Hồ sơ ghi: “mất tích”.
+@bg z14 dust
+N||金栗さんは、日本に帰り、走りつづけました。\n{箱根駅伝}を作るために、力をつくした人です|かなくりさんは、日本に帰り、走りつづけました。はこねえきでんを作るために、力をつくした人です。|Ông về Nhật và tiếp tục chạy, góp công lập nên giải Hakone Ekiden.
+@bg z13 sun
+@fx tag 1967年|スウェーデンから、招待状
+N||そして、{1967年}。\nスウェーデンから、{招待状}がとどきます|そして、せんきゅうひゃくろくじゅうななねん。スウェーデンから、招待状がとどきます。|Rồi năm 1967, một thư mời đến từ Thụy Điển.
+N||「あなたは、まだ、{走っている途中}です。\n{ゴール}しに、来てください」||“Ông vẫn đang chạy dở. Xin hãy đến để về đích.”
+@fx
+N||競技場を、ゆっくり走る、{75歳}の選手。\nそして……ゴール|競技場を、ゆっくり走る、ななじゅうごさいの選手。そして、ゴール。|Trên sân vận động, vận động viên 75 tuổi chạy chậm rãi. Và… về đích.
+@fx num ゴールまでの記録（日にちまで）|54|年8か月6日|オリンピック史上、もっとも遅いマラソン記録|0+0.6
+N||記録、{54年と、8か月と、6日}。\nそのあいだに、{孫が10人}できました|記録、ごじゅうよねんと、はちかげつと、むいか。そのあいだに、孫がじゅうにん、できました。|Thành tích: 54 năm 8 tháng 6 ngày. Trong thời gian đó ông có 10 người cháu.
+@fx
+@bg z01 sun
+N||途中で止まっても。\n{遠まわりしても}、いい||Dừng giữa chừng cũng được. Đi vòng cũng được.
+N||ゴールは、\n{待っていてくれます}||Đích đến vẫn đợi bạn.
+@show
+@music galop
+@bg lab2 dust
+Z||先生。ボク、1月の\n{「三日坊主」のつづき}、やるのだ|先生。ボク、いちがつの、みっかぼうずのつづき、やるのだ。|Cô ơi. Tớ làm tiếp vụ “ba ngày bỏ cuộc” hồi tháng Một đây.
+M|happy|あら。じゃあ、記録は\n「{9か月と、4日}」ね|あら。じゃあ、記録は、きゅうかげつと、よっかね。|Vậy thành tích là “9 tháng và 4 ngày” nhé.
+Z|happy|{まだ、走ってる途中}\nだったのだ！！||Hóa ra tớ vẫn đang chạy dở!!
+Z||みんなが好きだった{運動会の種目}は、なんなのだ？\nコメントで教えてほしいのだ！||Bạn thích môn nào ở hội thao? Bình luận nhé!
+Z|happy|{よーい、ドン}\nなのだー！！||Vào vị trí, chạy nàooo!!
+@end z01 sun

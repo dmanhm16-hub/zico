@@ -1,0 +1,166 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg v01 star
+N||7月7日、{七夕}。\n年に一度だけ、ふたりが会える夜|しちがつなのか、たなばた。ねんにいちどだけ、ふたりが会える夜。|Mùng 7/7, Thất tịch, đêm hai người chỉ gặp nhau một lần mỗi năm.
+@bg v02 star
+N||でも、織姫と彦星の距離は、\n{光の速さでも、およそ15年}|でも、おりひめと、ひこぼしの距離は、光の速さでも、およそ、じゅうごねん。|Nhưng khoảng cách giữa Chức Nữ và Ngưu Lang, đi bằng ánh sáng cũng mất khoảng 15 năm.
+@bg v03 dust
+N||そもそも、ふたりが離ればなれになったのは、\n{自分たちのせい}でした||Mà hai người bị chia cách vốn là do lỗi của chính họ.
+@bg v05 dust
+N||短冊に書く願いごと。\nじつは昔は、{なんでもよかったわけではない}んです|たんざくに書く、願いごと。じつは昔は、なんでもよかったわけではないんです。|Điều ước viết trên tanzaku, ngày xưa không phải ước gì cũng được.
+@bg v13 dust
+N||最後は、焼け野原の町に立った、\n{52本の竹飾り}の話|最後は、焼け野原の町に立った、ごじゅうにほんの、竹飾りの話。|Cuối cùng là chuyện 52 cây tre trang trí dựng giữa thành phố hoang tàn.
+@music title
+@title v01 star
+@music lullaby
+@bg lab2 star
+Z|happy|先生！ 短冊、書けたのだ！\n「{プリンが雨のように降りますように}」！|先生！たんざく、書けたのだ！プリンが、雨のように降りますように！|Cô ơi! Tớ viết điều ước rồi! “Mong pudding rơi như mưa”!
+M||……{大災害}よ、それ||…Thảm họa đấy.
+Z|happy|じゃあ、こっちは？\n「{宿題が、消えますように}」！||Thế cái này? “Mong bài tập biến mất”!
+M|happy|それは、{あなたがやれば}\n消えるわね||Cái đó em làm là nó biến mất.
+Z|shock|……{魔法}がないのだ||…Chẳng có phép màu gì cả.
+M|point|魔法より、おもしろい話をしましょう。\n七夕と、{星の話を9つ}よ|魔法より、おもしろい話をしましょう。たなばたと、星の話を、ここのつよ。|Có chuyện hay hơn phép màu đây: 9 chuyện về Thất tịch và những vì sao.
+@chapter 1|ふたりは、仕事をサボった|v03|dust
+@music koto
+@bg v03 dust
+M||{織姫}は、機織りの名人。{彦星}は、牛飼い。\nふたりとも、とても{働き者}だったの|おりひめは、はたおりの名人。ひこぼしは、うしかい。ふたりとも、とても働き者だったの。|Chức Nữ là thợ dệt giỏi, Ngưu Lang là người chăn trâu. Cả hai rất chăm chỉ.
+@fx quiz ふたりが、引きはなされた理由は？|親に反対されたから|仕事をサボったから
+M|point|そこで、クイズ。結婚したふたりが、\n引きはなされた{理由}は？||Đố nhé: vì sao cưới rồi mà bị chia lìa?
+Z||{親の反対}なのだ。\nドラマで見たのだ||Bố mẹ phản đối. Tớ xem trên phim rồi.
+@sfx reveal
+M|happy|答えは、{仕事をサボったから}。\n楽しすぎて、まったく働かなくなったの||Đáp án: vì trốn việc. Vui quá nên chẳng làm gì nữa.
+Z|shock|{ボク}の話なのだ！？||Chuyện của tớ à!?
+@fx
+M||怒った神さまが、ふたりを{天の川の両岸}に。\n「まじめに働けば、{年に1度}会わせてやる」|怒った神さまが、ふたりを、あまのがわの両岸に。まじめに働けば、ねんにいちど、会わせてやる。|Trời nổi giận đẩy hai người ra hai bờ Ngân Hà: “Chăm chỉ làm thì mỗi năm cho gặp một lần.”
+Z||つまり七夕は、\n{働きすぎの話}ではなく……||Tức Thất tịch không phải chuyện làm việc quá sức mà…
+M|happy|{働かなさすぎ}の話ね||…là chuyện lười quá mức.
+@chapter 2|「たなばた」と読む、ふしぎ|v04|dust
+@music mystery
+@bg v04 dust
+M||ところで「七夕」。ふつうに読んだら、\n「{しちゆう}」か「{しちせき}」よね|ところで、ななに、ゆうがたの、ゆうと書いて、たなばた。ふつうに読んだら、しちゆうか、しちせきよね。|Mà chữ “七夕” đọc bình thường phải là shichiyū hay shichiseki chứ nhỉ.
+Z||言われてみれば……。\n{たなばた}って、どこから来たのだ？||Nói mới để ý… “Tanabata” từ đâu ra?
+@fx cards 3つの話が、1つになった|由来には、いろいろな説があります|0+1.4>棚機;水辺で神さまの布を織る|0+3>星の伝説;織姫と彦星（中国）|0+4.6>乞巧奠;手仕事の上達を願う（中国）
+M||日本には昔、水辺の小屋で、神さまの布を織る\n女性がいた、といわれるの。それが「{棚機つ女}」|日本には昔、水辺の小屋で、神さまの布を織る女性がいた、といわれるの。それが、たなばたつめ。|Người ta nói ở Nhật xưa có cô gái dệt vải dâng thần trong túp lều bên nước, gọi là “Tanabata-tsume”.
+M||そこへ、中国の{星の伝説}と、\n手仕事の上達を願う{お祭り}が、やってきた||Rồi truyền thuyết sao và lễ hội cầu khéo tay từ Trung Quốc truyền sang.
+M|happy|「どっちも、{布を織る女の人}の話じゃない？」\n……それで、ひとつになったのね||“Đều là chuyện cô gái dệt vải mà?” Thế là nhập làm một.
+Z|happy|{コラボ企画}\nなのだ！||Dự án hợp tác!
+@fx
+@chapter 3|お願いは、なんでもよくない？|v05|dust
+@music bossa
+@bg v05 dust
+M||短冊を書くお祭りは、もともと「{布を織るのが}\n{上手になりますように}」と願うものだったの|たんざくを書くお祭りは、もともと、布を織るのが、上手になりますように、と願うものだったの。|Lễ viết tanzaku vốn là để cầu cho dệt vải khéo hơn.
+M||それが、{字}や{習いごと}にも広がった。\n江戸時代には、寺子屋の子どもたちが書いたのよ|それが、字や、習いごとにも広がった。江戸時代には、てらこやの子どもたちが書いたのよ。|Rồi mở rộng sang chữ viết và các môn học. Thời Edo, trẻ ở trường làng cũng viết.
+M|point|だから、{「〇〇がほしい」}より、\n{「〇〇が上手になりますように」}が、もとの形なの|だから、何々がほしい、より、何々が上手になりますように、が、もとの形なの。|Vì vậy dạng gốc là “mong giỏi … hơn” chứ không phải “muốn có …”.
+Z|happy|じゃあ、\n「{プリンを食べるのが上手になりますように}」！||Vậy “mong ăn pudding giỏi hơn”!
+M||もう{世界レベル}でしょ||Đẳng cấp thế giới rồi còn gì.
+@fx cards 短冊の5色|「五行」という考え方がもと。黒のかわりに紫も使います|0+0.6>青（緑）;木|0+1.4>赤;火|0+2.2>黄;土|0+3>白;金|0+3.8>黒（紫）;水
+M||短冊の{5色}にも、意味があるの。\n木、火、土、金、水。{世界を作る5つのもの}よ|たんざくのごしきにも、意味があるの。き、ひ、つち、きん、みず。世界を作る、いつつのものよ。|Năm màu tanzaku cũng có nghĩa: mộc, hỏa, thổ, kim, thủy.
+@fx
+@chapter 4|ふたりの距離、15光年|v02|star
+@music wonder
+@bg v02 star
+M||さあ、ここからは{科学}の時間。織姫は「{ベガ}」、\n彦星は「{アルタイル}」という、本物の星よ|さあ、ここからは科学の時間。おりひめはベガ、ひこぼしはアルタイルという、本物の星よ。|Giờ là phần khoa học. Chức Nữ là sao Vega, Ngưu Lang là Altair, sao có thật.
+@fx num ふたりの間の距離|15|光年|およそ15光年（計算のしかたで、14〜16光年ほど）|0+1
+M||ふたりの間は、{およそ15光年}。\n光の速さで走っても、{15年}かかるの|ふたりの間は、およそ、じゅうごこうねん。光の速さで走っても、じゅうごねんかかるの。|Hai sao cách nhau khoảng 15 năm ánh sáng, chạy bằng tốc độ ánh sáng cũng mất 15 năm.
+Z|shock|年に1度どころじゃ、\n{ない}のだ！！|ねんにいちどどころじゃ、ないのだ！！|Đâu chỉ mỗi năm một lần!!
+@fx
+M||もし、彦星が「{元気？}」と送ったら、\n織姫に届くのは{15年後}。返事が来るのは……|もし、ひこぼしが、元気？と送ったら、おりひめに届くのは、じゅうごねんご。返事が来るのは。|Nếu Ngưu Lang nhắn “khỏe không?”, 15 năm sau mới tới. Còn hồi âm…
+Z|sad|{30年後}……。\n{既読}がつくまで、長すぎるのだ|さんじゅうねんご。きどくがつくまで、長すぎるのだ。|30 năm sau… Chờ “đã xem” lâu quá.
+M|happy|でも、星の寿命は、およそ{10億年}。人間の一生に\nたとえると、{数秒に1回}会っている計算よ|でも、星の寿命は、およそ、じゅうおくねん。人間の一生にたとえると、数秒にいっかい、会っている計算よ。|Nhưng sao sống khoảng một tỷ năm. Quy ra đời người thì vài giây họ lại gặp nhau một lần.
+Z||……{のろけ話}に\n聞こえてきたのだ||…Nghe như đang khoe tình cảm vậy.
+@chapter 5|七夕は、なぜ雨が多い？|v06|rain
+@music tender
+@bg v06 rain
+Z|sad|でも、七夕って、\nいつも{雨}なのだ……||Nhưng Thất tịch lúc nào cũng mưa…
+M||それも、そのはず。7月7日は、日本の多くの町で\n{梅雨}のまっただ中だもの|それも、そのはず。しちがつなのかは、日本の多くの町で、つゆの、まっただなかだもの。|Phải rồi. 7/7 là giữa mùa mưa ở nhiều nơi tại Nhật.
+@fx tag 2027年は、8月8日|昔の暦でみた「伝統的七夕」
+M|point|でも、昔の暦の七夕は、{今の8月}ごろ。\n2027年なら、{8月8日}。梅雨明けの、晴れやすい時期よ|でも、昔のこよみの、たなばたは、今のはちがつごろ。にせんにじゅうななねんなら、はちがつようか。つゆあけの、晴れやすい時期よ。|Nhưng Thất tịch theo lịch cũ rơi vào khoảng tháng 8. Năm 2027 là 8/8, hết mùa mưa, trời dễ quang.
+Z|happy|{2回目}があるのだ！\nリベンジ七夕なのだ！|にかいめがあるのだ！リベンジたなばたなのだ！|Có lần thứ hai! Thất tịch phục thù!
+@fx
+@bg v07 star
+M||その日の月は、{細くて早くしずむ}の。\nだから、{天の川}も見えやすいのよ|その日の月は、細くて、早くしずむの。だから、あまのがわも、見えやすいのよ。|Trăng hôm đó mảnh và lặn sớm nên dễ thấy Ngân Hà.
+M||{東の空の高い所}に、明るい星が3つ。\n「{夏の大三角}」のうちの2つが、織姫と彦星よ|東の空の高い所に、明るい星が、みっつ。夏のだいさんかくの、うちのふたつが、おりひめと、ひこぼしよ。|Trên cao phía đông có ba sao sáng: Tam giác mùa hè. Hai trong số đó là Chức Nữ và Ngưu Lang.
+Z||残りの1つは？|残りのひとつは？|Còn sao thứ ba?
+M|happy|「{デネブ}」。はくちょう座の星。\nふたりの間を飛ぶ、{白鳥}ね|デネブ。はくちょうざの星。ふたりの間を飛ぶ、はくちょうね。|Deneb, chòm Thiên Nga, con thiên nga bay giữa hai người.
+Z||……{おじゃま虫}なのだ||…Kỳ đà cản mũi.
+@chapter 6|七夕に食べるのは、そうめん|v08|dust
+@music wa_play
+@bg v08 dust
+M||七夕の食べものといえば、{そうめん}。\n7月7日は「{そうめんの日}」でもあるの|たなばたの食べものといえば、そうめん。しちがつなのかは、そうめんの日でもあるの。|Món của Thất tịch là mì sōmen. 7/7 cũng là Ngày Sōmen.
+Z||なんで、そうめん？||Sao lại là sōmen?
+M||昔は「{索餅}」という、小麦の{お菓子}を食べて、\n病気にならないよう願った。それが、もとだそうよ|昔は、さくべいという、小麦のお菓子を食べて、病気にならないよう願った。それが、もとだそうよ。|Xưa người ta ăn bánh lúa mì “sakubei” để cầu không bệnh. Nghe nói đó là gốc.
+M|happy|細い麺を、{天の川}や{織姫の糸}に\n見立てた、ともいわれるわ|細い麺を、あまのがわや、おりひめの糸に、見立てた、ともいわれるわ。|Cũng có thuyết sợi mì mảnh được ví như Ngân Hà hay sợi chỉ của Chức Nữ.
+Z|happy|{流しそうめん}は、\n流れ星なのだ！||Mì trôi máng tre là sao băng!
+@bg v09 star
+M||北海道の一部では、七夕の夜に、子どもたちが\n家をまわるの。「{ろうそく出せ}」と歌いながら||Ở vài nơi tại Hokkaidō, đêm Thất tịch trẻ em đi từng nhà hát “đưa nến đây”.
+Z|happy|日本の{ハロウィン}\nなのだ！！||Halloween của Nhật!!
+@chapter 7|願いごとの、かなえ方|v05|dust
+@music wonder
+@bg v05 dust
+Z||先生。願いって、\n書いたら{かなう}のだ？||Cô ơi. Viết điều ước ra thì có thành không?
+M|point|いい質問。じつは、心理学で\n{研究されている}のよ||Hỏi hay lắm. Tâm lý học có nghiên cứu chuyện này đấy.
+@fx quiz 願いがかないやすいのは、どっち？|うまくいった姿だけを想像|じゃまになるものも想像
+M|point|「{うまくいった姿}」だけを思いうかべる。\n「{じゃまになるもの}」も考える。どっちがいい？||Chỉ hình dung lúc thành công, hay nghĩ cả điều cản trở. Cách nào tốt hơn?
+Z||もちろん、{いいことだけ}！\n楽しいのだ！||Tất nhiên là chỉ nghĩ điều tốt! Vui mà!
+@sfx reveal
+M|happy|答えは、{じゃまになるものも}。\nいい想像だけだと、脳が{満足してしまう}らしいの||Đáp án: nghĩ cả điều cản trở. Chỉ tưởng tượng điều tốt thì não thỏa mãn mất rồi.
+Z|shock|ボク、毎日{想像だけで}\n大金持ちなのだ！！||Ngày nào tớ cũng giàu to trong tưởng tượng!!
+@fx cards 短冊に書くなら、この順番|心理学の「メンタル・コントラスティング」がもと|0+0.6>①願い;字が上手になりたい|0+2.4>②じゃま;ついゲームをする|0+4.2>③作戦;ゲームの前に1行だけ
+M||だから、おすすめはこの順番。まず{願い}。\n次に、{じゃまなもの}。最後に、{作戦}||Nên thứ tự khuyên dùng là: điều ước, điều cản trở, rồi kế hoạch.
+M|happy|江戸の子どもたちが「{上手になりますように}」と\n書いたのは、いい書き方だったのかもね||Trẻ em thời Edo viết “mong giỏi hơn” có lẽ là cách viết hay.
+Z||じゃあ、「プリンを食べたい。じゃまは、{先生}。\n作戦は、{先生が寝てから}」！||“Muốn ăn pudding. Cản trở: cô giáo. Kế hoạch: chờ cô ngủ”!
+M|scary|……{聞こえてる}わよ||…Cô nghe thấy đấy.
+@fx
+@chapter 8|1分で、○×クイズ！|v07|star
+@music train
+@bg v07 star
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz 織姫の星は、太陽より大きい|*○|×
+M|point|第1問。織姫の星「{ベガ}」は、\n{太陽より大きい}|だいいちもん。おりひめの星、ベガは、太陽より大きい。まるか、ばつか。|Câu 1: sao Chức Nữ (Vega) lớn hơn Mặt trời.
+Z||{点}にしか見えないのだ。{×}！|点にしか見えないのだ。ばつ！|Nhìn chỉ là một chấm. Sai!
+@sfx reveal
+M|happy|{○}。太陽の{2倍以上}の大きさ。\nそれが、とても{遠く}にあるのよ|まる。太陽の、にばいいじょうの大きさ。それが、とても遠くにあるのよ。|Đúng. Lớn hơn Mặt trời 2 lần, chỉ là ở rất xa.
+@bg v02 star
+@fx quiz ベガは、いつか「北極星」になる|*○|×
+M|point|第2問。遠い未来、ベガは\n{北極星}になる|だいにもん。遠い未来、ベガは、ほっきょくせいになる。まるか、ばつか。|Câu 2: trong tương lai xa Vega sẽ thành sao Bắc Cực.
+Z||星が{転職}するわけないのだ。{×}！|星が転職するわけないのだ。ばつ！|Sao mà đổi nghề được à. Sai!
+@sfx reveal
+M|happy|{○}。地球の軸が、ゆっくり首をふるの。\n{およそ1万2000年後}の話よ|まる。地球のじくが、ゆっくり首をふるの。およそ、いちまんにせんねんごの話よ。|Đúng. Trục Trái đất lắc chậm, khoảng 12.000 năm nữa.
+@bg v10 star
+@fx quiz 天の川は、地球の外にある「別の銀河」|○|×
+M|point|最後。{天の川}は、わたしたちの銀河とは\n{別の銀河}である|最後。あまのがわは、わたしたちの銀河とは、別の銀河である。まるか、ばつか。|Câu cuối: Ngân Hà là một thiên hà khác với thiên hà của chúng ta.
+Z||あんなに遠いのだ。{○}！|あんなに遠いのだ。まる！|Xa thế kia mà. Đúng!
+@sfx reveal
+M|happy|{×}。あれは、わたしたちの銀河を、\n{内側}から見た姿。わたしたちも、{天の川の中}にいるの|ばつ。あれは、わたしたちの銀河を、内側から見た姿。わたしたちも、あまのがわの中にいるの。|Sai. Đó là thiên hà của ta nhìn từ bên trong. Chúng ta cũng ở trong Ngân Hà.
+Z||ボク、{川}の中に\n住んでたのだ……|ボク、かわの中に、住んでたのだ。|Hóa ra tớ sống trong dòng sông…
+@fx
+@chapter 9|焼け野原の、52本|v11|dust
+@music kojo
+@hide
+@bg v11 dust
+N||{仙台}。\n今では、日本を代表する七夕の町です||Sendai, nay là thành phố Thất tịch tiêu biểu của Nhật.
+@bg v12 rain
+N||{1945年}、7月。\n空襲で、町の中心は、焼けました|せんきゅうひゃくよんじゅうごねん、しちがつ。空襲で、町の中心は、焼けました。|Tháng 7/1945, không kích thiêu rụi trung tâm thành phố.
+N||お祭りも、戦争で、\nとっくに、{消えていました}||Lễ hội cũng đã biến mất từ lâu vì chiến tranh.
+@bg v13 dust
+@fx tag 1946年|焼け跡に、竹飾りが52本
+N||{1946年}、夏。\nまだ、がれきの残る商店街に|せんきゅうひゃくよんじゅうろくねん、夏。まだ、がれきの残る商店街に。|Mùa hè 1946, giữa khu phố buôn bán còn ngổn ngang gạch vụn…
+N||色とりどりの、{竹飾り}が立ちました。\nその数、{52本}|色とりどりの、竹飾りが立ちました。その数、ごじゅうにほん。|…những cây tre trang trí rực rỡ được dựng lên. 52 cây.
+@fx
+N||紙も、食べものも、足りないとき。\nそれでも町の人は、{飾りを、作った}のです||Khi giấy và thức ăn đều thiếu, người dân vẫn làm đồ trang trí.
+N||見上げた人たちは、\n{何を願った}のでしょう||Những người ngước nhìn đã ước điều gì?
+@bg v14 sun
+N||次の年。竹飾りは、{5000本}。\n町は、色で、うまりました|次の年。竹飾りは、ごせんぼん。町は、色で、うまりました。|Năm sau, 5.000 cây. Thành phố ngập sắc màu.
+@bg v01 star
+N||願いごとは、かなうかどうか、わかりません。\nでも、{願うとき}、人は{上を向きます}||Điều ước chưa chắc thành. Nhưng khi ước, con người ta ngước lên.
+N||今夜、空が、くもっていても。\n雲の上では、{ふたりは会っています}||Dù đêm nay trời nhiều mây, trên tầng mây hai người vẫn gặp nhau.
+@show
+@music lullaby
+@bg lab2 star
+Z||先生。短冊、\n{書き直した}のだ|先生。たんざく、書き直したのだ。|Cô ơi. Tớ viết lại điều ước rồi.
+M||あら。なんて？||Ồ. Viết gì?
+Z||「来年も、先生と、\n{いっしょに書けますように}」||“Mong sang năm lại được viết cùng cô.”
+M|happy|……。\n{それは、かなうわよ}|それは、かなうわよ。|…Điều đó sẽ thành thôi.
+Z||みんなの{願いごと}も、\nコメントの短冊に、書いていってほしいのだ！|みんなの願いごとも、コメントのたんざくに、書いていってほしいのだ！|Hãy viết điều ước của bạn vào phần bình luận nhé!
+Z|happy|みんなの願いが、{かないますように}\nなのだー！！||Mong mọi điều ước đều thành!!
+@end v01 star

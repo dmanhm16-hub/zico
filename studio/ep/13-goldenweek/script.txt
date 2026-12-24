@@ -1,0 +1,164 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg g01 sun
+N||春の、大型連休。\n{ゴールデンウィーク}||Kỳ nghỉ dài mùa xuân: Tuần lễ Vàng.
+@bg g02 dust
+N||この名前を作ったのは、国でも、カレンダーでもなく、\n{映画の会社}だといわれています||Người ta nói cái tên này không do nhà nước đặt mà do một hãng phim.
+@bg g05 dust
+N||{事故も、工事もない}のに、\n道路は、なぜか渋滞します||Không tai nạn, không công trình, mà đường vẫn tắc.
+@bg g07 sun
+N||旅行で、いちばん幸せなのは、\n{旅行中ではない}という研究も||Có nghiên cứu nói lúc hạnh phúc nhất không phải là trong chuyến đi.
+@bg g11 dust
+N||最後は、憲法に{ひとつの願い}を書いた、\n{22歳の女性}の話|最後は、憲法に、ひとつの願いを書いた、にじゅうにさいの女性の話。|Cuối cùng là chuyện cô gái 22 tuổi đã viết một nguyện ước vào Hiến pháp.
+@music title
+@title g01 sun
+@music galop
+@bg lab2 dust
+Z|happy|先生！ 明日から{ゴールデンウィーク}なのだ！\n予定は、{全部うめた}のだ！|先生！あしたからゴールデンウィークなのだ！予定は、ぜんぶうめたのだ！|Cô ơi! Mai là Tuần lễ Vàng! Lịch kín hết rồi!
+M|happy|あら、すごい。\nどこへ行くの？|あら、すごい。どこへいくの？|Ôi giỏi. Đi đâu thế?
+Z|happy|1日目、{ふとん}。\n2日目、{ふとん}。3日目、{ソファ}！|いちにちめ、ふとん。ふつかめ、ふとん。みっかめ、ソファ！|Ngày 1: chăn đệm. Ngày 2: chăn đệm. Ngày 3: ghế sofa!
+M||……3日目に、{大移動}してるわね|みっかめに、大移動してるわね。|…Ngày 3 di chuyển xa ghê nhỉ.
+Z|happy|ボクなりの、\n{大型連休}なのだ||Đại nghỉ lễ kiểu của tớ.
+M|point|じゃあ、ソファで聞いてちょうだい。\n今日は、{連休の話を8つ}よ|じゃあ、ソファで聞いてちょうだい。今日は、連休の話を、やっつよ。|Vậy nằm sofa mà nghe nhé. Hôm nay có 8 chuyện về kỳ nghỉ.
+@chapter 1|名付けたのは、映画会社|g02|dust
+@music galop
+@bg g02 dust
+@fx quiz 「ゴールデンウィーク」を広めたのは？|旅行の会社|映画の会社
+M|point|まず、クイズ。この名前を広めたのは、\nもともと{何の会社}だったと思う？||Đố trước nhé. Ngành nào đã phổ biến cái tên này?
+Z||休みといえば、旅行！\n{旅行の会社}なのだ！||Nghỉ là du lịch! Công ty du lịch!
+@sfx reveal
+M|happy|答えは、{映画の会社}。\n1951年、連休に公開した映画が、大ヒットしたの|答えは、映画の会社。せんきゅうひゃくごじゅういちねん、連休に公開した映画が、大ヒットしたの。|Đáp án: hãng phim. Năm 1951, bộ phim chiếu dịp nghỉ lễ thắng lớn.
+@fx
+M||お正月やお盆より、お客さんが入った。\n「この時期は、{金になる}！」||Đông khách hơn cả Tết và Obon. “Dịp này hái ra tiền!”
+M||そこで生まれた宣伝文句が、\n「{黄金週間}」だった、といわれているわ|そこで生まれた宣伝文句が、おうごんしゅうかんだった、といわれているわ。|Thế là khẩu hiệu “Tuần lễ Vàng” ra đời.
+Z||ゴールデンって、\n{お金}のことだったのだ……||Hóa ra “vàng” là tiền…
+M||テレビの{ニュース}では、よく\n「{大型連休}」と言うでしょう？|テレビのニュースでは、よく、おおがたれんきゅうと言うでしょう？|Trên bản tin hay nói “kỳ nghỉ dài” đúng không?
+M||理由はいくつかあるけれど、もともとが\n{宣伝の言葉}だから、ともいわれているの||Có vài lý do, một trong số đó là vì vốn là từ quảng cáo.
+Z|happy|ボクの昼寝にも、名前をつけるのだ。\n「{プラチナ昼寝}」！|ボクの昼寝にも、名前をつけるのだ。プラチナ昼寝！|Tớ cũng đặt tên cho giấc ngủ trưa: “Giấc trưa Bạch Kim”!
+M|happy|ただの昼寝よ||Chỉ là ngủ trưa thôi.
+@chapter 2|4月29日は、名前が3つある|g03|dust
+@music mystery
+@bg g03 dust
+M||連休の始まり、{4月29日}。\nこの日は、名前が{2回}も変わっているの|連休の始まり、しがつにじゅうくにち。この日は、名前が、にかいも変わっているの。|Mở đầu kỳ nghỉ, ngày 29/4. Ngày này đã đổi tên 2 lần.
+@fx cards 4月29日の、名前のうつりかわり|祝日法の改正による|0+1.6>〜1988年;天皇誕生日|1+0.3>1989年〜;みどりの日|2+0.3>2007年〜;昭和の日
+M||もとは、{昭和天皇の誕生日}。\n昭和が終わったあと、「{みどりの日}」になった|もとは、昭和天皇の誕生日。昭和が終わったあと、みどりの日になった。|Vốn là sinh nhật Thiên hoàng Shōwa. Hết thời Shōwa thì thành “Ngày Xanh”.
+M||そして2007年から、「{昭和の日}」。\nみどりの日は、{5月4日}へ引っこしたのよ|そして、にせんななねんから、昭和の日。みどりの日は、ごがつよっかへ引っこしたのよ。|Từ 2007 là “Ngày Shōwa”, còn Ngày Xanh dọn sang 4/5.
+Z||なんで「{みどり}」なのだ？\n昭和と関係あるのだ？||Sao lại “Xanh”? Liên quan gì tới Shōwa?
+M|happy|昭和天皇は、{生き物の研究者}でもあったの。\n植物や、海の生き物が大好きだったのよ||Thiên hoàng Shōwa còn là nhà nghiên cứu sinh vật, rất yêu cây cỏ và sinh vật biển.
+Z|happy|自然が好きだったから、{みどり}。\nいい名前なのだ||Yêu thiên nhiên nên “Xanh”. Tên hay đó.
+@fx
+@chapter 3|5月4日の、ひみつ|g04|sun
+@music bossa
+@bg g04 sun
+M||じゃあ、みどりの日が引っこしてくる前。\n{5月4日}は、何の日だったと思う？|じゃあ、みどりの日が引っこしてくる前。ごがつよっかは、何の日だったと思う？|Vậy trước khi Ngày Xanh dọn tới, 4/5 là ngày gì?
+Z||えーと……。{ふつうの日}？||Ờ… ngày thường?
+@fx tag 国民の休日|祝日と祝日にはさまれた日は、休み
+M|happy|おしい。「{国民の休日}」。\n3日と5日に{はさまれた}から、休みだったの|おしい。国民のきゅうじつ。みっかと、いつかに、はさまれたから、休みだったの。|Gần đúng. “Ngày nghỉ của quốc dân”, nghỉ vì kẹp giữa ngày 3 và ngày 5.
+Z|happy|{なんの理由もない}のに休み！\nいちばん好きなのだ！||Nghỉ chẳng vì lý do gì! Tớ thích nhất!
+@fx
+M||ちなみに、2027年は{4月30日}が平日。\nここを休めれば、なんと{7連休}になるわ|ちなみに、にせんにじゅうななねんは、しがつさんじゅうにちが、へいじつ。ここを休めれば、なんと、ななれんきゅうになるわ。|Năm 2027, ngày 30/4 là ngày thường. Nghỉ được hôm đó là có 7 ngày liền.
+Z|happy|{たった1日}で、7連休！\n会社のみんな、急ぐのだ！|たったいちにちで、ななれんきゅう！会社のみんな、急ぐのだ！|Chỉ một ngày mà được 7 ngày! Dân công sở nhanh tay lên!
+M|scary|{みんな}、同じことを\n考えてるわよ||Ai cũng nghĩ y như vậy đấy.
+@chapter 4|渋滞は、なぜ起きる？|g05|dust
+@music train
+@bg g05 dust
+M||連休といえば、{渋滞}。事故も工事もないのに、\nなぜ、車は止まってしまうのかしら||Nghỉ lễ là tắc đường. Không tai nạn, không công trình, sao xe vẫn dừng?
+@bg g06 sun
+@fx num 実験で走った車|22|台|1周230mの円の上を、同じ速さで|0+1.6
+M|point|日本の研究チームが、こんな実験をしたの。\n丸いコースに、車を{22台}。同じ速さで走ってもらう|日本の研究チームが、こんな実験をしたの。丸いコースに、車をにじゅうにだい。同じ速さで走ってもらう。|Một nhóm nghiên cứu Nhật làm thí nghiệm: 22 xe trên đường tròn, chạy cùng tốc độ.
+Z||{じゃまするもの}が、\n何もないのだ||Chẳng có gì cản cả.
+@fx
+M||ところが、しばらくすると……だれかが\n{ほんの少し}だけ、スピードを落とす||Thế nhưng một lúc sau, ai đó giảm tốc một chút xíu.
+M||うしろの車は、{もう少し}強くブレーキ。\nそのうしろは、{もっと}強く……||Xe sau phanh mạnh hơn một chút, xe sau nữa còn mạnh hơn…
+M||そして、とうとう{止まってしまう}車が出た。\n渋滞が、{自然に生まれた}のよ||Rồi cuối cùng có xe phải dừng. Tắc đường tự nhiên sinh ra.
+Z|shock|{犯人}が、\nいないのだ！||Không có thủ phạm!
+@bg g05 dust
+@fx cards 渋滞が生まれやすい場所|高速道路の「サグ」と呼ばれる所|0+1>下り坂;自然と速くなる|0+2.4>上り坂;気づかず、遅くなる
+M||高速道路で多いのは、{下りから上り}に変わる所。\n上り坂に気づかず、少し{遅く}なるの||Trên cao tốc hay tắc ở chỗ từ xuống dốc chuyển sang lên dốc, vì không nhận ra nên chậm lại.
+M|happy|だから、{車間距離}をあけるのがコツ。\n前の車のブレーキを、{うしろに伝えない}でしょ||Vì thế bí quyết là giữ khoảng cách, để không truyền cú phanh ra phía sau.
+Z||{ゆずる人}が、\n渋滞を消すのだ！||Người biết nhường làm tan tắc đường!
+@fx
+@chapter 5|旅行は、行く前がいちばん幸せ|g07|sun
+@music wonder
+@bg g07 sun
+M||次は、{幸せ}の話。オランダで、\n{1530人}を調べた研究があるの|次は、幸せの話。オランダで、せんごひゃくさんじゅうにんを調べた研究があるの。|Tiếp theo là chuyện hạnh phúc. Một nghiên cứu ở Hà Lan với 1.530 người.
+@fx quiz 旅行に行く人が、行かない人より幸せなのは？|*旅行の前|旅行のあと
+M|point|旅行に行く人は、行かない人より幸せ。\nさて、それは旅行の{前}？ {あと}？|旅行に行く人は、行かない人より幸せ。さて、それは、旅行の前？あと？|Người đi du lịch hạnh phúc hơn người không đi. Là trước hay sau chuyến đi?
+Z||そりゃ、{行ったあと}なのだ。\n思い出が、いっぱいなのだ！||Tất nhiên là sau khi đi. Đầy kỷ niệm mà!
+@sfx reveal
+M|happy|答えは、{行く前}。\n楽しみに待っている時間が、幸せだったのね||Đáp án: trước khi đi. Quãng thời gian mong chờ mới là hạnh phúc.
+@fx
+M||帰ってきたあとは、行かなかった人と\n{ほとんど差がなかった}の||Sau khi về thì gần như không khác người không đi.
+Z|shock|そんな……。\n{おみやげ}まで買ったのに……||Trời… còn mua cả quà mà…
+M|happy|でも、例外があったわ。「とても{のんびりできた}」\nという人だけは、帰ったあとも幸せだったの||Nhưng có ngoại lệ: những ai “thật sự thư thả” thì về rồi vẫn hạnh phúc.
+Z|happy|つまり、{ふとん、ふとん、ソファ}の\nボクが、正解なのだ！||Tức là đệm, đệm, sofa của tớ là chuẩn nhất!
+M||……くやしいけど、\n{否定できない}わね||…Tức thật, nhưng không cãi được.
+@chapter 6|「五月病」は、なまけじゃない|g08|rain
+@music tender
+@bg g08 rain
+M||連休が終わると、やる気が出ない。\n体が重い。いわゆる「{五月病}」ね|連休が終わると、やる気が出ない。体が重い。いわゆる、ごがつびょうね。|Hết nghỉ thì chán chường, người nặng nề: “bệnh tháng Năm”.
+M||じつは、{正式な病名ではない}の。でも、\n4月から{がんばってきた疲れ}が、出やすい時期よ||Không phải tên bệnh chính thức, nhưng là lúc mệt mỏi tích từ tháng Tư lộ ra.
+Z||ボク、{4月からずっと}\n五月病なのだ||Tớ bị bệnh tháng Năm từ tháng Tư.
+@fx cards 連休明けを、楽にする3つ|気分の落ち込みが長く続くときは、早めに相談を|0+0.8>起きる時刻;ずらしすぎない|0+2.4>朝の光;カーテンを開ける|0+4>最終日;予定を入れない
+M|point|コツは3つ。起きる時間を{ずらしすぎない}。\n{朝の光}をあびる。最終日は{ゆっくり}|コツはみっつ。起きる時間を、ずらしすぎない。朝の光をあびる。最終日は、ゆっくり。|Ba mẹo: đừng dậy lệch giờ quá, đón nắng sớm, ngày cuối thì thong thả.
+M||それでも、つらい日が{何週間も続く}ときは、\nひとりでがまんせず、{相談}してね||Nếu nhiều tuần vẫn khó chịu thì đừng chịu một mình, hãy đi tư vấn nhé.
+Z|happy|{がんばった人}だけが、\nかかるのだ。えらいのだ！||Chỉ người đã cố gắng mới bị. Giỏi lắm!
+@fx
+M||ちなみに、休みの日だけ{遅くまで寝る}と、\n体の時計がずれるの。{小さな時差ぼけ}ね||Nhân tiện, chỉ ngủ nướng ngày nghỉ sẽ làm lệch đồng hồ sinh học, như jet lag nhỏ.
+Z|shock|ボク、家にいるだけで、\n{海外旅行}してたのだ！？||Tớ ở nhà mà hóa ra đang du lịch nước ngoài!?
+M|happy|おみやげは、\n{ねむけ}だけね||Quà mang về chỉ có cơn buồn ngủ.
+M||だから、寝坊は{2時間まで}、が目安。\n昼寝は、{20分くらい}にしましょう|だから、寝坊は、にじかんまで、が目安。昼寝は、にじゅっぷんくらいにしましょう。|Nên chỉ dậy muộn tối đa 2 tiếng, ngủ trưa khoảng 20 phút.
+Z||{プラチナ昼寝}が、\n20分……||Giấc trưa Bạch Kim chỉ 20 phút…
+@chapter 7|1分で、○×クイズ！|g04|dust
+@music train
+@bg g04 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz 憲法記念日は、憲法が「発表された」日|○|×
+M|point|第1問。5月3日の「{憲法記念日}」は、\n憲法が{発表された}日である|だいいちもん。ごがつみっかの、憲法記念日は、憲法が、発表された日である。まるか、ばつか。|Câu 1: 3/5 là ngày Hiến pháp được công bố.
+Z||名前のとおりなのだ。{○}！|名前のとおりなのだ。まる！|Đúng như tên. Đúng!
+@sfx reveal
+M|happy|{×}。発表は、{11月3日}。\n使われ始めたのが、半年後の{5月3日}なの|ばつ。発表は、じゅういちがつみっか。使われ始めたのが、半年後の、ごがつみっかなの。|Sai. Công bố ngày 3/11, có hiệu lực nửa năm sau, ngày 3/5.
+@bg g09 sun
+@fx quiz 上りの新幹線は「東京へ向かう」電車|*○|×
+M|point|第2問。「{上り}」の新幹線は、\n{東京}へ向かう電車のことである|だいにもん。のぼりの新幹線は、東京へ向かう電車のことである。まるか、ばつか。|Câu 2: tàu Shinkansen “chiều lên” là tàu về phía Tokyo.
+Z||{山を上る}電車に決まってるのだ。{×}！|山をのぼる電車に決まってるのだ。ばつ！|Chắc chắn là tàu leo núi. Sai!
+@sfx reveal
+M|happy|{○}。基本は、東京へ向かうのが{上り}、\n離れるのが{下り}よ|まる。基本は、東京へ向かうのが、のぼり。離れるのが、くだりよ。|Đúng. Cơ bản về Tokyo là “lên”, rời Tokyo là “xuống”.
+@bg g10 dust
+@fx quiz 日本の祝日の数は、世界でも多いほう|*○|×
+M|point|最後。日本の{祝日の数}は、\n世界の中でも、{多いほう}である|最後。日本の祝日の数は、世界の中でも、多いほうである。まるか、ばつか。|Câu cuối: số ngày lễ của Nhật thuộc loại nhiều trên thế giới.
+Z||いつも足りないのだ。\nぜったい{×}！|いつも足りないのだ。ぜったい、ばつ！|Lúc nào cũng thiếu. Chắc chắn sai!
+@sfx reveal
+M|happy|{○}。{年に16日}は、多いほう。\n足りないのは、祝日ではなく{有休}なのかもね|まる。ねんに、じゅうろくにちは、多いほう。足りないのは、祝日ではなく、ゆうきゅうなのかもね。|Đúng. 16 ngày là nhiều. Cái thiếu có lẽ là phép năm.
+Z||……{大人の話}に\nなってきたのだ||…Thành chuyện người lớn rồi.
+@fx
+@chapter 8|22歳が書いた、一文|g11|dust
+@music kojo
+@hide
+@bg g12 dust
+N||{1946年}、2月。\n焼け跡の、東京|せんきゅうひゃくよんじゅうろくねん、にがつ。焼け跡の、東京。|Tháng 2 năm 1946, Tokyo hoang tàn.
+N||新しい憲法の{案}を作る部屋に、\nひとりの若い女性がいました||Trong căn phòng soạn dự thảo hiến pháp mới có một cô gái trẻ.
+@fx tag 22歳|ベアテ・シロタさん
+N||ベアテ・シロタ。{22歳}。\n子どものころ、{日本で育った人}です|ベアテ・シロタ。にじゅうにさい。子どものころ、日本で育った人です。|Beate Sirota, 22 tuổi, lớn lên ở Nhật thuở nhỏ.
+@fx
+@bg g13 sun
+N||父は、ピアニスト。\n{5歳から15歳まで}、東京でくらしました|父は、ピアニスト。ごさいから、じゅうごさいまで、東京でくらしました。|Cha là nghệ sĩ piano. Cô sống ở Tokyo từ 5 đến 15 tuổi.
+N||そこで、見ていたのです。\n結婚する相手を、{自分で選べない}女性たちを||Ở đó cô đã thấy những phụ nữ không được tự chọn người mình cưới.
+@bg g11 dust
+N||{女性の権利}の担当になった彼女は、\nその光景を、思い出しながら書きました||Được giao phần quyền phụ nữ, cô vừa nhớ lại cảnh ấy vừa viết.
+N||いま、憲法{24条}には、こうあります。\n「結婚は、{両性の合意のみ}に基いて成立し」|いま、憲法にじゅうよんじょうには、こうあります。結婚は、りょうせいの、ごういのみにもとづいて、せいりつし。|Nay Điều 24 Hiến pháp viết: “Hôn nhân chỉ dựa trên sự đồng thuận của hai bên…”
+@bg g14 sun
+N||だれかと、いっしょに生きることを、\n{ふたりだけで}、決めていい||Được sống cùng ai, chỉ hai người quyết định là đủ.
+N||今では、{あたりまえ}のこと。\nでも、あたりまえは、だれかが{書いてくれたもの}でした||Nay là chuyện hiển nhiên. Nhưng điều hiển nhiên ấy đã có người viết ra.
+@bg g01 sun
+N||連休の、まんなかの休日には、\nそんな{一行}が、かくれています|連休の、まんなかの休日には、そんな、いちぎょうが、かくれています。|Giữa kỳ nghỉ dài có một dòng chữ như thế ẩn mình.
+@show
+@music bossa
+@bg lab2 dust
+Z||先生。ボク、\n連休の予定、{変える}のだ|先生。ボク、連休の予定、かえるのだ。|Cô ơi, tớ đổi kế hoạch nghỉ lễ.
+M|happy|あら。どこかへ、\n出かけるの？||Ồ, đi đâu à?
+Z|happy|3日目の{ソファ}に、\n先生も、{呼ぶ}のだ！|みっかめのソファに、先生も、よぶのだ！|Ngày thứ 3 trên sofa, tớ mời cả cô!
+M|happy|……ふふ。\nじゃあ、{お茶}を持っていくわね||…Hì. Vậy cô mang trà tới nhé.
+Z||みんなの連休は、{おでかけ派}？ {おうち派}？\nコメントで教えてほしいのだ！||Bạn thuộc phe ra ngoài hay ở nhà? Bình luận nhé!
+Z|happy|{よい連休}を\nなのだー！！||Nghỉ lễ vui vẻ nhé!!
+@end g01 sun

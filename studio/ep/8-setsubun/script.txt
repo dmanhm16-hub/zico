@@ -119,6 +119,9 @@ M|happy|だから鬼は、{「渡辺」と聞くだけで}\n逃げていくん�
 Z|shock|最強の{名字}なのだ！！\nボク、今日から{渡辺ヒツジ}なのだ！|最強のみょうじなのだ！！ボク、今日から、わたなべヒツジなのだ！|Họ mạnh nhất luôn!! Từ hôm nay tớ là Watanabe Cừu!
 M||もちろん、毎年楽しく{まいている}\n渡辺さんもいるそうよ|もちろん、毎年楽しくまいている、わたなべさんもいるそうよ。|Dĩ nhiên cũng có nhà Watanabe năm nào cũng ném vui vẻ.
 @fx
+Z||じゃあ、{鬼に会ったら}、\n「渡辺です」って言えばいいのだ？||Vậy gặp quỷ thì cứ nói “tôi là Watanabe” à?
+M|happy|{名刺}、見せてって\n言われるかもね||Khéo quỷ đòi xem danh thiếp đấy.
+Z|shock|鬼、\n{しっかりしてる}のだ||Quỷ mà kỹ tính ghê.
 @chapter 7|1分で、○×クイズ！|e13|dust
 @music train
 @bg e13 dust

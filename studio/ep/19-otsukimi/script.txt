@@ -1,0 +1,168 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg x01 star
+N||9月。{お月見}の季節。\nでも、{十五夜は、満月とはかぎりません}|くがつ。お月見の季節。でも、じゅうごやは、満月とはかぎりません。|Tháng Chín, mùa ngắm trăng. Nhưng rằm tháng Tám chưa chắc trăng tròn.
+@bg x04 star
+N||月の{ウサギ}。\n国が変わると、{別の生き物}に見えます||Thỏ trên mặt trăng, sang nước khác lại thành con vật khác.
+@bg x06 sun
+N||{敬老の日}は、{小さな村}の、\nひとりの村長さんから始まりました||Ngày Kính lão bắt đầu từ vị trưởng làng của một ngôi làng nhỏ.
+@bg x07 sun
+N||100歳以上の人は、{1963年、153人}。\n今は……|ひゃくさいいじょうの人は、せんきゅうひゃくろくじゅうさんねん、ひゃくごじゅうさんにん。今は。|Năm 1963 người trên 100 tuổi chỉ có 153. Còn nay…
+@bg x12 dust
+N||最後は、月に{いちばん近づいて}、\n{月に降りなかった人}の話||Cuối cùng là chuyện người tới rất gần mặt trăng mà không đặt chân xuống.
+@music title
+@title x01 star
+@music koto
+@bg lab2 star
+Z|happy|先生！ お月見の{おだんご}、\n15個、用意したのだ！|先生！お月見のおだんご、じゅうごこ、用意したのだ！|Cô ơi! Tớ chuẩn bị 15 viên bánh ngắm trăng rồi!
+M||あら。……ここに、\n{3個}しか、ないけど？|あら。ここに、さんこしか、ないけど？|Ồ. …Ở đây chỉ có 3 viên?
+Z||{満ち欠け}したのだ||Nó “tròn khuyết” ấy mà.
+M||……月のせいに、\nしないの||…Đừng đổ cho mặt trăng.
+M|point|じゃあ、残りのおだんごを食べながら。\n今日は、{9月の話を10個}よ|じゃあ、残りのおだんごを食べながら。今日は、くがつの話を、じゅっこよ。|Vậy vừa ăn chỗ bánh còn lại, hôm nay là 10 chuyện tháng Chín.
+@chapter 1|十五夜は、満月じゃない？|x01|star
+@music wonder
+@bg x01 star
+M||「{中秋の名月}」は、昔の暦で{8月15日}の月。\n2027年は、{9月15日}よ|ちゅうしゅうのめいげつは、昔の暦で、はちがつじゅうごにちの月。にせんにじゅうななねんは、くがつじゅうごにちよ。|“Trăng trung thu” là trăng ngày 15 tháng 8 lịch cũ. Năm 2027 là 15/9.
+@fx quiz 中秋の名月は、いつも満月？|必ず満月|満月じゃない年も多い
+M|point|さて、クイズ。その夜の月は、\n{かならず満月}かしら？||Đố nhé: đêm đó trăng luôn tròn không?
+Z||「名月」なのだ。\n{まんまる}に決まってるのだ！||“Danh nguyệt” mà. Chắc chắn tròn vo!
+@sfx reveal
+M|happy|答えは、{満月じゃない年も多い}。\n1日か2日、ずれることがあるの|答えは、満月じゃない年も多い。いちにちか、ふつか、ずれることがあるの。|Đáp án: nhiều năm không tròn, lệch một hai ngày.
+@fx
+M||月は、地球のまわりを{ゆがんだ円}で回っている。\nだから、満月までの日数が、{毎回ちがう}のよ||Mặt trăng quay quanh Trái đất theo quỹ đạo méo, nên số ngày tới trăng tròn mỗi lần một khác.
+Z||ボクのおなかみたいに、\n{ゆがんでる}のだ||Méo như bụng tớ.
+M|happy|ちなみに、秋がいいのは、月が{ちょうどいい高さ}で、\n空気も{すんでくる}からよ||Còn mùa thu đẹp là vì trăng ở độ cao vừa đẹp và không khí trong.
+@chapter 2|おだんごの形、東と西|x02|dust
+@music bossa
+@bg x02 dust
+M||お月見のおだんごにも、{東と西}があるの。\n関東は、{白くて、まんまる}||Bánh ngắm trăng cũng có đông và tây. Kantō thì trắng và tròn.
+Z||関西は？||Kansai thì sao?
+@fx cards お月見のおだんご|地域やお店によって、いろいろあります|0+0.2>関東など;白くて、まる|0+1.6>関西など;里いも形＋あんこ
+M|happy|細長くて、{あんこ}を巻いた形。\nあれ、{里いも}に見立てているのよ|細長くて、あんこを巻いた形。あれ、さといもに見立てているのよ。|Thuôn dài, quấn nhân đậu. Đó là mô phỏng khoai môn.
+Z|shock|いも！？||Khoai á!?
+@fx
+M||十五夜は、もともと{秋の収穫に感謝する}日。\n「{芋名月}」とも呼ばれるの|じゅうごやは、もともと、秋の収穫に感謝する日。いもめいげつとも呼ばれるの。|Rằm trung thu vốn là ngày tạ ơn mùa màng, còn gọi là “trăng khoai”.
+M||それから、{ススキ}は、{稲}のかわり。\nまだ、お米が実る前だからね||Còn cỏ lau thay cho bông lúa, vì lúa chưa chín.
+Z|happy|見て楽しむ日じゃなくて、\n{食べものに感謝する日}なのだ！||Không phải ngày để ngắm mà là ngày cảm ơn thức ăn!
+@bg x03 star
+M|happy|しかも、おだんごを{盗んでもいい}、という\n地域もあるの。その名も「{お月見どろぼう}」||Có nơi còn được phép trộm bánh, gọi là “kẻ trộm đêm trăng”.
+Z|shock|{合法の、どろぼう}！？||Trộm hợp pháp!?
+M||子どもたちは「{月からの使い}」と考えられて、\nとられるほうが、{縁起がいい}のよ|子どもたちは、月からの使いと考えられて、とられるほうが、縁起がいいのよ。|Trẻ con được coi là sứ giả mặt trăng, bị lấy mới là may.
+Z|happy|さっきの12個は、\n{月からの使い}のしわざなのだ！|さっきのじゅうにこは、月からの使いの、しわざなのだ！|12 viên lúc nãy là do sứ giả mặt trăng!
+@chapter 3|月にいるのは、ウサギだけじゃない|x04|star
+@music mystery
+@bg x04 star
+M||日本では、月に{ウサギ}がいる、というでしょう？\nでも、国によって、{ちがうもの}に見えるの||Ở Nhật nói có thỏ trên trăng. Nhưng mỗi nước nhìn ra một thứ khác.
+@fx rank 月の模様、なにに見える？|言い伝えの例です|0+1>日本・中国など … ウサギ|0+2.2>ヨーロッパの一部 … カニ・女の人|0+3.4>北ヨーロッパなど … 本を読む人
+Z||……じーっ。\n{プリン}に見えるのだ||…Nhìn kỹ. Tớ thấy pudding.
+M|happy|それは、{あなただけ}||Chỉ mình em thôi.
+@fx
+M||あの黒い所は、昔、{溶岩}がうまった場所。\n「{海}」と呼ぶけれど、水はないの||Vùng tối ấy là nơi dung nham xưa lấp đầy. Gọi là “biển” nhưng không có nước.
+M|point|しかも、月は{いつも同じ顔}を向けている。\nわたしたちは、地球から{裏側を見られない}のよ||Hơn nữa mặt trăng luôn quay một mặt về ta. Từ Trái đất không thấy được mặt sau.
+Z||裏側で、\n{おだんご}食べてるのだ||Chắc đang ăn bánh ở mặt sau.
+@chapter 4|低い月は、大きく見える|x05|star
+@music wonder
+@bg x05 star
+M||のぼったばかりの月は、{とても大きい}。\n……これ、{本当に大きい}と思う？||Trăng vừa mọc trông rất to. Có thật sự to không?
+Z||そりゃ、{近い}からなのだ！||Tất nhiên, vì gần mà!
+M|happy|ざんねん。{目の錯覚}なの。\n写真にとると、{大きさは同じ}よ||Tiếc quá. Ảo giác thôi. Chụp ảnh thì kích thước như nhau.
+@fx num 月が大きく見えたら、試してみて|5|円玉|うでをのばして、5円玉の穴から月を見る|0+0.6
+M|point|{5円玉}を持って、うでをのばしてみて。\n月は、いつでも、{穴の中}に入ってしまうわ|ごえんだまを持って、うでをのばしてみて。月は、いつでも、穴の中に入ってしまうわ。|Cầm đồng 5 yên, duỗi thẳng tay. Lúc nào mặt trăng cũng lọt vào trong lỗ.
+Z|happy|月が、\n{5円}で買えるのだ！！|月が、ごえんで買えるのだ！！|Mua được mặt trăng với giá 5 yên!!
+M||なぜ大きく見えるのか。じつは、2000年以上前から\n考えられているのに、{まだ決着がついていない}の|なぜ大きく見えるのか。じつは、にせんねんいじょう前から、考えられているのに、まだ決着がついていないの。|Vì sao trông to? Đã bàn hơn 2.000 năm mà vẫn chưa ngã ngũ.
+@fx
+@chapter 5|敬老の日は、小さな村から|x06|sun
+@music tender
+@bg x06 sun
+M||ここからは、{敬老の日}。始まりは、\n兵庫県の、小さな村よ|ここからは、敬老の日。始まりは、ひょうごけんの、小さな村よ。|Giờ là Ngày Kính lão. Bắt đầu từ một ngôi làng nhỏ ở Hyōgo.
+@fx tag 1947年9月15日|兵庫県・野間谷村の「敬老会」
+M||{1947年}。若い村長さんが、村のお年寄りを招いて、\n{敬老会}を開いたの|せんきゅうひゃくよんじゅうななねん。若い村長さんが、村のお年寄りを招いて、敬老会を開いたの。|Năm 1947, vị trưởng làng trẻ mời các cụ trong làng tới dự lễ kính lão.
+M||戦争で{息子を亡くした}親たちも、多かった。\n「お年寄りの{知恵}を借りて、村を作ろう」と考えたのよ|戦争で、息子をなくした親たちも、多かった。お年寄りの知恵を借りて、村を作ろう、と考えたのよ。|Nhiều người mất con trong chiến tranh. Ông nghĩ: “Hãy mượn trí tuệ người già để dựng làng.”
+M|happy|{9月15日}にしたのは、{農作業がひと段落}して、\n気候もいいから。やさしい理由ね|くがつじゅうごにちにしたのは、農作業がひと段落して、気候もいいから。やさしい理由ね。|Chọn 15/9 vì lúc đó việc đồng áng tạm xong và khí hậu dễ chịu. Lý do thật ấm áp.
+Z||{1つの村}のお祝いが、\n日本じゅうに広がったのだ……|ひとつの村のお祝いが、日本じゅうに広がったのだ。|Lễ mừng của một ngôi làng đã lan khắp nước Nhật…
+M||{1966年}に、国の祝日になったの。2027年は\n{9月20日}。そして23日は、{秋分の日}よ|せんきゅうひゃくろくじゅうろくねんに、国の祝日になったの。にせんにじゅうななねんは、くがつはつか。そして、にじゅうさんにちは、しゅうぶんの日よ。|Năm 1966 thành ngày lễ quốc gia. Năm 2027 là 20/9, và 23/9 là Thu phân.
+@fx
+@chapter 6|100歳以上は、153人だった|x07|sun
+@music march
+@bg x07 sun
+M||じゃあ、{100歳以上}の人。\n{1963年}には、日本に{153人}だったの|じゃあ、ひゃくさいいじょうの人。せんきゅうひゃくろくじゅうさんねんには、日本に、ひゃくごじゅうさんにんだったの。|Người trên 100 tuổi năm 1963 ở Nhật chỉ có 153.
+@fx quiz 2026年、100歳以上の人は何人？|およそ1万人|10万人をこえた
+M|point|では、{2026年}は、\n何人になったと思う？|では、にせんにじゅうろくねんは、何人になったと思う？|Vậy năm 2026 là bao nhiêu?
+Z||えーと、{1万人}くらい？|えーと、いちまんにんくらい？|Ờ… khoảng 1 vạn?
+@sfx reveal
+M|happy|なんと、{10万7677人}。\n初めて、{10万人}をこえたの|なんと、じゅうまん、ななせん、ろっぴゃく、ななじゅうななにん。初めて、じゅうまんにんをこえたの。|Tận 107.677 người, lần đầu vượt 100.000.
+Z|shock|{700倍}なのだ！！|ななひゃくばいなのだ！！|Gấp 700 lần!!
+@fx
+M||しかも、{56年連続}で増えているのよ|しかも、ごじゅうろくねん連続で増えているのよ。|Mà tăng 56 năm liên tiếp đấy.
+Z|happy|ボクも、{100歳}まで生きて、\nプリンを……えーと、{3万個}食べるのだ！|ボクも、ひゃくさいまで生きて、プリンを、えーと、さんまんこ食べるのだ！|Tớ cũng sẽ sống 100 tuổi và ăn… 3 vạn cái pudding!
+M||……{3万個}食べたら、\n100歳は無理ね|さんまんこ食べたら、ひゃくさいは無理ね。|…Ăn 3 vạn cái thì khó mà tới 100.
+@chapter 7|お彼岸に咲く、毒の花|x08|sun
+@music mystery
+@bg x08 sun
+M||秋のお彼岸に咲く、{赤い花}。\n{彼岸花}よ|秋のおひがんに咲く、赤い花。ひがんばなよ。|Loài hoa đỏ nở vào dịp Ohigan mùa thu: bỉ ngạn hoa.
+Z||お墓の近くで、\nよく見るのだ。{ちょっとこわい}のだ||Hay thấy gần mộ. Hơi sợ.
+M|point|じつは、わざと{植えた}といわれているの。\n球根に{毒}があるから||Thật ra người ta cho là được trồng có chủ ý, vì củ có độc.
+M||田んぼやお墓を、{モグラやネズミ}から\n守るため。花は、{見張り番}だったのよ||Để bảo vệ ruộng và mộ khỏi chuột chũi và chuột. Hoa là lính canh.
+Z|happy|{こわい花}じゃなくて、\n{ガードマン}だったのだ！||Không phải hoa đáng sợ mà là bảo vệ!
+M||きれいでも、{口に入れてはダメ}よ||Đẹp nhưng đừng cho vào miệng nhé.
+@chapter 8|満月の夜は、眠れない？|x03|star
+@music lullaby
+@bg x03 star
+Z||先生。満月の夜は、{オオカミ男}が\n出るから、眠れないのだ||Cô ơi. Đêm trăng tròn có người sói nên tớ không ngủ được.
+M|happy|オオカミは出ないけど……\n{眠りが浅くなる}、という研究は、あるのよ||Sói thì không, nhưng có nghiên cứu nói giấc ngủ nông hơn đấy.
+@fx num 満月のころ、短くなった睡眠時間|20|分|スイスの研究（2013年・33人）。反対の結果もあります|0+3
+M||{スイス}の研究では、満月のころ、眠る時間が\n{20分}ほど短かった。月の見えない部屋なのに、よ|スイスの研究では、満月のころ、眠る時間が、にじゅっぷんほど短かった。月の見えない部屋なのに、よ。|Nghiên cứu ở Thụy Sĩ: quanh trăng tròn ngủ ít hơn 20 phút, dù ở phòng không thấy trăng.
+Z|shock|見えないのに！？\n{月のパワー}なのだ！||Không thấy mà vẫn bị!? Sức mạnh mặt trăng!
+@fx
+M|point|でも、「{関係なかった}」という研究もあるの。\nだから、答えは「{まだ、わからない}」||Nhưng cũng có nghiên cứu nói không liên quan. Nên câu trả lời là “chưa biết”.
+Z||わからないことを、\n{わからない}と言うのは、えらいのだ||Không biết mà nói là không biết, giỏi thật.
+M|happy|ふふ。じゃあ、{宿題のページ数}も、\nわからないって言うの、やめてね||Hì. Vậy đừng nói “không biết” với số trang bài tập nữa nhé.
+Z|shock|それは、{本当に}\nわからないのだ！！||Cái đó thì tớ không biết thật mà!!
+@chapter 9|1分で、○×クイズ！|x09|dust
+@music train
+@bg x09 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz 月は、少しずつ地球から離れている|*○|×
+M|point|第1問。月は、少しずつ、\n地球から{離れている}|だいいちもん。月は、少しずつ、地球から離れている。まるか、ばつか。|Câu 1: mặt trăng đang dần rời xa Trái đất.
+Z||{ずっと同じ}に見えるのだ。{×}！|ずっと同じに見えるのだ。ばつ！|Trông vẫn vậy mà. Sai!
+@sfx reveal
+M|happy|{○}。1年に、{およそ3.8センチ}ずつ。\n爪がのびるのと、同じくらいの速さね|まる。いちねんに、およそ、さんてんはちセンチずつ。つめがのびるのと、同じくらいの速さね。|Đúng. Mỗi năm khoảng 3,8 cm, ngang tốc độ mọc móng tay.
+@bg x10 dust
+@fx quiz 年をとると、すべての能力が下がる|○|×
+M|point|第2問。年をとると、頭の力は、\n{ぜんぶ}下がっていく|だいにもん。年をとると、頭の力は、ぜんぶ下がっていく。まるか、ばつか。|Câu 2: càng già thì mọi năng lực trí óc đều giảm.
+Z||{ボクは今も低い}から、わからないのだ……。{○}？|ボクは今も低いから、わからないのだ。まる？|Tớ giờ đã thấp sẵn nên chịu… Đúng?
+@sfx reveal
+M|happy|{×}。{言葉や知識の力}は、\n60代、70代まで伸びる、という研究があるの|ばつ。言葉や知識の力は、ろくじゅうだい、ななじゅうだいまで伸びる、という研究があるの。|Sai. Có nghiên cứu cho thấy vốn từ và kiến thức còn tăng tới tuổi 60–70.
+Z|happy|{おばあちゃんの知恵}は、\n科学だったのだ！||Trí khôn của bà là khoa học!
+@fx
+@chapter 10|月に、降りなかった人|x11|star
+@music lullaby
+@hide
+@bg x11 star
+@fx tag 1969年7月|アポロ11号
+N||{1969年}、7月。{3人}の宇宙飛行士が、\n月へ向かいました|せんきゅうひゃくろくじゅうきゅうねん、しちがつ。さんにんの宇宙飛行士が、月へ向かいました。|Tháng 7/1969, ba phi hành gia bay tới mặt trăng.
+N||月を歩いたのは、{2人}。\nでは、{もうひとり}は？|月を歩いたのは、ふたり。では、もうひとりは？|Hai người bước trên mặt trăng. Còn người kia?
+@fx
+@bg x12 star
+N||{マイケル・コリンズ}さん。\n仲間を待って、月のまわりを、{ひとりで}回っていました||Michael Collins. Ông một mình bay quanh mặt trăng chờ đồng đội.
+N||月の裏側に入ると、{電波も届きません}。\n地球の、だれとも、話せない||Khi vào mặt sau, sóng vô tuyến không tới. Không nói chuyện được với ai trên Trái đất.
+N||「{人類で、いちばん孤独な人}」と、\n呼ばれました||Người ta gọi ông là “người cô độc nhất nhân loại”.
+@bg x13 star
+N||でも、本人は、こう書いています。\n{さびしくは、なかった}、と||Nhưng chính ông viết rằng: ông không hề thấy cô đơn.
+N||自分にも、大事な{役目}がある。\nふたりを、{必ず連れて帰る}||Mình cũng có nhiệm vụ quan trọng: nhất định đưa hai người kia trở về.
+@bg x14 dust
+N||華やかな場所には、立たなくても。\n{待っていてくれる人}がいるから、帰ってこられる||Dù không đứng nơi hào quang. Vì có người đợi nên mới trở về được.
+N||あなたにも、そんな人が、\n{いませんか}？||Bạn có một người như thế không?
+@bg x01 star
+N||今夜、月を見たら。\n{その人}の顔を、思い出してみてください||Đêm nay nếu ngắm trăng, hãy thử nhớ tới gương mặt người ấy.
+@show
+@music koto
+@bg lab2 star
+Z||先生。残りのおだんご、\n{3つ}しか、ないけど……|先生。残りのおだんご、みっつしか、ないけど。|Cô ơi. Bánh chỉ còn 3 viên…
+Z|happy|おじいちゃんと、おばあちゃんと、\n先生に、{あげる}のだ！||Tớ tặng ông, bà và cô!
+M|happy|……あら。\n{あなたの分}は？||…Ồ. Còn phần em?
+Z|happy|もう、{12個}\n食べたのだ！！|もう、じゅうにこ食べたのだ！！|Tớ ăn 12 viên rồi!!
+M||{自分で言った}わね||Tự khai rồi nhé.
+Z||みんなには、月が{何に}見えるのだ？\nコメントで教えてほしいのだ！||Bạn nhìn mặt trăng ra hình gì? Bình luận nhé!
+Z|happy|{長生き}、\nするのだー！！||Sống thật lâu nhé!!
+@end x01 star

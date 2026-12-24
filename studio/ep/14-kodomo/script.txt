@@ -1,0 +1,175 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg j01 sun
+N||5月5日、{こどもの日}|ごがつ、いつか、こどもの日。|Ngày 5/5, Ngày Trẻ em.
+@bg j02 dust
+N||今は「男の子の節句」と、いわれるけれど、\n昔は、{女性の日}だった、という説があります||Nay gọi là tiết của bé trai, nhưng có thuyết nói xưa là ngày của phụ nữ.
+@bg j04 dust
+N||お風呂に入れる{菖蒲}。\nじつは、あの{花の菖蒲}ではありません|お風呂に入れるしょうぶ。じつは、あの、花のしょうぶではありません。|Lá shōbu thả bồn tắm thật ra không phải cây hoa shōbu kia.
+@bg j12 dust
+N||そして、法律には、この日に感謝する相手が、\n{もうひとり}、書かれています||Và trong luật còn ghi một người nữa cần biết ơn vào ngày này.
+@bg j13 sun
+N||最後は、空を泳ぐ、\n{青い鯉のぼり}の話|最後は、空を泳ぐ、青いこいのぼりの話。|Cuối cùng là chuyện những chú cá chép xanh bơi trên trời.
+@music title
+@title j01 sun
+@music wa_play
+@bg lab2 dust
+Z|happy|先生！ 今日は{こどもの日}なのだ！\nプレゼントを、受けつけるのだ！||Cô ơi! Hôm nay là Ngày Trẻ em! Tớ nhận quà đây!
+M||あなた、この前\n「もう{大人}だ」って言ってなかった？||Hôm trước em bảo “đã là người lớn” cơ mà?
+Z|happy|今日だけ、{こども}なのだ！\n明日から、また大人なのだ！|今日だけ、こどもなのだ！あしたから、また大人なのだ！|Riêng hôm nay là trẻ con! Mai lại là người lớn!
+M||……{都合のいい}\n大人ね||…Người lớn tiện lợi ghê.
+M|point|じゃあ、大人のあなたも知らない、\n{こどもの日の話を9つ}よ|じゃあ、大人のあなたも知らない、こどもの日の話を、ここのつよ。|Vậy đây là 9 chuyện về Ngày Trẻ em mà “người lớn” như em cũng chưa biết.
+@chapter 1|もとは、女性の日だった？|j02|dust
+@music koto
+@bg j02 dust
+@fx quiz 昔の5月5日。家で休んでいたのは？|男の子|女の人
+M|point|クイズ。昔の5月、{特別な家}にこもって、\n体を清めていたのは、{だれ}？||Đố nhé: tháng Năm xưa, ai ở trong căn nhà đặc biệt để thanh tẩy?
+Z||男の子の日だから……\n{男の子}なのだ！||Là ngày bé trai nên… bé trai!
+@sfx reveal
+M|happy|答えは、{女の人}。\n5月は、{田植え}の季節だったからよ||Đáp án: phụ nữ. Vì tháng Năm là mùa cấy lúa.
+@fx
+M||田んぼに苗を植えるのは、神さまに近い仕事。\n{早乙女}と呼ばれる女性の、役目だったの|田んぼに苗を植えるのは、神さまに近い仕事。さおとめと呼ばれる女性の、役目だったの。|Cấy lúa là việc gần với thần linh, do những cô gái gọi là “saotome” đảm nhận.
+M||だから、田植えの前に{家にこもって}、\n身を清めた。「{五月忌み}」と、いわれるものよ|だから、田植えの前に、家にこもって、身を清めた。さつきいみと、いわれるものよ。|Vì thế trước khi cấy, họ ở trong nhà thanh tẩy, gọi là “satsuki-imi”.
+Z|happy|{休んでから、働く}！\nすばらしい順番なのだ！||Nghỉ rồi mới làm! Trình tự tuyệt vời!
+M||その家の屋根には、{菖蒲}の葉がのっていた。\nこれが、次の話のカギになるの|その家の屋根には、しょうぶの葉がのっていた。これが、次の話のカギになるの。|Trên mái nhà ấy phủ lá shōbu. Đây là chìa khóa cho chuyện tiếp theo.
+@chapter 2|女性の日が、男の子の日になった理由|j03|dust
+@music march
+@bg j03 dust
+M||中国では、5月は{悪いものが出る月}。\n{香りの強い菖蒲}で、それを追いはらっていたの|中国では、ごがつは、悪いものが出る月。香りの強いしょうぶで、それを追いはらっていたの。|Ở Trung Quốc tháng Năm là tháng có tà khí, người ta dùng shōbu thơm nồng để xua đi.
+@fx cards 同じ音だから、広まった|鎌倉時代ごろから、武士の間で大切にされました|0+1.6>菖蒲;しょうぶ|0+2.6>尚武;しょうぶ（武を重んじる）|0+3.8>勝負;しょうぶ
+M|point|その習慣が日本に来て、{武士の時代}になると、\n菖蒲が「{尚武}」と同じ音だと、喜ばれた|その習慣が日本に来て、武士の時代になると、しょうぶが、武を重んじる、尚武と同じ音だと、喜ばれた。|Tục ấy sang Nhật, đến thời võ sĩ thì shōbu đồng âm với “thượng võ” nên được ưa chuộng.
+Z||また{ダジャレ}なのだ！\n日本の行事、だいたいダジャレなのだ！||Lại chơi chữ! Lễ hội Nhật toàn chơi chữ!
+M|happy|ふふ。それで、{かぶと}や刀をかざる、\n男の子の日に、なっていったのよ||Hì. Thế là thành ngày bé trai, bày mũ giáp và kiếm.
+Z||かぶとって、\n{戦う}ためのものなのだ？||Mũ giáp là để chiến đấu à?
+M||ここでは、{身を守る}ため。\n「{病気や事故から守って}」という、親の願いね||Ở đây là để bảo vệ: mong con tránh bệnh tật tai nạn.
+@fx
+@chapter 3|その菖蒲、花がちがいます|j04|dust
+@music bossa
+@bg j04 dust
+M||5月5日には、{菖蒲湯}に入るでしょう？\nこれ、むらさきの{花}の、葉っぱだと思ってない？|ごがつ、いつかには、しょうぶゆに入るでしょう？これ、むらさきの花の、葉っぱだと思ってない？|Mùng 5/5 người ta tắm nước lá shōbu. Bạn nghĩ đó là lá của loài hoa tím chứ gì?
+Z||えっ、ちがうのだ？\n{同じ名前}なのだ！||Ơ, không phải à? Cùng tên mà!
+@fx cards 名前は似ているけれど…|葉の形が似ているので、この名がつきました|0+1.4>菖蒲;お風呂に入れる・地味な花|0+3>花菖蒲;きれいな花・香りは弱い
+M||お風呂の菖蒲は、花が{とても地味}。\nきれいな花が咲くのは、「{花菖蒲}」。別の植物なの|お風呂のしょうぶは、花がとても地味。きれいな花が咲くのは、はなしょうぶ。別の植物なの。|Shōbu tắm có hoa rất xấu xí. Loài hoa đẹp là hana-shōbu, cây khác hẳn.
+Z|shock|{名前を借りてた}のだ！？\nそっくりさんなのだ！|名前を借りてたのだ！？そっくりさんなのだ！|Mượn tên à!? Giống nhau thôi sao!
+M|happy|しかも漢字の「菖蒲」は、「{あやめ}」とも読む。\n……もう、{わけがわからない}わね|しかも、漢字のしょうぶは、あやめとも読む。もう、わけがわからないわね。|Chữ Hán đó còn đọc là “ayame” nữa. Rối hết cả lên.
+Z||昔の人、\n{整理整頓}してほしいのだ||Người xưa làm ơn sắp xếp gọn gàng giùm.
+@fx
+@chapter 4|鯉のぼりは、江戸の町から|j05|sun
+@music wa_play
+@bg j05 sun
+M||空を泳ぐ{鯉のぼり}。\n始まりは、{江戸時代}の町の人たちよ|空を泳ぐ、こいのぼり。始まりは、江戸時代の町の人たちよ。|Cá chép bay trên trời bắt đầu từ thị dân thời Edo.
+M||武士の家は、のぼり旗を立てる。\n「{うちだって}、何か立てたい！」と考えたのが{鯉}|武士の家は、のぼりばたを立てる。うちだって、何か立てたい！と考えたのが、こい。|Nhà võ sĩ dựng cờ hiệu. “Nhà ta cũng muốn dựng gì đó!” và họ chọn cá chép.
+@bg j06 fly
+@fx tag 登竜門|滝をのぼった鯉は、竜になる
+M||中国の伝説では、急な流れを{のぼりきった鯉}は、\n{竜}になる。「{登竜門}」の、もとになった話ね|中国の伝説では、急な流れを、のぼりきったこいは、りゅうになる。とうりゅうもんの、もとになった話ね。|Truyền thuyết Trung Quốc: cá chép vượt thác sẽ hóa rồng, gốc của từ “đăng long môn”.
+Z|happy|ボクも、{ふとん}から出られたら、\n{竜}になれるのだ？||Tớ ra khỏi chăn được thì có hóa rồng không?
+M||{人間界の入口}に、\n立てるくらいね||Được đứng ở cửa cõi người thôi.
+@fx
+@bg j07 sun
+@fx cards 鯉のぼりの家族は、増えていった|色と家族の組み合わせには、いろいろな説があります|0+1.4>江戸;黒い鯉だけ|0+2.8>明治ごろ;黒と赤|0+4.4>昭和から;青・緑…と、カラフルに
+M||江戸時代は、{黒い鯉だけ}。明治に{赤}が加わって、\n{カラフルな家族}になったのは、昭和になってからよ|江戸時代は、黒いこいだけ。明治に赤が加わって、カラフルな家族になったのは、昭和になってからよ。|Thời Edo chỉ có cá đen. Thời Minh Trị thêm đỏ, đến thời Shōwa mới thành gia đình đủ màu.
+M||しかも、有名な童謡では、赤い鯉は「子ども」。\n{お母さんが、出てこない}の|しかも、有名な童謡では、赤いこいは、子ども。お母さんが、出てこないの。|Mà trong bài đồng dao nổi tiếng, cá đỏ là con. Không hề có mẹ.
+Z|shock|{お母さん}、\nどこへ行ったのだ！？|お母さん、どこへいったのだ！？|Mẹ đi đâu rồi!?
+M|happy|ふふ。そのお母さんは、あとで\n{大事な場所}に、出てくるわよ||Hì. Người mẹ ấy lát nữa sẽ xuất hiện ở một nơi quan trọng.
+@fx
+@chapter 5|かしわもち、ちまき、どっち？|j08|dust
+@music train
+@bg j08 dust
+@fx cards こどもの日に、食べるのは？|地域や家によって、さまざまです|0+1.4>関東に多い;かしわもち|0+3>関西に多い;ちまき
+M|point|こどもの日のお菓子。関東では{かしわもち}、\n関西では{ちまき}が多いの。あなたは、どっち？||Bánh Ngày Trẻ em: Kantō hay ăn kashiwa-mochi, Kansai hay ăn chimaki. Bạn thì sao?
+Z|happy|それは、\n{かんたんな問題}なのだ||Câu này dễ ợt.
+M||……{両方}、でしょ||…Cả hai, đúng không.
+Z|shock|読まれたのだ！！||Bị đọc vị rồi!!
+M||かしわの木は、{新しい芽}が出るまで、\n古い葉が{落ちない}||Cây sồi kashiwa không rụng lá cũ cho tới khi mầm mới nhú.
+M||だから、「{家族が、ずっと続きますように}」。\nそんな願いが、こめられているのよ||Nên nó mang ước mong “gia đình nối dài mãi mãi”.
+Z||葉っぱ、\n{見守って}くれてたのだ……||Chiếc lá đã dõi theo che chở…
+M||ちなみに、かしわの葉は、\nふつう、{食べない}わよ||Nhân tiện, lá sồi thì thường không ăn đâu.
+Z|shock|……{もう遅い}のだ||…Muộn rồi.
+@fx
+@chapter 6|法律に書かれた、もうひとり|j12|dust
+@music wonder
+@bg j12 dust
+M||さあ、いよいよ。こどもの日の法律には、\nこう書いてあるの||Nào, đến rồi đây. Luật về Ngày Trẻ em viết thế này.
+@fx say こどもの幸福をはかるとともに、|「母に感謝する」|2
+M|point|「こどもの幸福をはかるとともに、\n{母に感謝する}」||“Mưu cầu hạnh phúc cho trẻ em, đồng thời biết ơn mẹ.”
+Z|shock|えっ！？ こどもの日は、\n{お母さんの日}でもあったのだ！？||Hả!? Ngày Trẻ em cũng là ngày của mẹ!?
+M|happy|そう。歌には、いなかったお母さん。\n{法律の中に}、ちゃんといたのよ||Đúng. Người mẹ vắng mặt trong bài hát lại có mặt trong luật.
+Z||……{お父さん}は？||…Còn bố?
+M||……{書いてない}わね||…Không thấy ghi.
+Z|shock|お父さーん！！||Bố ơiii!!
+@fx
+@bg j09 sun
+M||ちなみに、世界の「子どもの日」は、{バラバラ}。\n国によって、日付がちがうの||Mà ngày thiếu nhi trên thế giới mỗi nước mỗi khác.
+@fx rank 世界の「子どもの日」|参考：各国の記念日|0+0.4>トルコ;4月23日|0+1.4>中国など;6月1日|0+2.4>国連の「世界こどもの日」;11月20日
+M||{トルコ}では、4月23日。子どもが{大統領のいす}に\nすわる行事も、あるそうよ|トルコでは、しがつにじゅうさんにち。子どもが、大統領のいすにすわる行事も、あるそうよ。|Ở Thổ Nhĩ Kỳ là 23/4, có cả nghi thức trẻ em ngồi ghế tổng thống.
+Z|happy|ボクが大統領なら、\n毎日を{こどもの日}にするのだ！||Tớ mà làm tổng thống thì ngày nào cũng là Ngày Trẻ em!
+M|happy|{1日}で、\n国がかたむくわね|いちにちで、国がかたむくわね。|Một ngày là nghiêng nước luôn.
+@fx
+@chapter 7|朝は、背が高い？|j11|dust
+@music wonder
+@bg j11 dust
+Z||先生。ボク、もっと\n{大きくなりたい}のだ||Cô ơi, tớ muốn cao lớn hơn nữa.
+@fx quiz 身長が高いのは、いつ？|*朝|夜
+M|point|じゃあ、クイズ。1日のうちで、\n身長がいちばん高いのは、{朝}？ {夜}？|じゃあ、クイズ。いちにちのうちで、身長がいちばん高いのは、朝？夜？|Vậy đố nhé. Trong ngày lúc nào cao nhất, sáng hay tối?
+Z||1日がんばって育つから……\n{夜}なのだ！|いちにちがんばって育つから、よるなのだ！|Cố lớn cả ngày nên… buổi tối!
+@sfx reveal
+M|happy|答えは、{朝}。\n夜より、{1センチ}くらい高い人が多いの||Đáp án: buổi sáng. Nhiều người cao hơn buổi tối khoảng 1 cm.
+@fx
+M||背骨と背骨の間には、{クッション}がある。\n昼は重みで{つぶれて}、寝ている間に{もどる}のよ||Giữa các đốt sống có lớp đệm. Ban ngày bị nén, khi ngủ thì phục hồi.
+Z|happy|じゃあ、{ずっと寝てれば}、\nずっと背が高いのだ！||Vậy cứ ngủ mãi thì cao mãi!
+M||起きたら、{ちぢむ}わよ||Dậy là co lại đấy.
+M||でも、「{寝る子は育つ}」は、ほんとう。\n{成長ホルモン}は、深く眠っているときに、多く出るの|でも、寝る子は育つは、ほんとう。成長ホルモンは、深く眠っているときに、多く出るの。|Nhưng “trẻ ngủ thì lớn” là thật: hormone tăng trưởng tiết nhiều khi ngủ sâu.
+Z|happy|ことわざ、\n{科学}だったのだ！||Tục ngữ hóa ra là khoa học!
+M|happy|こどもの日の夜は、\n{早めに}寝かせてあげてね||Tối Ngày Trẻ em, cho các bé ngủ sớm nhé.
+@chapter 8|1分で、○×クイズ！|j07|dust
+@music train
+@bg j07 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz 鯉は、きれいな川でしか生きられない|○|×
+M|point|第1問。鯉は、\n{きれいな川}でしか、生きられない|だいいちもん。こいは、きれいな川でしか、生きられない。まるか、ばつか。|Câu 1: cá chép chỉ sống được ở sông sạch.
+Z||上品な魚なのだ。{○}！|上品な魚なのだ。まる！|Cá sang chảnh mà. Đúng!
+@sfx reveal
+M|happy|{×}。池や沼でも生きる、{とても丈夫な魚}。\nだから「たくましく育って」という願いなのね|ばつ。池や沼でも生きる、とても丈夫な魚。だから、たくましく育って、という願いなのね。|Sai. Cá chép rất khỏe, sống cả ở ao đầm, nên là lời chúc lớn lên cứng cáp.
+@bg j10 sun
+@fx quiz 長さ100mの、鯉のぼりがある|*○|×
+M|point|第2問。日本には、長さ{100メートル}の\n鯉のぼりがある|だいにもん。日本には、長さひゃくメートルの、こいのぼりがある。まるか、ばつか。|Câu 2: ở Nhật có cờ cá chép dài 100 mét.
+Z||それはもう、{ビル}なのだ。{×}！|それはもう、ビルなのだ。ばつ！|Thế là tòa nhà rồi. Sai!
+@sfx reveal
+M|happy|{○}。埼玉県{加須市}の、ジャンボ鯉のぼり。\nクレーンで空に上げるのよ|まる。埼玉県、かぞしの、ジャンボこいのぼり。クレーンで空に上げるのよ。|Đúng. Cá chép khổng lồ của thành phố Kazo, Saitama, phải dùng cần cẩu kéo lên.
+@bg j11 dust
+@fx quiz 人は、子どものころのほうが骨の数が多い|*○|×
+M|point|最後。人の{骨の数}は、\n大人より、{赤ちゃん}のほうが多い|最後。人の骨の数は、大人より、赤ちゃんのほうが多い。まるか、ばつか。|Câu cuối: em bé có nhiều xương hơn người lớn.
+Z||{小さい}のに、多いわけないのだ。{×}！|小さいのに、多いわけないのだ。ばつ！|Bé tí thì sao nhiều hơn được. Sai!
+@sfx reveal
+M|happy|{○}。赤ちゃんは、およそ{300個}。\n育つうちにくっついて、大人は{206個}ほどになるの|まる。赤ちゃんは、およそ、さんびゃっこ。育つうちにくっついて、大人は、にひゃくろっこほどになるの。|Đúng. Em bé có khoảng 300 xương, lớn lên dính lại còn khoảng 206.
+Z||大きくなるって、\n{くっつく}ことだったのだ……||Hóa ra lớn lên là dính lại với nhau…
+@fx
+@chapter 9|青い、鯉のぼり|j13|sun
+@music furusato
+@hide
+@bg j14 snow
+N||{2011年}、3月。\n大きな{津波}が、東北の町をおそいました|にせんじゅういちねん、さんがつ。大きな津波が、とうほくの町をおそいました。|Tháng 3/2011, sóng thần lớn ập vào vùng Tōhoku.
+N||宮城県、{東松島市}。ひとりの高校生が、\n{家族}を失いました|宮城県、ひがしまつしまし。ひとりの高校生が、家族を失いました。|Ở Higashi-Matsushima, Miyagi, một học sinh cấp ba mất gia đình.
+N||その中には、{5歳の弟}も、いました|その中には、ごさいの弟も、いました。|Trong đó có cả cậu em trai 5 tuổi.
+@bg j15 dust
+N||がれきの中から、見つかったもの。\nそれは、弟が大好きだった、{青い鯉のぼり}|がれきの中から、見つかったもの。それは、弟が大好きだった、青いこいのぼり。|Giữa đống đổ nát, anh tìm thấy chú cá chép xanh mà em rất thích.
+N||兄は、それを洗って、\n{空に、あげました}||Người anh giặt sạch rồi kéo nó lên bầu trời.
+N||天国の弟から、\n{見えるように}||Để từ thiên đường em có thể nhìn thấy.
+@bg j13 sun
+N||その話を聞いた人たちが、全国から、\n青い鯉のぼりを{送りはじめました}|その話を聞いた人たちが、全国から、青いこいのぼりを、送りはじめました。|Nghe chuyện, người khắp nước bắt đầu gửi cá chép xanh đến.
+@bg j16 sun
+N||今も、毎年、5月5日。\n東松島の空には、{何百もの青い鯉}が、泳ぎます|今も、毎年、ごがつ、いつか。東松島の空には、なんびゃくもの青いこいが、泳ぎます。|Đến nay, mỗi năm vào 5/5, hàng trăm cá chép xanh bơi trên bầu trời Higashi-Matsushima.
+N||{大きくなってね}。\n鯉のぼりは、そう願うために、泳いでいます|大きくなってね。こいのぼりは、そう願うために、泳いでいます。|“Lớn lên nhé.” Cá chép bơi để gửi lời ước ấy.
+N||そして、{会えなくなった子}にも、\nちゃんと、見えるように||Và để cả những em bé không còn gặp lại cũng nhìn thấy được.
+@bg j01 sun
+N||こどもの日は、大人が、\n{空を見上げる日}なのかもしれません||Có lẽ Ngày Trẻ em là ngày người lớn ngước nhìn trời.
+@show
+@music wa_play
+@bg lab2 dust
+Z||先生。プレゼントは、\n{もう、いい}のだ||Cô ơi. Quà thì thôi không cần nữa.
+M||あら、どうしたの？||Ơ, sao thế?
+Z|happy|ボク、{お母さん}に、\n電話してくるのだ||Tớ đi gọi điện cho mẹ đây.
+M|happy|……ふふ。やっぱり、\nもう{大人}ね||…Hì. Đúng là người lớn rồi.
+Z||みんなの、{子どものころの夢}は、なんだったのだ？\nコメントで教えてほしいのだ！||Ước mơ hồi nhỏ của bạn là gì? Bình luận nhé!
+Z|happy|{大きく}なるの\nだー！！||Lớn thật nhanh nào!!
+@end j01 sun

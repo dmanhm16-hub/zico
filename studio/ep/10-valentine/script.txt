@@ -81,6 +81,14 @@ M|happy|韓国には、4月14日に「{ブラックデー}」も。\n贈り物�
 Z|happy|ボク、{その日}に、\n韓国へ行くのだ！||Ngày đó tớ sẽ sang Hàn!
 M||……{泣きながら}、\n言わないの|泣きながら、言わないの。|…Đừng vừa khóc vừa nói thế.
 @fx
+@bg c05 dust
+M|point|ところで、チョコは、なぜ\n口の中で{とろける}のか、知ってる？||Mà này, có biết vì sao sô-cô-la tan trong miệng không?
+Z||……{愛}の、\n力なのだ？||…Nhờ sức mạnh tình yêu?
+@fx num チョコがとけ始める温度の目安|34|℃前後|人の体温より、少しだけ低い|0+0.8
+M||カカオの油が、とけるのは{34度}くらい。\n体温より、{ほんの少し}だけ低いの|カカオの油が、とけるのは、さんじゅうよんどくらい。体温より、ほんの少しだけ低いの。|Bơ ca cao tan ở khoảng 34 độ, chỉ thấp hơn thân nhiệt một chút.
+M|happy|だから、手のひらではゆっくり、\n口の中では{すっと}とける||Nên trên tay thì tan chậm, vào miệng thì tan ngay.
+Z|happy|人間に食べられるために、\n{生まれてきた}温度なのだ！||Nhiệt độ sinh ra để được ăn!
+@fx
 @chapter 5|義理チョコは、どこへ行く？|c09|dust
 @music bossa
 @bg c09 dust

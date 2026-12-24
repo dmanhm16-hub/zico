@@ -1,0 +1,20 @@
+{
+ "vi": "Tập 9: Tên thật của 16 ngày lễ Nhật",
+ "t1": "「勤労感謝の日」、元の名前が別物すぎた。祝日16日の正体を調べた結果",
+ "t2": "【祝日】日付が決まらないまま生まれた祝日がある。16日ぜんぶの本当の話",
+ "mean": "“Ngày Lao động” Nhật vốn mang một cái tên khác hẳn. Truy tìm lai lịch của 16 ngày lễ.",
+ "when": "8/2 đến 11/2 (Ngày Lập quốc), hoặc trước 23/2 (sinh nhật Thiên hoàng).",
+ "desc": "日本の祝日は、1年に16日。でも、「なぜ休みなのか」言えますか？\n別の名前を持っていた祝日、星が決める祝日、日付が決まらないまま生まれた祝日。\nヒツジとフクロウ先生が、祝日の正体を8つの話で紹介します。",
+ "ask": "あなたが作りたい祝日は？名前と理由をコメントで教えてね！",
+ "tags": "#祝日 #建国記念の日 #天皇誕生日 #ずんだもん #雑学",
+ "pin": "6月に祝日を作るなら、何の日？🐑「お昼寝の日」に1票なのだ",
+ "refs": [
+  "各「国民の祝日」について（内閣府） https://www8.cao.go.jp/chosei/shukujitsu/gaiyou/kaku.html",
+  "明治丸と「海の記念日」（笹川平和財団） https://www.spf.org/oceans/analysis_ja02/20250303_t.html",
+  "祝日の由来（JR東日本） https://media.jreast.co.jp/articles/3287",
+  "祝日の成り立ち（文春オンライン） https://bunshun.jp/articles/-/1349",
+  "建国記念の日（HugKum） https://hugkum.sho.jp/114081"
+ ],
+ "music": "オリジナル（MIDIで制作）",
+ "note": "※行事の由来には、さまざまな説があります。動画では、そのうちの一部を紹介しています。"
+}

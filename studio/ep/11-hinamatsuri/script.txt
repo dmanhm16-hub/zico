@@ -89,6 +89,13 @@ Z|happy|交互に食べたら、\n{止まらない}のだ！||Ăn xen kẽ thì 
 M||{はまぐり}のお吸いものも、ごちそうね。\n2枚の貝がらは、{元のペア}としか合わない|はまぐりの、おすいものも、ごちそうね。にまいの貝がらは、元のペアとしか、合わない。|Canh ngao cũng là món tiệc. Hai mảnh vỏ chỉ khớp với đúng cặp của nó.
 M||だから、「{ぴったりの相手}と出会えますように」\nという願いがこめられているの||Nên gửi gắm lời ước “mong gặp được người vừa khít với mình”.
 Z||……ボクの{くつした}も、\n元のペアが見つからないのだ|ボクの、くつしたも、元のペアが、見つからないのだ。|…Tất của tớ cũng chưa tìm được chiếc cùng đôi.
+M|point|そして、{ひしもち}の3色。\n意味を知ってる？||Còn ba màu của bánh hishi-mochi, có biết ý nghĩa không?
+Z||{いちご味}、{ミルク味}、\n{メロン味}なのだ！||Vị dâu, vị sữa, vị dưa lưới!
+@fx cards ひしもちの3色|意味には、いろいろな説があります|0+0.6>桃色;桃の花|0+1.6>白;雪|0+2.6>緑;新しい草
+M|happy|桃色は{花}、白は{雪}、緑は{若い草}。\n雪の下で草が芽を出し、花が咲く。{春の景色}なの||Hồng là hoa, trắng là tuyết, xanh là cỏ non. Dưới tuyết cỏ nảy mầm, trên có hoa nở: cảnh mùa xuân.
+Z|happy|{春をまるごと}、\n食べてしまうのだ！||Ăn trọn cả mùa xuân luôn!
+@fx
+M||よもぎの緑、くちなしの桃色。{体にいい}と\nいわれる材料で、色をつけていたそうよ||Xanh từ ngải cứu, hồng từ dành dành: nghe nói người ta tạo màu bằng nguyên liệu tốt cho sức khỏe.
 @chapter 6|しまい忘れると、結婚できない？|p10|sun
 @music train
 @bg p10 sun

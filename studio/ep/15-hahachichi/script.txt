@@ -1,0 +1,178 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg r01 sun
+N||5月の、{母の日}。\n6月の、{父の日}|ごがつの、母の日。ろくがつの、父の日。|Ngày của Mẹ tháng Năm, Ngày của Cha tháng Sáu.
+@bg r02 dust
+N||母の日を作った女性は、\nのちに、{母の日をやめさせようと}しました||Người phụ nữ lập ra Ngày của Mẹ về sau lại cố xóa bỏ nó.
+@bg r05 dust
+N||500年前の、{ふしぎななぞなぞ}。\n「母には二度会うのに、父には一度も会わないもの」|ごひゃくねん前の、ふしぎな、なぞなぞ。母には、にど会うのに、父には、いちども会わないもの。|Câu đố 500 năm trước: “Gặp mẹ hai lần mà chẳng gặp cha lần nào, là gì?”
+@bg r07 dust
+N||お母さんの{声}には、\n科学でわかった、{ある力}があります||Giọng nói của mẹ có một sức mạnh đã được khoa học chứng minh.
+@bg r12 dust
+N||そして最後に、{ひとつだけ}、\n計算してほしいことがあります||Và cuối cùng, có một phép tính muốn nhờ bạn làm.
+@music title
+@title r01 sun
+@music tender
+@bg lab2 dust
+Z|happy|先生！ {母の日}のプレゼント、\nもう買ったのだ！||Cô ơi! Quà Ngày của Mẹ tớ mua rồi!
+M|happy|あら、えらい。\n何にしたの？||Ôi ngoan. Em chọn gì?
+Z|happy|{特大プリン}なのだ！\n3つ入りなのだ！|特大プリンなのだ！みっつ入りなのだ！|Pudding siêu to! Hộp 3 cái!
+M||お母さんと、お父さんと……\n{もう1つ}は？|お母さんと、お父さんと、もうひとつは？|Mẹ, bố… còn cái nữa?
+Z|happy|{全部ボク}なのだ！\nお母さんは、ダイエット中なのだ！||Tớ ăn hết! Mẹ đang ăn kiêng mà!
+M|scary|……食べる前に、\n{この話}を聞きなさい||…Trước khi ăn, nghe chuyện này đã.
+M|point|母の日と、父の日。\n知られていない{9つの話}よ|母の日と、父の日。知られていない、ここのつの話よ。|Ngày của Mẹ và Ngày của Cha: 9 chuyện ít người biết.
+@chapter 1|始まりは、1本の白い花|r02|dust
+@music tender
+@bg r02 dust
+M||始まりは、アメリカ。{アンナ・ジャービス}という\n女性が、亡くなったお母さんを思って開いた会|始まりは、アメリカ。アンナ・ジャービスという女性が、なくなったお母さんを思って開いた会。|Bắt đầu ở Mỹ: Anna Jarvis tổ chức một buổi lễ tưởng nhớ người mẹ đã mất.
+@fx tag 1908年|アメリカの教会で、白いカーネーションを
+M||{1908年}。教会に集まった人たちに、\nお母さんが好きだった{白いカーネーション}を配ったの|せんきゅうひゃくはちねん。教会に集まった人たちに、お母さんが好きだった、白いカーネーションを配ったの。|Năm 1908, cô tặng mọi người ở nhà thờ hoa cẩm chướng trắng mẹ từng yêu thích.
+Z||お母さんの、\n{好きな花}だったのだ……||Loài hoa mẹ thích…
+@fx
+M||それが広まって、{1914年}。\nアメリカ全体の、記念日になったのよ|それが広まって、せんきゅうひゃくじゅうよねん。アメリカ全体の、記念日になったのよ。|Phong trào lan ra và năm 1914 trở thành ngày lễ của cả nước Mỹ.
+Z|happy|{いい話}なのだ！\n終わりなのだ！||Chuyện hay quá! Hết!
+M|scary|……ところが、\n{終わらない}の||…Nhưng chưa hết đâu.
+@chapter 2|母の日を、止めようとした人|r03|rain
+@music mystery
+@bg r03 rain
+@fx quiz 母の日を「やめさせよう」としたのは？|花屋さんの、ライバル|作った本人
+M|point|その後、母の日に{大反対}した人がいたの。\nさて、それは{だれ}？||Sau đó có người phản đối kịch liệt Ngày của Mẹ. Ai vậy?
+Z||{お父さん}たち？\nうらやましかったのだ？||Các ông bố? Vì ghen tị à?
+@sfx reveal
+M|scary|答えは、{作った本人}。\nアンナ・ジャービスなの||Đáp án: chính người lập ra, Anna Jarvis.
+Z|shock|えええっ！？||Hảaa!?
+@fx
+M||母の日が有名になると、花やお菓子やカードが、\n{飛ぶように売れた}||Khi ngày này nổi tiếng, hoa, bánh kẹo, thiệp bán chạy như tôm tươi.
+M||アンナは、怒ったの。「これは{商売の日}じゃない。\n{感謝を伝える日}よ」||Anna nổi giận: “Đây không phải ngày buôn bán, mà là ngày nói lời biết ơn.”
+M||会場に乗りこんで、{警察につかまった}ことも。\nそれでも、反対しつづけたのよ||Có lần xông vào hội trường và bị cảnh sát bắt. Dù vậy bà vẫn tiếp tục phản đối.
+@fx tag アンナの言葉（大意）|買ったカードより、手書きの手紙を
+M|point|アンナが望んだのは、{高い花}じゃなくて、\n{自分の言葉で書いた手紙}だったの||Điều Anna mong không phải hoa đắt tiền mà là lá thư viết bằng lời của chính mình.
+Z||……ボクの、\n{プリン3つ}は……|ボクの、プリンみっつは。|…Còn 3 cái pudding của tớ…
+M||まあ、{論外}ね||Khỏi bàn luôn.
+@fx
+@chapter 3|父の日は、忘れられていた|r04|dust
+@music march
+@bg r04 dust
+M||父の日を考えたのも、アメリカの女性。\n{ソノラ・スマート・ドッド}さんよ||Người nghĩ ra Ngày của Cha cũng là một phụ nữ Mỹ, Sonora Smart Dodd.
+M||お母さんを亡くし、お父さんが{ひとりで}、\n{6人きょうだい}を育ててくれたの|お母さんをなくし、お父さんがひとりで、ろくにんきょうだいを、育ててくれたの。|Mẹ mất, bố một mình nuôi sáu anh chị em.
+M||教会で「母の日」の話を聞いて、思った。\n「{父の日}も、あっていいじゃない」||Nghe chuyện Ngày của Mẹ ở nhà thờ, cô nghĩ: “Cũng nên có Ngày của Cha chứ.”
+@fx bars 国の記念日になるまでに、かかった年数|年|母の日1908→1914年／父の日1910→1972年|1+0.5>母の日;6|2+0.5>父の日;62
+M||母の日が国の記念日になるまで、{6年}。\nでは、父の日は……？|母の日が国の記念日になるまで、ろくねん。では、父の日は？|Ngày của Mẹ mất 6 năm để thành ngày lễ quốc gia. Còn Ngày của Cha?
+M|scary|なんと、{62年}|なんと、ろくじゅうにねん。|Tận 62 năm.
+Z|shock|お父さん、\n{待たされすぎ}なのだ！！||Bố phải chờ lâu quá!!
+M||日本でも、プレゼントに使うお金は、\n{母の日のほうが多い}という調査が、よくあるの||Ở Nhật, nhiều khảo sát cũng cho thấy tiền quà Ngày của Mẹ cao hơn.
+Z||お父さーん……||Bố ơi…
+@fx
+@chapter 4|赤い花と、黄色い花|r01|sun
+@music bossa
+@bg r01 sun
+M||母の日は、{赤いカーネーション}。\nじゃあ、父の日は？||Ngày của Mẹ là cẩm chướng đỏ. Còn Ngày của Cha?
+Z||お父さんの花……。\n{サボテン}？||Hoa cho bố… xương rồng?
+@bg r06 sun
+M|happy|日本では、{黄色いバラ}。\nそれから、{ひまわり}も人気よ||Ở Nhật là hoa hồng vàng. Hướng dương cũng được ưa chuộng.
+@fx cards 日本の、定番の花|色の意味は、国や時代によってちがいます|0+0.6>母の日;赤いカーネーション|0+2>父の日;黄色いバラ・ひまわり
+M||日本では、{黄色}は「{身を守る色}」とも\nいわれて、父の日のイメージカラーになったの||Ở Nhật màu vàng còn được coi là màu bảo vệ, nên thành màu của Ngày của Cha.
+Z|happy|お父さんを、\n{守ってあげる}色なのだ！||Màu để bảo vệ bố!
+@fx
+M||世界を見ると、日付も{バラバラ}。\n{タイ}の母の日は8月、父の日は12月||Nhìn ra thế giới thì ngày cũng khác nhau: Thái Lan, Ngày của Mẹ tháng 8, Ngày của Cha tháng 12.
+M|happy|{ドイツ}の父の日は、男の人たちが荷車に\n{ビール}をのせて、ハイキングする日なのよ||Ở Đức, Ngày của Cha là ngày đàn ông chất bia lên xe kéo rồi đi dã ngoại.
+Z|happy|お父さん、{今すぐ}\nドイツに行くのだ！|お父さん、今すぐドイツにいくのだ！|Bố ơi, đi Đức ngay thôi!
+@chapter 5|500年前の、なぞなぞ|r05|dust
+@music koto
+@bg r05 dust
+M|point|ここで、{室町時代}のなぞなぞ。\n約500年前の本に、のっているものよ|ここで、室町時代の、なぞなぞ。やく、ごひゃくねん前の本に、のっているものよ。|Giờ là câu đố thời Muromachi, trong cuốn sách khoảng 500 năm trước.
+@fx quiz 母には2度会うが、父には1度も会わない。なに？|おばあちゃん|くちびる
+M|point|「母には{二度}会うけれど、\n父には{一度}も会わないもの」。なーんだ？|母には、にど会うけれど、父には、いちども会わないもの。なーんだ？|“Gặp mẹ hai lần, chẳng gặp cha lần nào.” Là gì?
+Z||親戚の話なのだ！\n{おばあちゃん}！||Chuyện họ hàng! Bà ngoại!
+@sfx reveal
+M|happy|答えは、{くちびる}。\n上と下のくちびるが「会う」回数なの||Đáp án: đôi môi. Là số lần môi trên và môi dưới “gặp nhau”.
+@fx
+Z||「はは」。……\n{会ってない}のだ|はは。会ってないのだ。|“Haha” (mẹ)… có chạm đâu.
+@fx cards 「母」の読み方は、変わってきた（有力な説）|発音の歴史には、研究者の間でも議論があります|0+1.4>大昔;パパ|0+2.8>室町ごろ;ファファ|0+4.2>今;ハハ
+M||そこが、おもしろいところ。昔の「は」は、\n「{ふぁ}」に近い音だった、と考えられているの|そこが、おもしろいところ。昔の、はは、ふぁ、に近い音だった、と考えられているの。|Thú vị ở chỗ đó. Người ta cho rằng “ha” ngày xưa đọc gần như “fa”.
+M|happy|つまり、母は「{ふぁふぁ}」。\nもっと昔は「{ぱぱ}」だった、という説が有力よ||Tức mẹ là “fafa”. Xưa hơn nữa có thể là “papa”, đó là thuyết được nhiều người ủng hộ.
+Z|shock|お母さんが、\n{パパ}だったのだ！？！？||Mẹ từng là “papa” á!?!?
+@fx
+M||しかも、世界には「{ママ}」に似た言葉が、\nとても多いの。赤ちゃんが{出しやすい音}だからよ||Mà trên thế giới rất nhiều ngôn ngữ có từ giống “mama”, vì đó là âm em bé dễ phát ra.
+Z||言葉より先に、\n{呼びたい人}がいたのだ||Trước cả khi có lời, đã có người muốn gọi.
+@chapter 6|お母さんの声の、ふしぎな力|r07|dust
+@music wonder
+@bg r07 dust
+M||次は、{声}の話。アメリカの大学で、\n7歳から12歳の女の子に、協力してもらった研究よ|次は、声の話。アメリカの大学で、ななさいから、じゅうにさいの女の子に、協力してもらった研究よ。|Tiếp theo là chuyện giọng nói: một nghiên cứu ở Mỹ với các bé gái 7–12 tuổi.
+M||みんなの前で発表と計算をして、{ドキドキ}した後。\nお母さんに{会う子}と、{電話する子}に分けたの||Sau khi phải thuyết trình và làm toán căng thẳng, một nhóm gặp mẹ, một nhóm gọi điện cho mẹ.
+@fx rank 「安心ホルモン」が増えたのは？|参考：Seltzer ほか（2010）|0+1>お母さんに抱きしめられた子|0+2.4>お母さんと電話した子
+M||抱きしめてもらった子は、{安心のホルモン}が増えた。\nそして……{電話だけの子}も、{同じくらい}増えたの||Bé được ôm thì hormone an tâm tăng. Và bé chỉ nói chuyện điện thoại cũng tăng tương đương.
+Z|shock|{声だけ}で！？||Chỉ bằng giọng nói!?
+M|point|ところが、あとの研究で、{文字のメッセージ}だと、\nその変化は{見られなかった}の||Nhưng nghiên cứu sau cho thấy tin nhắn chữ thì không có thay đổi đó.
+Z||つまり、{スタンプ}より、\n{もしもし}なのだ|つまり、スタンプより、もしもし、なのだ。|Tức là “alô” hơn sticker.
+M|happy|いいまとめね||Tóm tắt hay lắm.
+@fx
+@chapter 7|お母さんの体に、あなたがいる|r08|star
+@music tender
+@bg r08 star
+M|point|もうひとつ、{ふしぎな話}。お母さんの体には、\n{子どもの細胞}が残っていることがあるの|もうひとつ、ふしぎな話。お母さんの体には、子どもの、さいぼうが、残っていることがあるの。|Thêm một chuyện kỳ lạ: trong cơ thể mẹ có thể còn sót tế bào của con.
+Z||えっ。{生まれたあと}も？||Ơ. Cả sau khi sinh à?
+@fx num 出産のあとも、見つかった例|27|年後|参考：Bianchi ほか（1996）|0+2.6
+M||おなかの中にいるとき、少しだけ、お母さんの血に\n入るの。{27年後}に見つかった、という報告もあるわ|おなかの中にいるとき、少しだけ、お母さんの血に入るの。にじゅうななねんごに見つかった、という報告もあるわ。|Khi còn trong bụng, một ít tế bào con vào máu mẹ. Có báo cáo tìm thấy sau 27 năm.
+Z||お母さんの中に、\n{ずっとボクがいた}のだ……||Tớ vẫn luôn ở trong mẹ…
+@fx
+M||体の中で、{何をしているのか}は、\nまだ、よくわかっていないの||Chúng làm gì trong cơ thể thì vẫn chưa rõ.
+Z|happy|きっと、{プリンを探してる}のだ！||Chắc đang tìm pudding!
+M|happy|あなたの細胞なら、\n{ありえる}わね||Tế bào của em thì dám lắm.
+@bg r06 sun
+M||お父さんも、負けていないわよ。\n{「高い高い」}のような、体を使う遊び||Bố cũng không thua. Những trò vận động như tung bổng con lên.
+M||ああいう遊びは、子どもが{気持ちをおさえる練習}に\nなる、という研究があるの||Có nghiên cứu cho rằng những trò đó giúp trẻ tập kiềm chế cảm xúc.
+Z|happy|お父さん、\n{遊んでただけじゃない}のだ！！||Bố đâu chỉ có chơi không!!
+@chapter 8|1分で、○×クイズ！|r06|dust
+@music train
+@bg r06 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz 日本の母の日は、昔「3月6日」だった|*○|×
+M|point|第1問。日本の母の日は、昔、\n{3月6日}だったことがある|だいいちもん。日本の母の日は、昔、さんがつむいかだったことがある。まるか、ばつか。|Câu 1: Ngày của Mẹ ở Nhật từng là ngày 6/3.
+Z||5月に決まってるのだ。{×}！|ごがつに決まってるのだ。ばつ！|Chắc chắn tháng Năm. Sai!
+@sfx reveal
+M|happy|{○}。昭和の初め、{皇后さまの誕生日}に\n合わせていたの。5月になったのは、戦後よ|まる。昭和の初め、こうごうさまの誕生日に、合わせていたの。ごがつになったのは、戦後よ。|Đúng. Đầu thời Shōwa lấy theo sinh nhật Hoàng hậu, sau chiến tranh mới chuyển sang tháng Năm.
+@bg r08 dust
+@fx quiz お父さんも、子育てで体の中が変わる|*○|×
+M|point|第2問。子育てをすると、{お父さんの体}でも、\nホルモンが変化する|だいにもん。子育てをすると、お父さんの体でも、ホルモンが変化する。まるか、ばつか。|Câu 2: khi chăm con, cơ thể người bố cũng thay đổi hormone.
+Z||おなかが出るだけなのだ。{×}！|おなかが出るだけなのだ。ばつ！|Chỉ có bụng to ra thôi. Sai!
+@sfx reveal
+M|happy|{○}。赤ちゃんと過ごすうちに、お父さんも\n「{親の体}」になっていく、という研究があるの|まる。赤ちゃんと過ごすうちに、お父さんも、親の体になっていく、という研究があるの。|Đúng. Có nghiên cứu cho thấy khi ở bên con, bố cũng dần có “cơ thể của cha mẹ”.
+@bg r09 dust
+@fx quiz 花びんの水は、つぎ足すだけでいい|○|×
+M|point|最後。花びんの水は、\n{全部かえず}、つぎ足すだけでいい|最後。花びんの水は、全部かえず、つぎ足すだけでいい。まるか、ばつか。|Câu cuối: nước trong bình hoa chỉ cần châm thêm, không cần thay.
+Z||{ラクなほう}が正解なのだ。{○}！|ラクなほうが正解なのだ。まる！|Cách nào nhàn thì đúng. Đúng!
+@sfx reveal
+M|happy|{×}。水は毎日かえて、茎の先を{少し切る}。\nそれだけで、花は長持ちするわよ|ばつ。水は毎日かえて、くきの先を、少し切る。それだけで、花は長持ちするわよ。|Sai. Thay nước mỗi ngày và cắt bớt đầu cuống là hoa tươi lâu.
+@fx
+@chapter 9|あと、何回会えますか|r10|dust
+@music furusato
+@hide
+@bg r10 dust
+N||ひとつ、計算を\nしてみてください||Hãy thử làm một phép tính.
+N||離れてくらす親に、会うのは、\n1年に{何日}ですか|離れてくらす親に、会うのは、いちねんに、なんにちですか。|Mỗi năm bạn gặp bố mẹ ở xa bao nhiêu ngày?
+@bg r11 snow
+@fx num たとえば、お盆と正月で|6|日|1年に会う日数の例|0+0.3
+N||たとえば、お盆と正月で、{6日}。\n一緒にいる時間を、{1日10時間}としましょう|たとえば、お盆と正月で、むいか。一緒にいる時間を、いちにち、じゅうじかんとしましょう。|Ví dụ Obon và Tết là 6 ngày, mỗi ngày bên nhau 10 tiếng.
+@fx num 親が70歳。85歳まで元気だとしたら|37.5|日分|6日 × 10時間 × 15年 ＝ 900時間|0+2.2
+N||もし親が70歳で、{あと15年}元気だとしたら。\n残りは、{およそ37日分}です|もし親が、ななじゅっさいで、あと、じゅうごねん元気だとしたら。残りは、およそ、さんじゅうななにちぶんです。|Nếu bố mẹ 70 tuổi và khỏe thêm 15 năm, thời gian còn lại chỉ khoảng 37 ngày.
+@fx
+@bg r12 dust
+N||子どものころは、{毎日}、会っていました|子どものころは、毎日、会っていました。|Hồi nhỏ ngày nào cũng gặp.
+N||「おかえり」も、「早く寝なさい」も、\n{数えきれないほど}、聞きました||“Con về rồi à”, “ngủ sớm đi”… nghe không đếm xuể.
+@bg r13 dust
+N||もし、もう会えない人なら。\n{写真に話しかける}だけでも、いいのです||Nếu là người không còn gặp được nữa, chỉ trò chuyện với tấm ảnh cũng được.
+@bg r14 sun
+N||アンナ・ジャービスが望んだのは、\n{高い花}ではありませんでした||Điều Anna Jarvis mong không phải là hoa đắt tiền.
+N||{「ありがとう」}。\nその、ひとことでした|ありがとう。その、ひとことでした。|Chỉ là một câu “cảm ơn”.
+@show
+@music tender
+@bg lab2 dust
+Z||先生。ボク、\n{手紙}、書いてきたのだ||Cô ơi. Tớ viết thư rồi.
+M|happy|あら。なんて書いたの？||Ồ. Viết gì thế?
+Z||「お母さん、いつもありがとう。\n{プリン、1つあげる}」|お母さん、いつもありがとう。プリン、ひとつあげる。|“Mẹ ơi, cảm ơn mẹ. Con cho mẹ 1 cái pudding.”
+M|happy|……ふふ。\nあなたにしては、{大進歩}ね||…Hì. Với em thế là tiến bộ lớn rồi.
+Z|happy|お父さんにも、{1つ}なのだ！\nみんなで、{1つずつ}なのだ！|お父さんにも、ひとつなのだ！みんなで、ひとつずつなのだ！|Bố cũng 1 cái! Mỗi người một cái!
+Z||みんなは、{なんて伝える}のだ？\nコメントで、練習していくのだ！||Bạn sẽ nói gì? Luyện tập ở phần bình luận nhé!
+Z|happy|見終わったら、{電話}\nなのだー！！||Xem xong thì gọi điện nhé!!
+@end r14 sun

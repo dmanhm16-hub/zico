@@ -1,0 +1,165 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg a01 ember
+N||10月31日。{ハロウィン}|じゅうがつ、さんじゅういちにち。ハロウィン。|Ngày 31/10, Halloween.
+@bg a03 ember
+N||あの{かぼちゃ}。じつは昔は、\n{ちがう野菜}でした||Quả bí ngô đó, ngày xưa là một loại rau củ khác.
+@bg a02 star
+N||仮装をするのは、楽しむためではなく、\n{見つからないため}||Hóa trang không phải để vui mà để không bị phát hiện.
+@bg a08 dust
+N||お菓子をねだる子どもたち。もとは、\n{お祈りのお礼}だった、といわれます||Trẻ xin kẹo vốn được cho là để trả ơn lời cầu nguyện.
+@bg a12 star
+N||最後は、かぼちゃが{青緑色}にぬられた、\n{ある理由}の話||Cuối cùng là chuyện vì sao có quả bí được sơn màu xanh ngọc.
+@music title
+@title a01 ember
+@music cave
+@bg lab2 dust
+Z|happy|先生！ {トリック・オア・トリート}なのだ！\nお菓子をくれないと、いたずらするのだ！||Cô ơi! Trick or treat! Không cho kẹo là tớ nghịch đấy!
+M||いたずらって、\nたとえば？||Nghịch, ví dụ?
+Z||先生のプリンを、\n{食べる}のだ||Ăn pudding của cô.
+M|scary|……それは、\n{いつものこと}でしょ||…Cái đó thì ngày nào chẳng thế.
+Z|shock|ばれてたのだ！！||Bị lộ rồi!!
+M|point|まったく。じゃあ、お菓子のかわりに、\n{ハロウィンの話を10個}よ|まったく。じゃあ、お菓子のかわりに、ハロウィンの話を、じゅっこよ。|Thật là. Vậy thay cho kẹo là 10 chuyện về Halloween.
+@chapter 1|もとは、大みそかだった|a02|star
+@music mystery
+@bg a02 star
+M||始まりは、2000年以上前。今の{アイルランド}などに\nくらした、{ケルト}の人たちのお祭りよ|始まりは、にせんねんいじょう前。今のアイルランドなどにくらした、ケルトの人たちのお祭りよ。|Bắt đầu hơn 2.000 năm trước, lễ hội của người Celt ở vùng Ireland ngày nay.
+@fx quiz ケルトの人にとって、10月31日は？|収穫が始まる日|1年の終わりの日
+M|point|クイズ。その人たちにとって、\n10月31日は、{どんな日}だった？|クイズ。その人たちにとって、じゅうがつ、さんじゅういちにちは、どんな日だった？|Đố nhé: với họ, 31/10 là ngày gì?
+Z||{かぼちゃの}\n{食べ放題の日}なのだ！|かぼちゃの、食べ放題の日なのだ！|Ngày ăn bí thả ga!
+@sfx reveal
+M|happy|答えは、{1年の終わりの日}。\nつまり、{大みそか}ね|答えは、いちねんの終わりの日。つまり、おおみそかね。|Đáp án: ngày cuối năm, tức đêm giao thừa.
+@fx
+M||その夜は、この世とあの世の{境目}がうすくなる。\n{亡くなった人}が帰ってくる、と信じられていたの||Đêm đó ranh giới hai thế giới mỏng đi, người ta tin người chết sẽ trở về.
+Z||それって……。\n{お盆}と、{大みそか}が、いっしょなのだ！||Thế thì… Obon và giao thừa gộp làm một!
+M|happy|いいところに気づいたわね。\nそれ、{最後の話}につながるわよ||Nhận xét hay đấy. Nó sẽ nối tới câu chuyện cuối cùng.
+@chapter 2|仮装は、かくれるため|a04|ember
+@music cave
+@bg a04 ember
+M||でも、帰ってくるのは、{いい霊}だけじゃない。\n{悪い霊}も、いっしょに来てしまうの||Nhưng không chỉ linh hồn tốt về. Ma xấu cũng theo tới.
+Z|shock|{こわい}のだ！\nどうするのだ！？||Sợ quá! Làm sao đây!?
+M|happy|「{仲間のふり}をすれば、だいじょうぶ！」\nそれで、毛皮や仮面を、つけたといわれるわ||“Giả làm đồng bọn là ổn!” Nên người ta mặc da thú, đeo mặt nạ.
+Z||つまり仮装は、\n{かくれんぼ}だったのだ||Tức hóa trang là chơi trốn tìm.
+M||{めだつため}じゃなくて、\n{めだたないため}。今と、まるで逆ね||Không phải để nổi bật mà để không bị chú ý. Ngược hẳn bây giờ.
+Z|happy|じゃあボクは、\n{ふとんの仮装}をするのだ！||Vậy tớ hóa trang thành cái chăn!
+M||それは、{ただ寝てる}だけ||Đó chỉ là đang ngủ thôi.
+@chapter 3|かぼちゃは、カブだった|a03|ember
+@music bossa
+@bg a03 ember
+@fx quiz ジャック・オー・ランタン。もとの野菜は？|にんじん|カブ
+M|point|ハロウィンのランタン。もともとは、\n{かぼちゃじゃなかった}の。なんだと思う？||Đèn lồng Halloween vốn không làm từ bí ngô. Đoán xem là gì?
+Z||オレンジ色だから……\n{にんじん}なのだ！||Màu cam nên… cà rốt!
+@sfx reveal
+M|happy|答えは、{カブ}。\nアイルランドでは、カブをくりぬいていたの||Đáp án: củ cải turnip. Ở Ireland người ta khoét củ cải.
+@fx
+M||昔話では、悪魔をだました{ジャック}が、\n天国にも地獄にも{入れなくなった}||Truyện xưa kể Jack lừa quỷ nên không vào được cả thiên đường lẫn địa ngục.
+M||それで、カブのランタンを持って、\n今も{さまよっている}んですって||Nên giờ vẫn cầm đèn củ cải lang thang.
+Z||ジャック、\n{宿なし}なのだ……||Jack thành vô gia cư rồi…
+@bg a05 ember
+M|happy|アメリカへ渡った人たちが見つけたのが、{かぼちゃ}。\n大きくて、やわらかくて、{くりぬきやすい！}||Những người sang Mỹ thì tìm thấy bí ngô: to, mềm, dễ khoét!
+M||ちなみに、昔の{カブのランタン}は、\n博物館で見られるけど……{かなり、こわい}わよ||Đèn củ cải xưa còn trong bảo tàng, và trông khá đáng sợ.
+@chapter 4|お菓子は、お祈りのお礼|a08|dust
+@music tender
+@bg a08 dust
+M||お菓子をもらう習わしにも、もとがあるの。\n中世のヨーロッパの、「{ソウリング}」||Tục xin kẹo cũng có gốc: “souling” ở châu Âu trung cổ.
+M||貧しい人たちが家をまわって、\n{亡くなった家族のために祈ります}、と言う||Người nghèo đi từng nhà, hứa cầu nguyện cho người thân đã khuất.
+M|happy|お礼にもらったのが、「{ソウルケーキ}」。\n{魂のケーキ}という名前の、丸いお菓子よ||Đáp lại, họ được tặng “soul cake”, bánh tròn mang tên “bánh linh hồn”.
+Z||ちゃんと、\n{働いて}もらってたのだ||Hóa ra phải làm việc mới được nhận.
+M||今の形が広まったのは、{20世紀のアメリカ}。\n「お菓子か、いたずらか」と、軽い言葉になったの|今の形が広まったのは、にじゅっせいきのアメリカ。お菓子か、いたずらか、と、軽い言葉になったの。|Dạng ngày nay phổ biến ở Mỹ thế kỷ 20, thành câu nói nhẹ nhàng “kẹo hay bị ghẹo”.
+Z|happy|じゃあ、ボクも祈るのだ。\n先生の{プリンのために}！||Vậy tớ cũng cầu nguyện, cho pudding của cô!
+M|scary|……まだ、\n{生きてる}わよ、プリン||…Pudding vẫn còn “sống” mà.
+@chapter 5|日本のハロウィンは、いつから？|a06|star
+@music train
+@bg a06 star
+M||日本では、{1970年代}。東京・原宿の\n{おもちゃ屋さん}が、売りはじめたのが早い例よ|日本では、せんきゅうひゃくななじゅうねんだい。東京、原宿のおもちゃ屋さんが、売りはじめたのが早い例よ。|Ở Nhật, ví dụ sớm nhất là một cửa hàng đồ chơi ở Harajuku bán đồ vào thập niên 1970.
+Z||また、\n{お店}から始まったのだ||Lại bắt đầu từ cửa hàng.
+@fx num 川崎の仮装パレード（2014年）|2500|人|1997年から、24年にわたって続きました|1+1.2
+M||そして{1997年}。川崎の街で、\nだれでも参加できる{仮装パレード}が始まった|そして、せんきゅうひゃくきゅうじゅうななねん。かわさきの街で、だれでも参加できる、仮装パレードが始まった。|Năm 1997, ở Kawasaki bắt đầu diễu hành hóa trang ai cũng tham gia được.
+M|happy|最初は、小さな行事。それが、\n{2500人}が歩く、大きなパレードになったの|最初は、小さな行事。それが、にせんごひゃくにんが歩く、大きなパレードになったの。|Ban đầu nhỏ thôi, rồi thành đoàn diễu hành lớn 2.500 người.
+Z||{お化けの行列}が、\n2500人……。夜道で会いたくないのだ|お化けの行列が、にせんごひゃくにん。夜道で会いたくないのだ。|Đoàn ma 2.500 người… Không muốn gặp giữa đêm đâu.
+@fx
+M||楽しむときは、{ルール}を守ってね。\nゴミと、路上でのお酒は、{本当のお化けより迷惑}よ||Vui chơi nhớ giữ quy tắc. Rác và rượu ngoài đường còn phiền hơn ma thật.
+@chapter 6|黒猫は、本当は幸運？|a07|star
+@music neko
+@bg a07 star
+M||ハロウィンといえば、{黒猫}。\n「{不吉}」といわれることもあるわね||Halloween thì có mèo đen, đôi khi bị coi là điềm gở.
+Z||前を横切ると、\n{よくない}って聞いたのだ||Nghe nói nó đi ngang trước mặt là xui.
+@fx cards 黒猫のイメージは、国でちがう|言い伝えの例です|0+1>ヨーロッパの一部;不吉・魔女のおとも|0+2.6>イギリスの一部・日本;幸運・魔よけ
+M|happy|でも、日本やイギリスの一部では、{幸運のしるし}。\n江戸時代には、「{福猫}」とも呼ばれたの||Nhưng ở Nhật và một phần nước Anh, mèo đen là may mắn, thời Edo còn gọi là “mèo phúc”.
+Z|happy|同じ猫なのに、\n{ひどい話}なのだ！||Cùng một con mèo mà thật bất công!
+M||黒猫は、{ただの、かわいい猫}よ||Mèo đen chỉ là một chú mèo dễ thương thôi.
+@fx
+@chapter 7|こわいのに、なぜ楽しい？|a09|star
+@music wonder
+@bg a09 star
+Z||先生。お化け屋敷って、こわいのに、\nなんで{また行きたくなる}のだ？|先生。お化けやしきって、こわいのに、なんで、またいきたくなるのだ？|Cô ơi, nhà ma đáng sợ mà sao lại muốn vào nữa?
+M|point|いい質問。それは、「{安全だ}」と、\n{わかっている}からなの||Hỏi hay. Vì ta biết là an toàn.
+@fx cards こわいのが、楽しくなるしくみ|感じ方には個人差があります|0+0.8>①こわい！;心臓がドキドキ|0+2.4>②安全だ;頭ではわかっている|0+4>③ほっとする;気分がすっきり
+M||体は、{本気でドキドキ}。でも、頭は「だいじょうぶ」。\nこわさが終わると、{気分がよくなる}の||Cơ thể hồi hộp thật, nhưng đầu thì biết “không sao”. Hết sợ là thấy dễ chịu.
+M|happy|それに、いっしょに{ドキドキした人}とは、\n{仲よくなりやすい}、ともいわれるわ||Người ta còn nói cùng hồi hộp với nhau thì dễ thân hơn.
+Z|happy|じゃあ先生、\n{お化け屋敷}、行くのだ！|じゃあ先生、お化けやしき、いくのだ！|Vậy cô ơi, đi nhà ma thôi!
+M||わたしは、\n{夜目がきく}から、ぜんぶ見えちゃうの||Cô nhìn được trong tối nên thấy hết cả.
+Z||……{つまらない}のだ||…Chán thế.
+@fx
+@chapter 8|コウモリは、いいやつ|a06|star
+@music bossa
+@bg a06 star
+M||ハロウィンの、もうひとりの人気者。\n{コウモリ}よ||Một ngôi sao khác của Halloween: con dơi.
+Z||{血を吸う}のだ！\nこわいのだ！||Nó hút máu! Sợ lắm!
+@fx num 血をなめるコウモリの種類|3|種類|コウモリは、世界に1400種類以上います|0+2.4
+M|happy|{1400種類}以上いるコウモリの中で、血をなめるのは、\n中南米の{3種類}だけ。日本には、いないわ|せんよんひゃくしゅるいいじょういるコウモリの中で、血をなめるのは、ちゅうなんべいの、さんしゅるいだけ。日本には、いないわ。|Trong hơn 1.400 loài dơi chỉ 3 loài ở Trung Nam Mỹ uống máu. Nhật không có.
+@fx
+M||町を飛んでいるコウモリのごはんは、{虫}。\n{蚊}も食べてくれるの||Dơi bay trong phố ăn côn trùng, ăn cả muỗi.
+Z|happy|{いいやつ}なのだ！！||Tốt tính ghê!!
+M|point|しかも、血をなめるコウモリも、{とても仲間思い}。\nおなかをすかせた仲間に、{食事をわける}のよ||Mà loài dơi uống máu cũng rất nghĩa tình: chia bữa cho bạn đang đói.
+Z||……ボクも、先生に\n{プリンをわける}のだ||…Tớ cũng chia pudding cho cô.
+M|happy|あら、ほんとう？||Ồ, thật à?
+Z||……{ひとくち}だけ||…Một miếng thôi.
+M||コウモリ、{以下}ね||Thua cả dơi.
+@chapter 9|1分で、○×クイズ！|a10|ember
+@music train
+@bg a10 ember
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz かざり用のかぼちゃは、食べてもおいしい|○|×
+M|point|第1問。かざり用の{オレンジ色のかぼちゃ}は、\n食べても{おいしい}|だいいちもん。かざり用の、オレンジ色のかぼちゃは、食べてもおいしい。まるか、ばつか。|Câu 1: bí ngô cam để trang trí ăn cũng ngon.
+Z||かぼちゃは、ぜんぶおいしいのだ。{○}！|かぼちゃは、ぜんぶおいしいのだ。まる！|Bí nào chẳng ngon. Đúng!
+@sfx reveal
+M|happy|{×}。水っぽくて、{甘みが少ない}の。\n食べるなら、いつもの{緑のかぼちゃ}がおすすめ|ばつ。水っぽくて、甘みが少ないの。食べるなら、いつもの、緑のかぼちゃがおすすめ。|Sai. Nhiều nước, ít ngọt. Muốn ăn thì chọn bí xanh quen thuộc.
+@bg a11 sun
+@fx quiz 1トンをこえる、かぼちゃがある|*○|×
+M|point|第2問。世界には、重さ{1トン}をこえる\nかぼちゃがある|だいにもん。世界には、重さいちトンをこえる、かぼちゃがある。まるか、ばつか。|Câu 2: trên thế giới có quả bí nặng hơn 1 tấn.
+Z||それは、{車}なのだ。{×}！|それは、車なのだ。ばつ！|Thế là ô tô rồi. Sai!
+@sfx reveal
+M|happy|{○}！ 世界記録は、{1200キロ}をこえているわ。\nほんとうに、車1台分ね|まる！世界記録は、せんにひゃっキロをこえているわ。ほんとうに、車いちだいぶんね。|Đúng! Kỷ lục thế giới hơn 1.200 kg, bằng cả chiếc xe thật.
+Z|happy|{プリン}にしたら、\n何個分なのだ！！||Làm pudding thì được bao nhiêu cái!!
+@fx
+@chapter 10|青緑の、かぼちゃ|a12|star
+@music lullaby
+@hide
+@bg a13 star
+N||ハロウィンの夜。\n{家に帰って、泣いてしまう子}がいました||Đêm Halloween, có những đứa trẻ về nhà rồi khóc.
+N||{食物アレルギー}の子どもたちです。\nもらったお菓子を、{食べられない}||Đó là trẻ bị dị ứng thực phẩm, không ăn được kẹo đã nhận.
+N||みんなが笑っている横で、\n{ひとつずつ}、手放していきます||Bên cạnh bạn bè đang cười, các em phải bỏ lại từng viên một.
+@bg a12 star
+@fx tag アメリカ・テネシー州|ひとりのお母さんが、始めたこと
+N||それを見ていた、ひとりの{お母さん}が、\nかぼちゃを、{青緑色}にぬりました|それを見ていた、ひとりのお母さんが、かぼちゃを、あおみどりいろに、ぬりました。|Thấy vậy, một người mẹ đã sơn quả bí thành màu xanh ngọc.
+N||「この家には、\n{お菓子じゃないプレゼント}も、ありますよ」||“Nhà này có cả món quà không phải kẹo.”
+@fx
+@bg a14 dust
+N||シール。光るブレスレット。シャボン玉。\n{どの子も、笑って帰れるように}||Nhãn dán, vòng phát sáng, bong bóng xà phòng, để đứa trẻ nào cũng cười ra về.
+N||その合図は、{アメリカじゅう}に広まりました||Tín hiệu ấy lan khắp nước Mỹ.
+@bg a01 ember
+N||ハロウィンは、もともと、\n{帰ってくる人のために}、あかりをともす夜||Halloween vốn là đêm thắp đèn cho những người trở về.
+N||日本の、{お盆}と、同じです。\n海の向こうでも、人は、同じことを願っていました||Giống như Obon của Nhật. Bên kia biển, con người cũng mong ước điều như thế.
+N||あかりの色は、ちがっても。\n「{ここへ、おいで}」||Dù màu ánh đèn khác nhau, vẫn là lời: “Hãy đến đây.”
+@show
+@music cave
+@bg lab2 dust
+Z||先生。ボク、\n{お菓子、配る側}になるのだ||Cô ơi, tớ sẽ làm người đi phát kẹo.
+M|happy|あら！ どうしたの、急に||Ồ! Sao tự nhiên vậy?
+Z|happy|{シール}も、\n用意したのだ！||Tớ chuẩn bị cả nhãn dán rồi!
+M|happy|えらいじゃない。\n……その{ふくらんだほっぺ}は？||Giỏi quá. …Thế cái má phồng kia là sao?
+Z|shock|……{味見}\nなのだ！||…Tớ nếm thử thôi!
+Z||みんなは、なんの{仮装}をしたいのだ？\nコメントで教えてほしいのだ！||Bạn muốn hóa trang thành gì? Bình luận nhé!
+Z|happy|{ハッピーハロウィン}\nなのだー！！||Happy Halloween!!
+@end a01 ember

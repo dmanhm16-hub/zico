@@ -19,7 +19,7 @@ M|happy|あら、うれしい。\nわたしと、あなたと……{もう1つ}�
 Z|happy|{行きに食べる分}なのだ！|いきに食べる分なのだ！|Để ăn trên đường đi!
 M||……花は、{いつ}見るの？||…Thế bao giờ mới ngắm hoa?
 Z||{食べながら}、\n見えるのだ||Vừa ăn vừa thấy mà.
-M|point|じゃあ、もっとおいしく見えるように、\n今日は{春の話を8つ}よ|じゃあ、もっとおいしく見えるように、今日は、春の話を、やっつよ。|Vậy để ngắm cho ngon mắt hơn, hôm nay có 8 chuyện mùa xuân.
+M|point|じゃあ、もっとおいしく見えるように、\n今日は{春の話を9つ}よ|じゃあ、もっとおいしく見えるように、今日は、春の話を、ここのつよ。|Vậy để ngắm cho ngon mắt hơn, hôm nay có 9 chuyện mùa xuân.
 @chapter 1|昼と夜は、同じ長さじゃない|k03|sun
 @music wonder
 @bg k03 sun
@@ -101,7 +101,25 @@ Z||{塩漬け}に……。\nじゃあ、ボクも塩漬けにしたら……|し
 M|scary|……{おいしそう}ね||…Nghe ngon đấy.
 Z|shock|{じょうだん}なのだ！！||Tớ đùa thôi mà!!
 @fx
-@chapter 7|1分で、○×クイズ！|k10|dust
+@chapter 7|桜が咲く日は、計算できる？|k08|dust
+@music wonder
+@bg k08 dust
+Z||先生。桜がいつ咲くか、\nどうして{わかる}のだ？||Cô ơi, sao người ta biết khi nào hoa nở?
+M|point|じつは、{足し算}で、\nだいたいわかるの||Thật ra chỉ cần phép cộng là biết đại khái.
+@fx num 2月1日から、最高気温を足していくと…|600|℃で開花|「600℃の法則」。あくまで目安です|0+2
+M||2月1日から、毎日の{最高気温}を足していく。\n合計が{600度}になるころ、咲くといわれているわ|にがつついたちから、毎日の最高気温を足していく。合計が、ろっぴゃくどになるころ、咲くといわれているわ。|Từ 1/2, cộng dồn nhiệt độ cao nhất mỗi ngày. Khi tổng khoảng 600 độ thì hoa nở.
+Z|happy|{小学生}でも、\n予報できるのだ！||Học sinh tiểu học cũng dự báo được!
+@fx
+@bg k10 dust
+M||もうひとつ。お花見の{三色だんご}。\nあの色にも、意味があるの|もうひとつ。お花見の、さんしょくだんご。あの色にも、意味があるの。|Thêm nữa, màu của bánh trôi ba màu cũng có ý nghĩa.
+@fx cards 三色だんごの意味（いろいろな説があります）|「秋がない＝飽きない」というシャレも|0+0.8>桃色;春の桜|0+1.8>白;冬の雪|0+2.8>緑;夏の葉
+M||桃色は{春}、白は{冬}、緑は{夏}。\nさて、足りない季節は？||Hồng là xuân, trắng là đông, xanh là hạ. Thiếu mùa nào?
+Z||{秋}が、\nないのだ||Không có mùa thu.
+M|happy|{秋がない}。だから、「{飽きない}」。\n何本でも、食べられるの|あきがない。だから、あきない。なんぼんでも、食べられるの。|“Không có thu” (aki ga nai) đồng âm “không chán”. Ăn bao nhiêu cũng được.
+Z|happy|科学的に、\n{証明された}のだ！||Được khoa học chứng minh rồi!
+M||……{ダジャレ}よ||…Chơi chữ thôi.
+@fx
+@chapter 8|1分で、○×クイズ！|k10|dust
 @music train
 @bg k10 dust
 M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
@@ -124,7 +142,11 @@ Z||さっき習ったのだ！\n{寒さ}がいるから……{×}！|さっき�
 M|happy|{大正解}！ 沖縄で咲くのは、おもに\n{カンヒザクラ}。1月ごろに見ごろになるの|だいせいかい！沖縄で咲くのは、おもに、カンヒザクラ。いちがつごろに、見ごろになるの。|Chính xác! Ở Okinawa chủ yếu là anh đào Kanhizakura, đẹp nhất khoảng tháng 1.
 Z|happy|{ちゃんと聞いてた}のだ！\nおべんとう、もう1つ食べていいのだ？|ちゃんと聞いてたのだ！おべんとう、もうひとつ食べていいのだ？|Tớ nghe đàng hoàng mà! Ăn thêm một hộp được không?
 @fx
-@chapter 8|海をわたった、桜|k13|sun
+Z||先生。桜が{散ったら}、\nもうおしまいなのだ？||Cô ơi. Hoa rụng là hết hả cô?
+M|happy|いいえ。昔の人は、散る桜にも名前をつけたの。\n風に舞う「{花吹雪}」。水に流れる「{花いかだ}」|いいえ。昔の人は、散る桜にも名前をつけたの。風に舞う、はなふぶき。水に流れる、はないかだ。|Không đâu. Người xưa đặt tên cả cho hoa rụng: “bão hoa” bay trong gió, “bè hoa” trôi trên nước.
+M||そして、若葉がまじった「{葉桜}」。\n{散ってからも}、楽しみは続くのよ|そして、若葉がまじった、はざくら。散ってからも、楽しみは続くのよ。|Rồi “hazakura” lẫn lá non. Hoa rụng rồi vẫn còn cái để thưởng thức.
+Z|happy|じゃあ、おべんとうも、\n{あと3回}いけるのだ！|じゃあ、おべんとうも、あとさんかい、いけるのだ！|Vậy cơm hộp còn được thêm 3 lần nữa!
+@chapter 9|海をわたった、桜|k13|sun
 @music sakura
 @hide
 @bg k13 sun

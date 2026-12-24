@@ -1,0 +1,180 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg w01 sun
+N||7月の、{海の日}。\n8月の、{山の日}|しちがつの、海の日。はちがつの、山の日。|Ngày Biển tháng Bảy, Ngày Núi tháng Tám.
+@bg w02 sun
+N||海の日の始まりは、{ある1せきの船}でした|海の日の始まりは、ある、いっせきの船でした。|Ngày Biển bắt đầu từ một con tàu.
+@bg w06 sun
+N||富士山の頂上は、国のものではなく、\n{ある神社の土地}です||Đỉnh núi Phú Sĩ không phải của nhà nước mà là đất của một ngôi đền.
+@bg w07 sun
+N||そして、日本には、\n{高さ3メートル}の山があります|そして、日本には、高さ、さんメートルの山があります。|Và ở Nhật có một ngọn núi cao 3 mét.
+@bg w12 rain
+N||最後は、{嵐の海}で始まり、\n{95年後の空}に続いた話|最後は、嵐の海で始まり、きゅうじゅうごねんごの空に続いた話。|Cuối cùng là câu chuyện bắt đầu ở biển bão và nối tới bầu trời 95 năm sau.
+@music title
+@title w01 sun
+@music galop
+@bg lab2 dust
+Z|happy|先生！ 夏休みなのだ！\n{海}か、{山}か、それが問題なのだ！||Cô ơi! Nghỉ hè rồi! Biển hay núi, đó là vấn đề!
+M|happy|あなたは、\nどっちに行きたいの？|あなたは、どっちに、いきたいの？|Em muốn đi đâu?
+Z||海は、{ぬれる}のだ。\n山は、{つかれる}のだ||Biển thì ướt. Núi thì mệt.
+M||……じゃあ、{どこ}なら\nいいの？||…Thế chỗ nào mới được?
+Z|happy|{クーラーの下}なのだ！||Dưới điều hòa!
+M|point|じゃあ、クーラーの下で行ける、\n{海と山の話を10個}よ|じゃあ、クーラーの下でいける、海と山の話を、じゅっこよ。|Vậy thì 10 chuyện biển và núi, đi được ngay dưới điều hòa.
+@chapter 1|海の日は、船の名前から始まった|w02|sun
+@music train
+@bg w02 sun
+M||海の日の、もとになったのは{明治9年}。\n明治天皇が、東北と北海道をまわった旅よ|海の日の、もとになったのは、明治くねん。明治天皇が、とうほくと、北海道をまわった旅よ。|Gốc của Ngày Biển là năm Minh Trị 9, chuyến đi Tōhoku và Hokkaidō của Thiên hoàng.
+@fx tag 1876年7月20日|「明治丸」で、横浜に到着
+M||帰りに乗ったのが、「{明治丸}」という船。\n{7月20日}、無事に横浜へ着いたの|帰りに乗ったのが、明治丸という船。しちがつ、はつか、無事に横浜へ着いたの。|Chuyến về đi tàu Meiji-maru, cập Yokohama an toàn ngày 20/7.
+M||それを記念した「海の記念日」が、{1996年}、\n「{海の日}」という祝日になったのよ|それを記念した、海の記念日が、せんきゅうひゃくきゅうじゅうろくねん、海の日という祝日になったのよ。|“Ngày kỷ niệm biển” ấy năm 1996 trở thành ngày lễ “Ngày Biển”.
+Z||その船、\n{もう、ない}のだ？||Con tàu ấy không còn nữa à?
+M|happy|それが、{今もある}の。東京の大学に、\n大切に残されているわ||Vẫn còn đấy. Được giữ gìn ở một trường đại học tại Tokyo.
+Z|happy|{140歳以上}の船！\n大先輩なのだ！|ひゃくよんじゅっさいいじょうの船！大先輩なのだ！|Con tàu hơn 140 tuổi! Đại tiền bối!
+@fx
+@chapter 2|海水浴は、「治療」だった|w03|sun
+@music bossa
+@bg w03 sun
+@fx quiz 明治の「海水浴」は、何のため？|夏の遊び|病気を治すため
+M|point|クイズ。日本で海水浴が広まりはじめた、明治時代。\nもともとの{目的}は、何だった？||Đố nhé: thời Minh Trị khi tắm biển bắt đầu phổ biến, mục đích ban đầu là gì?
+Z||{スイカ割り}\nなのだ！||Đập dưa hấu!
+@sfx reveal
+M|happy|答えは、{病気を治すため}。\nお医者さんが、すすめていたの||Đáp án: để chữa bệnh. Bác sĩ khuyên như vậy.
+@fx
+M||しかも、泳がない。海の中に立てた{棒}に、\n{つかまって}、波にあたるの||Mà không bơi đâu. Người ta bám vào cọc cắm dưới biển để sóng đánh vào người.
+Z|shock|それ、\n{修行}なのだ！！||Đó là tu khổ hạnh rồi!!
+M|happy|昔の人にとって、海は\n{大きなお薬}だったのね||Với người xưa, biển là một liều thuốc khổng lồ.
+@chapter 3|日本は、海の大国|w04|sun
+@music march
+@bg w04 sun
+M||日本の{国土}の広さは、世界で60番目くらい。\nでも、{海}まで入れると？|日本の国土の広さは、世界で、ろくじゅうばんめくらい。でも、海まで入れると？|Diện tích đất Nhật khoảng thứ 60 thế giới. Nhưng tính cả biển thì sao?
+@fx num 日本が管理できる海の広さ|6|位|排他的経済水域など（約447万平方km）|0+0.6
+M|happy|なんと、{世界で6番目}くらい。\n国土の、{およそ12倍}もあるの|なんと、世界で、ろくばんめくらい。国土の、およそ、じゅうにばいもあるの。|Khoảng thứ 6 thế giới, gấp chừng 12 lần diện tích đất.
+Z|happy|{魚の数}なら、\n負けないのだ！||Đếm cá thì không thua ai!
+@fx
+M||島の数も、すごいの。2023年に、\nコンピューターで{数え直した}ら……||Số đảo cũng ghê lắm. Năm 2023 đếm lại bằng máy tính thì…
+@fx bars 日本の島の数|島|出典：国土地理院（2023年）|0+0.3>それまで;6852|1+0.6>数え直したら;14125
+Z||数え直したら？||Đếm lại thì sao?
+M|happy|{6852}から、{1万4125}。\n倍以上に、増えていたの|ろくせんはっぴゃくごじゅうにから、いちまんよんせんひゃくにじゅうご。倍以上に、増えていたの。|Từ 6.852 thành 14.125, tăng hơn gấp đôi.
+Z|shock|島が\n{生まれすぎ}なのだ！！||Đảo sinh nhiều quá vậy!!
+M||{地図が細かくなって}、\n見つけられるようになっただけよ||Chỉ là bản đồ chi tiết hơn nên thấy được thôi.
+@fx
+@chapter 4|深い海の、底の底|w05|star
+@music wonder
+@bg w05 star
+M||日本の近くには、とても{深い海}もあるわ。\nいちばん深い所は、水深{9000メートル}以上|日本の近くには、とても深い海もあるわ。いちばん深い所は、すいしん、きゅうせんメートル以上。|Gần Nhật còn có vùng biển rất sâu, chỗ sâu nhất hơn 9.000 mét.
+Z||{エベレスト}が、\n入るのだ！？||Nhét vừa cả Everest!?
+M||先っぽが、{出るか出ないか}くらいね||Suýt soát ló đỉnh ra hay không.
+@fx num 「しんかい6500」が、もぐれる深さ|6500|m|3人乗り。もぐるだけで、片道およそ2時間半|0+1.6
+M||日本には、人を乗せて{6500メートル}まで\nもぐれる船があるの。「{しんかい6500}」よ|日本には、人を乗せて、ろくせんごひゃくメートルまで、もぐれる船があるの。しんかいろくせんごひゃくよ。|Nhật có tàu chở người lặn tới 6.500 mét, “Shinkai 6500”.
+M||もぐるだけで、{2時間半}。光のとどかない、\n{まっ暗な世界}へ行くのよ|もぐるだけで、にじかんはん。光のとどかない、まっくらな世界へいくのよ。|Chỉ lặn xuống đã 2 tiếng rưỡi, tới thế giới tối đen không ánh sáng.
+Z||……トイレは？||…Thế nhà vệ sinh?
+M|scary|{ありません}||Không có.
+Z|shock|ボクには、\n{無理}なのだ！！||Tớ chịu thôi!!
+@fx
+@chapter 5|山の日は、なぜ8月11日？|w08|sun
+@music wa_play
+@bg w08 sun
+M||さあ、ここからは{山}。\n山の日は2016年にできた、{いちばん新しい祝日}よ|さあ、ここからは山。山の日は、にせんじゅうろくねんにできた、いちばん新しい祝日よ。|Giờ tới núi. Ngày Núi ra đời năm 2016, ngày lễ mới nhất.
+Z||{8月11日}に、\n何があったのだ？|はちがつじゅういちにちに、何があったのだ？|Ngày 11/8 có chuyện gì?
+M|happy|それが……。\n{とくに、何もない}の||Thật ra… chẳng có gì đặc biệt.
+Z|shock|ないのだ！？||Không có!?
+M||{お盆休み}につなげやすい、という理由が大きいの。\n「八」が山の形、というのは、{後からの話}みたい|お盆休みに、つなげやすい、という理由が大きいの。漢数字のはちが、山の形、というのは、後からの話みたい。|Lý do lớn là dễ nối với kỳ nghỉ Obon. Chuyện chữ “bát 八” giống hình núi có vẻ là nói thêm sau này.
+Z|happy|{休みのための休み}。\n正直で、いいのだ！||Nghỉ để được nghỉ. Thật thà, tốt!
+@chapter 6|富士山の頂上は、だれのもの？|w06|sun
+@music koto
+@bg w06 sun
+@fx quiz 富士山の、8合目から上は？|国の土地|神社の土地
+M|point|クイズ。富士山の{8合目から上}は、\n{だれのもの}でしょう？|クイズ。富士山の、はちごうめから上は、だれのものでしょう？|Đố nhé: từ trạm số 8 trở lên của núi Phú Sĩ là của ai?
+Z||日本のシンボルなのだ。\n{国}に決まってるのだ！||Biểu tượng nước Nhật mà. Chắc chắn của nhà nước!
+@sfx reveal
+M|happy|答えは、{神社}。静岡県の、\n{富士山本宮浅間大社}の土地なの|答えは、神社。静岡県の、ふじさんほんぐうせんげんたいしゃの土地なの。|Đáp án: đền thờ. Đất của đền Fujisan Hongū Sengen Taisha ở Shizuoka.
+@fx
+M||徳川家康が{寄進した}と伝えられていて、\n長い{裁判}の末に、神社の土地と認められたの||Tương truyền Tokugawa Ieyasu dâng tặng, và sau vụ kiện dài thì được công nhận là đất của đền.
+Z||つまり、頂上は\n{とても高い境内}なのだ||Tức đỉnh núi là sân đền rất cao.
+M||しかも、頂上のあたりは、まだ{県の境}が\n{決まっていない}のよ||Mà quanh đỉnh còn chưa phân định ranh giới tỉnh.
+Z|happy|{静岡}か、{山梨}か。\nけんかになるから、聞かないのだ！||Shizuoka hay Yamanashi? Dễ cãi nhau lắm nên tớ không hỏi!
+@chapter 7|高さ3メートルの、山|w07|sun
+@music bossa
+@bg w07 sun
+@fx num 仙台市・日和山の高さ|3|メートル|国土地理院の測量（2014年）|0+1.4
+M||反対に、日本でいちばん低いといわれる山。\n仙台市の「{日和山}」。高さは、{3メートル}|反対に、日本でいちばん低いといわれる山。仙台市の、ひよりやま。高さは、さんメートル。|Ngược lại, ngọn núi được cho là thấp nhất Nhật: Hiyoriyama ở Sendai, cao 3 mét.
+Z|happy|ボクでも、{登頂}できるのだ！||Tớ cũng chinh phục được!
+@fx
+M||もとは、{6メートルほど}あったの。でも、\n{2011年の津波}で、けずられてしまった|もとは、ろくメートルほどあったの。でも、にせんじゅういちねんの津波で、けずられてしまった。|Vốn cao khoảng 6 mét, nhưng sóng thần 2011 đã bào mòn.
+Z||……||…
+M|happy|それでも、地元の人たちは、{毎年}、\n「{山開き}」をしているの。今も、大切な山なのよ||Dù vậy dân địa phương vẫn làm lễ mở núi mỗi năm. Đến nay vẫn là ngọn núi quý.
+Z||高さじゃ\nないのだ。{山は}||Núi đâu phải tính bằng độ cao.
+@chapter 8|山は、天然のクーラー|w10|sun
+@music wonder
+@bg w10 sun
+Z||先生。山って、太陽に{近い}のに、\nなんで{すずしい}のだ？||Cô ơi. Núi gần mặt trời hơn mà sao lại mát?
+M|happy|いいところに気づいたわね。\n空気は、太陽じゃなくて、{地面}に温められるの||Nhận xét hay lắm. Không khí được mặt đất sưởi ấm chứ không phải mặt trời.
+M||だから、地面から{はなれるほど}、すずしい。\nそれに、空気はのぼると{ふくらんで、冷える}のよ||Nên càng xa mặt đất càng mát. Hơn nữa không khí bay lên thì giãn ra và lạnh đi.
+@fx num 100m 登るごとに、気温は|0.6|℃ 下がる|およその目安です|0+0.4
+M|point|目安は、100メートルで{0.6度}。\nさて、富士山の頂上だと、何度ちがう？|目安は、ひゃくメートルで、れいてんろくど。さて、富士山の頂上だと、何度ちがう？|Cứ 100 mét giảm khoảng 0,6 độ. Vậy đỉnh Phú Sĩ chênh bao nhiêu?
+Z||えーと……。{計算}は、\n夏休みの宿題だけで、十分なのだ||Ờ… Tính toán thì bài tập hè là đủ rồi.
+@fx
+M|happy|およそ{22度}。下が{30度}の日でも、\n頂上は{8度}くらいしかないの|およそ、にじゅうにど。下がさんじゅうどの日でも、頂上は、はちどくらいしかないの。|Khoảng 22 độ. Dưới chân 30 độ thì trên đỉnh chỉ chừng 8 độ.
+Z|shock|クーラーどころか、\n{冷蔵庫}なのだ！！||Đâu phải điều hòa, là tủ lạnh rồi!!
+M||だから、夏でも、{上着}はかならず持っていってね||Vì vậy dù mùa hè cũng nhớ mang áo khoác.
+@bg w03 sun
+M||海にも、天然の{扇風機}があるの。昼は、\n{海から陸へ}風がふく。夜は、その{反対}|海にも、天然の扇風機があるの。昼は、海から、りくへ風がふく。夜は、その反対。|Biển cũng có quạt máy tự nhiên: ban ngày gió thổi từ biển vào đất, ban đêm ngược lại.
+M||陸のほうが、{温まりやすく、冷めやすい}からよ|りくのほうが、温まりやすく、さめやすいからよ。|Vì đất liền dễ nóng và cũng dễ nguội hơn.
+Z|happy|{電気代ゼロ}なのだ！\n自然、えらいのだ！||Không tốn tiền điện! Thiên nhiên giỏi ghê!
+@chapter 9|1分で、○×クイズ！|w09|dust
+@music train
+@bg w09 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz 山の上では、お湯が100℃より低い温度でわく|*○|×
+M|point|第1問。富士山の頂上では、お湯が\n{100度より低い}温度でわく|だいいちもん。富士山の頂上では、お湯が、ひゃくどより低い温度でわく。まるか、ばつか。|Câu 1: trên đỉnh Phú Sĩ, nước sôi ở dưới 100 độ.
+Z||お湯は100度なのだ。{×}！|お湯はひゃくどなのだ。ばつ！|Nước sôi là 100 độ. Sai!
+@sfx reveal
+M|happy|{○}。だいたい{87度}くらい。\nカップめんが、少し{かたく}なるの|まる。だいたい、はちじゅうななどくらい。カップめんが、少しかたくなるの。|Đúng. Khoảng 87 độ, nên mì ly hơi cứng.
+@bg w10 sun
+@fx quiz 海水は、のどがかわいたときに飲んでもよい|○|×
+M|point|第2問。海で{のどがかわいたら}、\n海の水を{飲んでもいい}|だいにもん。海で、のどがかわいたら、海の水を飲んでもいい。まるか、ばつか。|Câu 2: khát ở biển thì uống nước biển cũng được.
+Z||目の前に、いっぱいあるのだ。{○}！|目の前に、いっぱいあるのだ。まる！|Đầy trước mắt mà. Đúng!
+@sfx reveal
+M|scary|{×}！ 塩分が濃すぎて、\n{もっと}のどがかわくの。ぜったいダメよ|ばつ！塩分がこすぎて、もっと、のどがかわくの。ぜったいダメよ。|Sai! Quá mặn nên càng khát thêm. Tuyệt đối không!
+@bg w09 sun
+@fx quiz 世界一高い山から、海の生き物の化石が出る|*○|×
+M|point|最後。{エベレスト}の頂上近くからは、\n{海の生き物の化石}が見つかる|最後。エベレストの頂上近くからは、海の生き物の、化石が見つかる。まるか、ばつか。|Câu cuối: gần đỉnh Everest có hóa thạch sinh vật biển.
+Z||魚が{登山}するわけないのだ。{×}！|魚が、とざんするわけないのだ。ばつ！|Cá nào leo núi được. Sai!
+@sfx reveal
+M|happy|{○}！ あそこは昔、{海の底}だったの。\n大地が押し合って、盛り上がったのよ|まる！あそこは昔、海の底だったの。大地が押し合って、盛り上がったのよ。|Đúng! Xưa nơi đó là đáy biển, các mảng đất xô nhau mà nhô lên.
+Z|happy|{海か、山か}じゃなくて、\n海が、{山になった}のだ！！||Không phải biển hay núi, mà biển đã thành núi!!
+@fx
+@chapter 10|嵐の海から、95年後の空へ|w12|rain
+@music kojo
+@hide
+@bg w12 rain
+@fx tag 1890年9月|和歌山県・紀伊大島の沖
+N||{1890年}、9月。和歌山の沖で、\n{トルコの軍艦}が、嵐にあいました|せんはっぴゃくきゅうじゅうねん、くがつ。わかやまの沖で、トルコの軍艦が、嵐にあいました。|Tháng 9/1890, ngoài khơi Wakayama, một chiến hạm Thổ Nhĩ Kỳ gặp bão.
+N||船の名は、{エルトゥールル号}。\n500人以上が、亡くなりました|船の名は、エルトゥールルごう。ごひゃくにん以上が、なくなりました。|Tàu Ertuğrul. Hơn 500 người thiệt mạng.
+@fx
+@bg w13 ember
+N||島の人たちは、夜の崖を下りて、\n{生きている人}を、さがしました||Dân đảo leo xuống vách đá trong đêm tìm người còn sống.
+N||自分たちの食べものも、少ないのに。\n大事な{ニワトリ}まで、ごちそうしたといいます||Dù chính mình cũng thiếu ăn, họ đem cả những con gà quý ra đãi.
+N||助かったのは、{69人}。\nみんな、ふるさとへ帰りました|助かったのは、ろくじゅうきゅうにん。みんな、ふるさとへ帰りました。|69 người được cứu và trở về quê hương.
+@bg w14 dust
+@fx tag 1985年3月|イラン・テヘラン
+N||それから、{95年}。\n{戦争}の町に、取り残された日本人がいました|それから、きゅうじゅうごねん。戦争の町に、取り残された日本人がいました。|95 năm sau, có những người Nhật mắc kẹt trong thành phố chiến tranh.
+N||日本からの飛行機は、来られません。\n{時間切れ}が、せまります||Máy bay từ Nhật không tới được. Thời hạn đang cạn.
+@fx
+@bg w15 sun
+N||そのとき。空港に下りてきたのは、\n{トルコの飛行機}でした||Đúng lúc ấy, hạ cánh xuống sân bay là máy bay Thổ Nhĩ Kỳ.
+N||{200人をこえる}日本人が、\n無事に、助け出されました|にひゃくにんをこえる日本人が、無事に、助け出されました。|Hơn 200 người Nhật được cứu thoát an toàn.
+N||トルコでは、あの{嵐の夜の話}が、\n{語りつがれて}いたのです||Ở Thổ Nhĩ Kỳ, chuyện đêm bão ấy vẫn được truyền kể.
+@bg w01 sun
+N||海は、{人をへだてるもの}。\nでも、{人をつなぐもの}でもあるのです||Biển chia cách con người, nhưng cũng nối con người lại.
+@show
+@music galop
+@bg lab2 dust
+Z||先生。ボク、\n{決めた}のだ||Cô ơi. Tớ quyết rồi.
+M|happy|海？ それとも、山？||Biển? Hay núi?
+Z|happy|{海の見える、山}に、\n行くのだ！|海の見える、山に、いくのだ！|Tớ sẽ đi ngọn núi nhìn ra biển!
+M|happy|あら、{最高}じゃない。\nクーラーは、ないけどね||Tuyệt vời chứ còn gì. Có điều không có điều hòa.
+Z|shock|……{日帰り}で\nお願いするのだ||…Cho tớ đi về trong ngày.
+Z||みんなは、{海派}？ {山派}？\nコメントで教えてほしいのだ！||Bạn thuộc phe biển hay phe núi? Bình luận nhé!
+Z|happy|気をつけて、{いい夏}を\nなのだー！！||Cẩn thận và chúc mùa hè vui vẻ!!
+@end w01 sun

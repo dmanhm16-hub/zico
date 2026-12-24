@@ -22,21 +22,27 @@ for r in open('script.txt').read().splitlines():
     items.append(dict(w=w,mood=m,cap=cap,read=read or re.sub(r'[{}「」\n]','',cap).replace('……','。').replace('…','。'),vi=vi))
 S=[i for i in items if 'w' in i]
 with ThreadPoolExecutor(2) as ex:R=list(ex.map(syn,S))
-t=.6;out=[];ev=[];L=[];prev=None;k=0
-for i in items:
-    if 'cmd' in i:
-        c,a=i['cmd'],i['arg']
-        if c=='pause':t+=float(a);prev=None;continue
-        if c in('chapter','title','end'):
-            t+=.55;ev.append(dict(t=round(t,3),c=c,a=a));t+={'chapter':3.9,'title':6.2,'end':20}[c];prev=None
-        else:ev.append(dict(t=round(t,3),c=c,a=a))
-        if c=='bg' and L:t+=.12
-        if c=='sfx' and a in('reveal','don'):t+=.45
-        continue
-    a,kana=R[k];k+=1
-    if prev:t+=.24 if prev==i['w'] else .38
-    if i['w']=='N':t+=.26
-    l=dict(w=i['w'],mood=i['mood'],cap=i['cap'],vi=i['vi'],t0=round(t,3),t1=round(t+len(a)/SR,3));L.append(l);out.append((int(t*SR),a));t=l['t1'];prev=i['w'];l['kana']=kana
+def lay(X):
+    t=.6;out=[];ev=[];L=[];prev=None;k=0
+    for i in items:
+        if 'cmd' in i:
+            c,a=i['cmd'],i['arg']
+            if c=='pause':t+=float(a);prev=None;continue
+            if c in('chapter','title','end'):
+                t+=.55;ev.append(dict(t=round(t,3),c=c,a=a));t+={'chapter':3.9,'title':6.2,'end':20}[c];prev=None
+            else:ev.append(dict(t=round(t,3),c=c,a=a))
+            if c=='bg' and L:t+=.12
+            if c=='sfx' and a in('reveal','don'):t+=.45
+            continue
+        a,kana=R[k];k+=1
+        if prev:t+=(.24 if prev==i['w'] else .38)+X
+        if i['w']=='N':t+=.26
+        l=dict(w=i['w'],mood=i['mood'],cap=i['cap'],vi=i['vi'],t0=round(t,3),t1=round(t+len(a)/SR,3));L.append(l);out.append((int(t*SR),a));t=l['t1'];prev=i['w'];l['kana']=kana
+    return t,out,ev,L
+t,out,ev,L=lay(0)
+if int(os.path.basename(os.getcwd()).split('-')[0])>6:   # nhịp thở giữa các câu: giãn đều (tối đa 0,3 giây) để tập dài hơn 8 phút
+    X=max(0,min(.3,(490-t)/len(L)))
+    if X:t,out,ev,L=lay(X)
 # @bg/@fx nằm ngay trước câu nói: kéo mốc về sát câu trước để cắt cảnh mượt
 T=t;v=np.zeros(int(T*SR)+SR,np.float32)
 for i,a in out:v[i:i+len(a)]+=a

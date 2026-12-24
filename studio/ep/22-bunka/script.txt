@@ -1,0 +1,169 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg i01 sun
+N||11月。日本には、{3つの記念の日}があります|じゅういちがつ。日本には、みっつの記念の日があります。|Tháng Mười Một, Nhật có ba ngày kỷ niệm.
+@bg i02 sun
+N||11月3日、{文化の日}。\nこの日は、昔、{別の名前}を持っていました|じゅういちがつみっか、文化の日。この日は、昔、別の名前を持っていました。|3/11, Ngày Văn hóa, xưa từng mang những cái tên khác.
+@bg i05 dust
+N||11月15日、{七五三}。\n千歳飴が{長い}のには、わけがあります|じゅういちがつ、じゅうごにち、しちごさん。ちとせあめが長いのには、わけがあります。|15/11, lễ Shichi-Go-San. Kẹo Chitose dài là có lý do.
+@bg i08 sun
+N||11月23日、{勤労感謝の日}。\n本当は、{お米のお祭り}でした|じゅういちがつ、にじゅうさんにち、勤労感謝の日。本当は、お米のお祭りでした。|23/11, Ngày Tạ ơn Lao động, vốn là lễ hội lúa gạo.
+@bg i13 star
+N||最後は、みんなが{眠っているあいだ}に、\n働いている人の話||Cuối cùng là chuyện những người làm việc khi mọi người đang ngủ.
+@music title
+@title i01 sun
+@music koto
+@bg lab2 dust
+Z|happy|先生！ {勤労感謝の日}なのだ！\nボクに、感謝するのだ！||Cô ơi! Ngày Tạ ơn Lao động! Hãy cảm ơn tớ đi!
+M||……あなた、今年、\n{何か働いた}？||…Năm nay em có làm gì không?
+Z|happy|{食べる係}と、\n{寝る係}なのだ！||Ban ăn và ban ngủ!
+M||……{勤労}では、\nないわね||…Đó không gọi là lao động.
+Z||でも、毎日{休まず}\nやってるのだ！||Nhưng ngày nào cũng làm không nghỉ!
+M|happy|ふふ、そこだけは、みとめるわ。\n今日は、{11月の話を10個}よ|ふふ、そこだけは、みとめるわ。今日は、じゅういちがつの話を、じゅっこよ。|Hì, điểm đó thì công nhận. Hôm nay là 10 chuyện tháng Mười Một.
+@chapter 1|文化の日は、だれの誕生日？|i02|sun
+@music koto
+@bg i02 sun
+@fx quiz 11月3日は、もともとだれの誕生日？|福沢諭吉|明治天皇
+M|point|クイズ。11月3日は、もともと、\n{ある人の誕生日}でした。だれでしょう？|クイズ。じゅういちがつみっかは、もともと、ある人の誕生日でした。だれでしょう？|Đố nhé: 3/11 vốn là sinh nhật của ai?
+Z||文化だから……\n{本を書いた人}なのだ！||Văn hóa nên… người viết sách!
+@sfx reveal
+M|happy|答えは、{明治天皇}。明治時代は「天長節」、\n昭和の初めは「{明治節}」という日だったの|答えは、明治天皇。明治時代は、てんちょうせつ。昭和の初めは、めいじせつという日だったの。|Đáp án: Thiên hoàng Minh Trị. Thời Minh Trị là “Tenchōsetsu”, đầu thời Shōwa là “Meijisetsu”.
+@fx
+M||そして1946年の{11月3日}に、\n今の{憲法}が、発表された|そして、せんきゅうひゃくよんじゅうろくねんの、じゅういちがつみっかに、今の憲法が、発表された。|Rồi ngày 3/11/1946 Hiến pháp hiện hành được công bố.
+M||「{自由と平和}を愛し、{文化}をすすめる」。\nそれで、文化の日になったのよ||“Yêu tự do và hòa bình, phát triển văn hóa”, nên thành Ngày Văn hóa.
+Z||同じ日なのに、\n{何回も着がえてる}のだ||Cùng một ngày mà thay áo mấy lần.
+M|happy|うまいこと言うわね。{中身}が変わっても、\n日付は、{のこった}の||Nói hay đấy. Nội dung đổi nhưng ngày vẫn còn.
+@chapter 2|11月3日は、本当に晴れる？|i03|sun
+@music wonder
+@bg i03 sun
+M||文化の日は「{かならず晴れる}」と、\nいわれるのを知ってる？||Có biết người ta nói Ngày Văn hóa luôn nắng không?
+Z||{晴れ男}の\n日なのだ？||Ngày của “người đàn ông nắng” à?
+@fx bars 東京で、11月3日が晴れた割合|%|1961〜2000年と、1991〜2020年の比較（気象庁の統計）|0+1.6>前の40年;80|2+0.8>最近の30年;57
+M||そういう日を「{特異日}」というの。\n昔の40年では、晴れが{80パーセント}！|そういう日を、とくいびというの。昔のよんじゅうねんでは、晴れが、はちじゅっパーセント！|Những ngày như thế gọi là “ngày dị thường”. 40 năm trước đây, tỷ lệ nắng tới 80%!
+Z|happy|すごいのだ！\n{洗たく日和}なのだ！|すごいのだ！せんたくびよりなのだ！|Ghê quá! Ngày đẹp để giặt đồ!
+M||ところが、最近の30年では……{57パーセント}。\nまわりの日と、{変わらなくなった}の|ところが、最近のさんじゅうねんでは、ごじゅうななパーセント。まわりの日と、変わらなくなったの。|Nhưng 30 năm gần đây chỉ 57%, chẳng khác các ngày xung quanh.
+Z|shock|{晴れ男}、\n引退なのだ……||Người đàn ông nắng về hưu rồi…
+M|happy|統計は、{長く、たくさん}見ることが\n大事、という話ね||Bài học là thống kê phải nhìn lâu và nhiều.
+@fx
+@chapter 3|七五三は、3つのお祝いだった|i04|dust
+@music wa_play
+@bg i04 dust
+M||次は、11月15日の{七五三}。\nもとは、{別々のお祝い}だったのよ|次は、じゅういちがつ、じゅうごにちの、しちごさん。もとは、別々のお祝いだったのよ。|Tiếp là Shichi-Go-San 15/11, vốn là ba lễ mừng riêng.
+@fx cards 3つの年の、もとのお祝い|時代や地域によって、年齢や性別もちがいました|0+1>3歳;髪をのばし始める|1+0.2>5歳;はかまを初めてはく|2+0.2>7歳;大人と同じ帯をしめる
+M||{3歳}は、髪をのばし始める日。昔の子は、\n小さいうちは髪を{そっていた}の|さんさいは、髪をのばし始める日。昔の子は、小さいうちは、髪をそっていたの。|3 tuổi: bắt đầu để tóc. Trẻ con xưa cạo đầu lúc nhỏ.
+M||{5歳}は、はかまを初めてはく日。\n{7歳}は、大人と同じ帯をしめる日|ごさいは、はかまを初めてはく日。ななさいは、大人と同じ、おびをしめる日。|5 tuổi: lần đầu mặc hakama. 7 tuổi: thắt đai như người lớn.
+Z|happy|少しずつ、\n{レベルアップ}するのだ！||Lên cấp từng chút một!
+M||昔は、小さいうちに亡くなる子が、{とても多かった}。\nだから、{ここまで育った}ことが、大きなお祝いだったの||Xưa rất nhiều trẻ mất sớm, nên lớn được tới đó là chuyện đáng mừng lớn.
+Z||……{当たり前}じゃ、\nなかったのだ||…Đâu phải chuyện đương nhiên.
+@fx
+@chapter 4|千歳飴が、長い理由|i05|dust
+@music bossa
+@bg i05 dust
+M||七五三といえば、{千歳飴}。\n江戸時代の{浅草}で、売られたのが始まりとか|しちごさんといえば、ちとせあめ。江戸時代の、浅草で、売られたのが始まりとか。|Shichi-Go-San thì có kẹo Chitose, nghe nói bắt đầu bán ở Asakusa thời Edo.
+Z|happy|なんで、あんなに{長い}のだ？\nお得だから？||Sao dài thế? Cho hời à?
+M|happy|「{長く、長く、生きてほしい}」から。\n千歳は、{1000歳}という意味なの|長く、長く、生きてほしいから。ちとせは、せんさいという意味なの。|Vì mong con sống thật lâu. “Chitose” nghĩa là 1.000 tuổi.
+Z|shock|1000歳！？\n{フクロウ先生}より長生きなのだ！|せんさい！？フクロウ先生より長生きなのだ！|1.000 tuổi!? Sống lâu hơn cả cô Cú!
+M|scary|……わたしを、\n{いくつ}だと思ってるの？||…Em nghĩ cô bao nhiêu tuổi?
+Z|shock|……{ノーコメント}なのだ||…Miễn bình luận.
+M||ちなみに、長い飴は、{折って食べてもいい}のよ。\n「{福を分ける}」と考える家も、あるそうよ||Kẹo dài thì bẻ ra ăn cũng được, có nhà coi là “chia phúc”.
+Z|happy|じゃあ、{分けてほしい}のだ！\n今すぐ！||Vậy chia cho tớ đi! Ngay bây giờ!
+@chapter 5|勤労感謝の日の、本当の名前|i06|dust
+@music mystery
+@bg i06 dust
+M||いよいよ、11月23日。\n昔の名前は「{新嘗祭}」|いよいよ、じゅういちがつ、にじゅうさんにち。昔の名前は、にいなめさい。|Giờ tới 23/11. Tên xưa là “Niiname-sai”.
+Z||に、にい……{なめ}？\nなにを、なめるのだ？||Nii… name? Liếm cái gì?
+M|happy|{新しいお米}を、神さまといっしょに味わう、\n1300年以上も続くお祭りよ|新しいお米を、神さまといっしょに味わう、せんさんびゃくねんいじょうも続くお祭りよ。|Lễ cùng thần linh nếm gạo mới, kéo dài hơn 1.300 năm.
+@fx cards 11月23日の、2つの顔|戦後の1948年に、名前が変わりました|0+0.8>昔;新嘗祭・お米に感謝|0+2.4>今;勤労感謝の日・働く人に感謝
+M||戦後、国の祝日を決め直すとき、{日にちはそのまま}、\n名前と意味が、新しくなったの||Sau chiến tranh khi định lại ngày lễ, giữ nguyên ngày, đổi tên và ý nghĩa.
+M||今も、{天皇陛下}が、皇居で育てたお米を、\n神さまに{お供え}しているのよ|今も、天皇陛下が、こうきょで育てたお米を、神さまに、お供えしているのよ。|Đến nay Thiên hoàng vẫn dâng thần linh lúa gạo trồng trong Hoàng cung.
+M||昔は、この日まで{新米を食べない}、\nという習わしもあったそうよ||Xưa còn có tục không ăn gạo mới trước ngày này.
+Z|shock|{新米を、がまん}！？\nボクには、無理なのだ！！||Nhịn gạo mới!? Tớ chịu thôi!!
+@fx
+@chapter 6|ごはん1杯は、お米何粒？|i07|dust
+@music wonder
+@bg i07 dust
+@fx quiz ごはん1杯分のお米は、およそ何粒？|300粒|3000粒
+M|point|じゃあ、お米のクイズ。お茶わん{1杯}のごはんは、\nお米{何粒}くらいだと思う？|じゃあ、お米のクイズ。おちゃわん、いっぱいのごはんは、お米、なんつぶくらいだと思う？|Đố về gạo: một bát cơm khoảng bao nhiêu hạt?
+Z||えーと……。{300粒}くらい！|えーと。さんびゃくつぶくらい！|Ờ… khoảng 300 hạt!
+@sfx reveal
+M|happy|答えは、およそ{3000粒}。\n稲の株にすると、{2株から3株}くらいよ|答えは、およそ、さんぜんつぶ。いねの株にすると、ふたかぶから、みかぶくらいよ。|Đáp án: khoảng 3.000 hạt, chừng 2–3 khóm lúa.
+@fx
+M|point|「{米}」という漢字は、\n「八十八」に分けられる、といわれるの|こめという漢字は、はちじゅうはちに分けられる、といわれるの。|Người ta nói chữ “mễ 米” tách ra thành “tám mươi tám”.
+M||お米ができるまで、{88の手間}がかかる。\nそう、昔の人は教えたのね|お米ができるまで、はちじゅうはちの手間がかかる。そう、昔の人は教えたのね。|Để có hạt gạo phải qua 88 công đoạn, người xưa dạy như thế.
+Z||ボク、{3杯}おかわりしたから……\n{264の手間}なのだ|ボク、さんばいおかわりしたから、にひゃくろくじゅうよんの手間なのだ。|Tớ ăn 3 bát nên… 264 công đoạn.
+M|happy|計算は、合ってるわ。\nだから「{いただきます}」なのよ||Tính đúng rồi. Vì thế mới nói “Itadakimasu”.
+@chapter 7|「ありがとう」の、すごい力|i09|sun
+@music tender
+@bg i09 sun
+M||「感謝の日」だから、{感謝の科学}も紹介するわね||Ngày tạ ơn thì giới thiệu luôn khoa học về lòng biết ơn.
+@fx cards 1週間、毎晩やってみる|参考：Seligman ほか（2005）|0+1.4>書くこと;よかったことを3つ|0+3.2>もうひとつ;その理由も書く
+M|point|アメリカの研究で、寝る前に「{よかったこと}」を\n{3つ}書く、というのを1週間、続けてもらったの|アメリカの研究で、寝る前に、よかったことを、みっつ書く、というのを、いっしゅうかん、続けてもらったの。|Một nghiên cứu ở Mỹ nhờ người tham gia viết 3 điều tốt đẹp trước khi ngủ trong một tuần.
+M|happy|すると、{半年後}まで、幸せな気持ちが\n{高い人が多かった}そうよ||Kết quả là tới nửa năm sau nhiều người vẫn thấy hạnh phúc hơn.
+Z|happy|{1週間}で、半年！\nお得なのだ！|いっしゅうかんで、はんとし！お得なのだ！|Một tuần mà được nửa năm! Hời quá!
+Z||えーと、今日は……。{朝ごはん}、{昼ごはん}、\n{おやつ}！||Ờ, hôm nay… bữa sáng, bữa trưa, bữa phụ!
+M||……ぜんぶ、\n{食べもの}ね||…Toàn đồ ăn.
+M|happy|でも、いいのよ。{小さなこと}で、\nじゅうぶん||Nhưng không sao. Điều nhỏ là đủ rồi.
+@fx
+@chapter 8|サボるアリが、みんなを救う|i11|dust
+@music bossa
+@bg i10 dust
+M||もうひとつ、{働くこと}の話。\n{働きアリ}の中には、サボっているアリがいるの||Thêm chuyện về lao động: trong đàn kiến thợ có những con lười.
+Z|happy|{仲間}なのだ！！||Đồng bọn đây rồi!!
+@fx quiz サボるアリがいる巣。どうなる？|早くほろびる|長くつづく
+M|point|北海道大学などの研究よ。サボるアリが{いる巣}と、\n{全員が働く巣}。長くつづくのは、どっち？||Nghiên cứu của Đại học Hokkaidō: tổ có kiến lười và tổ con nào cũng làm. Tổ nào tồn tại lâu hơn?
+Z||そりゃあ、{全員が働く}ほうなのだ。\nボクでも、わかるのだ||Tất nhiên là tổ con nào cũng làm. Đến tớ còn biết.
+@sfx reveal
+M|happy|それが、逆。長くつづくのは、\n{サボるアリがいる}ほうだったの||Ngược lại. Tổ có kiến lười lại tồn tại lâu hơn.
+Z|shock|えええっ！？||Hảaa!?
+@fx
+M||全員が働くと、みんな{同時につかれてしまう}。\nそのとき、休んでいたアリが、{かわりに働く}のよ||Con nào cũng làm thì mệt cùng lúc. Khi ấy những con đang nghỉ sẽ làm thay.
+Z|happy|つまりボクは、\n{ひかえの選手}だったのだ！||Tức tớ là cầu thủ dự bị!
+M||……で、{いつ}、\n出番が来るの？||…Thế bao giờ tới lượt ra sân?
+Z||……{来年}？||…Sang năm?
+M|happy|でも、「{休むことも、役目}」。\nそれは、本当かもしれないわね||Nhưng “nghỉ ngơi cũng là một vai trò”, điều đó có lẽ đúng thật.
+@chapter 9|1分で、○×クイズ！|i10|dust
+@music train
+@bg i10 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz もみじの葉は、赤い色を秋に新しく作る|*○|×
+M|point|第1問。もみじの{赤い色}は、\n秋になってから、{新しく作られる}|だいいちもん。もみじの赤い色は、秋になってから、新しく作られる。まるか、ばつか。|Câu 1: màu đỏ của lá phong được tạo mới vào mùa thu.
+Z||{かくれてた}だけなのだ。{×}！|かくれてただけなのだ。ばつ！|Chỉ là vốn ẩn sẵn thôi. Sai!
+@sfx reveal
+M|happy|{○}。赤は、秋に{作られる}色。\n反対に、いちょうの{黄色}は、かくれていた色なの|まる。赤は、秋に作られる色。反対に、いちょうの黄色は、かくれていた色なの。|Đúng. Màu đỏ được tạo vào mùa thu, còn màu vàng của ngân hạnh mới là màu ẩn sẵn.
+@bg i11 dust
+@fx quiz 「文化勲章」は、11月3日にわたされる|*○|×
+M|point|第2問。「{文化勲章}」は、毎年、\n{11月3日}に、おくられる|だいにもん。文化くんしょうは、毎年、じゅういちがつみっかに、おくられる。まるか、ばつか。|Câu 2: Huân chương Văn hóa được trao vào 3/11 hằng năm.
+Z||文化の日だから、{○}！\n{こんどこそ}なのだ！|文化の日だから、まる！こんどこそなのだ！|Ngày Văn hóa mà, Đúng! Lần này chắc chắn!
+@sfx reveal
+M|happy|{大正解}！ 皇居で、天皇陛下から、\n手わたされるのよ|だいせいかい！こうきょで、天皇陛下から、手わたされるのよ。|Chính xác! Được Thiên hoàng trao tận tay tại Hoàng cung.
+Z|happy|ボクにも、{昼寝勲章}が\nほしいのだ！|ボクにも、昼寝くんしょうが、ほしいのだ！|Tớ cũng muốn Huân chương Ngủ trưa!
+@fx
+@chapter 10|眠っているあいだに|i12|star
+@music furusato
+@hide
+@bg i12 star
+N||午前{2時}。\nあなたが、眠っている時間|ごぜん、にじ。あなたが、眠っている時間。|2 giờ sáng, lúc bạn đang ngủ.
+@bg i13 star
+N||{線路}の上に、\nあかりが、ともります||Trên đường ray, ánh đèn bật lên.
+N||最後の電車が行ってから、最初の電車が来るまで。\nわずか、{数時間}|最後の電車がいってから、最初の電車が来るまで。わずか、数時間。|Từ chuyến tàu cuối tới chuyến đầu chỉ vỏn vẹn vài giờ.
+N||そのあいだに、レールを調べ、直し、\n{何もなかったように}、帰っていく||Trong lúc ấy họ kiểm tra, sửa ray rồi ra về như chưa từng có gì.
+@bg i14 star
+N||{病院}では、だれかが、\nだれかの息を、見守っています||Trong bệnh viện, có người đang canh từng hơi thở của người khác.
+N||{パン}を焼きはじめる人。\n{荷物}を運ぶ人||Người bắt đầu nướng bánh. Người chở hàng.
+@bg i15 dust
+N||朝。{いつもの電車}が、来る。\n{いつものパン}が、ならんでいる||Buổi sáng, chuyến tàu quen vẫn tới, ổ bánh quen vẫn bày ra.
+N||「いつもどおり」は、\nだれかが、{夜のあいだに}、作ってくれたものでした||“Như thường lệ” là thứ ai đó đã làm ra trong đêm.
+@bg i01 sun
+N||そして、今日も、\n{がんばったあなた}も||Và cả bạn, người hôm nay cũng đã cố gắng.
+N||だれかの「いつもどおり」を、\n{作っています}||Bạn cũng đang tạo nên “như thường lệ” của ai đó.
+N||{おつかれさまでした}。\nいつも、ありがとうございます||Bạn đã vất vả rồi. Cảm ơn bạn luôn luôn.
+@show
+@music koto
+@bg lab2 dust
+Z||先生。……いつも、\n{ありがとう}なのだ||Cô ơi… lúc nào cũng cảm ơn cô.
+M|happy|……あら。\n{こちらこそ}||…Ồ. Cô cũng cảm ơn em.
+Z|happy|ボク、今日は{働く}のだ！\n先生の、かたをたたくのだ！||Hôm nay tớ sẽ làm việc! Đấm vai cho cô!
+M|happy|ふふ。……そこ、{羽}よ。\nでも、うれしいわ||Hì. …Đó là cánh mà. Nhưng cô vui lắm.
+Z||みんなも、「{ありがとう}」を言いたい人を、\nコメントで教えてほしいのだ！||Bạn muốn nói cảm ơn ai? Bình luận nhé!
+Z|happy|{1年間}、\nありがとうなのだー！！|いちねんかん、ありがとうなのだー！！|Cảm ơn mọi người suốt một năm qua!!
+@end i01 sun
