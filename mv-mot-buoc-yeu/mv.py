@@ -246,8 +246,7 @@ class MV(Film):
     FALL, LET = 56.0, 57.0
     def rise(s, t, k, gap=.15):
         p, q = s.hand(s.b, 1), s.hand(s.r, 0); fl = K(t, (s.FALL, 0), (s.LET, 1))
-        if t > s.LET + .02: p, q = s.h0                      # tơ đã rời tay: neo ở chỗ tay cũ
-        else: s.h0 = (p, q)
+        if t > s.LET: p, q = s.h0                            # tơ đã rời tay: neo ở chỗ tay lúc thả
         for h, o, sg in ((p, q, -1), (q, p, 1)):
             P = s.tail(h, sg, k, min(t, s.FALL), gap)
             if fl > 0:
@@ -259,7 +258,10 @@ class MV(Film):
         s.nau(f, x=-2.25, sit=1 - st, z=.12 * np.sin(pi * st), rz=.45, look=(-.18 - .18 * g, .04 * np.sin(u * 2), .22), L=(.1, .5), R=(.35 + .75 * g, .85 + .2 * g), brow=(.40, .06)); s.tho(f, x=2.2, sit=1 - st, z=.12 * np.sin(pi * st), rz=-.45, look=(-.22 - .18 * g, -.04 * np.sin(u * 2), -.22), L=(.35 + .75 * g, .85 + .2 * g), R=(.1, .5), brow=(.44, .06), ear=K(t, (48.3, .7), (50.5, .3)))
         s.rise(t, max(g, .04)); aim(s.cam, (0, K(u, (0, -7.6), (5.2, -8.0)), K(u, (0, 1.5), (5.2, 1.8))), (0, 0, K(u, (0, 1.35), (5.2, 1.85))), 37, 1.9, (0, -.3, 1.5))
     # Tơ rơi xuống vực; hai bạn quay lưng đi về hai phía, đèn tắt dần
+    h0 = None
     def c_o(s, t, u, f):
+        if t > s.LET and s.h0 is None:                       # tính chỗ tay lúc thả, không phụ thuộc hình đã render trước
+            s.c_o(s.LET, s.LET - 53.25, int(s.LET * FPS)); s.h0 = (s.hand(s.b, 1), s.hand(s.r, 0)); s.clear()
         mood(s.L, s.bg, 'dem'); k = K(t, (53.25, .86), (54.9, 1)); near = K(t, (54.6, 0), (55.5, 1)); d = K(t, (s.FALL, 0), (s.LET, 1)); tn = K(t, (57.25, 0), (57.95, 1)); wk = K(t, (57.75, 0), (60, 1)); wr = K(t, (57.95, 0), (60, .9)); st = K(t, (57.7, 0), (57.95, 1)); ph = np.pi * (t - B0) / BEAT
         off = K(t, (57.8, 1), (59.5, .0))
         for l in s.lamp: l.energy *= off
