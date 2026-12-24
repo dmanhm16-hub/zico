@@ -1,0 +1,179 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg h01 sun
+N||日本の祝日は、\n1年に{16日}|日本の祝日は、いちねんに、じゅうろくにち。|Nhật Bản có 16 ngày lễ quốc gia mỗi năm.
+@bg h05 dust
+N||なのに、{なぜ休みなのか}、\n言えますか？||Nhưng bạn có nói được vì sao được nghỉ không?
+@bg h03 dust
+N||11月3日。11月23日。4月29日。\nじつは、{別の名前}を持っていました|じゅういちがつみっか。じゅういちがつにじゅうさんにち。しがつにじゅうくにち。じつは、別の名前を持っていました。|Ngày 3/11, 23/11, 29/4 thật ra từng mang tên khác.
+@bg h08 star
+N||{星を見る人}が、日付を決める祝日。\n{日付が決まらないまま}生まれた祝日|星を見る人が、日付を決める祝日。日付が決まらないまま、生まれた祝日。|Có ngày lễ do người ngắm sao định ngày, có ngày lễ ra đời khi chưa có ngày.
+@bg h16 sun
+N||今日は、{16日ぜんぶ}の、\n正体にせまります|今日は、じゅうろくにち、ぜんぶの、正体にせまります。|Hôm nay cùng giải mã cả 16 ngày.
+@music title
+@title h01 sun
+@music wa_play
+@bg lab2 dust
+Z|happy|先生！ 今日は{お休み}なのだ！\nやったのだー！||Cô ơi! Hôm nay được nghỉ! Hoan hô!
+M|happy|よかったわね。\nところで、{何の日}か知ってる？||Tốt quá. Mà em biết là ngày gì không?
+Z||……{休みの日}なのだ|休みの日、なのだ。|…Là ngày nghỉ.
+M||名前は？||Tên ngày cơ?
+Z|happy|{お昼まで寝る日}\nなのだ！||Ngày ngủ tới trưa!
+M|point|……これは、ぜんぶ{説明}しないとだめね。\n16日、まとめていくわよ|これは、ぜんぶ説明しないとだめね。じゅうろくにち、まとめていくわよ。|…Phải giải thích hết thôi. 16 ngày, đi một lượt nhé.
+Z|shock|{16連発}\nなのだ！？|じゅうろくれんぱつなのだ！？|16 phát liên tiếp á!?
+@chapter 1|最初は、9日だけだった|h02|dust
+@music koto
+@bg h02 dust
+@fx tag 1948年7月|「国民の祝日に関する法律」ができる
+M||祝日の法律ができたのは、{1948年}。\n戦争が終わって、3年後のこと|祝日の法律ができたのは、せんきゅうひゃくよんじゅうはちねん。戦争が終わって、さんねんごのこと。|Luật ngày lễ ra đời năm 1948, 3 năm sau chiến tranh.
+@fx bars 祝日の数|日|出典：国民の祝日に関する法律|0+1>1948年;9;9日|0+3>いま;16;16日
+M||最初は、{9日}だけ。\nそれが少しずつ増えて、今は{16日}|最初は、ここのかだけ。それが少しずつ増えて、今は、じゅうろくにち。|Ban đầu chỉ có 9 ngày, dần tăng lên 16.
+Z|happy|{7日}も増えたのだ！\nもっと増えてもいいのだ！|なのかも増えたのだ！もっと増えてもいいのだ！|Thêm tận 7 ngày! Thêm nữa cũng được!
+@fx bars 世界とくらべると？|日|各国の国の祝日（アメリカは連邦の祝日、イギリスはイングランド）|0+1.2>日本;16;16日|0+2.8>アメリカ;11;11日|0+4>イギリス;8;8日
+M||じつは、世界でも{多いほう}。\nアメリカは11日、イギリスは8日よ|じつは、世界でも、多いほう。アメリカは、じゅういちにち。イギリスは、ようかよ。|Thật ra vậy là nhiều so với thế giới. Mỹ 11 ngày, Anh 8 ngày.
+Z||{有給休暇}を取らない分、\n祝日が多いのだ？|ゆうきゅうきゅうかを取らない分、祝日が多いのだ？|Ít nghỉ phép nên bù bằng ngày lễ à?
+M|happy|……{するどい}ことを言うわね||…Nói trúng phết đấy.
+@fx
+@chapter 2|名前を変えた、祝日たち|h03|dust
+@music mystery
+@bg h03 dust
+@fx quiz 11月3日「文化の日」。昔は、何の日だった？|*明治天皇の誕生日|文化祭の日
+M|point|クイズよ。11月3日の「{文化の日}」。\n戦争の前は、何の日だった？|クイズよ。じゅういちがつみっかの、文化の日。戦争の前は、何の日だった？|Đố nhé: “Ngày Văn hóa” 3/11, trước chiến tranh là ngày gì?
+Z||{文化祭}なのだ！\nやきそばを売るのだ！|ぶんかさいなのだ！やきそばを売るのだ！|Lễ hội trường! Bán mì xào!
+@sfx reveal
+M|happy|答えは、{明治天皇の誕生日}。\n「明治節」という祝日だったの|答えは、明治天皇の誕生日。めいじせつ、という祝日だったの。|Đáp án: sinh nhật Thiên hoàng Minh Trị, gọi là “Meiji-setsu”.
+@fx
+@bg h04 dust
+M||それが戦後、同じ日のまま、\n「{自由と平和}を愛し、文化をすすめる日」に|それが戦後、同じ日のまま、自由と平和を愛し、文化をすすめる日に。|Sau chiến tranh vẫn giữ ngày đó nhưng thành “ngày yêu tự do, hòa bình và phát triển văn hóa”.
+M||{日本国憲法}が公布された日でもあるのよ|日本国憲法が、こうふされた日でもあるのよ。|Đó cũng là ngày công bố Hiến pháp Nhật Bản.
+@fx cards 同じ日づけ、ちがう名前|戦前の名前 → 今の名前|0+0.8>11月3日;明治節 → 文化の日|0+3>11月23日;新嘗祭 → 勤労感謝の日|0+5.4>4月29日;昭和天皇の誕生日 → 昭和の日
+M||ほかにもあるわ。{11月23日}は、収穫を祝う「新嘗祭」。\n{4月29日}は、昭和天皇の誕生日|ほかにもあるわ。じゅういちがつにじゅうさんにちは、収穫を祝う、にいなめさい。しがつにじゅうくにちは、昭和天皇の誕生日。|Còn nữa: 23/11 là lễ mừng thu hoạch “Niinamesai”, 29/4 là sinh nhật Thiên hoàng Showa.
+Z|shock|{変装}してたのだ！！\n祝日が、変装してたのだ！|へんそうしてたのだ！！祝日が、へんそうしてたのだ！|Ngày lễ cải trang! Chúng đã cải trang!
+M||{春分の日}と{秋分の日}も、もとは\n皇室が祖先をまつる日だったの||Xuân phân và Thu phân vốn cũng là ngày hoàng thất tế tổ tiên.
+@fx
+@chapter 3|「の」に、こめられた意味|h05|dust
+@music koto
+@bg h05 dust
+M||2月11日は、「建国記念{の}日」。\n「建国記念日」では、{ない}のよ|にがつじゅういちにちは、けんこくきねん、の、日。けんこくきねんびでは、ないのよ。|Ngày 11/2 là “Kenkoku kinen NO hi”, chứ không phải “Kenkoku kinenbi”.
+Z||「の」が、{1個}多いだけなのだ|の、が、いっこ多いだけなのだ。|Chỉ thừa một chữ “no” thôi mà.
+M|point|その{1文字}が、大事なの。\n日本がいつ建国されたのか、{はっきりしない}でしょう？|そのひともじが、大事なの。日本がいつ建国されたのか、はっきりしないでしょう？|Chữ đó quan trọng lắm. Nhật Bản lập quốc lúc nào đâu có rõ ràng?
+@fx cards 1文字の、ちがい|名前の理由には、いくつかの説明があります|0+0.8>建国記念日;建国された「その日」を祝う|0+3>建国記念の日;建国された「こと」をしのぶ
+M||だから「建国された{その日}」ではなく、\n「建国された{こと}」をしのぶ日、と説明されるわ|だから、建国された、その日、ではなく、建国されたことを、しのぶ日、と説明されるわ。|Nên được giải thích là ngày tưởng nhớ việc lập quốc, không phải “đúng ngày lập quốc”.
+@fx
+@bg h06 snow
+M||2月11日は、もともと「{紀元節}」。\n神話の{神武天皇}が即位した日を、今の暦に直したもの|にがつじゅういちにちは、もともと、きげんせつ。神話の、じんむてんのうが即位した日を、今の暦に直したもの。|11/2 vốn là “Kigensetsu”, ngày lên ngôi của Thiên hoàng Jinmu trong thần thoại đổi sang lịch nay.
+@fx tag 1966年|日付は、法律ではなく政令で決めた
+M||戦後に復活させるかどうか、意見は大きく{割れた}。\n1966年、日付は{後から}政令で決めることになったの|戦後に復活させるかどうか、意見は大きく割れた。せんきゅうひゃくろくじゅうろくねん、日付は、あとから政令で決めることになったの。|Sau chiến tranh, ý kiến khôi phục hay không rất chia rẽ. Năm 1966, ngày được định sau bằng nghị định.
+Z||名前が先で、\n{日付が後}だったのだ……||Có tên trước rồi mới có ngày…
+@fx
+@chapter 4|引っこしする、誕生日|h07|sun
+@music bossa
+@bg h07 sun
+Z||2月は、もう1日あるのだ。\n{23日}！|にがつは、もういちにちあるのだ。にじゅうさんにち！|Tháng 2 còn một ngày nữa. Ngày 23!
+M||{天皇誕生日}ね。天皇が代わると、\n日付も変わる。{引っこしする祝日}よ|てんのうたんじょうびね。天皇が代わると、日付も変わる。引っこしする祝日よ。|Sinh nhật Thiên hoàng. Đổi Thiên hoàng thì đổi ngày, là ngày lễ biết chuyển nhà.
+@fx cards 天皇誕生日の、引っこし|1948年からの「天皇誕生日」|0+1>昭和;4月29日|0+2.4>平成;12月23日|0+3.8>令和;2月23日
+M||昭和は4月29日。平成は12月23日。\nそして令和は、{2月23日}|昭和は、しがつにじゅうくにち。平成は、じゅうにがつにじゅうさんにち。そして令和は、にがつにじゅうさんにち。|Thời Showa là 29/4, Heisei 23/12, Reiwa 23/2.
+@fx quiz 天皇誕生日が「なかった」年がある？|*ある|ない
+M|point|ここでクイズ。\n天皇誕生日が、{なかった年}がある？||Đố nhé: có năm nào không có Sinh nhật Thiên hoàng không?
+Z||{誕生日}は、毎年来るのだ。\nあるわけないのだ|誕生日は、毎年来るのだ。あるわけないのだ。|Sinh nhật năm nào chẳng có. Làm gì có chuyện đó.
+@sfx reveal
+M|happy|正解は、{ある}。{2019年}よ|正解は、ある。にせんじゅうきゅうねんよ。|Đáp án: có. Năm 2019.
+M||2月にはまだ平成。5月に令和になって、\n12月23日は、もう{祝日ではなかった}|にがつには、まだ平成。ごがつに令和になって、じゅうにがつにじゅうさんにちは、もう祝日ではなかった。|Tháng 2 vẫn là Heisei, tháng 5 sang Reiwa, nên 23/12 không còn là ngày lễ.
+Z|shock|{すきま}に\n落ちたのだ！！||Rơi mất vào khe hở!!
+@fx
+@bg h09 sun
+M||ちなみに、昭和の4月29日は、\n「{みどりの日}」になって、いまは「{昭和の日}」|ちなみに、昭和の、しがつにじゅうくにちは、みどりの日になって、いまは、昭和の日。|Còn ngày 29/4 của Showa thành “Ngày Xanh”, rồi nay là “Ngày Showa”.
+M||「みどりの日」は、{5月4日}へお引っこし。\nおかげで、ゴールデンウィークが完成したの|みどりの日は、ごがつよっかへお引っこし。おかげで、ゴールデンウィークが完成したの。|“Ngày Xanh” dọn sang 4/5, nhờ đó hoàn chỉnh Tuần lễ Vàng.
+@chapter 5|星が決める、祝日|h08|star
+@music wonder
+@bg h08 star
+Z||{春分の日}って、\nなんで毎年、日にちがちがうのだ？||Sao Xuân phân mỗi năm một ngày khác nhau?
+M||法律には、日付が{書かれていない}の。\nただ、「春分日」とだけ||Luật không ghi ngày cụ thể, chỉ viết là “ngày xuân phân”.
+@bg h10 star
+@fx tag 毎年2月、官報で発表|翌年の春分の日・秋分の日
+M||{国立天文台}が、太陽と地球の動きを計算して、\n前の年の{2月}に、国が正式に発表するのよ|こくりつてんもんだいが、太陽と地球の動きを計算して、前の年のにがつに、国が正式に発表するのよ。|Đài thiên văn quốc gia tính chuyển động mặt trời và trái đất, rồi nhà nước công bố vào tháng 2 năm trước.
+Z|happy|{宇宙}が、\nお休みを決めてるのだ！||Vũ trụ quyết định ngày nghỉ của mình!
+M||{2027年}は、春分が3月21日の日曜日。\nだから、22日の月曜日も{お休み}よ|にせんにじゅうななねんは、しゅんぶんが、さんがつにじゅういちにちの日曜日。だから、にじゅうににちの月曜日も、お休みよ。|Năm 2027, xuân phân rơi vào Chủ nhật 21/3, nên thứ Hai 22 cũng được nghỉ.
+Z|happy|{振替休日}、\n大好きなのだ！|ふりかえきゅうじつ、大好きなのだ！|Tớ mê ngày nghỉ bù lắm!
+@fx
+@bg h11 sun
+@fx tag 2000年から|ハッピーマンデー制度
+M||{月曜日}に動いた祝日もあるわね。\n成人の日、海の日、敬老の日、スポーツの日|月曜日に動いた祝日もあるわね。せいじんの日、海の日、けいろうの日、スポーツの日。|Có những ngày lễ được dời sang thứ Hai: Thành nhân, Biển, Kính lão, Thể thao.
+M||旅行に行きやすいように、\n{3連休}を増やすためよ|旅行に行きやすいように、さんれんきゅうを増やすためよ。|Để có nhiều kỳ nghỉ 3 ngày, dễ đi du lịch hơn.
+@fx
+@chapter 6|祝日のない、かわいそうな月|h12|rain
+@music train
+@bg h12 rain
+@fx quiz 2027年、祝日が1日もない月は？|6月だけ|6月と12月
+M|point|最後のクイズ。{2027年}のカレンダーで、\n祝日が1日もない月は？|最後のクイズ。にせんにじゅうななねんのカレンダーで、祝日が、いちにちもない月は？|Câu cuối: năm 2027, tháng nào không có ngày lễ nào?
+Z|sad|{6月}……。\n6月には、いつも泣かされてるのだ|ろくがつ。ろくがつには、いつも泣かされてるのだ。|Tháng 6… Năm nào tháng 6 cũng làm tớ khóc.
+@sfx reveal
+M|happy|おしい。{6月と12月}。\n12月は、平成が終わってから、なくなったの|おしい。ろくがつと、じゅうにがつ。じゅうにがつは、平成が終わってから、なくなったの。|Suýt đúng. Tháng 6 và tháng 12. Tháng 12 mất ngày lễ từ khi hết thời Heisei.
+@fx
+@bg h13 sun
+M||逆に、いちばん新しい祝日は、\n8月11日の「{山の日}」。2016年からよ|逆に、いちばん新しい祝日は、はちがつじゅういちにちの、山の日。にせんじゅうろくねんからよ。|Ngược lại, ngày lễ mới nhất là “Ngày Núi” 11/8, có từ 2016.
+Z|happy|じゃあ次は、6月に\n「{ヒツジの日}」なのだ！|じゃあ次は、ろくがつに、ヒツジの日なのだ！|Vậy tiếp theo là “Ngày Cừu” vào tháng 6!
+M|happy|何をする日なの？||Ngày đó làm gì?
+Z|happy|みんなで{眠る日}\nなのだ！||Ngày mọi người cùng ngủ!
+M||……{ちょっといい}わね、それ|ちょっといいわね、それ。|…Nghe cũng hay đấy chứ.
+@fx rank 2027年 おもな連休（土日をふくむ）|勤め先や学校によって違います|0+1>1月9日〜11日（3連休）|0+2.2>3月20日〜22日（3連休）|0+3.4>5月1日〜5日（5連休）|0+4.6>7月17日〜19日（3連休）|0+5.6>9月18日〜20日（3連休）|0+6.6>10月9日〜11日（3連休）
+M|point|せっかくだから、{2027年の連休}も\nまとめておくわ。{一時停止}してメモしてね|せっかくだから、にせんにじゅうななねんの、連休もまとめておくわ。一時停止して、メモしてね。|Tiện thể, đây là các kỳ nghỉ dài năm 2027. Tạm dừng để ghi lại nhé.
+Z|happy|5月は{5連休}！\nもう、寝る準備をするのだ！|ごがつは、ごれんきゅう！もう、寝る準備をするのだ！|Tháng 5 nghỉ liền 5 ngày! Chuẩn bị ngủ thôi!
+@pause 1.2
+@fx
+@chapter 7|1分で、○×クイズ！|h11|dust
+@music train
+@bg h11 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+Z|happy|休みのことなら、\n{負けない}のだ！||Chuyện nghỉ ngơi thì tớ không thua đâu!
+@bg h11 dust
+@fx quiz 会社は、祝日を必ず休みにする義務がある|○|×
+M|point|第1問。会社は、祝日を必ず{休みにする}ように、\n法律で決められている|だいいちもん。会社は、祝日を必ず休みにするように、法律で決められている。まるか、ばつか。|Câu 1: luật bắt buộc công ty phải cho nghỉ ngày lễ.
+Z|happy|{○}！ 当たり前なのだ！|まる！当たり前なのだ！|Đúng! Đương nhiên!
+@sfx reveal
+M|happy|{×}。じつは、{義務はない}の。お店や病院、電車。\n祝日も働いてくれる人が、たくさんいるわね|ばつ。じつは、義務はないの。お店や病院、電車。祝日も働いてくれる人が、たくさんいるわね。|Sai. Không bắt buộc. Cửa hàng, bệnh viện, tàu điện… nhiều người vẫn làm ngày lễ.
+@bg h07 dust
+@fx quiz 「海の日」のもとは、天皇の船旅|*○|×
+M|point|第2問。7月の「{海の日}」は、\n明治天皇の{船の旅}がもとになっている|だいにもん。しちがつの海の日は、明治天皇の、船の旅が、もとになっている。まるか、ばつか。|Câu 2: “Ngày Biển” bắt nguồn từ chuyến đi tàu của Thiên hoàng Minh Trị.
+Z||海水浴がもとなのだ。{×}！|海水浴がもとなのだ。ばつ！|Từ chuyện tắm biển chứ. Sai!
+@sfx reveal
+M|happy|{○}。1876年、東北をまわった帰りに、\n船で{横浜}に着いた日。もとは7月20日だったの|まる。せんはっぴゃくななじゅうろくねん、とうほくをまわった帰りに、船で、横浜に着いた日。もとは、しちがつ、はつかだったの。|Đúng. Ngày 20/7/1876, ông về đến Yokohama bằng tàu sau chuyến thăm Tohoku.
+@bg h09 dust
+@fx quiz 祝日にはさまれた平日は、休みになる|*○|×
+M|point|第3問。祝日と祝日に{はさまれた平日}は、\n休みになる|だいさんもん。祝日と祝日に、はさまれた平日は、休みになる。まるか、ばつか。|Câu 3: ngày thường kẹp giữa hai ngày lễ sẽ được nghỉ.
+Z||オセロじゃないんだから……{×}なのだ|オセロじゃないんだから、ばつなのだ。|Có phải cờ Othello đâu… Sai.
+@sfx reveal
+M|happy|{○}！ これも法律で決まっているの。\n「{国民の休日}」と呼ばれるわ|まる！これも、法律で決まっているの。国民のきゅうじつ、と呼ばれるわ。|Đúng! Luật có quy định, gọi là “ngày nghỉ của quốc dân”.
+@bg h01 dust
+@fx quiz 「スポーツの日」のもとは、東京オリンピック|*○|×
+M|point|最後。10月の「{スポーツの日}」は、\n{東京オリンピック}の開会式がもとである|最後。じゅうがつの、スポーツの日は、東京オリンピックの開会式が、もとである。まるか、ばつか。|Câu cuối: “Ngày Thể thao” bắt nguồn từ lễ khai mạc Olympic Tokyo.
+Z|happy|これは聞いたことあるのだ。{○}！|これは聞いたことあるのだ。まる！|Cái này nghe rồi. Đúng!
+@sfx reveal
+M|happy|{正解}！ {1964年10月10日}。\nその日は、すばらしい秋晴れだったそうよ|正解！せんきゅうひゃくろくじゅうよねん、じゅうがつ、とおか。その日は、すばらしい秋晴れだったそうよ。|Chính xác! Ngày 10/10/1964. Nghe nói hôm đó trời thu trong xanh tuyệt đẹp.
+Z|happy|{1問正解}！\nごほうびに、{明日も休み}にするのだ！|いちもん正解！ごほうびに、あしたも休みにするのだ！|Đúng một câu! Phần thưởng là mai nghỉ tiếp!
+M|scary|明日は、{平日}よ|あしたは、へいじつよ。|Mai là ngày thường đấy.
+@fx
+@chapter 8|祝日は、だれかの願い|h14|dust
+@music tender
+@hide
+@bg h14 dust
+N||1948年の法律は、\nこんな言葉で始まります|せんきゅうひゃくよんじゅうはちねんの法律は、こんな言葉で始まります。|Bộ luật năm 1948 mở đầu bằng những lời này.
+N||「{自由と平和}を求めてやまない日本国民は」||“Nhân dân Nhật Bản, những người không ngừng mong cầu tự do và hòa bình…”
+@bg h15 dust
+N||町には、まだ{焼け跡}が残っていたころ。\n人々は、新しいカレンダーを作ろうとしました||Khi phố phường còn vết cháy, người ta muốn làm một cuốn lịch mới.
+N||{子ども}の幸せを願う日。\n{働く人}に、ありがとうを言う日||Ngày cầu cho trẻ em hạnh phúc. Ngày cảm ơn những người lao động.
+N||亡くなった人を、{思い出す日}。\n自然を、{いつくしむ日}||Ngày nhớ về người đã khuất. Ngày trân trọng thiên nhiên.
+@bg h16 sun
+N||祝日は、ただの休みでは\nないのかもしれません||Có lẽ ngày lễ không chỉ là ngày nghỉ.
+N||だれかが「これだけは、{忘れないで}」と願った、\n{手紙}のような日||Mà như một lá thư ai đó gửi lại: “Xin đừng quên điều này”.
+N||次の祝日は、朝、{ほんの1分}だけ。\n名前を、思い出してみませんか|次の祝日は、朝、ほんのいっぷんだけ。名前を、思い出してみませんか。|Ngày lễ tới, buổi sáng chỉ cần một phút, bạn thử nhớ lại tên của nó nhé?
+@show
+@music wa_play
+@bg lab2 dust
+Z||先生。ボク、これからは\n{ちゃんと覚える}のだ||Cô ơi, từ nay tớ sẽ nhớ đàng hoàng.
+M|happy|えらいわね。\nじゃあ、11月23日は？|えらいわね。じゃあ、じゅういちがつにじゅうさんにちは？|Giỏi lắm. Vậy 23/11 là ngày gì?
+Z|happy|働く人に、{ありがとう}の日！\n先生、いつもありがとうなのだ！|働く人に、ありがとうの日！先生、いつも、ありがとうなのだ！|Ngày cảm ơn người lao động! Cảm ơn cô luôn dạy tớ!
+M|happy|……まあ。ちゃんと、\n{寝ないで}聞いてたのね|まあ。ちゃんと、寝ないで聞いてたのね。|…Ôi. Em đã nghe mà không ngủ gật.
+Z||みんなの{好きな祝日}は、どれなのだ？\n作ってほしい祝日も、教えてほしいのだ！||Bạn thích ngày lễ nào? Muốn có thêm ngày lễ gì? Kể tớ nghe nhé!
+Z|happy|{よい休日}を\nなのだー！！|よいきゅうじつをなのだー！！|Chúc ngày nghỉ vui vẻ!!
+@end h16 sun

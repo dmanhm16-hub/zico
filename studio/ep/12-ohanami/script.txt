@@ -1,0 +1,157 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg k01 sun
+N||春。\n日本じゅうが、{ピンク色}になります|春。にほんじゅうが、ピンク色になります。|Mùa xuân. Khắp nước Nhật nhuộm hồng.
+@bg k06 sun
+N||公園の桜も、学校の桜も。\nじつは、{ほとんどが同じ1本}です|公園の桜も、学校の桜も。じつは、ほとんどが、同じいっぽんです。|Anh đào ở công viên hay trường học, thật ra phần lớn là… cùng một cây.
+@bg k04 dust
+N||昔の人にとって、お花見の花は、\n{桜ではありませんでした}||Với người xưa, hoa để ngắm không phải là anh đào.
+@bg k03 sun
+N||そして「昼と夜が同じ長さ」の春分の日。\n本当は、{14分ずれています}|そして、昼と夜が同じ長さの、しゅんぶんの日。本当は、じゅうよんぷん、ずれています。|Và ngày xuân phân “ngày đêm dài bằng nhau” thật ra lệch 14 phút.
+@bg k14 sun
+N||最後は、海をわたり、\n{ふるさとに帰ってきた}桜の話|最後は、海をわたり、ふるさとに帰ってきた、桜の話。|Cuối cùng là chuyện hoa anh đào vượt biển rồi trở về quê.
+@music title
+@title k01 sun
+@music spring
+@bg lab2 dust
+Z|happy|先生！ {お花見}に行くのだ！\nおべんとう、3つ作ったのだ！|先生！お花見に行くのだ！おべんとう、みっつ作ったのだ！|Cô ơi! Đi ngắm hoa thôi! Tớ làm 3 hộp cơm rồi!
+M|happy|あら、うれしい。\nわたしと、あなたと……{もう1つ}は？|あら、うれしい。わたしと、あなたと、もうひとつは？|Ôi, vui quá. Của cô, của em… còn hộp nữa?
+Z|happy|{行きに食べる分}なのだ！|いきに食べる分なのだ！|Để ăn trên đường đi!
+M||……花は、{いつ}見るの？||…Thế bao giờ mới ngắm hoa?
+Z||{食べながら}、\n見えるのだ||Vừa ăn vừa thấy mà.
+M|point|じゃあ、もっとおいしく見えるように、\n今日は{春の話を8つ}よ|じゃあ、もっとおいしく見えるように、今日は、春の話を、やっつよ。|Vậy để ngắm cho ngon mắt hơn, hôm nay có 8 chuyện mùa xuân.
+@chapter 1|昼と夜は、同じ長さじゃない|k03|sun
+@music wonder
+@bg k03 sun
+M||3月21日ごろの、{春分の日}。\n「昼と夜が同じ長さ」と習うわよね|さんがつにじゅういちにちごろの、しゅんぶんの日。昼と夜が同じ長さ、と習うわよね。|Xuân phân khoảng 21/3, ta được học là ngày đêm bằng nhau.
+@fx quiz 春分の日。昼と夜、どちらが長い？|*昼のほうが長い|ぴったり同じ
+M|point|クイズ。本当のところ、\n{どちらが長い}でしょう？||Đố nhé: thật ra cái nào dài hơn?
+Z||教科書を信じるのだ。\n{ぴったり同じ}！||Tớ tin sách giáo khoa. Bằng nhau chằn chặn!
+@sfx reveal
+M|happy|答えは、{昼}。\n日本では、平均で{およそ14分}長いの|答えは、昼。日本では、平均で、およそ、じゅうよんぷん、長いの。|Đáp án: ban ngày. Ở Nhật trung bình dài hơn khoảng 14 phút.
+@fx cards なぜ、昼が長くなる？|参考：国立天文台|0+1.6>太陽の頭;出たら「昼」の始まり|0+3.6>空気の力;光が曲がり、浮いて見える
+M||太陽の{頭}が出たら、もう昼。\n{全部}しずんだら、夜。そのぶん、昼が得をする||Mặt trời vừa ló đầu là ban ngày, lặn hết mới là đêm, nên ban ngày có lợi.
+M||しかも、空気が光を曲げるから、\n太陽は少し{浮いて}見えるのよ||Thêm nữa không khí bẻ cong ánh sáng nên mặt trời trông nhô cao hơn.
+Z|happy|春分の日は、\n{ちょっとお得な日}なのだ！|しゅんぶんの日は、ちょっとお得な日なのだ！|Xuân phân là ngày hời một chút!
+@fx
+@chapter 2|ぼたもちと、おはぎ|k02|dust
+@music koto
+@bg k02 dust
+M||春分の日の前後は、「{お彼岸}」。\nご先祖さまの、お墓まいりをする時期ね|しゅんぶんの日の前後は、おひがん。ご先祖さまの、お墓まいりをする時期ね。|Quanh xuân phân là “Ohigan”, dịp thăm mộ tổ tiên.
+M||太陽が{真西}にしずむ日。西には、\n{極楽浄土}があると、考えられていたの|太陽が、まにしにしずむ日。西には、ごくらくじょうどがあると、考えられていたの。|Ngày mặt trời lặn đúng hướng tây, nơi người ta tin là cõi Cực lạc.
+Z|happy|お彼岸といえば、{ぼたもち}！\n……あれ、{おはぎ}だっけ？|おひがんといえば、ぼたもち！あれ、おはぎだっけ？|Nói tới Ohigan là botamochi! …Ơ, hay là ohagi nhỉ?
+@fx cards 名前のひみつ|呼び方には、いろいろな説があります|0+1.6>春;牡丹（ぼたん）→ ぼたもち|0+3.4>秋;萩（はぎ）→ おはぎ
+M|happy|もともとは{同じもの}、といわれているわ。\n春は{牡丹}で「ぼたもち」、秋は{萩}で「おはぎ」|もともとは、同じもの、といわれているわ。春は、ぼたんで、ぼたもち。秋は、はぎで、おはぎ。|Được cho là cùng một món. Xuân có hoa mẫu đơn nên gọi botamochi, thu có hoa hagi nên gọi ohagi.
+Z||じゃあ、{夏}と{冬}は？||Thế còn hè và đông?
+M||夏は「{夜船}」、冬は「{北窓}」。\nそんな{しゃれ}た名前も、伝わっているの|夏は、よふね。冬は、きたまど。そんな、しゃれた名前も、伝わっているの。|Hè là “yofune” (thuyền đêm), đông là “kitamado” (cửa sổ bắc). Cũng có những cái tên chơi chữ vậy đấy.
+Z|happy|{1年じゅう}、\n食べていいということなのだ！|いちねんじゅう、食べていいということなのだ！|Tức là được ăn quanh năm!
+@fx
+@chapter 3|昔の「花」は、桜じゃなかった|k04|dust
+@music koto
+@bg k04 dust
+@fx quiz 奈良時代のお花見。主役の花は？|桜|梅
+M|point|さて、{お花見}。奈良時代の貴族が\n眺めていた花は、{何}だったと思う？|さて、お花見。奈良時代の貴族が眺めていた花は、何だったと思う？|Nào, ngắm hoa. Quý tộc thời Nara ngắm hoa gì?
+Z||もちろん、{桜}なのだ！||Tất nhiên là anh đào!
+@sfx reveal
+M|happy|答えは、{梅}。中国から来た、\n{最先端のおしゃれな花}だったのよ|答えは、うめ。中国から来た、さいせんたんの、おしゃれな花だったのよ。|Đáp án: hoa mơ, loài hoa thời thượng nhất từ Trung Quốc.
+@fx
+M||そのころの歌集『{万葉集}』には、\n梅の歌が{120首}ほどもあるの|そのころの歌集、まんようしゅうには、うめの歌が、ひゃくにじゅっしゅほどもあるの。|Tập thơ Man'yōshū thời đó có tới khoảng 120 bài về hoa mơ.
+@bg k05 star
+@fx tag 812年|記録に残る、桜の「花見」の始まり
+M||それが変わったのは、平安時代。\n{812年}、{嵯峨天皇}が桜の宴を開いた|それが変わったのは、平安時代。はっぴゃくじゅうにねん、さがてんのうが、桜のうたげを開いた。|Đến thời Heian thì đổi. Năm 812, Thiên hoàng Saga mở tiệc ngắm anh đào.
+M||記録に残る、{最古の桜の花見}といわれているわ||Được cho là buổi ngắm anh đào cổ nhất còn ghi lại.
+Z||{梅}から{桜}へ、\n推し変なのだ|うめから、桜へ、おしへんなのだ。|Đổi thần tượng từ mơ sang anh đào.
+@fx
+@chapter 4|お花見を広めた、将軍|k07|dust
+@music wa_play
+@bg k07 dust
+M||でも、お花見は長いあいだ、{貴族や武士}のもの。\n町の人に広めたのが、将軍{徳川吉宗}よ|でも、お花見は長いあいだ、貴族や武士のもの。町の人に広めたのが、将軍、とくがわよしむねよ。|Nhưng suốt thời gian dài đó là thú vui của quý tộc và võ sĩ. Người đưa đến dân thường là tướng quân Tokugawa Yoshimune.
+@fx num 飛鳥山に植えた桜|1200|本以上|いまの東京都北区・飛鳥山公園|0+1.4
+M||江戸の{飛鳥山}に、{1200本}以上の桜を植えて、\nだれでも楽しめるようにしたの|江戸の、あすかやまに、せんにひゃっぽん以上の桜を植えて、だれでも楽しめるようにしたの。|Ông trồng hơn 1.200 cây anh đào ở Asukayama để ai cũng được thưởng thức.
+Z|happy|{太っ腹}なのだ！\nいい将軍なのだ！||Hào phóng ghê! Tướng quân tốt!
+M||{ぜいたく禁止}の時代だったから、\n「外で楽しく遊んで、気晴らしを」というねらいも||Thời ấy cấm xa xỉ, nên cũng nhằm để dân ra ngoài giải khuây.
+Z||……{ガス抜き}なのだ||…Xả bớt áp lực à.
+M|happy|{言い方}||Nói năng kìa.
+@fx
+@chapter 5|日本の桜は、みんな双子？|k06|sun
+@music spring
+@bg k06 sun
+M|point|今、いちばんよく見る桜は「{ソメイヨシノ}」。\nじつは、{種から増えたものではない}の||Loài hay thấy nhất nay là Somei-yoshino. Thật ra chúng không mọc từ hạt.
+Z||じゃあ、{どうやって}\n増えたのだ？||Vậy nhân lên bằng cách nào?
+@fx cards ソメイヨシノの増え方|江戸時代の終わりごろ、染井村（東京都豊島区）から広まったとされます|0+0.5>1本の木;すべての始まり|0+2>枝をつぐ;接ぎ木で増やす|0+3.6>日本じゅう;遺伝子が同じ！
+M||{1本の木}の枝を、ほかの木につぐ。\nだから、全国の木が{同じ遺伝子}を持っているの|いっぽんの木の枝を、ほかの木につぐ。だから、全国の木が、同じ遺伝子を持っているの。|Ghép cành của một cây sang cây khác, nên cây khắp nước có cùng bộ gen.
+Z|shock|{全員、同一人物}\nなのだ！！|ぜんいん、どういつじんぶつなのだ！！|Tất cả đều là cùng một người!!
+M|happy|そう。だから、同じ場所なら\n{いっせいに咲いて、いっせいに散る}||Đúng, nên ở cùng một nơi chúng nở đồng loạt và rụng đồng loạt.
+@fx
+@bg k08 snow
+M||しかも、きれいに咲くには、\n冬の{寒さ}が必要なの||Mà để nở đẹp thì cần cái lạnh mùa đông.
+@fx tag 休眠打破（きゅうみんだは）|寒さで、花の芽が目をさます
+M||夏にできた花の芽は、いったん{眠る}。\n寒さにあたって、はじめて{目をさます}のよ||Nụ hoa hình thành từ hè rồi ngủ. Gặp lạnh mới tỉnh giấc.
+Z|happy|寒くて目がさめるなら、\n{ボクより早起き}なのだ||Lạnh mà tỉnh thì dậy sớm hơn cả tớ.
+@fx
+@chapter 6|桜もち、東と西|k09|dust
+@music bossa
+@bg k09 dust
+@fx cards 桜もち、どっちを思い浮かべる？|どちらも、日本じゅうで買えます|0+1.6>関東風;クレープのような皮「長命寺」|0+3.6>関西風;つぶつぶのもち「道明寺」
+M|point|「{桜もち}」と聞いて、どんな形を思い浮かべる？\n関東は{くるっと巻いた皮}、関西は{つぶつぶ}|桜もちと聞いて、どんな形を、思い浮かべる？関東は、くるっと巻いた皮。関西は、つぶつぶ。|Nghe “sakura-mochi” bạn nghĩ tới hình gì? Kantō là lớp vỏ cuộn, Kansai là hạt nếp lấm tấm.
+Z|happy|ボクは、{両方}\n思い浮かべたのだ！||Tớ nghĩ tới cả hai luôn!
+M||あの{いい香り}。\nじつは、生の葉っぱでは、{ほとんどしない}の|あの、いいかおり。じつは、生の葉っぱでは、ほとんどしないの。|Mùi thơm ấy, thật ra lá tươi hầu như không có.
+M||{塩漬け}にすると、初めて香りが生まれる。\n昔の人の、大発見ね||Ướp muối thì mùi mới sinh ra. Phát hiện lớn của người xưa.
+Z||{塩漬け}に……。\nじゃあ、ボクも塩漬けにしたら……|しおづけに。じゃあ、ボクも塩漬けにしたら。|Ướp muối à… Vậy nếu ướp muối tớ…
+M|scary|……{おいしそう}ね||…Nghe ngon đấy.
+Z|shock|{じょうだん}なのだ！！||Tớ đùa thôi mà!!
+@fx
+@chapter 7|1分で、○×クイズ！|k10|dust
+@music train
+@bg k10 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+@fx quiz 「開花宣言」は、満開になったら出る|○|×
+M|point|第1問。「{開花宣言}」は、\n満開になったら、発表される|だいいちもん。開花宣言は、満開になったら、発表される。まるか、ばつか。|Câu 1: “tuyên bố hoa nở” được phát khi hoa nở rộ.
+Z||満開にならないと、もったいないのだ。{○}！|満開にならないと、もったいないのだ。まる！|Chưa nở rộ thì phí. Đúng!
+@sfx reveal
+M|happy|{×}。目印の木に、{5、6輪}咲いたら「開花」。\n満開は、そこから1週間ほど後ね|ばつ。目印の木に、ご、ろくりん咲いたら、開花。満開は、そこから、いっしゅうかんほど後ね。|Sai. Chỉ cần 5–6 bông nở trên cây chuẩn. Nở rộ là khoảng một tuần sau.
+@bg k11 dust
+@fx quiz ソメイヨシノの寿命は、ぴったり60年|○|×
+M|point|第2問。{ソメイヨシノの寿命}は、\nぴったり60年と決まっている|だいにもん。ソメイヨシノの寿命は、ぴったり、ろくじゅうねんと決まっている。まるか、ばつか。|Câu 2: tuổi thọ của Somei-yoshino đúng 60 năm.
+Z||聞いたことあるのだ。{○}！|聞いたことあるのだ。まる！|Tớ có nghe rồi. Đúng!
+@sfx reveal
+M|happy|{×}。青森の{弘前公園}には、\n{140年}ほど前に植えられた木が、まだ咲いているの|ばつ。青森の、ひろさき公園には、ひゃくよんじゅうねんほど前に植えられた木が、まだ咲いているの。|Sai. Ở công viên Hirosaki, Aomori, cây trồng khoảng 140 năm trước vẫn nở.
+@bg k12 star
+@fx quiz ソメイヨシノは、沖縄でもよく咲く|○|×
+M|point|最後。ソメイヨシノは、あたたかい{沖縄}でも、\nたくさん咲く|最後。ソメイヨシノは、あたたかい沖縄でも、たくさん咲く。まるか、ばつか。|Câu cuối: Somei-yoshino cũng nở nhiều ở Okinawa ấm áp.
+Z||さっき習ったのだ！\n{寒さ}がいるから……{×}！|さっき習ったのだ！寒さがいるから、ばつ！|Vừa học xong! Cần lạnh nên… Sai!
+@sfx reveal
+M|happy|{大正解}！ 沖縄で咲くのは、おもに\n{カンヒザクラ}。1月ごろに見ごろになるの|だいせいかい！沖縄で咲くのは、おもに、カンヒザクラ。いちがつごろに、見ごろになるの。|Chính xác! Ở Okinawa chủ yếu là anh đào Kanhizakura, đẹp nhất khoảng tháng 1.
+Z|happy|{ちゃんと聞いてた}のだ！\nおべんとう、もう1つ食べていいのだ？|ちゃんと聞いてたのだ！おべんとう、もうひとつ食べていいのだ？|Tớ nghe đàng hoàng mà! Ăn thêm một hộp được không?
+@fx
+@chapter 8|海をわたった、桜|k13|sun
+@music sakura
+@hide
+@bg k13 sun
+N||アメリカの首都、{ワシントン}。\n春になると、川のほとりが、桜でうまります||Thủ đô Washington của Mỹ. Mùa xuân, bờ sông ngập hoa anh đào.
+@fx tag 1912年|東京市から、およそ3000本の桜
+N||{1912年}。{東京}から贈られた、\nおよそ{3000本}の桜です|せんきゅうひゃくじゅうにねん。東京から贈られた、およそ、さんぜんぼんの桜です。|Đó là khoảng 3.000 cây do Tokyo gửi tặng năm 1912.
+N||じつは、最初に贈った木は、\n{病気や虫}のため、だめになってしまいました||Thật ra lô đầu tiên đã hỏng vì sâu bệnh.
+N||それでも、あきらめずに、\n{もう一度}、育てて送ったのです||Nhưng họ không bỏ cuộc, trồng lại và gửi lần nữa.
+@fx
+@bg k15 dust
+N||そのもとになったのは、東京の{荒川}の土手に\n咲いていた、美しい桜並木でした|そのもとになったのは、東京の、あらかわの土手に咲いていた、美しい、桜並木でした。|Gốc của chúng là hàng anh đào tuyệt đẹp bên bờ sông Arakawa ở Tokyo.
+@bg k16 rain
+N||けれど、時は流れます。\n工事や、{戦争}。荒川の桜は、姿を消していきました||Nhưng thời gian trôi. Công trình rồi chiến tranh, anh đào Arakawa dần biến mất.
+@bg k14 sun
+N||そのとき。海の向こうから、\n{苗木}が届きます|そのとき。海の向こうから、なえぎが届きます。|Khi ấy, từ bên kia đại dương, những cây non được gửi tới.
+N||ワシントンで、{生きつづけていた桜}の、\n子どもたちでした||Đó là con cháu của những cây anh đào vẫn sống ở Washington.
+N||贈った桜が、長い時間をこえて、\n{ふるさとに、帰ってきた}のです||Hoa anh đào gửi đi, vượt qua năm tháng dài, đã trở về quê hương.
+@bg k01 sun
+N||桜が咲いているのは、\nたった{1週間}ほど|桜が咲いているのは、たった、いっしゅうかんほど。|Hoa anh đào chỉ nở chừng một tuần.
+N||でも、だれかが植えて、だれかが守って。\n{今年も、咲いてくれました}||Nhưng nhờ ai đó trồng, ai đó gìn giữ, năm nay hoa lại nở.
+@show
+@music spring
+@bg k10 dust
+Z||先生。……花、\n{きれい}なのだ|先生。花、きれいなのだ。|Cô ơi. …Hoa đẹp quá.
+M|happy|ええ。{やっと}、見たわね||Ừ. Cuối cùng em cũng ngắm.
+Z|happy|{おべんとう}が、\nなくなったからなのだ！||Tại hết cơm hộp rồi!
+M|happy|もう。{来年}も、\nいっしょに見ましょうね||Thật là. Sang năm mình lại cùng ngắm nhé.
+Z||みんなの町の{桜の名所}は、どこなのだ？\nコメントで教えてほしいのだ！||Nơi ngắm hoa đẹp ở chỗ bạn là đâu? Bình luận nhé!
+Z|happy|{よい春}を\nなのだー！！|よいはるをなのだー！！|Chúc mùa xuân tốt lành!!
+@end k01 sun

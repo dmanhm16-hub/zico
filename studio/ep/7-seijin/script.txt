@@ -1,0 +1,190 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg b01 sun
+N||{成人の日}。\n大人になったことを、祝う日です|せいじんの日。大人になったことを、祝う日です。|Ngày Thành nhân: ngày chúc mừng việc trở thành người lớn.
+@bg b04 dust
+N||でも、昔は{11歳}で\n大人になった人もいました|でも、昔は、じゅういっさいで、大人になった人もいました。|Nhưng ngày xưa có người đã thành người lớn lúc 11 tuổi.
+@bg b13 star
+N||脳の研究では、大人になるのは\n{32歳}ごろ、という話まであります|脳の研究では、大人になるのは、さんじゅうにさいごろ、という話まであります。|Còn theo một nghiên cứu về não thì phải tầm 32 tuổi.
+@bg b14 dust
+N||そして。{焼け跡}の町で開かれた、\n日本で最初の「成人式」|そして。焼け跡の町で開かれた、日本で最初の、せいじんしき。|Và lễ thành nhân đầu tiên của nước Nhật, giữa thị trấn đổ nát sau chiến tranh.
+@music title
+@title b01 sun
+@music wa_play
+@bg lab2 dust
+Z|happy|先生！ ボク、今日から\n{大人}なのだ！|先生！ボク、今日から、大人なのだ！|Cô ơi! Từ hôm nay tớ là người lớn!
+M|happy|まあ、おめでとう。\nすてきな{お花}ね||Ôi, chúc mừng em. Bông hoa đẹp quá.
+Z|happy|大人だから、{コーヒー}も\nブラックで飲むのだ||Người lớn rồi nên tớ uống cà phê đen luôn.
+Z|sad|……{にがっ}|にがっ。|…Đắng quá.
+M|point|そもそも「大人」って、\n{いつから}なのかしらね？||Mà rốt cuộc “người lớn” là tính từ lúc nào nhỉ?
+Z||{20歳}……あれ、{18歳}？\nあれれ？|はたち。あれ、じゅうはっさい？あれれ？|20 tuổi… Ơ, 18 tuổi? Ơ kìa?
+M||今日は{9つの話}で、\n「大人」の正体を見ていきましょう|今日は、ここのつのハナシで、大人の正体を見ていきましょう。|Hôm nay cùng tìm hiểu “người lớn” là gì qua 9 câu chuyện.
+@chapter 1|昔は、11歳で大人だった|b03|dust
+@music koto
+@bg b03 dust
+M||昔の成人式は、「{元服}」。\n奈良時代から続いたとされる、古い儀式よ|昔のせいじんしきは、げんぷく。奈良時代から続いたとされる、古い儀式よ。|Lễ thành nhân ngày xưa là “genpuku”, nghi lễ cổ được cho là có từ thời Nara.
+@fx cards 元服で、変わるもの|時代や身分によって、違いがあります|0+4.2>髪型;大人の髪に|0+5.4>かぶりもの;大人のしるし|0+6.6>名前;新しい名前に
+M||髪型を変えて、大人の{かぶりもの}をつける。\n{名前}まで、新しくなったの||Đổi kiểu tóc, đội mũ người lớn, và cả tên cũng đổi mới.
+Z|shock|{名前}も！？\nじゃあボクは、なんになるのだ？||Cả tên à!? Vậy tớ thành tên gì?
+M|happy|「{ジンギスカン}」とか？||“Jingisukan” (thịt cừu nướng) chẳng hạn?
+Z|shock|{食べもの}なのだ！！||Đó là món ăn mà!!
+@bg b05 snow
+@fx quiz 戦国武将・伊達政宗。元服したのは何歳？|*11歳|18歳
+M|point|ではクイズ。戦国武将の{伊達政宗}。\n元服したのは、{何歳}だったでしょう？|ではクイズ。戦国武将の、だてまさむね。げんぷくしたのは、なんさいだったでしょう？|Đố nhé: lãnh chúa Date Masamune làm lễ thành nhân lúc mấy tuổi?
+Z||さすがに{18歳}なのだ。\n戦うんだから|さすがに、じゅうはっさいなのだ。戦うんだから。|Chắc phải 18 tuổi. Còn đi đánh trận mà.
+@sfx reveal
+M|happy|答えは、{11歳}。\n今でいえば、小学5年生くらいね|答えは、じゅういっさい。今でいえば、小学ごねんせいくらいね。|Đáp án: 11 tuổi. Ngày nay cỡ học sinh lớp 5.
+Z|shock|{宿題}してる年なのだ！！||Tuổi còn làm bài tập về nhà mà!!
+M||昔は、だいたい{10代の前半から半ば}。\n決まった年齢は、{なかった}のよ|昔は、だいたい、じゅうだいの前半から、なかば。決まった年齢は、なかったのよ。|Ngày xưa thường khoảng đầu đến giữa tuổi teen, không có tuổi cố định.
+@fx
+@chapter 2|20歳を決めたのは、明治時代|b06|dust
+@music train
+@bg b06 dust
+Z||じゃあ、「{20歳}で大人」は、\nだれが決めたのだ？|じゃあ、はたちで大人は、だれが決めたのだ？|Vậy ai quyết định “20 tuổi là người lớn”?
+@fx tag 1876年（明治9年）|「満20歳」で成年に
+M||{明治9年}に、国が決めたの。\nそれまでは、地域や身分で{バラバラ}|明治くねんに、国が決めたの。それまでは、地域や身分で、バラバラ。|Nhà nước quyết định năm Minh Trị thứ 9 (1876). Trước đó mỗi nơi mỗi khác.
+@fx cards なぜ、20歳だった？|理由には、いくつかの説明があります|0+0.6>日本の習慣;15歳くらい|0+2.6>当時の欧米;21〜25歳くらい|1+0.4>あいだの;20歳！
+M||当時の日本では、{15歳}くらいで大人。\nでも{欧米}では、21歳から25歳くらい|当時の日本では、じゅうごさいくらいで大人。でも、おうべいでは、にじゅういっさいから、にじゅうごさいくらい。|Khi đó người Nhật thành người lớn cỡ 15 tuổi, còn phương Tây khoảng 21 đến 25.
+M||そこで、{あいだ}をとるように、\n20歳になった、といわれているわ|そこで、あいだをとるように、はたちになった、といわれているわ。|Nên người ta nói rằng Nhật chọn mức ở giữa, là 20.
+Z||……けっこう、\n{ざっくり}なのだ||…Cũng khá là áng chừng nhỉ.
+@fx
+@fx num 「20歳で大人」が続いた長さ|146|年|1876年 → 2022年|0+1.2
+M||それが、なんと{146年}も続いた。\n変わったのは、つい最近、{2022年}の4月よ|それが、なんと、ひゃくよんじゅうろくねんも続いた。変わったのは、つい最近、にせんにじゅうにねんの、しがつよ。|Vậy mà kéo dài tới 146 năm. Mới đổi gần đây thôi, tháng 4/2022.
+@fx
+@chapter 3|18歳でできること、できないこと|b07|dust
+@music bossa
+@bg b07 dust
+Z|happy|今は{18歳}で大人！\nなんでもできるのだ！|今は、じゅうはっさいで大人！なんでもできるのだ！|Giờ 18 tuổi là người lớn! Làm gì cũng được!
+M|point|それが、{そうでもない}の。\n仕分けしてみましょうか||Không hẳn đâu. Thử phân loại xem nào.
+@fx rank 18歳から、できること|出典：法務省・自治体の資料|0+0.8>スマホやカードの契約|0+2.4>部屋を借りる契約|0+4>10年パスポートの申請
+M||{契約}は、親の同意なしでできる。\nスマホ、カード、部屋。10年パスポートも|契約は、親の同意なしでできる。スマホ、カード、部屋。じゅうねんパスポートも。|Tự ký hợp đồng được: điện thoại, thẻ, thuê nhà. Cả hộ chiếu 10 năm.
+Z|happy|やったのだ！ じゃあさっそく、\n{ビール}で乾杯なのだ！||Yeah! Vậy cụng ly bia luôn!
+@bg b08 dust
+@fx rank 20歳まで、できないこと|出典：法務省・自治体の資料|0+0.6>お酒を飲む|0+1.6>たばこを吸う|0+2.6>競馬などの券を買う
+M|scary|{ダメ}。お酒も、たばこも、競馬も、\n今までどおり{20歳から}よ|ダメ。お酒も、たばこも、競馬も、今までどおり、はたちからよ。|Không được. Rượu, thuốc lá, đua ngựa vẫn phải từ 20 tuổi như cũ.
+Z|sad|大人なのに、{半分だけ}なのだ……|大人なのに、半分だけなのだ。|Người lớn mà mới được một nửa…
+M|point|気をつけてほしいのは、{契約}。\n親が「取り消し」できなくなるの||Điều cần chú ý là hợp đồng: cha mẹ không còn hủy giúp được nữa.
+M||「{かんたんにもうかる}」と言われたら、\nサインの前に、だれかに{相談}してね||Ai bảo “kiếm tiền dễ lắm” thì trước khi ký hãy hỏi ý kiến người khác nhé.
+Z||大人の一歩は、\n{すぐサインしない}ことなのだ||Bước đầu làm người lớn là đừng ký ngay.
+@fx
+@bg b01 sun
+M||だから、式も名前が変わったの。\n多くの町が、20歳を祝う「{二十歳のつどい}」に|だから、式も名前が変わったの。多くの町が、はたちを祝う、はたちのつどいに。|Vì thế tên buổi lễ cũng đổi: nhiều nơi gọi là “Buổi gặp mặt tuổi 20”.
+Z||成人の日なのに、{成人式じゃない}のだ。\nややこしいのだ|せいじんの日なのに、せいじんしきじゃないのだ。ややこしいのだ。|Ngày Thành nhân mà không phải lễ thành nhân. Rối quá.
+@chapter 4|「大人」の年齢、バラバラ問題|t03|dust
+@music train
+@bg h11 sun
+Z||結局、{何歳から}大人なのだ？\nはっきりしてほしいのだ！|結局、なんさいから大人なのだ？はっきりしてほしいのだ！|Rốt cuộc mấy tuổi mới là người lớn? Nói cho rõ đi!
+@fx quiz 電車の「おとな」きっぷ。ふつうは、いつから？|*中学生から|18歳から
+M|point|じゃあ、クイズ。電車の「{おとな}」のきっぷは、\nふつう、いつからでしょう？||Đố nhé: vé tàu “người lớn” thường tính từ khi nào?
+Z||もう学んだのだ。\n{18歳}なのだ！|もう学んだのだ。じゅうはっさいなのだ！|Tớ học rồi. 18 tuổi!
+@sfx reveal
+M|happy|残念。{中学生から}。\n電車では、12歳でもう大人よ|残念。ちゅうがくせいから。電車では、じゅうにさいで、もう大人よ。|Tiếc quá. Từ cấp 2. Trên tàu thì 12 tuổi đã là người lớn.
+Z|shock|{お財布}にだけ、\n大人が早いのだ！！||Chỉ riêng cái ví là thành người lớn sớm!!
+@fx rank 「大人」になれる年齢|ふつう自動車免許は18歳、中型は原則20歳から|0+0.8>12歳ごろ … 電車の大人料金|0+2.4>18歳 … 投票・契約・結婚|0+4>20歳 … お酒・たばこ|0+5.4>25歳 … 衆議院議員に立候補|0+7>30歳 … 参議院議員に立候補
+M||投票は{18歳}。お酒は{20歳}。\n衆議院に立候補できるのは、{25歳}から|投票は、じゅうはっさい。お酒は、はたち。衆議院に立候補できるのは、にじゅうごさいから。|Bầu cử 18, uống rượu 20, còn ứng cử Hạ viện phải từ 25 tuổi.
+M||参議院や、知事なら、{30歳}。\n「大人」には、{階段}があるのね|参議院や、知事なら、さんじゅっさい。大人には、階段があるのね。|Thượng viện hay thống đốc thì 30. “Người lớn” cũng có bậc thang nhỉ.
+Z||ボクは今、{何段目}なのだ？|ボクは今、なんだんめなのだ？|Giờ tớ đang ở bậc mấy?
+M|happy|……{玄関}かしら||…Chắc ở ngoài cửa.
+Z|sad|まだ、\n{入ってもいない}のだ……||Còn chưa bước vào nữa…
+@fx
+@bg b17 sun
+M|point|ところで、20歳を「{はたち}」と読むでしょう？\n変わった読み方だと思わない？|ところで、にじゅっさいを、はたちと読むでしょう？変わった読み方だと思わない？|Mà này, 20 tuổi đọc là “hatachi”. Em có thấy cách đọc lạ không?
+M||昔の言葉で、20は「{はた}」。\n「ひと{つ}、ふた{つ}」の「つ」の仲間が、「{ち}」といわれるわ|昔の言葉で、にじゅうは、はた。ひとつ、ふたつの、つの仲間が、ち、といわれるわ。|Tiếng cổ 20 là “hata”; “chi” được cho là họ hàng của “tsu” trong “hitotsu, futatsu”.
+Z|happy|{大昔の言葉}が、\n誕生日にだけ、のこってるのだ！||Từ cổ xưa chỉ còn sót lại trong ngày sinh nhật!
+@chapter 5|振袖の「そで」は、なぜ長い？|b09|dust
+@music koto
+@bg b02 dust
+Z|happy|成人の日といえば、\n{振袖}！ きれいなのだ！|せいじんの日といえば、ふりそで！きれいなのだ！|Nói tới Ngày Thành nhân là furisode! Đẹp quá!
+@bg b09 dust
+M|point|じゃあ、あの{そで}。\nどうして、あんなに{長い}と思う？||Thế ống tay ấy, em nghĩ vì sao lại dài thế?
+Z||{お年玉}を、\nいっぱい入れるためなのだ！||Để đựng thật nhiều lì xì!
+@bg b10 dust
+M||江戸時代、{踊り}を習う女性が増えて、\n{美しく見せる}ために長くなった、という説があるわ||Thời Edo, nhiều phụ nữ học múa, có thuyết nói tay áo dài ra để múa cho đẹp.
+@fx cards そでで伝える、気持ち|※そういう使い方があった、という一説です|0+1.8>左右にふる;好き！|0+3>前後にふる;ごめんなさい
+M||そして、{そで}で気持ちを伝えた、という話も。\n左右に振ると「{好き}」。前後なら「{嫌い}」||Còn có chuyện dùng tay áo tỏ tình: vẫy ngang là “thích”, vẫy trước sau là “không”.
+Z|shock|{LINE}より、\n早いのだ！|ラインより、早いのだ！|Còn nhanh hơn nhắn LINE!
+M|happy|恋で「{ふる}」「{ふられる}」と言うのも、\nここから来た、という説があるのよ|恋で、ふる、ふられる、と言うのも、ここから来た、という説があるのよ。|Có thuyết nói từ “furu” (từ chối tình cảm) bắt nguồn từ đây.
+Z|sad|ボク、{そで}がないから、\nふることも、ふられることもないのだ|ボク、そでがないから、ふることも、ふられることもないのだ。|Tớ không có tay áo nên chẳng đá ai mà cũng chẳng ai đá.
+@fx
+@chapter 6|世界の「大人になる日」|b12|sun
+@music march
+@bg b12 sun
+@fx quiz バヌアツのペンテコスト島。大人の証は？|*高い所から飛びおりる|サメと泳ぐ
+M|point|世界にも、いろんな儀式があるわ。\n南の島{バヌアツ}では、何をすると思う？||Thế giới cũng có nhiều nghi lễ. Ở đảo quốc Vanuatu, em nghĩ họ làm gì?
+Z||{サメ}と泳ぐ！\nかっこいいのだ！||Bơi với cá mập! Ngầu quá!
+@sfx reveal
+M|happy|正解は、木のやぐらから{飛びおりる}。\n足首に、植物の{ツル}を巻いてね||Đáp án: nhảy từ tháp gỗ xuống, cổ chân buộc dây leo.
+Z|shock|それ、{バンジー}\nなのだ！！||Đó là bungee mà!!
+M||そう。{バンジージャンプ}の、\nもとになったといわれる儀式よ||Đúng. Được cho là nguồn gốc của bungee.
+M||もともとは、{山いも}の豊作を願うお祭り。\n勇気を見せて、一人前と認められるの||Vốn là lễ cầu được mùa khoai. Ai thể hiện lòng dũng cảm sẽ được công nhận trưởng thành.
+Z|sad|ボク、{コーヒー}で\nかんべんしてほしいのだ|ボク、コーヒーで、かんべんしてほしいのだ。|Cho tớ uống cà phê thay được không.
+@fx
+@chapter 7|脳が大人になるのは、32歳？|b13|star
+@music wonder
+@bg b13 star
+M|point|じゃあ、{脳}で見たら、\n大人になるのはいつかしら？||Vậy xét theo não thì bao giờ mới là người lớn?
+@fx num ケンブリッジ大学などの研究|32|歳ごろ|出典：Mousley et al., Nature Communications, 2025|1+2.6
+M||2025年、{0歳から90歳}までの、\nおよそ4000人の脳を調べた研究が出たの|にせんにじゅうごねん、ゼロさいから、きゅうじゅっさいまでの、およそよんせんにんの、脳を調べた研究が出たの。|Năm 2025 có nghiên cứu xem xét não của khoảng 4.000 người từ 0 đến 90 tuổi.
+M||脳のつながり方が、{大人の型}に落ち着くのは、\n平均すると、{32歳}ごろだったそうよ|脳のつながり方が、大人の型に落ち着くのは、平均すると、さんじゅうにさいごろだったそうよ。|Cách kết nối trong não chuyển sang kiểu người lớn trung bình vào khoảng 32 tuổi.
+Z|shock|{20歳}でも、\n{18歳}でもなかったのだ！|はたちでも、じゅうはっさいでもなかったのだ！|Không phải 20 mà cũng chẳng phải 18!
+@fx cards 脳の「曲がり角」|平均の年齢です。人によって違います|0+0.4>9歳;子ども時代の終わり|0+1.8>32歳;大人の型へ|0+3.2>66歳;ゆるやかな変化|0+4.4>83歳;さらに変化
+M||節目は、{9歳、32歳、66歳、83歳}。\n一生のうちに、4回あるんですって|節目は、きゅうさい、さんじゅうにさい、ろくじゅうろくさい、はちじゅうさんさい。一生のうちに、よんかいあるんですって。|Các mốc là 9, 32, 66 và 83 tuổi. Cả đời có 4 lần.
+M||もちろん、{平均}の話。32歳までは\n子ども、という意味ではないわ|もちろん、平均の話。さんじゅうにさいまでは子ども、という意味ではないわ。|Dĩ nhiên là trung bình thôi, không có nghĩa dưới 32 là trẻ con.
+Z|happy|つまり、20歳で{完成}してなくても、\n{大丈夫}なのだ！|つまり、はたちで完成してなくても、大丈夫なのだ！|Tức là 20 tuổi chưa “hoàn thiện” cũng không sao!
+M|happy|ええ。{のびしろ}が、\nあるということね||Ừ. Nghĩa là vẫn còn chỗ để lớn.
+@fx
+@chapter 8|1分で、○×クイズ！|b12|dust
+@music train
+@bg b12 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+Z|happy|{全問正解}してやるのだ！|ぜんもんせいかいしてやるのだ！|Tớ sẽ đúng hết cho xem!
+@bg b12 dust
+@fx quiz 夏に「成人式」をする町がある|*○|×
+M|point|第1問。成人の日は冬なのに、\n{夏}に式をする町がある|だいいちもん。せいじんの日は冬なのに、夏に式をする町がある。まるか、ばつか。|Câu 1: tuy là lễ mùa đông nhưng có nơi tổ chức vào mùa hè.
+Z||夏休みの宿題なのだ？ {×}！|夏休みの宿題なのだ？ばつ！|Bài tập hè à? Sai!
+@sfx reveal
+M|happy|{○}。雪の多い地域などでは、みんなが帰ってくる\n{お盆}に、合わせることがあるの|まる。雪の多い地域などでは、みんなが帰ってくる、お盆に、合わせることがあるの。|Đúng. Vùng nhiều tuyết có nơi tổ chức dịp Obon khi mọi người về quê.
+@bg b09 dust
+@fx quiz 韓国にも「成年の日」がある|*○|×
+M|point|第2問。おとなりの{韓国}にも、\n「成年の日」がある|だいにもん。おとなりの韓国にも、せいねんの日がある。まるか、ばつか。|Câu 2: Hàn Quốc cũng có “Ngày trưởng thành”.
+Z|happy|これは{○}！\nなんとなくなのだ！|これは、まる！なんとなくなのだ！|Cái này đúng! Đoán bừa thôi!
+@sfx reveal
+M|happy|{正解}！ 5月の第3月曜日。\n{バラの花}や{香水}を贈ったりするそうよ|正解！ごがつの、だいさん月曜日。バラの花や、香水を贈ったりするそうよ。|Chính xác! Thứ Hai thứ ba của tháng 5, người ta tặng hoa hồng, nước hoa.
+@fx
+@chapter 9|焼け跡の、成人式|b14|dust
+@music hotaru
+@hide
+@bg b14 dust
+N||{1946年}、秋。\n戦争が終わって、1年あまり|せんきゅうひゃくよんじゅうろくねん、秋。戦争が終わって、いちねんあまり。|Mùa thu 1946, hơn một năm sau chiến tranh.
+N||食べるものも、着るものもない。\n若者たちは、{希望}をなくしていました||Không đủ ăn, không đủ mặc. Thanh niên mất hết hy vọng.
+@bg b15 dust
+@fx tag 1946年11月|埼玉県 蕨町（いまの蕨市）
+N||埼玉県の、小さな町、{蕨}。\n町の青年団が、立ち上がります|さいたまけんの、小さな町、わらび。町の、せいねんだんが、立ち上がります。|Ở thị trấn nhỏ Warabi, tỉnh Saitama, đoàn thanh niên đứng lên.
+N||「次の時代をつくる若者たちに、\n{明るい希望}を持ってほしい」||“Mong những người trẻ xây dựng thời đại mới có được hy vọng tươi sáng.”
+N||3日間の「{青年祭}」。\nその幕開けに開かれたのが、「{成年式}」でした|みっかかんの、せいねんさい。その幕開けに開かれたのが、せいねんしきでした。|“Lễ hội thanh niên” ba ngày, mở màn bằng “Lễ thành niên”.
+@fx
+@bg b16 dust
+N||{ごちそう}も、{晴れ着}も、\nきっと、十分にはなかったでしょう||Chắc hẳn chẳng có đủ cỗ bàn hay áo đẹp.
+N||それでも、だれかが\n「{おめでとう}」と言ってくれた||Dù vậy vẫn có người nói với họ: “Chúc mừng”.
+@bg b01 sun
+@fx tag 1949年1月15日|はじめての「成人の日」
+N||この動きは全国に広がり、2年後の{1948年}、\n「{成人の日}」が法律で決まります|この動きは全国に広がり、にねんごの、せんきゅうひゃくよんじゅうはちねん、せいじんの日が、法律で決まります。|Phong trào lan khắp nước, hai năm sau, 1948, luật quy định “Ngày Thành nhân”.
+N||蕨市では、今も「成人式」ではなく、\n{「成年式」}と呼んでいます|わらびしでは、今も、せいじんしきではなく、せいねんしきと呼んでいます。|Thành phố Warabi đến nay vẫn gọi là “Lễ thành niên”.
+@fx
+@fx bars その年に大人になった人|万人|出典：総務省統計局（1970年は20歳、2026年は18歳）|0+1>1970年;246;246万人|0+3.2>2026年;109;109万人
+N||いちばん多かった1970年は、{246万人}。\n2026年は、{109万人}でした|いちばん多かった、せんきゅうひゃくななじゅうねんは、にひゃくよんじゅうろくまんにん。にせんにじゅうろくねんは、ひゃくきゅうまんにんでした。|Năm nhiều nhất là 1970 với 2,46 triệu người. Năm 2026 là 1,09 triệu.
+N||数は、減りました。\nでも、伝えたいことは、{あの日と同じ}です||Số người đã giảm. Nhưng điều muốn nhắn gửi vẫn như ngày ấy.
+@fx
+@bg b17 sun
+N||完璧じゃなくて、いい。\n{迷っていて}も、いい||Không cần hoàn hảo. Đang loay hoay cũng không sao.
+N||ここまで{生きてきてくれて}、\nおめでとう||Chúc mừng vì bạn đã sống được đến hôm nay.
+@show
+@bg lab2 dust
+Z||先生。先生は、いつ\n{大人}になったのだ？||Cô ơi, cô thành người lớn từ khi nào?
+M|happy|そうねえ。……{まだ、途中}かしら||Để xem… Chắc vẫn đang trên đường.
+Z|shock|{先生も}なのだ！？||Cả cô cũng vậy à!?
+M|happy|コーヒーに、{お砂糖}を3つ入れてるもの|コーヒーに、お砂糖を、みっつ入れてるもの。|Cô vẫn bỏ ba viên đường vào cà phê mà.
+@music wa_play
+Z||みんなが「{大人になったなあ}」と思った瞬間、\nコメントで教えてほしいのだ！||Khoảnh khắc nào bạn thấy “mình lớn rồi”? Kể ở bình luận nhé!
+Z|happy|新成人のみんな、\n{おめでとう}なのだー！！|しんせいじんのみんな、おめでとうなのだー！！|Chúc mừng tất cả các bạn mới trưởng thành!!
+@end b17 sun

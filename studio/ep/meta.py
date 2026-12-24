@@ -1,4 +1,4 @@
-import json
+import json,os
 M={
 '1-oshogatsu':dict(acc='kagami',music='オリジナル',end='今年も、よろしくお願いします！',title=dict(top='初詣も、お年玉も、おせちも。',l1='お正月の、',l2='本当の話',c='#ff4458'),
  thumb=dict(bg='s03',shade='70,6,20',top='1000年の伝統…じゃない!?',lines=[['初詣は',350,230,'#ffffff'],['鉄道会社が',610,218,'#ffd84a'],['広めた!?',880,270,'#ff3348']],mood='shock')),
@@ -10,5 +10,8 @@ M={
  thumb=dict(bg='m17',shade='80,30,4',top='意志が弱いから…じゃない！',lines=[['三日坊主',360,300,'#ffffff'],['10回で',630,240,'#ffd84a'],['勝てる！',890,280,'#ff5a2a']],mood='happy')),
 '5-neko':dict(acc='cat',music='「ねこふんじゃった」（作者不詳）を編曲 ほかオリジナル',end='今夜、ゆっくりまばたきを',title=dict(top='名前も、足音も、あなたのことも。',l1='ネコは、',l2='ぜんぶ知っている',c='#ff8a1e',glow='#ffab4a'),
  thumb=dict(bg='n02',tf=[-1.5,1.5,2330,-290],cx=1740,cs=.36,w=1090,shade='50,24,4',top='78匹で調べた結果…',lines=[['ネコは名前を',350,210,'#ffffff'],['わかってて',610,250,'#ffd84a'],['無視してた',880,250,'#ff4458']],mood='shock')),
+'6-omisoka':dict(acc='soba',music='ベートーヴェン「歓喜の歌」（1824）を編曲 ほかオリジナル',end='よいお年を！',title=dict(top='借金取りも、紅白も、第九も。',l1='大みそかの、',l2='本当の話',c='#ff4458',glow='#ffb84a'),
+ thumb=dict(bg='o06',shade='8,8,50',top='今夜は、早く寝ないで…',lines=[['大みそか',360,300,'#ffffff'],['寝たら',630,240,'#ffd84a'],['白髪!?',890,290,'#ff3348']],mood='shock')),
 }
-for k,v in M.items():json.dump(v,open(k+'/meta.json','w'),ensure_ascii=False,indent=1)
+for k,v in M.items():
+  if os.path.isdir(k):json.dump(v,open(k+'/meta.json','w'),ensure_ascii=False,indent=1)

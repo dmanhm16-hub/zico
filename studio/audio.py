@@ -1,7 +1,7 @@
 """[chạy trong thư mục tập] Soạn nhạc bằng code -> FluidSynth (nhạc cụ thật, FluidR3 GM) + hiệu ứng, trộn với giọng -> build/mix.wav"""
 import json,os,random,subprocess,wave,numpy as np,mido
 from concurrent.futures import ThreadPoolExecutor
-EPN=os.path.basename(os.getcwd());SHIFT={'1':0,'2':0,'3':-3,'4':2,'5':0}.get(EPN[0],0);SR=48000;SF='/usr/share/sounds/sf2/FluidR3_GM.sf2';os.makedirs('build/mid',exist_ok=True)
+EPN=os.path.basename(os.getcwd());NO=int(EPN.split('-')[0]);SHIFT={1:0,2:0,3:-3,4:2,5:0}.get(NO,[0,-2,2,-1,1][NO%5]);SEED=0 if NO<6 else NO*100 # mỗi tập một giai điệu riêng;SR=48000;SF='/usr/share/sounds/sf2/FluidR3_GM.sf2';os.makedirs('build/mid',exist_ok=True)
 TL=json.load(open('build/timeline.json'));DUR=TL['dur'];N=int(DUR*SR)
 class Song:
     def __init__(s,bpm):s.bpm=bpm;s.ev=[];s.ch={}
@@ -22,7 +22,7 @@ MAJ=[0,2,4,5,7,9,11]
 def chord(root,q):return[root+i for i in{'M':(0,4,7),'m':(0,3,7),'M7':(0,4,7,11),'m7':(0,3,7,10),'7':(0,4,7,10),'9':(0,4,10,14),'m9':(0,3,10,14),'d':(0,3,6,9),'s':(0,5,7)}[q]]
 def motif(s,ch,prog,bars,oct,v,dens,seed,bpb=4,dur=.9):
     """giai điệu: lặp mô-típ 2 ô nhịp, bám nốt hợp âm ở phách mạnh"""
-    r=random.Random(seed);rh=[[x*.5 for x in range(bpb*2)if r.random()<(dens if x%2 else dens+.35)]for _ in range(2)];last=oct+4
+    r=random.Random(seed+SEED);rh=[[x*.5 for x in range(bpb*2)if r.random()<(dens if x%2 else dens+.35)]for _ in range(2)];last=oct+4
     for b in range(bars):
         if b%8==7:continue
         c=chord(*prog[b%len(prog)]);pool=sorted({oct+(x-oct)%12+k for x in c for k in(0,12)})
@@ -83,7 +83,7 @@ def tender():
             for p in c:s.n(1,p+12,t,4,min(66,38+b*3))
             s.n(2,c[0],t,4,54)
     motif(s,0,P,24,72,66,.1,6);motif(s,3,P,24,84,40,.03,2);return s
-CH_={'C':(48,'M'),'F':(53,'M'),'G':(55,'7'),'a':(57,'m'),'d':(50,'m'),'E':(52,'M'),'B':(47,'7')}
+CH_={'C':(48,'M'),'F':(53,'M'),'G':(55,'7'),'a':(57,'m'),'d':(50,'m'),'E':(52,'M'),'e':(52,'m'),'B':(47,'7')}
 CK1="G, | C B,:.5 C:.5 | D C:.5 D:.5 | E F:.5 E:.5 | A, D:.5 D:.5 | C C:.5 C:.5 | B, A,:.5 B,:.5 | C:3 | "        # 'My Grandfather's Clock' (H. C. Work, 1876)
 CK2="C:.5 E:.5 | G E:.5 D:.5 | C B,:.5 C:.5 | D:.5 C:.5 B,:.5 A,:.5 | G, C:.5 E:.5 | G E:.5 D:.5 | C B,:.5 C:.5 | D:3 | "
 CKC1='C G C F C G C C'.split();CKC2='C C G G C C G G'.split()
@@ -98,7 +98,7 @@ def sing(s,ch,t,base,v,off=0,ac=3,leg=.95):
     return b-off
 def scale(s,ch,sc,bars,oct,v,dens,seed,bpb=4,dur=.9,step=.5):
     """giai điệu ngũ cung: đi bước ngắn trong thang âm sc, câu 4 ô nhịp, ô cuối nghỉ"""
-    r=random.Random(seed);N=[oct+12*o+x for o in(0,1)for x in sc];n=int(bpb/step);rh=[[i for i in range(n)if r.random()<dens+(.4 if i%2==0 else 0)]for _ in range(3)];i=len(sc)
+    r=random.Random(seed+SEED);N=[oct+12*o+x for o in(0,1)for x in sc];n=int(bpb/step);rh=[[i for i in range(n)if r.random()<dens+(.4 if i%2==0 else 0)]for _ in range(3)];i=len(sc)
     ph=[]
     for b in range(bars):
         R=rh[[0,1,0,2][b%4]]
@@ -230,8 +230,35 @@ def neko():
                 if b%4!=3 and r1.random()<.75:s.n(3,r1.choice(c)+12*(c[0]<62),o+b*4+x,.5,58)
         o+=32
     return s
+# ---- giai điệu hết bản quyền dùng làm nhạc chủ đề: (bpm, số phách/ô, giai điệu, hợp âm mỗi ô, nhạc cụ)
+THEMES={
+ 'daiku':(112,4,"E E F G | G F E D | C C D E | E:1.5 D:.5 D:2 | E E F G | G F E D | C C D E | D:1.5 C:.5 C:2 | D D E C | D E:.5 F:.5 E C | D E:.5 F:.5 E D | C D G,:2 | E E F G | G F E D | C C D E | D:1.5 C:.5 C:2",'C G a G C G a C G C G G C G a C',(48,71,46)),   # Beethoven, op. 125 (1824)
+ 'hotaru':(84,4,"R:3 G, | C:1.5 C:.5 C E | D:1.5 C:.5 D E | C:1.5 C:.5 E G | A:3 A | G:1.5 E:.5 E C | D:1.5 C:.5 D E | C:1.5 A,:.5 A, G, | C:3 A | G:1.5 E:.5 E C | D:1.5 C:.5 D A | G:1.5 E:.5 E G | A:3 C' | G:1.5 E:.5 E C | D:1.5 C:.5 D E | C:1.5 A,:.5 A, G, | C:4",'C C G C F C G F C C G C F C G F C',(73,68,46)),  # dân ca Scotland
+ 'sakura':(76,4,"A A B:2 | A A B:2 | A B C' B | A B:.5 A:.5 F:2 | E C E F | E E:.5 C:.5 B,:2 | A B C' B | A B:.5 A:.5 F:2 | E C E F | E E:.5 C:.5 B,:2 | A A B:2 | A A B:2 | E F B:.5 A:.5 F | E:4",'a a a d a e a d a e a a d e',(107,77,46)),   # dân ca Nhật, thời Edo
+ 'spring':(108,4,"R:3 C | E E E D:.5 C:.5 | G:3 G:.5 F:.5 | E E E D:.5 C:.5 | G:3 G:.5 F:.5 | E F:.5 G:.5 F E | D:3 C | E E E D:.5 C:.5 | G:3 G:.5 F:.5 | E E E D:.5 C:.5 | G:3 G:.5 F:.5 | E F:.5 G:.5 F E | D:4",'C C C C C C G C C C C C G',(40,73,6)),   # Vivaldi, op. 8-1 (1725)
+ 'furusato':(80,3,"C C C | D:1.5 E:.5 D | E E F | G:3 | F G A | E:1.5 F:.5 E | D D B, | C:3",'C G C G F C G C',(73,71,46)),   # 岡野貞一 (1914, †1941)
+ 'kojo':(66,4,"E E A B | C' B A:2 | F F E D | E:4 | E E A B | C' B A:2 | F D E E | A,:4",'a a d a a a d a',(77,42,107)),   # 滝廉太郎 (1901)
+ 'cave':(126,4,"A,:.5 B,:.5 C:.5 D:.5 E:.5 C:.5 E | D#:.5 B,:.5 D# D:.5 A#,:.5 D | A,:.5 B,:.5 C:.5 D:.5 E:.5 C:.5 E:.5 A:.5 | G:.5 E:.5 C:.5 E:.5 G:2",'a e a C',(45,70,11)),   # Grieg, op. 23 (1875)
+ 'galop':(144,4,"C:2 D:.5 F:.5 E:.5 D:.5 | G G G:.5 A:.5 E:.5 F:.5 | D D D:.5 F:.5 E:.5 D:.5 | C:.5 C':.5 B:.5 A:.5 G:.5 F:.5 E:.5 D:.5 | C:2 D:.5 F:.5 E:.5 D:.5 | G G G:.5 A:.5 E:.5 F:.5 | D D D:.5 F:.5 E:.5 D:.5 | C:.5 G:.5 D:.5 E:.5 C:2",'C C G C C C G C',(56,72,24)),   # Offenbach (1858)
+}
+def themed(k):
+    def f():
+        bpm,bpb,T,ch,(i1,i2,arp)=THEMES[k];s=Song(bpm);s.inst(0,i1,100,56,90);s.inst(1,i2,88,74,90);s.inst(2,48,70,64,100);s.inst(3,arp,88,84,90);s.inst(4,42,76,50,90);o=0;ch=ch.split()
+        for r in range(4):
+            sing(s,0 if r%2==0 else 1,T,72 if r%2==0 else 60,66,o,bpb,1.02)
+            if r==3:sing(s,0,T,72,48,o,bpb,1.02)
+            for b,c in enumerate(ch):
+                c=chord(*CH_[c]);t=o+b*bpb
+                for p in c[:3]:s.n(2,p+12,t,bpb,34+r*5)
+                s.n(4,c[0]-(12 if c[0]>50 else 0),t,bpb*.95,50)
+                a=[c[0],c[1],c[2],c[0]+12,c[2],c[1]]
+                for i in range(bpb*2):s.n(3,a[i%6]+12,t+i*.5,1.2,38 if r else 46)
+            o+=len(ch)*bpb
+        return s
+    return f
 G=dict(mystery=mystery,title=title,tension=tension,wonder=wonder,tender=tender,wa_open=wa_open,wa_play=wa_play,koto=koto,train=train,clock=clock,bossa=bossa,lullaby=lullaby,march=march,morning=morning,neko=neko)
 GAIN=dict(mystery=.85,title=1.5,tension=.85,wonder=.95,tender=1.05,wa_open=1.,wa_play=.8,koto=.9,train=.72,clock=.78,bossa=.78,lullaby=.9,march=.74,morning=1.,neko=.76)
+for k in THEMES:G[k]=themed(k);GAIN[k]=.9
 def load(k):
     random.seed(k);G[k]().save(k);w=wave.open(f'build/mid/{k}.wav');a=np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,2).astype(np.float32)/32768
     return a/np.sqrt((a**2).mean())*.07

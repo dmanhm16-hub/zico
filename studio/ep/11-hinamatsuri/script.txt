@@ -1,0 +1,172 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg p01 dust
+N||3月3日、{ひな祭り}|さんがつみっか、ひな祭り。|Ngày 3 tháng 3, lễ búp bê Hina.
+@bg p02 dust
+N||みんなが歌う、あの歌には、\n{2つの間違い}があります|みんなが歌う、あの歌には、ふたつの間違いがあります。|Bài hát ai cũng thuộc có hai chỗ sai.
+@bg p05 dust
+N||人形は、もともと\n{川に流すもの}でした||Búp bê vốn là thứ để thả trôi sông.
+@bg p03 dust
+N||そして、三人官女の{真ん中の人}には、\n{秘密}があります|そして、さんにんかんじょの、真ん中の人には、ひみつがあります。|Và người đứng giữa ba nàng hầu có một bí mật.
+@bg p12 dust
+N||最後は、海をわたってきた、\n{1万2739体}の人形の話|最後は、海をわたってきた、いちまんにせん、ななひゃくさんじゅうきゅうたいの人形の話。|Cuối cùng là chuyện 12.739 con búp bê vượt biển.
+@music title
+@title p01 dust
+@music sakura
+@bg lab2 dust
+Z|happy|先生！ 見て見て、\nボクが{おひなさま}なのだ！||Cô ơi! Nhìn này, tớ là Ohina-sama!
+M|happy|あら、よく似合うわね。\nじゃあ、わたしは？||Ôi, hợp lắm. Vậy cô là ai?
+Z||先生は……{五人ばやし}の、\n{太鼓}なのだ|先生は、ごにんばやしの、たいこなのだ。|Cô là… cái trống của ban nhạc năm người.
+M||……{人}ですら、ないのね|人ですら、ないのね。|…Còn không phải là người cơ à.
+M|point|ところで、その「おひなさま」。\n{だれのこと}か、知ってる？||Mà “Ohina-sama” là chỉ ai, em biết không?
+Z||{女の人の人形}なのだ！\n歌にも、そう書いてあるのだ！||Búp bê nữ! Trong bài hát cũng nói vậy mà!
+M|happy|ふふ。そこからね。\n今日は、{8つの話}よ|ふふ。そこからね。今日は、やっつのハナシよ。|Hihi, bắt đầu từ đó nhé. Hôm nay có 8 câu chuyện.
+@chapter 1|あの歌の、2つの間違い|p02|dust
+@music wa_play
+@bg p02 dust
+M||だれもが知っている「{うれしいひなまつり}」。\n1936年ごろに作られた童謡よ|だれもが知っている、うれしいひなまつり。せんきゅうひゃくさんじゅうろくねんごろに作られた童謡よ。|Bài “Ureshii Hinamatsuri” ai cũng biết ra đời khoảng năm 1936.
+@fx quiz 「おひなさま」。もともとは、だれのこと？|女の人形だけ|男女ふたりとも
+M|point|クイズ。「おひなさま」って、\nもともと、{だれのこと}？||Đố nhé: “Ohina-sama” vốn chỉ ai?
+Z||だから、{女の人}！||Thì đã bảo là người nữ!
+@sfx reveal
+M|happy|正解は、{ふたりとも}。\n男びなと女びなで、セットなの|正解は、ふたりとも。おびなと、めびなで、セットなの。|Đáp án: cả hai. Nam và nữ là một cặp.
+M||「{お内裏さま}」も、同じ。\n{宮中の人}、つまり、ふたりのことよ|おだいりさまも、同じ。きゅうちゅうの人、つまり、ふたりのことよ。|“Odairi-sama” cũng thế: người trong cung, tức cả hai.
+@fx cards 歌と、本当の呼び方|歌の影響で、今の呼び方も広く使われています|0+0.4>男びな;向かって左が多い|0+1.6>女びな;向かって右が多い|1+0.4>ふたりで;おひなさま！
+Z|shock|じゃあ、「ふたりならんで」で、\n{4人}になっちゃうのだ！？|じゃあ、ふたりならんで、で、よにんになっちゃうのだ！？|Vậy hát “hai người ngồi cạnh nhau” là thành 4 người à!?
+M||もうひとつは、「{赤いお顔}」の人。\n歌では{右大臣}だけど……|もうひとつは、赤いお顔の人。歌では、うだいじん、だけど。|Chỗ sai nữa là người “mặt đỏ”. Bài hát gọi là Hữu đại thần…
+M|happy|お酒で赤いのは、おじいさんのほう。\n位が上の、{左大臣}といわれるの|お酒で赤いのは、おじいさんのほう。くらいが上の、さだいじん、といわれるの。|Người đỏ mặt vì rượu là ông già, được cho là Tả đại thần, chức cao hơn.
+@fx
+Z||{作った人}は、\n気づいてたのだ？||Người viết có biết không?
+M||{気にしていた}、という話も伝わっているわ。\nでも、みんなに愛されて、そのまま残った||Có chuyện kể là ông áy náy. Nhưng ai cũng yêu nên bài hát giữ nguyên.
+Z|happy|{間違い}ごと、\n愛されたのだ！||Được yêu luôn cả chỗ sai!
+@chapter 2|人形は、流すものだった|p05|dust
+@music koto
+@bg p04 dust
+M||もとは中国から来た、「{上巳}」の節句。\n{水辺で身を清める}日だったの|もとは中国から来た、じょうし、の節句。水辺で、身を清める日だったの。|Gốc là tiết Thượng Tị từ Trung Quốc: ngày thanh tẩy bên bờ nước.
+@bg p05 dust
+M||日本では、紙やわらで{人形}を作り、\n体をなでて、{悪いもの}をうつした|日本では、紙や、わらで、ひとがたを作り、体をなでて、悪いものを、うつした。|Ở Nhật người ta làm hình nhân bằng giấy hay rơm, xoa lên mình để truyền điều xấu sang.
+M||それを、{川に流す}。\n「{流しびな}」として、今も残る町があるわ|それを、川に流す。流しびなとして、今も残る町があるわ。|Rồi thả trôi sông. Tục “nagashi-bina” nay vẫn còn ở một số nơi.
+Z|sad|人形さん、ボクたちの{かわりに}\n行ってくれるのだ……||Búp bê ra đi thay cho chúng mình…
+@fx cards ひな祭りが、できるまで|成り立ちには、さまざまな説があります|0+0.8>流しびな;厄をうつして流す|0+2.4>ひいな遊び;お姫さまの人形遊び|0+4>ひな人形;江戸時代に、豪華に！
+M||それが、平安時代のお姫さまの{人形遊び}と、\nだんだん、ひとつになったといわれるの||Tục này dần hòa với trò chơi búp bê của các tiểu thư thời Heian.
+M||江戸時代には、人形がどんどん{豪華}に。\nもう……{流せない}わよね||Đến thời Edo, búp bê ngày càng lộng lẫy, thế thì… thả trôi sao nổi.
+Z|shock|{お値段}的に、\n無理なのだ！！||Xét về giá tiền thì không thể nào!!
+@fx
+@chapter 3|右と左、どっちが正しい？|p03|dust
+@music sakura
+@bg p03 dust
+@fx cards 向かって左にすわるのは？|どちらの並べ方も、正しい飾り方です|0+1.4>関東など;左が男びな|0+3>京都など;左が女びな
+M|point|おふたりの{左右}、{京都と東京で逆}なの。\n気づいてた？||Vị trí trái phải của hai người ở Kyoto và Tokyo ngược nhau, em biết không?
+Z||{けんか}した日と、\n仲直りした日のちがい？||Là ngày cãi nhau với ngày làm lành à?
+M|happy|ちがうわ。昔の日本では、本人から見て\n{左のほうが上}。だから、男びなは向かって右|ちがうわ。昔の日本では、本人から見て、左のほうが上。だから、おびなは、向かって右。|Không. Người Nhật xưa coi bên trái (của chính mình) là cao hơn, nên búp bê nam ở bên phải nhìn từ ngoài.
+M||ところが明治から後、{西洋の並び方}が入ってきた。\n{大正天皇}のころに、逆の並びが広まったそうよ|ところが、明治からあと、西洋の並び方が入ってきた。たいしょうてんのうのころに、逆の並びが広まったそうよ。|Nhưng từ sau thời Minh Trị, cách xếp kiểu Tây du nhập, và khoảng thời Taishō thì kiểu ngược lại phổ biến.
+M||京都は、{昔のまま}。\nどちらも、正しいのよ||Kyoto giữ kiểu xưa. Cả hai đều đúng.
+Z|happy|じゃあ、ボクは\n{真ん中}にすわるのだ！||Vậy tớ ngồi giữa!
+M||……{いちばん}、\nややこしいわ||…Thế mới là rắc rối nhất.
+@fx
+@chapter 4|三人官女の、ひみつ|p06|dust
+@music mystery
+@bg p06 dust
+M|point|2段目の、{三人官女}。\n真ん中の人の顔を、{よーく}見てみて|にだんめの、さんにんかんじょ。真ん中の人の顔を、よーく、見てみて。|Ba nàng hầu ở bậc hai. Nhìn thật kỹ gương mặt người ở giữa nhé.
+Z||……あれ？\n{まゆ毛}がないのだ|あれ？まゆげがないのだ。|…Ơ? Không có lông mày.
+@fx cards 真ん中の官女だけ……|人形によって、ちがいもあります|0+0.6>まゆがない;そり落としている|0+2>お歯黒;歯を黒くそめている|1+0.6>つまり？;結婚している人
+M||歯も、{黒い}でしょう？\nこれが「{お歯黒}」。昔の、おとなのしるし|歯も、黒いでしょう？これが、おはぐろ。昔の、おとなのしるし。|Răng cũng đen đúng không? Đó là “ohaguro”, dấu hiệu người trưởng thành thời xưa.
+M|happy|つまり、真ん中の人だけ、{結婚している}の。\nリーダー役の、{先輩}ね||Tức chỉ người ở giữa là đã có chồng, vai đàn chị trưởng nhóm.
+Z|happy|人形に、\n{設定}があるのだ！！|人形に、せっていがあるのだ！！|Búp bê mà cũng có “thiết lập nhân vật”!!
+@fx
+@bg p07 dust
+M||下の段には、{3人の家来}もいるわ。\nよくある顔は、{怒り顔、泣き顔、笑い顔}|下の段には、さんにんの家来もいるわ。よくある顔は、おこりがお、なきがお、わらいがお。|Bậc dưới còn có ba người hầu, thường là mặt giận, mặt khóc và mặt cười.
+Z||{お酒の席}\nみたいなのだ||Cứ như bàn nhậu.
+M|happy|ふふ、その通り。\n「{三人上戸}」とも呼ばれるのよ|ふふ、その通り。さんにんじょうごとも、呼ばれるのよ。|Hihi, chuẩn. Họ còn được gọi là “ba kẻ say”.
+@chapter 5|ひなあられの、東と西|p08|dust
+@music bossa
+@bg p08 dust
+@fx cards ひなあられ、どんな味？|家庭やお店によって違います|0+1.8>関東;お米の粒・甘い|0+3.4>関西;まるい形・しょうゆや塩味
+M||お菓子にも、東と西があるの。\n関東は{甘くて小さい}。関西は{丸くて、しょっぱい}||Bánh kẹo cũng chia đông tây: Kantō ngọt và nhỏ, Kansai tròn và mặn.
+Z|happy|交互に食べたら、\n{止まらない}のだ！||Ăn xen kẽ thì không dừng được!
+@fx
+@bg p09 steam
+M||{はまぐり}のお吸いものも、ごちそうね。\n2枚の貝がらは、{元のペア}としか合わない|はまぐりの、おすいものも、ごちそうね。にまいの貝がらは、元のペアとしか、合わない。|Canh ngao cũng là món tiệc. Hai mảnh vỏ chỉ khớp với đúng cặp của nó.
+M||だから、「{ぴったりの相手}と出会えますように」\nという願いがこめられているの||Nên gửi gắm lời ước “mong gặp được người vừa khít với mình”.
+Z||……ボクの{くつした}も、\n元のペアが見つからないのだ|ボクの、くつしたも、元のペアが、見つからないのだ。|…Tất của tớ cũng chưa tìm được chiếc cùng đôi.
+@chapter 6|しまい忘れると、結婚できない？|p10|sun
+@music train
+@bg p10 sun
+Z|shock|先生、大変なのだ！\n早く{しまわない}と、結婚できなくなるのだ！||Cô ơi nguy rồi! Không cất sớm là ế đấy!
+@fx tag 「しまい遅れると婚期が遅れる」|科学的な根拠はありません
+M|happy|だいじょうぶ。\nあれには、{根拠がない}のよ||Không sao. Chuyện đó không có căn cứ.
+M||「{片づけを、ちゃんとしましょう}」という、\nしつけの意味だった、という説があるわ||Có thuyết nói đó chỉ là cách dạy con “dọn dẹp cho đàng hoàng”.
+M|point|それより、大事なのは{天気}。\n{よく晴れて、乾いた日}に、しまってあげて||Quan trọng hơn là thời tiết: hãy cất vào ngày nắng ráo.
+M||しめった日にしまうと、\n{カビ}や{虫}の原因になるから||Cất ngày ẩm dễ bị mốc hay mọt.
+Z||人形にとっては、\n{結婚より、カビ}なのだ||Với búp bê thì mốc đáng sợ hơn ế.
+@fx
+@bg p11 sun
+M||それに、昔の暦の3月3日は、今の{4月ごろ}。\n{桃の花}が咲く季節だったのよ|それに、昔の暦のさんがつみっかは、今の、しがつごろ。桃の花が咲く季節だったのよ。|Mà ngày 3/3 lịch xưa là khoảng tháng 4 bây giờ, đúng mùa hoa đào nở.
+Z||だから「{桃の節句}」！\n今だと、ちょっと{早すぎる}のだ||Nên mới gọi là “tiết hoa đào”! Bây giờ thì hơi sớm.
+M||4月3日にお祝いする町も、\n{今もある}そうよ|しがつみっかに、お祝いする町も、今もあるそうよ。|Nghe nói nay vẫn có nơi mừng vào ngày 3/4.
+@chapter 7|1分で、○×クイズ！|p07|dust
+@music train
+@bg p07 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+Z|happy|{全問正解}してやるのだ！|ぜんもんせいかいしてやるのだ！|Tớ sẽ đúng hết cho xem!
+@bg p07 dust
+@fx quiz ひな祭りは、国民の祝日である|○|×
+M|point|第1問。ひな祭りは、\n{国民の祝日}である|だいいちもん。ひな祭りは、国民の祝日である。まるか、ばつか。|Câu 1: lễ Hina là ngày nghỉ quốc gia.
+Z||カレンダーが赤い気がするのだ。{○}！|カレンダーが赤い気がするのだ。まる！|Hình như lịch in đỏ. Đúng!
+@sfx reveal
+M|happy|{×}。3月3日は、{お休みではない}の。\n5月5日の「こどもの日」は、お休みなのにね|ばつ。さんがつみっかは、お休みではないの。ごがついつかの、こどもの日は、お休みなのにね。|Sai. 3/3 không được nghỉ, trong khi 5/5 thì có.
+@bg p08 dust
+@fx quiz 五人ばやしは、全員が楽器を持っている|○|×
+M|point|第2問。{五人ばやし}は、\n全員が楽器を持っている|だいにもん。ごにんばやしは、ぜんいんが、楽器を持っている。まるか、ばつか。|Câu 2: cả năm người trong ban nhạc đều cầm nhạc cụ.
+Z||バンドなんだから、{○}！|バンドなんだから、まる！|Ban nhạc mà. Đúng!
+@sfx reveal
+M|happy|{×}。ひとりだけ、{おうぎ}を持っているの。\nその人は、{歌}の担当よ|ばつ。ひとりだけ、おうぎを持っているの。その人は、歌の担当よ。|Sai. Có một người cầm quạt, là người hát.
+@bg p03 dust
+@fx quiz ひしもちの3色には、意味がある|*○|×
+M|point|第3問。{ひしもち}の、\n赤・白・緑には、意味がある|だいさんもん。ひしもちの、赤、白、緑には、意味がある。まるか、ばつか。|Câu 3: ba màu đỏ, trắng, xanh của bánh hishi-mochi có ý nghĩa.
+Z||{イチゴ、ミルク、抹茶}！ {○}！|イチゴ、ミルク、まっちゃ！まる！|Dâu, sữa, trà xanh! Đúng!
+@sfx reveal
+M|happy|{○}だけど、味ではないわ。よくある説明は、\n{桃の花、雪、新しい芽}ね|まるだけど、味ではないわ。よくある説明は、桃の花、雪、新しい芽ね。|Đúng, nhưng không phải vị. Thường giải thích là hoa đào, tuyết và mầm non.
+@bg p06 dust
+@fx quiz ひな壇に「みかんの仲間」の木がある|*○|×
+M|point|最後。ひな壇には、\n{みかんの仲間}の木が、飾られている|最後。ひなだんには、みかんの仲間の木が、飾られている。まるか、ばつか。|Câu cuối: trên bậc búp bê có cây họ cam quýt.
+Z|happy|食べものに関しては、\n自信があるのだ。{○}！|食べものに関しては、自信があるのだ。まる！|Về đồ ăn thì tớ tự tin. Đúng!
+@sfx reveal
+M|happy|{正解}！ {橘}（たちばな）ね。\n桜と並んで、京都の御所をまねているの|正解！たちばなね。桜と並んで、京都のごしょを、まねているの。|Chính xác! Cây tachibana, đặt cùng cây anh đào mô phỏng hoàng cung Kyoto.
+@fx
+@chapter 8|海をわたった、人形たち|p12|dust
+@music tender
+@hide
+@bg p12 dust
+N||今から、およそ{100年前}。\n日本とアメリカの仲は、悪くなっていました|今から、およそひゃくねん前。日本とアメリカの仲は、悪くなっていました。|Khoảng 100 năm trước, quan hệ Nhật – Mỹ xấu đi.
+N||それを悲しんだ、ひとりの{宣教師}がいました。\n{シドニー・ギューリック}|それを悲しんだ、ひとりの、せんきょうしがいました。シドニー、ギューリック。|Một nhà truyền giáo buồn vì điều đó: Sidney Gulick.
+N||「{子どもたち}から、\n友だちになればいい」||“Hãy để bọn trẻ kết bạn trước.”
+@bg p13 dust
+@fx tag 1927年（昭和2年）|日本の子どもたちへ、友情の人形
+N||アメリカじゅうの子どもたちが、\n{人形}を用意しました。その数、{1万2739体}|アメリカじゅうの子どもたちが、人形を用意しました。その数、いちまんにせん、ななひゃくさんじゅうきゅうたい。|Trẻ em khắp nước Mỹ chuẩn bị búp bê: tất cả 12.739 con.
+N||「{青い目の人形}」と呼ばれ、\n日本じゅうの学校や幼稚園に、届けられます||Chúng được gọi là “búp bê mắt xanh” và gửi tới trường học, nhà trẻ khắp nước Nhật.
+N||日本からも、お礼に\n{58体}の人形が、海をわたりました|日本からも、お礼に、ごじゅうはったいの人形が、海をわたりました。|Nhật đáp lễ bằng 58 con búp bê vượt biển.
+@fx
+@bg p14 rain
+N||けれど、{戦争}が始まります||Nhưng rồi chiến tranh nổ ra.
+N||「{敵の人形}だ」。\nほとんどが、焼かれ、こわされました||“Búp bê của kẻ địch.” Hầu hết bị đốt, bị phá.
+@bg p15 dust
+N||でも。\n{燃やせなかった人}が、いました||Nhưng có những người không nỡ đốt.
+N||天井の裏に。戸だなの奥に。\n{そっと、かくした}先生たちが、いたのです||Trên gác xép, trong góc tủ, có những thầy cô đã lặng lẽ giấu chúng đi.
+@fx bars 日本に残る「青い目の人形」|体|現存数は、調査によって異なります|0+0.6>1927年;12739;1万2739体|0+2.4>いま;300;約300体
+N||今、日本に残っている人形は、\n{およそ300体}|今、日本に残っている人形は、およそ、さんびゃくたい。|Ngày nay ở Nhật còn khoảng 300 con.
+@fx
+@bg p16 sun
+N||人形は、{何も言いません}||Búp bê chẳng nói gì.
+N||けれど、その顔を見て、\n{守りたい}と思った人が、確かにいた||Nhưng chắc chắn đã có người nhìn gương mặt ấy mà muốn bảo vệ.
+N||だれかの{しあわせを願う}気持ちは、\n昔も今も、きっと、{同じ形}をしています||Lòng mong ai đó hạnh phúc, xưa hay nay, hẳn đều có cùng một hình dáng.
+@show
+@music sakura
+@bg lab2 dust
+Z||先生。ボク、人形を、\n{大事にする}のだ||Cô ơi, tớ sẽ nâng niu búp bê.
+M|happy|ええ。それがいちばんの、\n{ひな祭り}ね||Ừ. Đó mới là lễ Hina đẹp nhất.
+Z|happy|だから、このかんむりも、\n{来年まで}かぶっておくのだ！||Nên cái vương miện này tớ sẽ đội tới sang năm!
+M|happy|それは、{しまいなさい}||Cái đó thì cất đi.
+Z||みんなの家のひなあられは、{甘い}？ {しょっぱい}？\nコメントで教えてほしいのだ！||Hina-arare nhà bạn ngọt hay mặn? Bình luận nhé!
+Z|happy|{楽しいひな祭り}を\nなのだー！！|楽しいひな祭りをなのだー！！|Chúc lễ Hina vui vẻ!!
+@end p16 sun

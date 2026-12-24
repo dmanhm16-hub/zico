@@ -1,0 +1,191 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg o01 snow
+N||1年の、最後の日。\n{大みそか}|いちねんの、最後の日。おおみそか。|Ngày cuối cùng của năm: Ōmisoka.
+@bg o06 snow
+N||江戸の人にとって、この日は、\n{逃げきる日}でした||Với người Edo, đây là ngày phải… chạy trốn cho thoát.
+@bg o10 ember
+N||早く寝ると、{白髪}になる。\nそう信じた人たちもいました|早く寝ると、しらがになる。そう信じた人たちもいました。|Có những người tin rằng ngủ sớm đêm nay thì tóc sẽ bạc.
+@bg o14 dust
+N||10人のうち{8人}が、\n同じ番組を見た年もあります|じゅうにんのうち、はちにんが、同じ番組を見た年もあります。|Có năm, cứ 10 người thì 8 người xem cùng một chương trình.
+@bg o17 dust
+N||そして。年末の「{第九}」の、\nもうひとつの物語|そして。年末の、だいくの、もうひとつの物語。|Và một câu chuyện khác về bản Giao hưởng số 9 cuối năm.
+@music title
+@title o01 snow
+@music wa_play
+@bg lab2 dust
+Z|happy|先生！ 今年も、{今日}で\n終わりなのだ！||Cô ơi! Năm nay hôm nay là hết rồi!
+M||そうね。……頭の上の{おそば}、\nのびるわよ|そうね。頭の上のおそば、のびるわよ。|Ừ. …Bát mì trên đầu em sắp trương rồi kìa.
+Z|happy|大みそかは、そばを食べて、{紅白}を見て、\nゆっくり{寝る日}なのだ！|おおみそかは、そばを食べて、こうはくを見て、ゆっくり寝る日なのだ！|Ōmisoka là ngày ăn soba, xem Kōhaku rồi ngủ thật ngon!
+M|point|昔の人が聞いたら、{ひっくり返る}わね。\nいちばん、{寝てはいけない夜}だったのよ||Người xưa mà nghe thì ngã ngửa. Đó là đêm không được ngủ nhất đấy.
+Z|shock|ええっ！？ {寝ちゃダメ}なのだ！？||Hả!? Không được ngủ á!?
+M||今日は{7つの話}で、\n大みそかの正体を見ていきましょう|今日は、ななつのハナシで、おおみそかの正体を見ていきましょう。|Hôm nay cùng khám phá Ōmisoka qua 7 câu chuyện.
+@chapter 1|「みそか」って、なに？|o02|star
+@music koto
+@bg o02 star
+@fx quiz 「みそか」の、もともとの意味は？|味噌の日|30番目の日
+M|point|まずはクイズ。「{みそか}」って、\nもともと、どんな意味？|まずはクイズ。みそかって、もともと、どんな意味？|Câu đố đầu: “misoka” vốn nghĩa là gì?
+Z|happy|{みそ}の日！\nみんなで、みそ汁を飲むのだ！|みその日！みんなで、みそしるを飲むのだ！|Ngày của miso! Mọi người cùng uống canh miso!
+@sfx reveal
+M|happy|答えは、{30番目の日}。\n昔は30を「みそ」と読んだの|答えは、さんじゅうばんめの日。昔は、さんじゅうを、みそ、と読んだの。|Đáp án: ngày thứ 30. Ngày xưa số 30 đọc là “miso”.
+M||だから、{毎月の終わり}が「みそか」。\n1年の最後は、特別に「{大}みそか」|だから、毎月の終わりが、みそか。いちねんの最後は、特別に、おおみそか。|Nên cuối mỗi tháng là “misoka”, còn cuối năm thì đặc biệt là “Ō-misoka”.
+Z||じゃあ、{31日}は……\nみそ・いち？|じゃあ、さんじゅういちにちは、みそいち？|Vậy ngày 31 là… “miso-ichi”?
+@fx cards 昔の1か月は、月の満ち欠け|旧暦の1か月は、29日か30日|1+0.2>新月;1日ごろ|1+1.2>満月;15日ごろ|1+2.4>月がかくれる;29日・30日
+M||昔のカレンダーに、31日は{なかったの}。\n1か月は{月の満ち欠け}で、29日か30日|昔のカレンダーに、さんじゅういちにちは、なかったの。いっかげつは、月の満ち欠けで、にじゅうくにちか、さんじゅうにち。|Lịch xưa không có ngày 31. Một tháng theo trăng, 29 hoặc 30 ngày.
+M||月の終わりには、月が{見えなくなる}。\n「月ごもり」から、「{つごもり}」とも呼ぶわ|月の終わりには、お月さまが、見えなくなる。つきごもりから、つごもり、とも呼ぶわ。|Cuối tháng trăng khuất, nên còn gọi là “tsugomori”, từ “trăng ẩn mình”.
+@fx
+@bg o22 snow
+@fx tag 明治5年12月2日|この年の、大みそか
+M|happy|そういえば、{12月2日}が\n大みそかだった年もあるのよ|そういえば、じゅうにがつふつかが、おおみそかだった年もあるのよ。|Nhân tiện, từng có năm mà Ōmisoka rơi vào ngày 2 tháng 12 đấy.
+Z|shock|早い！ {早すぎる}のだ！\n12月、始まったばっかりなのだ！|早い！早すぎるのだ！じゅうにがつ、始まったばっかりなのだ！|Sớm quá! Tháng 12 mới bắt đầu thôi mà!
+M||{明治5年}。日本は、暦を世界に合わせたの。\n12月2日の{次の日}が、1月1日になった|明治ごねん。日本は、こよみを世界に合わせたの。じゅうにがつふつかの、次の日が、いちがつついたちになった。|Năm Minh Trị thứ 5, Nhật đổi sang lịch thế giới. Sau ngày 2/12 là mùng 1/1 luôn.
+M||しかも、決まったのは、\nほんの{3週間ほど前}だったのよ|しかも、決まったのは、ほんの、さんしゅうかんほど前だったのよ。|Mà việc này chỉ được quyết định trước đó chừng 3 tuần.
+Z|sad|{12月}が、\nほとんど消えたのだ……|じゅうにがつが、ほとんど消えたのだ。|Tháng 12 gần như bốc hơi luôn…
+@fx
+@bg o02 star
+Z||ということは、昔の大みそかは\n……{まっくら}なのだ？|ということは、昔のおおみそかは、まっくらなのだ？|Vậy đêm Ōmisoka ngày xưa… tối om à?
+M|scary|ええ。月明かりのない夜。\n{逃げる}には、ちょうどいい夜ね||Đúng. Đêm không trăng. Rất hợp để… chạy trốn.
+Z|shock|だ、{だれが}\n逃げるのだ！？||Ai, ai chạy trốn cơ!?
+@chapter 2|江戸の大みそかは、借金との戦い|o03|snow
+@music wa_play
+@bg o03 snow
+M||江戸の買い物は、その場で払わない\n「{ツケ}」が当たり前だったの|江戸の買い物は、その場で払わない、ツケが当たり前だったの。|Ở Edo, mua chịu là chuyện bình thường.
+Z||{お米}も、{お酒}も、\n「あとで払う」なのだ？||Gạo cũng thế, rượu cũng thế, “trả sau” hết à?
+@bg o05 dust
+@fx cards 江戸の「ツケ」のしくみ|支払いの時期は、店や地域によって違いました|0+0.4>いつでも;買うときは、払わない|0+2>お盆;まとめて払う|0+3.4>大みそか;1年の、総決算！
+M||そう。払うのは、{お盆}と{年末}にまとめて。\n大みそかは、その{最終日}|そう。払うのは、お盆と年末に、まとめて。おおみそかは、その最終日。|Đúng. Trả gộp vào Obon và cuối năm. Ōmisoka là hạn chót.
+M|scary|お店の人が、ちょうちんを持って、\n{一軒ずつ}集めに来る。「{掛け取り}」よ|お店の人が、ちょうちんを持って、いっけんずつ、集めに来る。かけとりよ。|Người của cửa hàng xách đèn lồng đi thu từng nhà, gọi là “kaketori”.
+Z|shock|ひいいっ！\n{払えない人}は、どうするのだ！？||Á á! Ai không trả được thì sao!?
+@fx
+@bg o06 snow
+M||{居留守}を使う。{病気}のふりをする。\n家から{逃げる}。もう、あの手この手|居留守を使う。病気のふりをする。家から逃げる。もう、あの手この手。|Giả vờ vắng nhà, giả ốm, trốn khỏi nhà. Đủ mọi chiêu.
+@fx tag 1692年|井原西鶴『世間胸算用』
+M||作家の{井原西鶴}は、大みそかの話を中心に、\n{20話}も書いたのよ|作家の、いはらさいかくは、おおみそかの話を中心に、にじゅうわも書いたのよ。|Nhà văn Ihara Saikaku viết hẳn 20 truyện xoay quanh Ōmisoka.
+Z||{大みそか専門}の本なのだ！|おおみそか専門の本なのだ！|Sách chuyên về Ōmisoka luôn!
+@bg o04 ember
+M||たとえば、借金から逃げて、{茶屋}に隠れた男。\n{お金持ち}のふりをして、遊んでいたら…||Ví dụ: một người trốn nợ vào quán trà, giả làm nhà giàu ăn chơi…
+M|scary|外を通った取り立ての人に、\n{声}で、ばれた||…rồi bị người đòi nợ đi ngang nhận ra vì giọng nói.
+Z|sad|{静かに}\n遊べばよかったのだ……||Giá mà chơi trong im lặng…
+M|happy|結局、{着ているもの}まで、\nはがされてしまったそうよ||Rốt cuộc bị lột cả quần áo đang mặc.
+@fx
+@bg o03 snow
+M||でもね。{夜が明ける}まで逃げきれば、\n取り立ては、ひとまず終わり|でもね。よがあけるまで逃げきれば、取り立ては、ひとまず終わり。|Nhưng nếu trốn được đến khi trời sáng thì việc đòi nợ tạm dừng.
+Z|shock|{朝まで}\n鬼ごっこなのだ！？||Chơi đuổi bắt tới sáng à!?
+M||お正月には、取り立てをしないのが習わし。\nだから、みんな{必死}だったのね|お正月には、取り立てをしないのが習わし。だから、みんな、ひっしだったのね。|Lệ là không đòi nợ ngày Tết, nên ai cũng liều mạng.
+M|happy|そういえば、この前{貸した100円}。\n今日が、{最終日}よね？|そういえば、この前貸した、ひゃくえん。今日が、最終日よね？|Nhân tiện, 100 yên cô cho mượn hôm trước. Hôm nay là hạn chót nhỉ?
+Z|shock|ボ、ボクは\n{居留守}なのだ！！|ボ、ボクは、居留守なのだ！！|Tớ… tớ không có nhà đâu!!
+M|happy|目の前に、{いる}じゃない||Đang ở ngay trước mặt đây còn gì.
+@chapter 3|大掃除のしめは、胴上げ|o07|snow
+@music train
+@bg o07 snow
+@fx quiz 江戸の町の大掃除。何月何日だった？|*12月13日|12月31日
+M|point|では次のクイズ。江戸の{大掃除}の日は、\nいつだったでしょう？||Câu tiếp: ngày tổng vệ sinh của Edo là ngày nào?
+Z||もちろん、{今日}なのだ！\nボクもこれからやるのだ！||Đương nhiên là hôm nay! Tớ cũng sắp làm đây!
+@sfx reveal
+M|happy|正解は、{12月13日}。\n……それと、今からでは遅いわ|正解は、じゅうにがつ、じゅうさんにち。それと、今からでは遅いわ。|Đáp án: 13/12. …Với lại giờ này mới làm thì muộn rồi.
+@fx
+@fx tag 1640年|江戸城の「煤払い」が、この日に
+M||{江戸城}がこの日に掃除をして、\n町の人も、まねをしたといわれているの|江戸城が、この日に掃除をして、町の人も、まねをしたといわれているの。|Lâu đài Edo dọn vào ngày này nên dân phố bắt chước theo.
+@bg o08 dust
+M||{年神様}を迎える、大切な準備。\n家じゅうの、{すす}を払うのよ|としがみさまを迎える、大切な準備。家じゅうの、すすを払うのよ。|Đó là việc chuẩn bị quan trọng để đón thần năm mới, phủi sạch bồ hóng.
+Z||{まじめ}な行事なのだ||Một nghi lễ nghiêm túc nhỉ.
+@fx
+M|happy|そして、掃除が終わったら。\nなぜか、みんなで{胴上げ}|そして、掃除が終わったら。なぜか、みんなで、どうあげ。|Và dọn xong thì chẳng hiểu sao, mọi người… tung người lên trời.
+Z|shock|{なんで}なのだ！？||Sao lại thế!?
+M||{お祝い}ね。ご主人も、働く人も、\nつぎつぎ{宙を舞った}そうよ|お祝いね。ごしゅじんも、働く人も、つぎつぎ、ちゅうを舞ったそうよ。|Để ăn mừng. Cả ông chủ lẫn người làm lần lượt bay lên không trung.
+Z|happy|先生！ ボクも\n{掃除}したのだ！ {胴上げ}！|先生！ボクも掃除したのだ！どうあげ！|Cô ơi! Tớ cũng dọn rồi! Tung tớ lên đi!
+M|happy|あなた、{何キロ}あるの？||Em nặng bao nhiêu ký?
+Z|sad|……{毛}が、\nほとんどなのだ|けが、ほとんどなのだ。|…Hầu hết là lông mà.
+@chapter 4|寝てはいけない夜|o10|ember
+@music mystery
+@bg o10 ember
+M||さあ、いよいよ{大みそかの夜}。\n昔は、ここからが本番|さあ、いよいよ、おおみそかの夜。昔は、ここからが本番。|Giờ tới đêm Ōmisoka. Ngày xưa, đây mới là phần chính.
+@bg s09 star+snow
+M||お正月には、{年神様}がやってくる。\nだから、{寝ずに待つ}のが礼儀だったの|お正月には、としがみさまが、やってくる。だから、寝ずに待つのが、礼儀だったの。|Tết thần năm mới ghé thăm, nên thức chờ mới là phải phép.
+@bg o11 ember
+@fx tag 年ごもり|神社にこもって、朝まで過ごす
+M||神社に{ひと晩こもる}人もいた。\nこれが「{年ごもり}」。初詣の、ご先祖さまね|神社に、ひとばんこもる人もいた。これが、としごもり。はつもうでの、ご先祖さまね。|Có người ở lại đền suốt đêm, gọi là “toshigomori”, tổ tiên của lễ đầu năm.
+Z||もし……\n{寝ちゃったら}？|もし、寝ちゃったら？|Nhỡ… ngủ quên thì sao?
+@fx cards 大みそかに、早く寝ると……|昔からの言い伝えです|1+0.2>白髪;になる|1+1.6>しわ;がふえる
+M|scary|「{白髪}になる」。\n「{しわ}がふえる」|しらがになる。しわがふえる。|“Tóc sẽ bạc.” “Nếp nhăn sẽ nhiều.”
+Z|shock|ボク、{もう真っ白}\nなのだ！！|ボク、もう、まっしろなのだ！！|Tớ trắng toát sẵn rồi!!
+M|happy|{生まれつき}でしょう？||Em trắng từ lúc sinh ra mà?
+@fx
+@bg o10 ember
+M||年神様は、新しい1年の{命}をくれる神様。\n眠っていたら、もらいそこねる、というわけ|としがみさまは、新しいいちねんの、命をくれる神様。眠っていたら、もらいそこねる、というわけ。|Thần năm mới ban sức sống cho năm tới. Ngủ mất thì lỡ phần.
+Z||{夜ふかし}していい日は、\n神様公認だったのだ！|よふかししていい日は、神様公認だったのだ！|Hóa ra ngày được thức khuya là do thần cho phép!
+@chapter 5|紅白は、お正月の番組だった|o13|dust
+@music bossa
+@bg o13 dust
+Z|happy|そこで{紅白}なのだ！\nあれも、大みそかの伝統なのだ！|そこで、こうはくなのだ！あれも、おおみそかの伝統なのだ！|Thế thì có Kōhaku! Đó cũng là truyền thống Ōmisoka!
+@fx quiz 紅白歌合戦。第1回が放送された日は？|*1月3日|12月31日
+M|point|じゃあ、クイズ。紅白の{第1回}は、\n何月何日だったでしょう？|じゃあ、クイズ。こうはくの、だいいっかいは、なんがつなんにちだったでしょう？|Đố nhé: Kōhaku lần thứ nhất diễn ra ngày nào?
+Z||{大みそか}以外、\nありえないのだ||Ngoài Ōmisoka thì không thể nào khác.
+@sfx reveal
+M|happy|答えは、{1月3日}。\n1951年の、{ラジオ番組}だったの|答えは、いちがつみっか。せんきゅうひゃくごじゅういちねんの、ラジオ番組だったの。|Đáp án: mùng 3 tháng 1. Đó là chương trình radio năm 1951.
+@fx
+@bg o12 snow
+Z|shock|お正月！？ しかも、\n{歌合戦}なのに、顔が見えないのだ！|お正月！？しかも、歌合戦なのに、顔が見えないのだ！|Dịp Tết á!? Lại còn thi hát mà chẳng thấy mặt!
+@fx tag 1953年12月31日|テレビで、大みそかの放送に
+M||大みそかになったのは、{1953年}の第4回。\n{テレビ放送}が始まった年よ|おおみそかになったのは、せんきゅうひゃくごじゅうさんねんの、だいよんかい。テレビ放送が始まった年よ。|Chuyển sang Ōmisoka là lần thứ 4, năm 1953, năm truyền hình bắt đầu phát sóng.
+M||だからこの年は、1月と12月で、\n紅白が{2回}もあったの|だからこの年は、いちがつとじゅうにがつで、こうはくが、にかいもあったの。|Nên năm ấy có tới 2 lần Kōhaku: tháng 1 và tháng 12.
+@fx
+@bg o14 dust
+@fx num 1963年の紅白、平均視聴率|81.4|％|関東地区・ビデオリサーチ調べとして広く紹介される数字|0+1.4
+M||そして{1963年}。視聴率は、なんと{81.4％}。\n今も、紅白の最高記録|そして、せんきゅうひゃくろくじゅうさんねん。視聴率は、なんと、はちじゅういってん、よんパーセント。今も、こうはくの最高記録。|Rồi năm 1963, tỷ lệ người xem đạt 81,4%, đến nay vẫn là kỷ lục.
+Z|shock|日本じゅうが、\n{同じ画面}を見てたのだ！|にほんじゅうが、同じ画面を見てたのだ！|Cả nước Nhật nhìn cùng một màn hình!
+M|happy|寝ないで、みんなで{朝を待つ}。\n{年ごもり}に、少し似ていると思わない？|寝ないで、みんなで、朝を待つ。としごもりに、少し似ていると思わない？|Cùng nhau thức chờ sáng. Có chút giống toshigomori không?
+Z||神社が、{テレビ}に\nなったのだ……|神社が、テレビに、なったのだ。|Đền thờ đã biến thành cái tivi…
+@fx
+@chapter 6|おせちを食べるのは、いつ？|o15|steam
+@music koto
+@bg o15 steam
+Z|happy|じゃあ、寝ないで\n{おせち}を待つのだ！||Vậy thức chờ ăn osechi thôi!
+M||あら。{北海道}や{東北}では、\n{今夜}、もう食べる家も多いのよ||Ở Hokkaido và Tohoku, nhiều nhà ăn ngay tối nay đấy.
+Z|shock|{フライング}\nなのだ！？||Xuất phát sớm à!?
+@fx cards おせち、いつ食べる？|家庭によって違います|0+0.6>大みそかの夜;北海道・東北などに多い|0+2.2>元日の朝;関東・関西などに多い
+M||ううん。もともとは{大みそか}に食べるもの\nだった、という説もあるの|ううん。もともとは、おおみそかに食べるものだった、という説もあるの。|Không đâu. Có thuyết nói vốn dĩ phải ăn vào Ōmisoka.
+M||年神様を迎える夜の、{ごちそう}。\nだから、そっちのほうが{古い形}かもしれない|としがみさまを迎える夜の、ごちそう。だから、そっちのほうが、古い形かもしれない。|Bữa tiệc đêm đón thần. Có khi đó mới là hình thức cổ hơn.
+Z||ボク、今夜から\n{北海道民}になるのだ||Từ tối nay tớ sẽ là dân Hokkaido.
+@fx
+@bg o16 snow
+@fx cards 大みそかの「年取り魚」|境目は、新潟県の糸魚川あたりといわれます|0+1.6>シャケ;東日本に多い|0+3>ブリ;西日本に多い
+M||もうひとつ。大みそかに食べる魚も、\n東は{シャケ}、西は{ブリ}|もうひとつ。おおみそかに食べる魚も、東はシャケ、西はブリ。|Nữa nhé: cá ăn đêm Ōmisoka, miền đông là cá hồi, miền tây là cá cam.
+M||「{年取り魚}」というの。\n食べて、ひとつ年をとるお魚ね|としとりざかな、というの。食べて、ひとつ年をとる、お魚ね。|Gọi là “toshitori-zakana”: ăn vào thì thêm một tuổi.
+Z|happy|みんなの家は、{どっち}なのだ？\nコメントで教えてほしいのだ！||Nhà bạn ăn loại nào? Bình luận cho tớ nhé!
+@fx
+@chapter 7|収容所の「第九」|o17|dust
+@music daiku
+@hide
+@bg o20 dust
+N||年末になると、日本じゅうで\n{ベートーヴェンの「第九」}が響きます|年末になると、にほんじゅうで、ベートーヴェンの、だいくが響きます。|Cuối năm, khắp nước Nhật vang lên bản số 9 của Beethoven.
+N||その全曲が、日本で最初に演奏されたのは、\n立派なホールでは、{ありませんでした}|その全曲が、日本で最初に演奏されたのは、立派なホールでは、ありませんでした。|Nhưng lần đầu cả bản được chơi ở Nhật không phải trong khán phòng lộng lẫy.
+@bg o17 dust
+@fx tag 1918年6月1日|徳島県・板東俘虜収容所
+N||{1918年}、6月1日。徳島県の、\n{板東俘虜収容所}|せんきゅうひゃくじゅうはちねん、ろくがつついたち。とくしまけんの、ばんどう、ふりょ、しゅうようじょ。|Ngày 1/6/1918, trại tù binh Bandō, tỉnh Tokushima.
+N||第一次世界大戦で捕虜になった、\n{ドイツの兵士たち}が暮らしていました|だいいちじ、せかいたいせんで、捕虜になった、ドイツの兵士たちが、暮らしていました。|Nơi các lính Đức bị bắt trong Thế chiến thứ nhất sinh sống.
+@fx
+@bg o18 ember
+N||所長の{松江豊寿}は、捕虜たちに、\n音楽や、スポーツや、学ぶことを{許しました}|所長の、まつえとよひさは、捕虜たちに、音楽や、スポーツや、学ぶことを、許しました。|Chỉ huy trại, ông Matsue Toyohisa, cho phép họ chơi nhạc, thể thao và học tập.
+N||収容所には{楽団}ができ、\n{合唱団}も生まれます||Trong trại có dàn nhạc, rồi có cả đội hợp xướng.
+N||けれど、いたのは{男の人だけ}。\n「第九」には、{女の人の声}が必要でした|けれど、いたのは、男の人だけ。だいくには、女の人の声が必要でした。|Nhưng chỉ có đàn ông, trong khi bản số 9 cần cả giọng nữ.
+@bg o19 dust
+N||そこで、楽譜を{書きかえ}、\n男の人だけで、歌ったのです|そこで、楽譜を書きかえ、男の人だけで、歌ったのです。|Thế là họ viết lại bản nhạc và hát chỉ bằng giọng nam.
+N||ふるさとへ、{いつ帰れるか}もわからない。\nそんな人たちが歌った曲の名は、「{歓喜の歌}」|ふるさとへ、いつ帰れるかもわからない。そんな人たちが歌った曲の名は、かんきのうた。|Những người không biết bao giờ được về quê đã hát bài mang tên “Khải hoàn ca niềm vui”.
+@bg o20 dust
+N||第九が{年末の音楽}として広まったのは、\n{戦後}のこと。理由には、いくつもの説があります|だいくが、年末の音楽として広まったのは、戦後のこと。理由には、いくつもの説があります。|Bản số 9 thành nhạc cuối năm là chuyện sau chiến tranh, với nhiều cách giải thích.
+N||でも、きっと、\n{1年の終わり}に、よく似合うのでしょう|でも、きっと、いちねんの終わりに、よく似合うのでしょう。|Nhưng hẳn là nó rất hợp với lúc năm tàn.
+@bg o21 snow
+N||うまくいった人も、\n{いかなかった人}も||Người thành công, và cả người chưa thành công.
+N||今年を、ここまで\n{歩いてきた}のですから||Đều đã đi được tới tận đây của năm nay.
+@show
+@bg o01 snow
+Z|sad|先生……。ボク、今年、\n{なんにもできなかった}のだ|先生。ボク、今年、なんにもできなかったのだ。|Cô ơi… Năm nay tớ chẳng làm được gì cả.
+M||そう？ 毎日、{笑わせてくれた}じゃない||Vậy sao? Ngày nào em cũng làm cô cười mà.
+Z|shock|……{仕事}してたのだ！？|仕事してたのだ！？|…Thế là tớ có làm việc à!?
+M|happy|ええ。{1年間}、\nおつかれさま|ええ。いちねんかん、おつかれさま。|Ừ. Một năm vất vả rồi.
+@music wa_play
+Z||みんなも、1年間、\n{おつかれさま}なのだ！|みんなも、いちねんかん、おつかれさまなのだ！|Mọi người cũng vất vả một năm rồi!
+Z|happy|今年の「{よかったこと}」を1つ、\nコメントに置いていってほしいのだ！|今年の、よかったことを、ひとつ、コメントに置いていってほしいのだ！|Hãy để lại một điều tốt đẹp của năm nay ở phần bình luận!
+Z|happy|それでは、{よいお年を}\nなのだー！！|それでは、よいおとしをなのだー！！|Chúc mọi người đón năm mới tốt lành!!
+@end o21 snow

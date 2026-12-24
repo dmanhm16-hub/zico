@@ -1,0 +1,176 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg c01 dust
+N||2月14日。\n{チョコレート}を贈る日です|にがつじゅうよっか。チョコレートを贈る日です。|Ngày 14 tháng 2: ngày tặng sô-cô-la.
+@bg c03 dust
+N||でも、日本で最初のセールで売れたのは、\n{ほんの数枚}だったといわれます|でも、日本で、最初のころのセールで売れたのは、ほんの数枚だったといわれます。|Nhưng người ta kể đợt bán đầu ở Nhật chỉ bán được vài thanh.
+@bg c06 dust
+N||海の向こうでは、\n贈るのは{男の人}。しかも、{花}||Bên kia đại dương, người tặng là nam giới, mà lại là hoa.
+@bg c12 dust
+N||そして、{マシュマロのお返し}。\n「きらい」という意味だと、思っていませんか？||Và quà đáp lễ là kẹo dẻo marshmallow. Bạn nghĩ nó nghĩa là “ghét” ư?
+@bg c14 dust
+N||本当の意味は、\n{まったくの逆}でした||Ý nghĩa thật thì hoàn toàn ngược lại.
+@music title
+@title c01 dust
+@music bossa
+@bg lab2 dust
+Z|happy|先生！ ボクの{下駄箱}に、\nなにか入ってたのだ！|先生！ボクのげたばこに、なにか入ってたのだ！|Cô ơi! Trong tủ giày của tớ có gì này!
+M|happy|まあ！ もしかして……！||Ôi! Chẳng lẽ là…!
+Z|sad|……ボクの、\n{くつした}だったのだ|ボクの、くつしただったのだ。|…Là chiếc tất của tớ.
+M||……{よくあること}よ|よくあることよ。|…Chuyện thường mà.
+Z||だいたい、なんで日本では\n{チョコ}なのだ？ だれが決めたのだ！||Mà sao ở Nhật lại là sô-cô-la? Ai quyết định thế!
+M|point|いい質問ね。今日は{8つの話}で、\n{甘くてにがい}歴史を見ていきましょう|いい質問ね。今日は、やっつのハナシで、甘くてにがい歴史を、見ていきましょう。|Câu hỏi hay. Hôm nay cùng xem lịch sử ngọt mà đắng qua 8 câu chuyện.
+@chapter 1|バレンタインって、だれ？|c02|ember
+@music mystery
+@bg c02 ember
+M||バレンタインは、{人の名前}。\n古代ローマの、{司祭}だったといわれているわ||Valentine là tên người, được cho là linh mục thời La Mã cổ đại.
+M||そのころの皇帝は、{兵士の結婚}を禁じた。\n家族がいると、戦う気持ちがにぶるから、と||Hoàng đế khi ấy cấm lính kết hôn, vì sợ có gia đình thì nhụt chí.
+Z|sad|{ひどい}のだ……||Tàn nhẫn quá…
+@fx tag 聖バレンタインの伝説|史実かどうかは、はっきりしていません
+M||でも彼は、{こっそり}と\n結婚式をあげてあげた。それが見つかって……||Nhưng ông lén làm lễ cưới cho họ. Rồi bị phát hiện…
+M|scary|処刑されたのが、{2月14日}。\nこれが、有名な{伝説}よ|処刑されたのが、にがつじゅうよっか。これが、有名な伝説よ。|…và bị xử tử ngày 14/2. Đó là truyền thuyết nổi tiếng.
+Z||……{チョコ}が、\nひとつも出てこないのだ|チョコが、ひとつも出てこないのだ。|…Chẳng thấy sô-cô-la đâu cả.
+M|happy|そうなの。出てくるのは、\n{1600年以上}あとのことよ|そうなの。出てくるのは、せんろっぴゃくねん以上、あとのことよ。|Đúng vậy. Phải hơn 1.600 năm sau mới xuất hiện.
+@fx
+@chapter 2|チョコは、お金だった|c04|dust
+@music wonder
+@bg c04 dust
+@fx quiz アステカの人々にとって、カカオ豆は？|*お金の代わり|ペットのえさ
+M|point|ではクイズ。昔のメキシコ、{アステカ}では、\nチョコの原料{カカオ豆}を、何に使った？||Đố nhé: người Aztec ở Mexico xưa dùng hạt ca cao làm gì?
+Z||{豆まき}なのだ！\n鬼は外なのだ！||Ném đậu! Quỷ ra ngoài!
+@sfx reveal
+M|happy|答えは、{お金}。\n豆で、買いものができたのよ||Đáp án: làm tiền. Có thể mua đồ bằng hạt.
+Z|shock|お財布が、\n{おいしい}のだ！！||Cái ví ngon lành!!
+@fx
+@bg c05 dust
+M||しかも、チョコは{飲みもの}だった。\n{とうがらし}を入れた、にがーい飲みもの||Hơn nữa sô-cô-la từng là đồ uống, đắng ngắt, có bỏ ớt.
+@fx cards チョコレートの変身|年代はおおよその目安です|0+0.6>アステカ;にがい飲みもの|0+2.6>ヨーロッパ;砂糖で甘く|1+0.5>1847年;かじれる板に！
+M||今のような{かじるチョコ}が生まれたのは、\n1847年の{イギリス}|今のような、かじるチョコが生まれたのは、せんはっぴゃくよんじゅうななねんの、イギリス。|Sô-cô-la dạng thanh để cắn ra đời ở Anh năm 1847.
+Z||{とうがらしチョコ}……。\n先生、飲んでみてほしいのだ||Sô-cô-la ớt… Cô uống thử đi.
+M|happy|あなたが、{先に}どうぞ||Mời em uống trước.
+@fx
+@chapter 3|日本の最初の一歩は、大失敗|c03|dust
+@music train
+@bg c07 dust
+@fx tag 1932年|神戸の洋菓子店が、カタログで紹介
+M||日本では{1932年}。神戸のお菓子屋さん\n「{モロゾフ}」が、カタログで紹介したのが始まり、とされるわ|日本では、せんきゅうひゃくさんじゅうにねん。神戸のお菓子屋さん、モロゾフが、カタログで紹介したのが始まり、とされるわ。|Ở Nhật, được cho là bắt đầu năm 1932 khi tiệm bánh Morozoff ở Kobe giới thiệu trong catalogue.
+M||ハート形の入れものに、チョコレート。\nでも、すぐには{広まらなかった}||Sô-cô-la trong hộp hình trái tim. Nhưng chưa phổ biến ngay.
+@fx
+@bg c03 dust
+@fx tag 1958年|東京のデパートで、3日間のセール
+M||{1958年}。東京の新宿のデパートで、\n{バレンタインセール}が開かれたの|せんきゅうひゃくごじゅうはちねん。東京の、新宿のデパートで、バレンタインセールが、開かれたの。|Năm 1958, một bách hóa ở Shinjuku, Tokyo mở đợt bán hàng Valentine.
+Z|happy|{大行列}\nなのだ！？||Xếp hàng dài chứ!?
+M|scary|3日間で、売れたのは……\n{ほんの数枚}だったと、伝えられているわ|みっかかんで、売れたのは、ほんの数枚だったと、伝えられているわ。|Trong 3 ngày, kể lại là chỉ bán được… vài thanh.
+Z|shock|ボクの{おやつ}より\n少ないのだ！！||Còn ít hơn bữa xế của tớ!!
+@fx
+@bg c08 dust
+M||でも、あきらめなかった。いろいろなお菓子屋さんが、\n{20年近く}かけて、宣伝を続けたの|でも、あきらめなかった。いろいろなお菓子屋さんが、にじゅうねん近くかけて、宣伝を続けたの。|Nhưng họ không bỏ cuộc. Nhiều hãng bánh kẹo quảng bá suốt gần 20 năm.
+M||そして定着したのは、{1970年代の後半}。\n広めたのは、{若い女性たち}だといわれるわ|そして定着したのは、せんきゅうひゃくななじゅうねんだいの後半。広めたのは、若い女性たちだといわれるわ。|Đến nửa sau thập niên 1970 mới ăn sâu, và người lan truyền là các cô gái trẻ.
+Z||{あきらめない心}と、\n{甘いもの}は、強いのだ||Lòng kiên trì cộng đồ ngọt thì vô địch.
+@chapter 4|世界のバレンタイン|c06|dust
+@music march
+@bg c06 dust
+@fx quiz 世界の多くの国。バレンタインに贈るのは？|*男性から、花など|女性から、チョコ
+M|point|クイズよ。アメリカやヨーロッパでは、\nだれが、{何を}贈ることが多い？||Đố nhé: ở Mỹ và châu Âu, ai thường tặng gì?
+Z||{ヒツジ}が、{毛}を贈るのだ！|ヒツジが、けを贈るのだ！|Cừu tặng lông!
+@sfx reveal
+M|happy|答えは、{男性から}、花やカード。\n{恋人どうしで贈り合う}国も多いわね||Đáp án: nam tặng hoa hay thiệp. Nhiều nước hai người yêu nhau tặng qua lại.
+@fx cards 世界の2月14日|国や人によって、過ごし方はさまざまです|0+1>アメリカ;花・カード・食事|0+3>フィンランド;友だちの日|0+5>韓国;4月14日にも続きが…
+M||「女性からチョコ」は、{日本で育った}習慣。\nフィンランドでは、「{友だちの日}」と呼ぶの||“Nữ tặng sô-cô-la” là phong tục lớn lên ở Nhật. Ở Phần Lan gọi là “ngày bạn bè”.
+M|happy|韓国には、4月14日に「{ブラックデー}」も。\n贈り物がなかった人が、{黒いめん}を食べる日|韓国には、しがつじゅうよっかに、ブラックデーも。贈り物がなかった人が、黒いめんを食べる日。|Hàn Quốc còn có “Black Day” 14/4: ai không có quà thì ăn mì tương đen.
+Z|happy|ボク、{その日}に、\n韓国へ行くのだ！||Ngày đó tớ sẽ sang Hàn!
+M||……{泣きながら}、\n言わないの|泣きながら、言わないの。|…Đừng vừa khóc vừa nói thế.
+@fx
+@chapter 5|義理チョコは、どこへ行く？|c09|dust
+@music bossa
+@bg c09 dust
+M||日本だけの文化といえば、「{義理チョコ}」。\n友だちや、職場の人に配るチョコね||Nét riêng của Nhật là “giri-choco”: sô-cô-la xã giao cho bạn bè, đồng nghiệp.
+Z|happy|ボクは{義理}でも、\n大歓迎なのだ！||Xã giao tớ cũng hoan nghênh hết!
+@fx tag 2018年2月1日|「日本は、義理チョコをやめよう。」
+M||ところが{2018年}。新聞に、\nこんな広告がのって、大きな話題になったの|ところが、にせんじゅうはちねん。新聞に、こんな広告がのって、大きな話題になったの。|Nhưng năm 2018, một quảng cáo trên báo gây xôn xao:
+M|point|「日本は、{義理チョコをやめよう}。」\n出したのは、なんと、{チョコレートの会社}よ||“Nước Nhật, hãy bỏ giri-choco đi.” Mà người đăng lại là… một hãng sô-cô-la!
+Z|shock|{自分で}\n言っちゃうのだ！？||Tự mình nói luôn á!?
+M||「{本当に贈りたい人}に、贈ってほしい」\nという気持ちだったのね||Ý là mong mọi người tặng cho người mình thật sự muốn tặng.
+@fx rank いまは、いろいろなチョコ|呼び方は、ほかにもたくさんあります|0+0.6>友チョコ … 友だちへ|0+1.8>自分チョコ … 自分へ|0+3>推しチョコ … 応援する人へ
+M||今は、{友チョコ}、{自分チョコ}、{推しチョコ}。\n形は、どんどん自由になっているわ|今は、ともチョコ、自分チョコ、おしチョコ。形は、どんどん自由になっているわ。|Nay có sô-cô-la cho bạn, cho chính mình, cho thần tượng. Ngày càng tự do.
+Z||{推し}は、\n先生なのだ|おしは、先生なのだ。|Thần tượng của tớ là cô.
+M|happy|……あら。\nお茶、{おかわり}する？|あら。お茶、おかわりする？|…Ôi. Em uống thêm trà không?
+@fx
+@bg c10 dust
+@fx tag 犬と猫には、ぜったいダメ！|チョコは中毒を起こす危険があります
+M|point|ひとつだけ、注意。{犬や猫}には、\nチョコを{食べさせない}で。中毒を起こすの||Một lưu ý: đừng cho chó mèo ăn sô-cô-la, sẽ ngộ độc đấy.
+Z||{ヒツジ}は？||Còn cừu?
+M||……{念のため}、\nやめておきましょうか|念のため、やめておきましょうか。|…Để cho chắc thì thôi nhé.
+Z|sad|{今日いちばん}、\n悲しいのだ……||Điều buồn nhất hôm nay…
+@fx
+@chapter 6|ホワイトデーは、福岡生まれ|c11|sun
+@music koto
+@bg c11 sun
+M||さて、3月14日の「{ホワイトデー}」。\nこれも、じつは{日本生まれ}なの|さて、さんがつじゅうよっかの、ホワイトデー。これも、じつは、日本生まれなの。|Còn White Day 14/3 cũng ra đời ở Nhật.
+Z||ローマの\n{ホワイトさん}じゃないのだ？||Không phải ngài White người La Mã à?
+@fx cards ホワイトデーの始まり（2つの説）|どちらも関わっている、という見方もあります|0+0.8>福岡の菓子店;「マシュマロデー」|0+3.4>飴の組合;「キャンディの日」
+M||有名な説は、{2つ}。ひとつは、福岡の\nお菓子屋さんが始めた「{マシュマロデー}」|有名な説は、ふたつ。ひとつは、福岡のお菓子屋さんが始めた、マシュマロデー。|Có hai thuyết nổi tiếng. Một là “Ngày Marshmallow” của một tiệm bánh ở Fukuoka.
+M||もうひとつは、{飴の組合}。1980年に、\n第1回の「ホワイトデー」を開いたの|もうひとつは、あめの組合。せんきゅうひゃくはちじゅうねんに、だいいっかいの、ホワイトデーを開いたの。|Hai là hiệp hội kẹo, tổ chức White Day lần đầu năm 1980.
+Z||じゃあ、お返しに\n{マシュマロ}は、アリなのだ？||Vậy đáp lễ bằng marshmallow là ổn chứ?
+M|scary|ネットでは、「マシュマロは\n『{きらい}』の意味」と書かれているわね||Trên mạng hay viết rằng marshmallow nghĩa là “ghét”.
+Z|shock|ええっ！？ ボク、去年、\n先生に{マシュマロ}あげたのだ！！||Hả!? Năm ngoái tớ tặng cô marshmallow mà!!
+M|happy|ふふ。だいじょうぶ。\n{本当の意味}を、これから話すわ||Hihi, không sao. Cô sẽ kể ý nghĩa thật.
+@fx
+@chapter 7|1分で、○×クイズ！|c03|dust
+@music train
+@bg c03 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+Z|happy|{全問正解}してやるのだ！|ぜんもんせいかいしてやるのだ！|Tớ sẽ đúng hết cho xem!
+@bg c03 dust
+@fx quiz ホワイトチョコにも、カカオは入っている|*○|×
+M|point|第1問。{白いチョコ}にも、\nカカオは入っている|だいいちもん。白いチョコにも、カカオは入っている。まるか、ばつか。|Câu 1: sô-cô-la trắng cũng có ca cao.
+Z||白いのに？ {×}なのだ！|白いのに？ばつなのだ！|Trắng thế mà? Sai!
+@sfx reveal
+M|happy|答えは{○}。茶色い粉は入れず、\n{ココアバター}という油だけを使っているの|答えは、まる。茶色い粉は入れず、ココアバターという油だけを使っているの。|Đúng. Không dùng bột nâu mà chỉ dùng bơ ca cao.
+@bg c04 dust
+@fx quiz 表面が白くなったチョコは、カビている|○|×
+M|point|第2問。とけて固まったチョコが{白く}なった。\nあれは、{カビ}である|だいにもん。とけて固まったチョコが、白くなった。あれは、カビである。まるか、ばつか。|Câu 2: sô-cô-la chảy rồi đông lại bị trắng là do mốc.
+Z|sad|ボクのチョコ、いつもそうなのだ。{○}……|ボクのチョコ、いつもそうなのだ。まる。|Sô-cô-la của tớ toàn thế. Đúng…
+@sfx reveal
+M|happy|{×}。多くは、浮いてきた{油の結晶}。\n食べられるけれど、風味は落ちるわ|ばつ。多くは、浮いてきた、油の結晶。食べられるけれど、風味は落ちるわ。|Sai. Phần lớn là tinh thể bơ nổi lên, vẫn ăn được nhưng kém thơm.
+@bg c01 dust
+@fx quiz チョコをよく食べる国は、スイス|*○|×
+M|point|第3問。1人あたりで、\nチョコを特によく食べる国は、{スイス}である|だいさんもん。ひとりあたりで、チョコを特によく食べる国は、スイスである。まるか、ばつか。|Câu 3: Thụy Sĩ là nước ăn sô-cô-la nhiều bậc nhất tính theo đầu người.
+Z||アルプスのヒツジ仲間を信じるのだ。{○}！|アルプスの、ヒツジ仲間を信じるのだ。まる！|Tớ tin hội cừu trên dãy Alps. Đúng!
+@sfx reveal
+M|happy|{正解}！ 世界でも{トップクラス}。\n1年に、およそ10キロといわれるわ|正解！世界でも、トップクラス。いちねんに、およそじゅっキロ、といわれるわ。|Chính xác! Thuộc hàng đầu thế giới, khoảng 10 kg mỗi năm.
+@bg c06 dust
+@fx quiz ダイエット中は、チョコは絶対ダメ|○|×
+M|point|最後。チョコは、\n{ダイエット中は絶対に食べられない}|最後。チョコは、ダイエット中は、絶対に食べられない。まるか、ばつか。|Câu cuối: đang ăn kiêng thì tuyệt đối không được ăn sô-cô-la.
+Z|shock|{×}！！ 絶対に×なのだ！！|ばつ！！絶対に、ばつなのだ！！|Sai!! Nhất định là sai!!
+@sfx reveal
+M|happy|{×}。{量しだい}よ。\n……今日いちばんの、大声だったわね|ばつ。量しだいよ。今日いちばんの、大声だったわね。|Sai. Tùy lượng thôi. …Tiếng hét to nhất hôm nay đấy.
+@fx
+@chapter 8|マシュマロの、本当の意味|c12|dust
+@music tender
+@hide
+@bg c13 dust
+N||{1970年代}。福岡のお菓子屋さんの社長が、\n少女雑誌を読んでいました|せんきゅうひゃくななじゅうねんだい。福岡のお菓子屋さんの社長が、少女雑誌を読んでいました。|Thập niên 1970, giám đốc một tiệm bánh ở Fukuoka đọc tạp chí thiếu nữ.
+N||目にとまったのは、\n{読者からの、小さな投稿}||Ông dừng lại ở một mẩu thư nhỏ của độc giả.
+N||バレンタインに贈っても、{お返しがない}のは、\n不公平です|バレンタインに贈っても、お返しがないのは、ふこうへいです。|“Tặng Valentine mà không được đáp lại thì thật bất công.”
+N||ハンカチや、キャンディ。\n「せめて、{マシュマロでも}」||Khăn tay hay kẹo. “Ít ra, dù chỉ là marshmallow…”
+@bg c12 dust
+N||社長は、思いつきます。\nもらった{チョコレート}を、白いマシュマロで包もう|社長は、思いつきます。もらったチョコレートを、白いマシュマロで、包もう。|Ông nảy ra ý: bọc sô-cô-la đã nhận trong marshmallow trắng.
+N||こめた言葉は、こうでした||Thông điệp gửi trong đó là:
+@sfx reveal
+N||「君からもらったチョコレートを、\n{ぼくのやさしさ}で、包んでお返しするよ」|きみからもらったチョコレートを、ぼくの優しさで、包んで、お返しするよ。|“Anh sẽ gói sô-cô-la em tặng trong sự dịu dàng của anh để đáp lại.”
+@bg c14 dust
+N||「きらい」では、ありません。\n最初の意味は、{「やさしさ」}でした||Không phải “ghét”. Ý nghĩa ban đầu là “dịu dàng”.
+N||贈り物の意味を決めるのは、\nネットの{うわさ}ではなく||Ý nghĩa món quà không do lời đồn trên mạng quyết định…
+N||渡すときの、\n{あなたの気持ち}なのかもしれません||…mà có lẽ là tấm lòng của bạn khi trao nó.
+@show
+@music bossa
+@bg lab2 dust
+Z||先生。去年のマシュマロは、\n……{そういう意味}なのだ|先生。去年のマシュマロは、そういう意味なのだ。|Cô ơi. Marshmallow năm ngoái là… theo nghĩa đó đấy.
+M|happy|ええ。{ちゃんと}、\n伝わっていたわよ||Ừ. Cô hiểu mà.
+Z|happy|え、えへへ……。\nじゃあ、{お返し}は！？|え、えへへ。じゃあ、お返しは！？|Hì hì… Vậy quà đáp lễ đâu!?
+M|happy|はい、{くつした}。\nもう片方、落ちてたわよ||Đây, chiếc tất. Em đánh rơi chiếc còn lại.
+Z|shock|{そっち}なのだーー！！||Cái đó á!!
+Z||みんなは、贈りたい？ もらいたい？\n{自分で食べたい}？ コメントで教えてなのだ！||Bạn muốn tặng, muốn nhận hay muốn tự ăn? Bình luận nhé!
+Z|happy|{甘い1日}を\nなのだー！！|甘い、いちにちを、なのだー！！|Chúc một ngày ngọt ngào!!
+@end c14 dust

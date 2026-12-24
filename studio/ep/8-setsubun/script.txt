@@ -1,0 +1,185 @@
+# W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
+@music wa_open
+@bg e01 ember
+N||{鬼は外}、福は内||“Quỷ ra ngoài, phúc vào nhà.”
+@bg e02 ember
+N||鬼は、なぜ{角}があって、\n{虎のパンツ}なのでしょう？|鬼は、なぜ、つのがあって、とらのパンツなのでしょう？|Vì sao quỷ có sừng và mặc quần da hổ?
+@bg e10 dust
+N||{恵方巻}は、いつから\n全国で食べるようになったのでしょう？|えほうまきは、いつから、全国で食べるようになったのでしょう？|Cả nước Nhật bắt đầu ăn ehōmaki từ bao giờ?
+@bg e07 rain
+N||そして。{追い出された鬼}は、\nそのあと、どこへ行くのでしょう？||Và… những con quỷ bị đuổi đi rồi sẽ về đâu?
+@music title
+@title e01 ember
+@music wa_play
+@bg lab2 dust
+Z|happy|ガオーッ！ {鬼}なのだー！\n豆を、よこすのだー！||Gàooo! Quỷ đây! Đưa đậu đây!
+M|happy|あら。ずいぶん\n{もこもこ}した鬼ね||Ôi, con quỷ này xù bông quá nhỉ.
+Z|sad|……ちょっとは、\n{こわがって}ほしいのだ|ちょっとは、こわがってほしいのだ。|…Cô sợ một chút đi chứ.
+M|point|じゃあ、鬼さんに問題。\n節分って、年に{何回}ある？|じゃあ、鬼さんに問題。せつぶんって、年に、なんかいある？|Vậy đố bạn quỷ: mỗi năm có mấy ngày setsubun?
+Z||{1回}に決まってるのだ！|いっかいに、決まってるのだ！|Đương nhiên là một!
+M|happy|ふふ。そこから、始めましょうか。\n今日は、{8つの話}よ|ふふ。そこから、始めましょうか。今日は、やっつのハナシよ。|Hihi, vậy bắt đầu từ đó nhé. Hôm nay có 8 câu chuyện.
+@chapter 1|節分は、年に4回ある|e04|dust
+@music koto
+@bg e04 dust
+M||「{節分}」は、「{季節を分ける}」と書くでしょう？\n季節の変わり目の、前の日のことよ|せつぶんは、季節を分ける、と書くでしょう？季節の変わり目の、前の日のことよ。|“Setsubun” viết là “chia mùa”: ngày ngay trước khi chuyển mùa.
+@fx cards 節分は、もともと年に4回|それぞれの日の「前の日」が節分|0+0.8>立春;春の始まり|0+1.7>立夏;夏の始まり|0+2.6>立秋;秋の始まり|0+3.5>立冬;冬の始まり
+M||立春、立夏、立秋、立冬。\nその前の日は、{ぜんぶ節分}|りっしゅん、りっか、りっしゅう、りっとう。その前の日は、ぜんぶ、せつぶん。|Lập xuân, lập hạ, lập thu, lập đông: hôm trước đó đều là setsubun.
+Z|shock|{4回}も、\n豆を食べられるのだ！？|よんかいも、豆を食べられるのだ！？|Được ăn đậu tận 4 lần á!?
+M|happy|でも残ったのは、{春だけ}。\n春は、1年の始まりと考えられていたから|でも残ったのは、春だけ。春は、いちねんの始まりと、考えられていたから。|Nhưng chỉ còn mùa xuân, vì xuân được xem là khởi đầu một năm.
+@fx tag 2月3日とは、限らない|2021年と2025年は、2月2日でした
+M||だから{立春}しだいで、日にちも動くの。\n2021年と2025年は、{2月2日}だったわ|だから、りっしゅんしだいで、日にちも動くの。にせんにじゅういちねんと、にせんにじゅうごねんは、にがつふつかだったわ。|Nên ngày cũng xê dịch theo lập xuân. Năm 2021 và 2025 là mùng 2 tháng 2.
+Z||{2027年}は？|にせんにじゅうななねんは？|Còn 2027?
+M|happy|{2月3日}。\n鬼さん、予定を空けておいてね|にがつみっか。鬼さん、予定を空けておいてね。|Ngày 3 tháng 2. Bạn quỷ nhớ để trống lịch nhé.
+@fx
+@chapter 2|鬼を追う人が、鬼になった|e05|fly
+@music mystery
+@bg e05 ember
+M||鬼を追いはらう行事は、もともと{中国}から来たの。\n宮中の「{追儺}」という儀式よ|鬼を追いはらう行事は、もともと、中国から来たの。きゅうちゅうの、ついな、という儀式よ。|Lễ đuổi quỷ vốn từ Trung Quốc, trong cung đình gọi là “tsuina”.
+@fx tag 706年|日本で「追儺」が行われた記録
+M||記録では、{706年}にはもう行われていた。\n1300年以上前ね|記録では、ななひゃくろくねんには、もう行われていた。せんさんびゃくねん以上前ね。|Theo ghi chép, năm 706 đã có. Hơn 1.300 năm trước.
+@fx
+@bg e06 ember
+M||鬼を追うのは、「{方相氏}」という役。\n{金色の仮面}に、目が{4つ}|鬼を追うのは、ほうそうし、という役。金色の仮面に、目が、よっつ。|Người đuổi quỷ là “Hōsōshi”, đeo mặt nạ vàng có 4 con mắt.
+Z|shock|{4つ}！？ そっちのほうが、\nよっぽど{こわい}のだ！|よっつ！？そっちのほうが、よっぽど、こわいのだ！|4 mắt á!? Ông ấy còn đáng sợ hơn!
+M|scary|そう。みんなも、そう思ったのね。\n平安時代の終わりごろ……||Đúng. Mọi người cũng nghĩ thế. Cuối thời Heian…
+M|scary|なんと、方相氏のほうが{「鬼」にされて}、\n追い出されるようになったの|なんと、ほうそうしのほうが、鬼にされて、追い出されるようになったの。|…chính Hōsōshi bị xem là quỷ và bị đuổi đi.
+Z|sad|{がんばって}たのに！？\nひどすぎるのだ……||Ông ấy cố gắng thế mà!? Tội quá…
+M||{見た目}で決めつけては、いけないわね||Không nên đánh giá qua vẻ ngoài nhỉ.
+Z||ボクも、見た目は{かわいい}けど、\n中身は{鬼}なのだ||Tớ cũng vậy, bề ngoài dễ thương nhưng bên trong là quỷ đó.
+M|happy|はい、{お茶}||Đây, trà của em.
+Z|happy|ありがとうなのだー！||Cảm ơn cô!
+@chapter 3|鬼のパンツは、なぜ虎がら？|e02|ember
+@music bossa
+@bg e02 ember
+@fx quiz 鬼に「角」と「虎のパンツ」があるのは？|強い動物だから|方角のせい
+M|point|ではクイズ。鬼に{牛のような角}と、\n{虎がらのパンツ}。その理由は？|ではクイズ。鬼に、牛のようなつのと、とらがらのパンツ。その理由は？|Đố nhé: vì sao quỷ có sừng bò và quần da hổ?
+Z||{強そう}だから！\n牛も虎も、強いのだ！|つよそうだから！牛も、とらも、強いのだ！|Vì trông mạnh! Bò và hổ đều mạnh!
+@sfx reveal
+M|happy|有力なのは、「{方角}」という説||Thuyết có sức thuyết phục là do “phương hướng”.
+@bg e07 rain
+@fx cards 鬼の、出入り口|虎がらの由来には、ほかの説もあります|0+1>北東;鬼門（きもん）|1+0.8>丑（うし）;牛の角|1+1.8>寅（とら）;虎のパンツ
+M||昔の考えでは、鬼は{北東}から出入りする。\nこれが「{鬼門}」|昔の考えでは、鬼は、北東から出入りする。これが、きもん。|Người xưa cho rằng quỷ ra vào từ hướng đông bắc, gọi là “kimon”.
+M||方角を十二支で言うと、北東は「{丑と寅}」のあいだ。\nうしと、とら！|方角を、じゅうにしで言うと、北東は、うしと、とらの、あいだ。うしと、とら！|Theo 12 con giáp thì đông bắc nằm giữa Sửu và Dần: bò và hổ!
+Z|shock|{住所}が、\n{服}になってるのだ！！||Địa chỉ biến thành quần áo luôn!!
+M|happy|もし、鬼門が{南南西}だったら……\n{ひつじ}のパンツだったかもね|もし、きもんが、なんなんせいだったら、ひつじのパンツだったかもね。|Nếu cửa quỷ ở hướng nam-tây nam thì có khi là quần… lông cừu.
+Z|shock|ボクの{毛}を、\n見ないでほしいのだ！|ボクのけを、見ないでほしいのだ！|Đừng nhìn lông tớ như thế!
+@fx
+@chapter 4|豆まきは、豆じゃなくてもいい？|e03|dust
+@music train
+@bg e03 dust
+Z||なんで{豆}を投げるのだ？\n石のほうが、強いのだ||Sao lại ném đậu? Ném đá mạnh hơn mà.
+M||「{魔を滅する}」で「{まめ}」。\nそんな語呂合わせが、よく言われるわね|まをめっするで、まめ。そんな、ごろあわせが、よく言われるわね。|“Ma wo messuru” (diệt ma) thành “mame”. Người ta hay giải thích bằng kiểu chơi chữ đó.
+M|point|そして、豆は必ず{炒る}こと。\n生の豆だと、拾い忘れから{芽が出る}でしょう？|そして、豆は必ず、いること。なまの豆だと、拾い忘れから、芽が出るでしょう？|Và đậu phải rang, vì đậu sống sót lại sẽ nảy mầm.
+M||{厄}をぶつけた豆から芽が出るのは、\n縁起が悪い、というわけ|やくをぶつけた豆から芽が出るのは、えんぎが悪い、というわけ。|Đậu mang vận xui mà nảy mầm thì không may.
+@bg e08 snow
+@fx quiz 北海道・東北・鹿児島。多くの家がまくのは？|大豆|落花生
+M|point|ここでクイズ。{北海道}や{東北}、{鹿児島}で、\n多くの家がまくものは？|ここでクイズ。北海道や、東北、かごしまで、多くの家がまくものは？|Câu đố: ở Hokkaido, Tohoku hay Kagoshima, nhiều nhà ném gì?
+Z||{雪玉}なのだ！||Bóng tuyết!
+@sfx reveal
+M|happy|答えは、{落花生}。\nからつきの、ピーナッツね||Đáp án: lạc còn nguyên vỏ.
+@fx
+@bg e09 snow
+Z|shock|{ピーナッツ}！？\n鬼、よろこんじゃうのだ！||Lạc á!? Quỷ nó mừng luôn đấy!
+M||雪の上でも{拾いやすい}し、\nからに入っているから、{中は汚れない}|雪のうえでも拾いやすいし、からに入っているから、中は汚れない。|Trên tuyết vẫn dễ nhặt, lại có vỏ nên bên trong không bẩn.
+M||鹿児島や宮崎は、{落花生の産地}だから、\nとも言われているわ|かごしまや、みやざきは、落花生の産地だから、とも言われているわ。|Còn Kagoshima và Miyazaki thì được cho là vì trồng nhiều lạc.
+Z|happy|みんなの家は、{大豆}？ {落花生}？\nコメントで教えてほしいのだ！||Nhà bạn ném đậu nành hay lạc? Bình luận nhé!
+@fx tag 5歳以下のお子さんには|かたい豆・ナッツを食べさせないで（消費者庁）
+M|point|ひとつだけ、注意。{5歳以下}の子には、\nかたい豆やナッツを{食べさせない}でね|ひとつだけ、注意。ごさい以下の子には、かたい豆やナッツを、食べさせないでね。|Một lưu ý: đừng cho trẻ từ 5 tuổi trở xuống ăn đậu cứng hay hạt.
+M||のどや気管に、つまることがあるの。\n{小袋のまま}まくのが、おすすめよ||Có thể gây hóc, nghẹn. Nên ném cả gói nhỏ.
+@fx
+@chapter 5|恵方巻を広めたのは、だれ？|e11|dust
+@music wa_play
+@bg e10 dust
+Z|happy|節分といえば、{恵方巻}！\nこれは、大昔からなのだ！|せつぶんといえば、えほうまき！これは、大昔からなのだ！|Nói tới setsubun là ehōmaki! Cái này chắc từ ngàn xưa!
+@bg e11 dust
+M||もとは{大阪}の習わし、といわれているわ。\n始まりには、いろんな説があるの||Người ta nói đó vốn là tục của Osaka, nguồn gốc thì nhiều thuyết.
+M||昭和のはじめには、お寿司や{海苔}の組合が、\n{チラシ}を配って宣伝したそうよ|昭和のはじめには、お寿司や、のりの組合が、チラシを配って、宣伝したそうよ。|Đầu thời Showa, hội sushi và hội rong biển đã phát tờ rơi quảng cáo.
+Z||……また、\n{宣伝}なのだ|また、宣伝なのだ。|…Lại quảng cáo.
+@bg e12 snow
+@fx tag 1989年|広島の一部のコンビニで、発売
+M|happy|そして{1989年}。広島の、いくつかの\n{コンビニ}が売り出した|そして、せんきゅうひゃくはちじゅうきゅうねん。広島の、いくつかのコンビニが、売り出した。|Rồi năm 1989, vài cửa hàng tiện lợi ở Hiroshima bắt đầu bán.
+M||それが少しずつ広がって、\n{全国}の行事になったの||Rồi lan dần thành phong tục cả nước.
+Z|shock|ボクの伝統、\n{コンビニ生まれ}なのだ！？||Truyền thống của tớ sinh ra từ cửa hàng tiện lợi á!?
+@fx cards 恵方巻の食べ方|食べ方は地域や家庭によって違います。のどにつまらせないように|0+3.4>北北西;2027年の恵方|0+4.8>だまって;願いごとをしながら|0+6>1本まるごと;縁を切らない
+M|point|せっかくだから、おさらい。{2027年}の恵方は、\n{北北西}。だまって、1本まるごと|せっかくだから、おさらい。にせんにじゅうななねんの恵方は、ほくほくせい。だまって、いっぽん、まるごと。|Ôn lại nhé: hướng tốt năm 2027 là bắc-tây bắc. Im lặng, ăn trọn một cuộn.
+Z||{…………}|んんんんん。|…………
+M|happy|今じゃ、なくていいのよ||Không phải bây giờ đâu em.
+M||でも、{食べきれる分}だけにしましょうね。\n売れ残りの{廃棄}も、問題になっているから||Nhưng chỉ mua vừa đủ ăn nhé, vì hàng ế phải bỏ đi cũng đang là vấn đề.
+@fx
+@chapter 6|「鬼は外」と、言わない人たち|e13|snow
+@music koto
+@bg e13 snow
+M||じつは、{「鬼は外」}と\n言わない場所もあるのよ||Thật ra có những nơi không hô “quỷ ra ngoài”.
+Z||えっ。鬼、\n{かわいそう}だから？||Ơ, vì thấy quỷ tội nghiệp à?
+@fx tag 渡辺さんの、豆まき|「しない家もある」という言い伝え
+M||たとえば、{渡辺さん}。\n豆まきを{しない}、という家があるの|たとえば、わたなべさん。豆まきをしない、という家があるの。|Ví dụ họ Watanabe: có nhà không ném đậu.
+Z||{ナベ}さん？\nなんでなのだ？||Bác Nabe á? Sao thế?
+M||ご先祖とされる{渡辺綱}が、とても強い武士でね。\n鬼の{酒呑童子}を退治した、という伝説があるの|ご先祖とされる、わたなべのつなが、とても強いぶしでね。鬼の、しゅてんどうじを退治した、という伝説があるの。|Vì tổ tiên được cho là Watanabe no Tsuna, võ sĩ rất mạnh trong truyền thuyết diệt quỷ Shuten-dōji.
+M|happy|だから鬼は、{「渡辺」と聞くだけで}\n逃げていくんですって|だから鬼は、わたなべ、と聞くだけで、逃げていくんですって。|Nên quỷ chỉ cần nghe “Watanabe” là chạy mất.
+Z|shock|最強の{名字}なのだ！！\nボク、今日から{渡辺ヒツジ}なのだ！|最強のみょうじなのだ！！ボク、今日から、わたなべヒツジなのだ！|Họ mạnh nhất luôn!! Từ hôm nay tớ là Watanabe Cừu!
+M||もちろん、毎年楽しく{まいている}\n渡辺さんもいるそうよ|もちろん、毎年楽しくまいている、わたなべさんもいるそうよ。|Dĩ nhiên cũng có nhà Watanabe năm nào cũng ném vui vẻ.
+@fx
+@chapter 7|1分で、○×クイズ！|e13|dust
+@music train
+@bg e13 dust
+M|point|ここで、頭の体操。\n{○×クイズ}、いくわよ！|ここで、頭の体操。まるばつクイズ、いくわよ！|Khởi động đầu óc nào. Đố nhanh đúng hay sai!
+Z|happy|{全問正解}してやるのだ！|ぜんもんせいかいしてやるのだ！|Tớ sẽ đúng hết cho xem!
+@bg e13 dust
+@fx quiz 豆まきは、昼にするほうがいい|○|×
+M|point|第1問。豆まきは、{昼}にするほうがいい|だいいちもん。豆まきは、昼にするほうがいい。まるか、ばつか。|Câu 1: ném đậu vào ban ngày thì tốt hơn.
+Z||明るいほうが、よく見えるのだ。{○}！|明るいほうが、よく見えるのだ。まる！|Sáng thì nhìn rõ hơn. Đúng!
+@sfx reveal
+M|happy|答えは{×}。鬼は{夜}に来るとされるから、\n豆まきも夜がいい、といわれるの|答えは、ばつ。鬼は夜に来るとされるから、豆まきも夜がいい、といわれるの。|Sai. Quỷ được cho là đến ban đêm nên ném đậu buổi tối.
+@bg e03 dust
+@fx quiz イワシの頭を飾るのは、いい香りだから|○|×
+M|point|第2問。玄関に{イワシの頭}を飾るのは、\nいい香りで、福を呼ぶため|だいにもん。玄関に、イワシの頭を飾るのは、いい香りで、福を呼ぶため。まるか、ばつか。|Câu 2: treo đầu cá mòi trước cửa để mùi thơm gọi phúc.
+Z||おなかがすくのだ。{○}！|おなかがすくのだ。まる！|Nghe đói bụng ghê. Đúng!
+@sfx reveal
+M|happy|{×}。逆に、{くさいにおい}で鬼を追いはらうの。\nひいらぎの{トゲ}も、鬼よけよ|ばつ。逆に、くさいにおいで、鬼を追いはらうの。ひいらぎのトゲも、鬼よけよ。|Sai. Ngược lại, mùi hôi để đuổi quỷ. Gai lá holly cũng để trừ quỷ.
+@bg e02 dust
+@fx quiz 「オニ」の語源は「かくれる」？|*○|×
+M|point|第3問。「オニ」という言葉は、\n「{かくれる}」という字から来た、という説がある|だいさんもん。オニという言葉は、かくれる、という字から来た、という説がある。まるか、ばつか。|Câu 3: có thuyết nói từ “oni” đến từ chữ nghĩa là “ẩn”.
+Z||鬼、ぜんぜん{かくれてない}のだ。{×}！|鬼、ぜんぜん、かくれてないのだ。ばつ！|Quỷ có ẩn gì đâu. Sai!
+@sfx reveal
+M|happy|{○}。「{隠}（おん）」が変わって「オニ」。\nもともとは、{目に見えないもの}だったのね|まる。おん、が変わって、オニ。もともとは、目に見えないものだったのね。|Đúng. “On” (ẩn) biến thành “oni”. Vốn là thứ không nhìn thấy được.
+@bg e12 dust
+@fx quiz 節分に、仮装をする町がある|*○|×
+M|point|最後。節分の日に、\n{仮装}をして楽しむ町がある|最後。せつぶんの日に、かそうをして楽しむ町がある。まるか、ばつか。|Câu cuối: có nơi hóa trang vui chơi vào ngày setsubun.
+Z||それは{ハロウィン}なのだ。{×}！|それはハロウィンなのだ。ばつ！|Đó là Halloween chứ. Sai!
+@sfx reveal
+M|happy|{○}。京都の花街などに残る、「{お化け}」。\nいつもとちがう姿で、鬼をやりすごすの|まる。京都の、かがいなどに残る、おばけ。いつもとちがう姿で、鬼をやりすごすの。|Đúng. Tục “obake” ở các phố geisha Kyoto: cải trang để qua mắt quỷ.
+Z|sad|{全問不正解}……。\n豆を投げられる前に、泣きそうなのだ|ぜんもん、ふせいかい。豆を投げられる前に、泣きそうなのだ。|Sai hết… Chưa bị ném đậu đã muốn khóc rồi.
+M|happy|鬼の目にも{涙}、ね||“Mắt quỷ cũng có lệ” đấy nhỉ.
+@fx
+@chapter 8|鬼の、帰る場所|e16|snow
+@music tender
+@hide
+@bg e16 snow
+N||節分の夜。日本じゅうで、\n鬼は{「外へ」}と追われます|せつぶんの夜。にほんじゅうで、鬼は、外へと追われます。|Đêm setsubun, khắp nước Nhật, quỷ bị xua ra ngoài.
+N||あの家からも。\nこの家からも||Từ nhà này, rồi nhà kia.
+N||行くあてのない、鬼たち。\nでも、ひとつだけ||Những con quỷ không nơi nương tựa. Nhưng vẫn có một nơi…
+@bg e14 snow
+@fx tag 奈良県・吉野山|金峯山寺（きんぷせんじ）
+N||奈良の、吉野山。{金峯山寺}。\nこの寺の豆まきでは、こう唱えます|奈良の、よしのやま。きんぷせんじ。この寺の豆まきでは、こう唱えます。|Núi Yoshino ở Nara, chùa Kinpusenji. Ở đây khi ném đậu người ta hô:
+@fx
+@bg e15 ember
+@sfx reveal
+N||「{福は内、鬼も内}」|福はうち。鬼も、うち。|“Phúc vào nhà, quỷ cũng vào nhà.”
+N||全国で{追い出された鬼}を、\nお寺に、迎え入れるのです||Chùa đón về những con quỷ bị cả nước xua đuổi.
+N||昔、この山で修行をした{役行者}は、\n{2人の鬼}を、弟子にしたと伝えられています|昔、この山で修行をした、えんのぎょうじゃは、ふたりの鬼を、弟子にしたと伝えられています。|Tương truyền xưa kia En no Gyōja tu hành ở núi này đã nhận hai con quỷ làm đệ tử.
+N||追いはらうのではなく、\n{心を入れかえて、一緒に生きる}||Không xua đuổi, mà để chúng đổi lòng và cùng chung sống.
+@bg e16 snow
+N||だれの心にも、\n{小さな鬼}がいます||Trong lòng ai cũng có một con quỷ nhỏ.
+N||{怒りんぼ}の鬼。{なまけ者}の鬼。\n{泣き虫}の鬼|怒りんぼの鬼。なまけものの鬼。泣き虫の鬼。|Quỷ hay giận, quỷ lười biếng, quỷ mít ướt.
+N||全部を、追い出さなくても\n{いいのかもしれません}||Có lẽ không cần phải đuổi hết đi.
+@bg e17 sun
+N||明日は、{立春}。\nもう、春です|あしたは、りっしゅん。もう、春です。|Ngày mai là lập xuân. Xuân đã về.
+@show
+@music wa_play
+@bg lab2 dust
+Z|sad|先生……。ボク、鬼だけど、\n{ここにいていい}のだ？|先生。ボク、鬼だけど、ここにいていいのだ？|Cô ơi… Tớ là quỷ, nhưng tớ ở lại đây được không?
+M|happy|ええ。\n{福は内、ヒツジも内}よ|ええ。福はうち、ヒツジも、うちよ。|Ừ. Phúc vào nhà, Cừu cũng vào nhà.
+Z|happy|せんせえーー！！||Cô ơiii!!
+Z||みんなの心にいるのは、{何オニ}なのだ？\nコメントで、こっそり教えてほしいのだ！|みんなの心にいるのは、なにオニなのだ？コメントで、こっそり教えてほしいのだ！|Trong lòng bạn có con quỷ gì? Kể nhỏ ở bình luận nhé!
+Z|happy|{福は内}なのだー！！|福は、うちなのだー！！|Phúc vào nhà nào!!
+@end e17 sun
