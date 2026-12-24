@@ -90,7 +90,7 @@
  },
  "act": {
   "l1": {"say": "Untangling the lights? Easy! Two minutes!"},
-  "l5": {"say": "Test... them?!"},
+  "l5": {"say": "Test them?!"},
   "l6": {"say": "Aah! Aya-ya-ya-ya-ya-ya-ya!", "hear": "ayayayayayaya"},
   "s9": {"say": "Ho ho ho, hooooo!", "hear": "ho ho ho ho"},
   "s8": {"say": "Uh oh!"},

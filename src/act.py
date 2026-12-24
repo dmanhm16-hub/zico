@@ -42,7 +42,7 @@ def speak(who,text,ex,temp,rng):
     ce,pt,xv,pf=cond(who); ids=np.array([TOK.encode(text).ids],np.int64); pos=np.where(ids>=START,0,np.arange(ids.shape[1])[None]-1); e=EMB.run(None,dict(input_ids=ids,position_ids=pos,exaggeration=np.array([ex],np.float32)))[0]; e=np.concatenate([ce,e],1)
     past={f"past_key_values.{l}.{k}":np.zeros((1,16,0,64),np.float32) for l in range(30) for k in ("key","value")}; n=e.shape[1]; toks=[START]
     for i in range(int(25*(1.6+len(text)*.13))):
-        lo,*pr=LM.run(None,dict(inputs_embeds=e,attention_mask=np.ones((1,n),np.int64),**past)); lo=lo[0,-1].astype(np.float64); u=np.unique(toks); lo[u]=np.where(lo[u]<0,lo[u]*1.2,lo[u]/1.2)
+        lo,*pr=LM.run(None,dict(inputs_embeds=e,attention_mask=np.ones((1,n),np.int64),**past)); lo=lo[0,-1].astype(np.float64); lo[START:STOP]=lo[STOP+1:]=-1e9; u=np.unique(toks[1:]).astype(int); lo[u]=np.where(lo[u]<0,lo[u]*1.2,lo[u]/1.2)
         p=np.exp((lo-lo.max())/temp); p[p<.05*p.max()]=0; t=int(rng.choice(len(p),p=p/p.sum())); 
         if t==STOP: break
         toks.append(t); past=dict(zip(past,pr)); n+=1; e=EMB.run(None,dict(input_ids=np.array([[t]]),position_ids=np.array([[i+1]]),exaggeration=np.array([ex],np.float32)))[0]
@@ -55,12 +55,14 @@ if __name__=="__main__":
         if meta.get(k,{}).get("cfg")==key: return
         rng=np.random.default_rng(zlib.crc32(k.encode())+a.get("seed",0)); best=None
         for take in range(5):
-            x=speak(who,say,a["ex"],a.get("temp",.8),rng)
+            try: x=speak(who,say,a["ex"],a.get("temp",.8),rng)
+            except Exception as e: print(k,"bad take",str(e)[-90:],flush=True); continue
             if len(x)<SR*.2 or np.abs(x).max()<.01: continue
             x=trim(x); y=np.pad(resample_poly(x/np.abs(x).max()*.8,2,3),8000).astype("float32"); hyp="".join(s.text for s in ASR.transcribe(y,beam_size=1,temperature=0,condition_on_previous_text=False)[0])
             ok=SequenceMatcher(None,norm(hyp),norm(a.get("hear",cap))).ratio(); sd=f0std(x); sc=ok*10+min(sd,7)*.45-max(0,len(x)/SR-(1.1+len(cap)*.085))*1.5
             if best is None or sc>best[0]: best=(sc,x,ok,sd,hyp,take)
             if best[2]>.93 and (best[3]>a.get("lively",3.8) or take>=2): break
+        if best is None: print(k,'FAILED',flush=True); return
         _,x,ok,sd,hyp,take=best; x=shift(x,a.get("post",1)); x=x/np.abs(x).max()*.9
         with LOCK: sf.write(f"{OUT}/{k}.wav",x,SR); meta[k]=dict(who=who,text=cap,cfg=key,dur=len(x)/SR,env=env(x)); json.dump(meta,open(part,"w")); print(f"{k:4s}{who:8s} match {ok:.2f} spread {sd:.1f} {len(x)/SR:.2f}s take{take} | {cap} | {hyp}",flush=True)
     print("loaded",flush=True)
