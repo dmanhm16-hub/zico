@@ -22,8 +22,8 @@ const chunk = module.exports.chunk = (l) => { // chia phụ đề thành cụm n
   const tot = r.reduce((a, b) => a + b.length + 4, 0); let t = l.s; return r.map((x) => { const d = (l.e - l.s) * (x.length + 4) / tot; const o = { s: t, e: t + d, x: x.replace(/\u2024/g, '.').replace(/ +/g, ' ') }; t += d; return o; });
 };
 if (require.main === module) {
-  const [, , lang, WORK] = process.argv; const TL = module.exports(lang, WORK); const ev = { dur: TL.dur, voice: [], sfx: [], scenes: [] }; let n = 0, srt = '';
+  const [, , lang, WORK] = process.argv; const TL = module.exports(lang, WORK); const ev = { dur: TL.dur, voice: [], sfx: [], scenes: [], cues: [] }; let n = 0, srt = '';
   const f = (t) => { const m = Math.round(t * 1000), p = (a, k = 2) => String(a).padStart(k, '0'); return `${p(Math.floor(m / 3600000))}:${p(Math.floor(m / 60000) % 60)}:${p(Math.floor(m / 1000) % 60)},${p(m % 1000, 3)}`; };
-  for (const { id, t0, T, d, mus } of TL.scenes) { ev.scenes.push([id, t0, T.dur, mus || null]); for (const l of T.lines) { ev.voice.push([t0 + l.s, l.key]); for (const c of chunk(l)) srt += `${++n}\n${f(t0 + c.s)} --> ${f(t0 + c.e)}\n${c.x}\n\n`; } for (const [t, name, v] of (d.sfx ? d.sfx(T) : [])) ev.sfx.push([t0 + Math.max(0, t), name, v ?? .8]); }
+  for (const { id, t0, T, d, mus } of TL.scenes) { ev.scenes.push([id, t0, T.dur, mus || null]); if (d.cue) { const c = d.cue(T).map(([t, n, k]) => [t0 + Math.max(0, t), n, k || 1]).sort((a, b) => a[0] - b[0]); ev.cues.push(...c); } for (const l of T.lines) { ev.voice.push([t0 + l.s, l.key]); for (const c of chunk(l)) srt += `${++n}\n${f(t0 + c.s)} --> ${f(t0 + c.e)}\n${c.x}\n\n`; } for (const [t, name, v] of (d.sfx ? d.sfx(T) : [])) ev.sfx.push([t0 + Math.max(0, t), name, v ?? .8]); }
   fs.writeFileSync(path.join(WORK, lang + '.events.json'), JSON.stringify(ev)); fs.writeFileSync(path.join(WORK, lang + '.srt'), srt); console.log(lang, 'dài', TL.dur.toFixed(1), 'giây,', TL.frames, 'khung hình');
 }

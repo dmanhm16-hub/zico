@@ -42,6 +42,7 @@ def drone(d=2.2): return env(np.tanh(tone(55, d, (1, .7, .5, .4)) + tone(58.3, d
 def organ(ch, d): return env(sum(tone(f, d, (1, .5, .3, .25)) for f in ch) / len(ch), .05, .25)
 def voicey(f0, f1, d, form=(700, 1200)): t = T(d); f = f0 + (f1 - f0) * t / d; s = 2 * ((np.cumsum(f) / SR) % 1) - 1; return env(filt(s, form[0] * .7, form[0] * 1.4) + .6 * filt(s, form[1] * .8, form[1] * 1.3), .02, .05)
 F = {
+ 'gulp': lambda: seq(.5, [(0, env(sweep(420, 130, .13)), 1), (.17, env(sweep(180, 520, .1)), .8)]),
  'whoosh': whoosh, 'boom': boom, 'pop': pop, 'thud': thud, 'splash': splash, 'crickets': crickets, 'drone': drone,
  'slap': lambda: filt(noise(.14), 700, 5000) * dec(.14, 34) * 1.4, 'crash': lambda: seq(1.5, [(0, boom(1.2, 80), 1), (0, bell(320, 1.4), .5), (.02, filt(noise(.9), 2200) * dec(.9, 6), .5)]),
  'fire': lambda: seq(1.8, [(0, whoosh(.7), .7), (.1, crackle(1.7), 1.2)]), 'crackle': lambda: crackle(3.6), 'coo': lambda: seq(1.5, [(0, coo(), .8), (.72, coo(), .7)]),
@@ -112,7 +113,8 @@ def music(style, d):
             for s, m in phr[[0, 0, 1, 2][c % 4]]: put(b, note(inst, deg(m), bt * .46), t0 + s * bt, .42)
     return b[:int(d * SR)]
 def main():
-    here = os.environ['WORK']; lang = sys.argv[1]; E = json.load(open(f'{here}/{lang}.events.json')); N = int(E['dur'] * SR); vo, fx, mu = np.zeros(N), np.zeros(N), np.zeros(N)
+    here = os.environ['WORK']; lang = sys.argv[1]; E = json.load(open(f'{here}/{lang}.events.json')); N = int(E['dur'] * SR); vo, fx, mu = np.zeros(N), np.zeros(N), np.zeros(N); cues = E.get('cues'); mu2 = None
+    if cues: import orchestra as O; F.update(O.SHOT) # có bảng nhạc theo cảnh: dùng dàn nhạc thật thay cho nhạc tổng hợp
     for t, k in E['voice']: put(vo, sf.read(f'{here}/voice/{lang}/{k}.wav')[0], t)
     cache, peak = {}, .42
     for t, n, v in E['sfx']:
@@ -120,7 +122,14 @@ def main():
         put(fx, cache[n], t, v * peak)
     sty = lambda i: 'main' if i[0] in 'ie' else {'5': 'c', '4': 'f', '3': 'j', '2': 'g', '1': 'o'}[i[1]] if i[0] == 't' else i[0]
     runs = []
-    for i, t, d, mus in E['scenes']:
+    if cues:
+        from concurrent.futures import ThreadPoolExecutor
+        mu2 = np.zeros((N + 2 * SR, 2)); C = [(t, (cues[i + 1][0] if i + 1 < len(cues) else E['dur']) - t, n, k, i + 1 < len(cues) and cues[i + 1][1] == 'cut') for i, (t, n, k) in enumerate(cues) if n != 'cut']; C = [c for c in C if c[1] > .15]
+        with ThreadPoolExecutor(4) as ex:
+            for (t, d, n, k, stop), x in zip(C, ex.map(lambda c: O.piece(c[2], c[1], c[3]), C)):
+                tail = int((.9 if stop else .3) * SR); m = int(d * SR); x = x[:m + tail].copy(); x[m:] *= np.linspace(1, 0, len(x) - m)[:, None] ** 2; a = int(t * SR); z = min(len(mu2), a + len(x)); mu2[a:z] += x[:z - a]
+        mu2 = mu2[:N]
+    for i, t, d, mus in ([] if cues else E['scenes']):
         q = mus or sty(i)
         if runs and runs[-1][0] == q: runs[-1][2] = t + d
         else: runs.append([q, t, t + d])
@@ -128,10 +137,13 @@ def main():
     gate = np.ones(N) # im nhạc đúng khoảnh khắc "quê độ"
     for t, n, _ in E['sfx']:
         if n in ('scratch', 'crickets', 'static', 'drone'):
+            if cues: break
             end = next(a + d for _, a, d, _ in E['scenes'] if t < a + d - 1e-6); gate[int(t * SR):int(end * SR)] = 0
     k = 2400; gate = fftconvolve(gate, np.ones(k) / k, 'same').clip(0, 1)
-    e = np.sqrt(fftconvolve(vo * vo, np.ones(9600) / 9600, 'same').clip(0)); duck = 1 - .5 * np.clip(e / .05, 0, 1); mu *= .30 / (np.sqrt(np.mean(mu ** 2)) / .13)
+    e = np.sqrt(fftconvolve(vo * vo, np.ones(9600) / 9600, 'same').clip(0)); duck = 1 - .5 * np.clip(e / .05, 0, 1)
+    if cues: q = fftconvolve(np.clip(e / .03, 0, 1), np.ones(7200) / 7200, 'same'); duck = (1 - .72 * np.clip(q, 0, 1)); mu2 *= 1.15; mu = mu2.mean(1)
+    else: mu *= .30 / (np.sqrt(np.mean(mu ** 2)) / .13)
     ir = noise(.35) * dec(.35, 16); ir /= np.sqrt((ir ** 2).sum()); mix = vo * 1.0 + fx * (1 - .25 * np.clip(e / .05, 0, 1)) + mu * gate * duck; mix += .05 * fftconvolve(vo + fx * .6, ir)[:N]
-    f = int(.6 * SR); mix[-f:] *= np.linspace(1, 0, f); mix = np.tanh(mix * 1.1) ; sf.write(f'{here}/{lang}.wav', np.stack([mix, mix], 1) * .9, SR)
+    f = int(.6 * SR); mix[-f:] *= np.linspace(1, 0, f); side = 0 if mu2 is None else (mu2[:, 0] - mu2[:, 1]) / 2 * duck; st = np.tanh(np.stack([mix + side, mix - side], 1) * 1.1); mix = st[:, 0]; sf.write(f'{here}/{lang}.wav', st * .9, SR)
     act = e > .03; print(lang, round(N / SR, 1), 's | giọng', round(20 * np.log10(np.sqrt(np.mean(vo[act] ** 2))), 1), 'dB | nhạc khi nói', round(20 * np.log10(np.sqrt(np.mean((mu * gate * duck)[act] ** 2))), 1), 'dB | hiệu ứng', round(20 * np.log10(np.sqrt(np.mean(fx ** 2))), 1), 'dB | đỉnh', round(float(np.abs(mix).max()), 2))
 if __name__ == '__main__': main()
