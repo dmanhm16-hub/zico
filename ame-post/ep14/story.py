@@ -2,7 +2,7 @@
 """『あめふり郵便局』第十四話「お父さんは、いつもねている」(父の日). Same format as ../story.py"""
 SHOTS = [
  ("village", 2.6, .7, [
-  ("N", "六月の、第三日曜日。父の日。まだ暗い町を、一番電車が、走っていきます。", "Chủ nhật thứ ba của tháng 6, Ngày của Cha. Chuyến tàu đầu tiên chạy qua thị trấn còn tối.", {"fx": "train", "gap": .8}),
+  ("N", "六月の、第三日曜日。父の日。まだ暗い町を、一番電車が、走っていきます。", "Chủ nhật thứ ba của tháng 6, Ngày của Cha. Chuyến tàu đầu tiên chạy qua thị trấn còn tối.", {"say": "六月の、だいさん、にちようび。父の日。まだ暗い町を、一番電車が、走っていきます。", "fx": "train", "gap": .8}),
   ("N", "ケイちゃんのお父さんは。今日も、ふとんの中でした。", "Bố của Kei hôm nay cũng vẫn nằm trong chăn.", {"fe": "snore"}),
  ]),
  ("title", 6.5, 0, []),
