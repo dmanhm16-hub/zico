@@ -1,5 +1,5 @@
 // Hand-drawn "boiling line" primitives on top of a canvas 2D context.
-const W = 1080, H = 1920, BLACK = '#1b1b22';
+const W = 1920, H = 1080, BLACK = '#1b1b22';
 let ctx = null, boil = 0, sid = 0, OUT = false;
 const begin = (c, t) => { ctx = c; boil = Math.floor(t * 8) % 5; sid = 0; OUT = false; };
 const g = () => ctx;
@@ -52,7 +52,7 @@ function text(s, x, y, size, o = {}) {
   if (o.stroke) { ctx.strokeStyle = o.stroke; ctx.lineWidth = o.lw ?? size * .22; ctx.strokeText(s, x, y); }
   ctx.fillStyle = o.fill || BLACK; ctx.fillText(s, x, y);
 }
-const fillRect = (c, x = 0, y = 0, w = W, h = H) => { ctx.fillStyle = c; ctx.fillRect(x, y, w, h); };
+const fillRect = (c, x = -1200, y = -800, w = 3600, h = 3600) => { ctx.fillStyle = c; ctx.fillRect(x, y, w, h); };
 const grad = (y0, y1, ...cs) => { const q = ctx.createLinearGradient(0, y0, 0, y1); cs.forEach((c, i) => q.addColorStop(i / (cs.length - 1), c)); return q; };
 const glow = (x, y, r, c, a = 1) => { const q = ctx.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, c); q.addColorStop(1, c.slice(0, 7) + '00'); ctx.save(); ctx.globalAlpha *= a; ctx.fillStyle = q; ctx.fillRect(x - r, y - r, 2 * r, 2 * r); ctx.restore(); };
 module.exports = { W, H, BLACK, begin, g, hash, clamp, lerp, E, seg, kf, L, P, poly, O, Q, R, ink, sticker, at, text, fillRect, grad, glow, isOut: () => OUT };

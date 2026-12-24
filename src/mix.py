@@ -97,6 +97,21 @@ def s_rimshot():
 def s_fall(): t=tt(1.75); return sweep(2100*np.exp(-t*.95)+16*np.sin(2*np.pi*7*t))*np.minimum(1,t*3)*.8
 def s_slide(): t=tt(1.3); return .5*sweep(420+900*t/1.3+20*np.sin(2*np.pi*8*t))+.5*flt(noise(1.3),"bandpass",[600,3000])*.6
 def s_creak(): t=tt(.7); f=38+30*np.sin(np.pi*t/.7); ph=np.cumsum(f)/SR%1; return flt((ph<.12).astype(float),"bandpass",[500,2200])*np.sin(np.pi*t/.7)
+def s_tick(): t=tt(.18); return .5*sweep(900-1500*t)*dec(t,30)+flt(noise(.18),"bandpass",[1500,5000])*np.sin(np.pi*t/.18)*.35
+def s_roll(): t=tt(1.3); return flt(noise(1.3),"bandpass",[1200,6000])*(.55+.45*np.sin(2*np.pi*(9+13*t)*t))*np.minimum(1,t*6)*np.minimum(1,(1.3-t)*5)
+def s_boom():
+    t=tt(2.6); x=1.4*sweep(95*dec(t,2.2)+30)*dec(t,1.5)+flt(noise(2.6),"lowpass",900)*dec(t,1.7)*2+flt(noise(2.6),"lowpass",5000)*dec(t,8)
+    for i in range(12): add(x,pizz(rng.integers(45,80),.4)*.2,.4+rng.random()*1.6)
+    return np.tanh(1.8*x)
+def s_crack(): 
+    x=np.zeros(int(.5*SR))
+    for a,g in ((0,1),(.03,.7),(.07,.5)): add(x,flt(noise(.07),"bandpass",[1200,7000])*dec(tt(.07),60),a,g)
+    add(x,sweep(700*dec(tt(.3),9)+120)*dec(tt(.3),16),0,.6); return x
+def s_chatter():
+    x=np.zeros(int(1.6*SR))
+    for i in range(19): add(x,flt(noise(.03),"bandpass",[1500,5200])*dec(tt(.03),110)+.5*sweep(np.full(int(.03*SR),1150.+(i%2)*260))*dec(tt(.03),120),i*.08)
+    return x
+def s_burp(): d=.75; t=tt(d); f=(92+34*np.sin(np.pi*t/d))*(1+.12*np.sin(2*np.pi*23*t)); ph=np.cumsum(f)/SR%1; x=(ph<.4)*np.sin(np.pi*ph/.4)-.2; return flt(x,"bandpass",[250,900],1)*np.minimum(1,t*14)*np.minimum(1,(d-t)*5)
 # ---- music: (midi,beats); None = rest. bars of chords: root + quality
 C,D,E_,F,G,A,B=60,62,64,65,67,69,71; c5,d5,e5=72,74,76
 JB=[(E_,1),(E_,1),(E_,2),(E_,1),(E_,1),(E_,2),(E_,1),(G,1),(C,1.5),(D,.5),(E_,4),(F,1),(F,1),(F,1.5),(F,.5),(F,1),(E_,1),(E_,1),(E_,.5),(E_,.5)]
@@ -107,6 +122,9 @@ S={
  "housetop":dict(bpm=172,beat=4,mel=[(E_,1)]*4+[(D,1),(D,1),(D,2)]+[(C,1)]*4+[(E_,4)]+[(57,1)]*4+[(55,1),(55,1),(C,2),(D,1),(C,1),(D,1),(E_,1),(D,4)]+[(E_,1)]*4+[(D,1),(D,1),(D,2)]+[(C,1)]*4+[(E_,4)]+[(57,1)]*4+[(55,1),(55,1),(C,2),(D,1),(C,1),(D,1),(E_,1),(C,4)],ch="C G Am C F C D7 G C G Am C F C G C",inst=("clar","bell"),up=12),
  "romance":dict(bpm=104,beat=3,mel=[(G,2),(E_,1),(c5,3),(B,1),(A,1),(G,1),(A,3),(F,2),(A,1),(d5,3),(c5,1),(B,1),(A,1),(G,3),(e5,2),(c5,1),(A,3),(G,2),(F,1),(E_,3)],ch="C C Am Am Dm Dm G G C Am G C",inst=("clar",),pad=1),
  "open":dict(bpm=92,beat=3,mel=[(G,1.5),(A,.5),(G,1),(E_,3)]*2+[(d5,2),(d5,1),(B,3),(c5,2),(c5,1),(G,3)],ch="C C C C G G C C",inst=("bell",),up=12,pad=1,soft=1),
+ "mountain":dict(bpm=150,beat=4,mel=[(47,.5),(49,.5),(50,.5),(52,.5),(54,.5),(50,.5),(54,1),(53,.5),(49,.5),(53,1),(52,.5),(48,.5),(52,1),(47,.5),(49,.5),(50,.5),(52,.5),(54,.5),(50,.5),(54,.5),(59,.5),(57,.5),(54,.5),(50,.5),(54,.5),(57,2)],ch="Bm Bm Bm D",inst=("pizz",),up=12),
+ "tannen":dict(bpm=126,beat=3,mel=([(C,.75),(C,.25),(C,1),(D,1),(E_,.75),(E_,.25),(E_,1.5),(E_,.5),(D,.5),(E_,.5),(F,1),(59,1),(D,1),(C,1),(55,1)]*2+[(G,.5),(G,.5),(E_,1),(A,1.0),(G,1),(G,.5),(F,.5),(F,1),(F,.5),(F,.5),(D,1),(G,1),(F,1),(F,.5),(E_,.5),(E_,1)]+[(C,.75),(C,.25),(C,1),(D,1),(E_,.75),(E_,.25),(E_,1.5),(E_,.5),(D,.5),(E_,.5),(F,1),(59,1),(D,1),(C,2)]),ch="C C G C C C G C C G G C C C G C",inst=("pizz","clar"),up=12),
+ "cancan":dict(bpm=196,beat=4,mel=[(C,4),(C,4)]+[(D,.5),(F,.5),(E_,.5),(D,.5),(G,1),(G,1),(G,.5),(A,.5),(E_,.5),(F,.5),(D,1),(D,1),(D,.5),(F,.5),(E_,.5),(D,.5),(C,.5),(c5,.5),(B,.5),(A,.5),(G,.5),(F,.5),(E_,.5),(D,.5),(C,2)]*2,ch="C C G C G C G C G C",inst=("bell","pizz")),
  "wish":dict(bpm=168,beat=3,mel=[],ch="G C A D B Em C G",inst=(),offset=.35+60/168),
  "finale":dict(bpm=200,beat=4,mel=JB+[(G,1),(G,1),(F,1),(D,1),(C,4)],ch="C C C C F C G C",inst=("bell","clar"),up=0)}
 def chord(n): r=dict(C=48,D=50,E=52,F=53,G=43,A=45,B=47)[n[0]]; mi="m" in n; return r,[12+r,12+r+(3 if mi else 4),12+r+7]

@@ -140,5 +140,29 @@ function reindeer(o) { // side view, head to the right. o: x,y,s,flip,m,tongue 0
     if (o.chew) ink(O(nx + 24, ny + 26, 17 + 5 * Math.sin(T * 22)), { fill: '#d9a066', lw: 6 });
   }, { sx: (o.s || 1) * (o.flip ? -1 : 1), sy: o.s || 1, rot: o.rot || 0 }));
 }
+// Kevin the cat. o: x,y,s,flip,pose 'sit'|'walk'|'dead',look,eyes,m,paw [x,y] (reaching),onHead,sweater,rot
+function cat(o) {
+  const og = '#ff9f43', w = 10, leg = (a, b) => { ink(L(...a, ...b), { lw: 40, c: BLACK, amp: 1.4 }); ink(L(...a, ...b), { lw: 24, c: og, amp: 1.4 }); };
+  sticker(() => at(o.x, o.y, () => {
+    const walk = o.pose === 'walk', wg = Math.sin(T * 5) * 22, k = Math.sin(T * 18) * 34;
+    const tail = walk ? Q([-110, -130], [-210, -150], [-190 + wg, -260]) : Q([60, -26], [190, -10], [150 + wg, -150]).map(([x, y]) => [x * (o.tail || 1), y]);
+    ink(tail, { lw: 36, c: BLACK }); ink(tail, { lw: 20, c: og });
+    if (walk) { for (const [x, d] of [[-80, 1], [-40, -1], [60, -1], [100, 1]]) leg([x, -90], [x + d * k, -18]); ink(O(0, -125, 135, 62), { fill: og, lw: w }); for (const x of [-50, -10, 30]) ink(L(x, -184, x + 6, -146), { lw: 9, c: '#d9731a' }); }
+    else { ink([...Q([-84, 0], [-96, -170], [0, -176]), ...Q([0, -176], [96, -170], [84, 0]), ...Q([84, 0], [0, 10], [-84, 0])], { fill: og, lw: w }); ink(O(0, -62, 42, 52), { fill: '#ffe3c2', c: null }); }
+    if (o.sweater) { const pts = walk ? R(-72, -190, 150, 126) : R(-88, -140, 176, 104); ink(pts, { fill: '#d62839', lw: 9 }); const y = walk ? -126 : -88; ink(Array.from({ length: 9 }, (_, i) => [(walk ? -66 : -80) + i * (walk ? 17 : 20), y + (i % 2 ? 12 : -12)]), { lw: 8, c: '#fff', sharp: true }); }
+    if (!walk) { for (const d of [-1, 1]) if (!(o.paw && d > 0)) ink(O(d * 34, -10, 27, 17), { fill: og, lw: 8 }); if (o.paw) { leg([46, -96], o.paw); ink(O(o.paw[0], o.paw[1], 24, 19), { fill: og, lw: 8 }); } }
+    at(walk ? 130 : 0, walk ? -205 : -222, () => {
+      for (const d of [-1, 1]) { ink(poly([d * 82, -22], [d * 74, -112], [d * 22, -62]), { fill: og, lw: w }); ink(poly([d * 70, -46], [d * 67, -88], [d * 42, -62]), { fill: '#ffb3c1', c: null }); }
+      ink(O(0, 0, 94, 72), { fill: og, lw: w }); for (const x of [-20, 0, 20]) ink(L(x, -66, x * .8, -44), { lw: 8, c: '#d9731a' });
+      at((o.look || [0, 0])[0] * 12, (o.look || [0, 0])[1] * 8, () => {
+        eyes(o.eyes || 'open', { look: o.look, uneven: 3, seed: 8, noBlink: o.noBlink, skin: og });
+        ink(poly([-9, 18], [9, 18], [0, 28]), { fill: '#ff6b81', lw: 5, amp: .6 });
+        if ((o.m || 0) > .1) mouth('', o.m, 42); else if (o.chew) mouth('chew', 0, 42); else ink([...Q([-24, 34], [-12, 48], [0, 32], 6), ...Q([0, 32], [12, 48], [24, 34], 6)], { lw: 7, amp: .8 });
+        for (const d of [-1, 1]) for (const y of [16, 30]) ink(L(d * 54, y, d * 112, y - 8 + (y - 16) * 1.4), { lw: 5, amp: 1 });
+      });
+      o.onHead && o.onHead();
+    }, { rot: o.ht || 0 });
+  }, { sx: (o.s || 1) * (o.flip ? -1 : 1), sy: o.s || 1, rot: o.rot || 0 }));
+}
 const headOnly = o => sticker(() => at(o.x, o.y, () => { const w = WEAR[o.who]; ink(O(0, 0, 90, 86), { fill: WHITE, lw: 11, amp: 1.6 }); eyes(o.eyes, { uneven: w.uneven }); mouth(o.mouth, o.m || 0); w.hat(o); }, { rot: o.ht || 0, sx: o.s }));
-module.exports = { headOnly, setTime, person, skeleton, snowman, reindeer, carrot, fish, heart, santaHat, eyes, mouth, RED };
+module.exports = { cat, headOnly, setTime, person, skeleton, snowman, reindeer, carrot, fish, heart, santaHat, eyes, mouth, RED };

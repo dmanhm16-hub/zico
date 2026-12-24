@@ -29,13 +29,16 @@ def say(who,text,speed=None):
     x,_=K.create(text,voice=v,speed=(speed or c["speed"])/c["pitch"],lang="en-gb" if v[0]=="b" else "en-us")
     return trim(np.asarray(x,float))
 meta={}
+old=json.load(open(f"{OUT}/voices.json")) if os.path.exists(f"{OUT}/voices.json") else {}  # unchanged lines are reused
 items=[x for x in S["lines"].items() if x[0]!="b0"]  # b0 (the scream) is made in the sing part
 if PART!="sing": a,b=map(int,PART.split("/")); items=items[a::b]
 else: items=[]
 def done(): json.dump(meta,open(f"{OUT}/part_{PART.replace('/','_')}.json","w"))
 for k,(who,text,*sp) in items:
+    o=old.get(k)
+    if o and (o["who"],o["text"])==(who,text) and o.get("cfg",[*sp])==[*sp]: meta[k]={**o,"cfg":[*sp]}; continue
     x=pitch(say(who,text,sp[0] if sp else None),S["cast"][who]["pitch"]); x=x/np.abs(x).max()*.9
-    sf.write(f"{OUT}/{k}.wav",x,SR); meta[k]=dict(who=who,text=text,dur=len(x)/SR,env=env(x)); print(k,round(len(x)/SR,2),flush=True)
+    sf.write(f"{OUT}/{k}.wav",x,SR); meta[k]=dict(who=who,text=text,cfg=[*sp],dur=len(x)/SR,env=env(x)); print(k,round(len(x)/SR,2),flush=True)
 if PART!="sing": done(); sys.exit()
 # ---- carol
 BEAT=60/168
