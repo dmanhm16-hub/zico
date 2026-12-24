@@ -39,6 +39,7 @@ Xem thử một khung hình: `node render/render.js still out.png 130`
 | 8. 夜が、こなかった日, tập Xuân phân (8:30) | `ep8/` | `EP=ep8 WORK=$PWD/work_ep8 ./build.sh` |
 | 9. 五円のツケ, tập Ngày Showa 昭和の日 (8:54) | `ep9/` | `EP=ep9 WORK=$PWD/work_ep9 ./build.sh` |
 | 10. だれもいない公園, tập Ngày Hiến pháp 憲法記念日 (8:29) | `ep10/` | `EP=ep10 WORK=$PWD/work_ep10 ./build.sh` |
+| 11. わすれてくれて、ありがとう, tập Ngày Xanh みどりの日 (8:12) | `ep11/` | `EP=ep11 WORK=$PWD/work_ep11 ./build.sh` |
 
 Mỗi tập có `story.py` (thoại), `score.py` (nhạc), `sfx.py` (hiệu ứng), `shots.js` (từng cảnh), `voice/`, `output/`. Công cụ, nhân vật và bối cảnh dùng chung. Mỗi tập cần một thư mục `WORK` riêng: `voice/`, `seg/` và `timeline.json` không dùng chung được, còn `venv`, `models`, `fonts`, `node_modules` thì có thể tạo liên kết (`ln -s`) từ tập trước.
 
