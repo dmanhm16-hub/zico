@@ -4,8 +4,8 @@ isA = lambda n: bool(n) and n[0] == "A" and n[1] != "#"
 FORM["hole"] = [(PA, [(R if isA(n) else n, d) for n, d in TA]), (PA2, [(R if isA(n) else n, d) for n, d in TA2])]
 FORM["only"] = [(PA, [(n if isA(n) else R, d) for n, d in TA]), (PA2, [(n if isA(n) else R, d) for n, d in TA2])]
 STY["pianohole"] = (72, "hole", lambda l: [("mel",0,1.1),("bass",0,.42)], .8, .1, 1.0)
-STY["voice1"] = (72, "only", lambda l: [("mel",53,1.25)], .8, .1, .8)
-STY["voices"] = (72, "only", lambda l: [("mel",52,1.25),("mel3",52,.9),("mel",53,.8,-1)], .95, .1, 1.2)
+STY["voice1"] = (72, "only", lambda l: [("mel",53,1.25)], .5, .1, .8)
+STY["voices"] = (72, "only", lambda l: [("mel",52,1.25),("mel3",52,.9),("mel",53,.8,-1)], .72, .1, 1.2)
 STY["hallband"] = (72, "hole", lambda l: [("mel",0,1.0),("arp",46,.45),("pad",49,.6,0,(.25,1)),("bass",42,.6,0,(.25,1)),("mel",48,.5,0,(.5,1))], .8, .1, 1.6)
 STY["hum"] = (72, "theme", lambda l: [("mel",53,1.2)], .7, .2, 1.0)
 jobs = [M("01", "open", .6, end("title") - .2, lead=11), M("02", "funny", "office", "arrive"), M("03", "sad", "letter_cu", "letter_cu", form="autumn"), M("04", "tender", "hall", "hall", form="b"), M("05", "sad", "why", "why"), M("06", "memory", "fb_teach", "fb_alone"), M("07", "piano", "lonely", "leave", key=2, form="autumn"), M("08", "talk", "rin", "rin2"), M("09", "tender", "rin3", "rin3", form="spring"), M("10", "play", "start", "start"), M("11", "funny", "drops", "search"), M("12", "sad", "drops2", "drops2", key=-2),
