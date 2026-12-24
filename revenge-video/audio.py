@@ -70,10 +70,18 @@ F = {
  'spit': lambda: seq(.6, [(0, env(filt(noise(.18), 1800, 7000), .05, .02), .9), (.2, F['splat'](), 1)]),
  'horn2': lambda: seq(1.1, [(i * .17, brass(466, .13), .5) for i in range(3)] + [(.52, brass(466, .5), .55)]),
  'choir': lambda: env(sum(voicey(f, f, 2.4, (650, 1080)) for f in (262, 330, 392, 523)) * .3, .3, .7),
+ 'baa': lambda: voicey(330, 285, .85, (800, 1500)) * (.5 + .5 * np.sin(2 * np.pi * 9 * T(.85))), 'moo': lambda: voicey(125, 92, 1.3, (350, 800)), 'honk': lambda: seq(.6, [(0, brass(370, .16), .6), (.22, brass(311, .24), .6)]),
+ 'ring': lambda: seq(1.7, [(i * .9, env(tone(1400, .65, (1, .5, .3)) * (np.sin(2 * np.pi * 21 * T(.65)) > 0), .005, .04), .5) for i in range(2)]), 'bark': lambda: seq(.6, [(i * .28, voicey(290, 150, .15, (650, 1300)), .9) for i in range(2)]),
+ 'lick': lambda: seq(.8, [(i * .36, filt(noise(.24), 500 + 300 * i, 2600) * np.sin(np.pi * T(.24) / .24) ** 2, 1) for i in range(2)]), 'scream': lambda: (lambda t: env(voicey(850, 1250, .9, (1100, 2300)) * (.8 + .2 * np.sin(2 * np.pi * 13 * t)), .02, .15))(T(.9)),
+ 'piano': lambda: seq(2.2, [(0, boom(1.3, 80), .9)] + [(R.uniform(0, .08), pluck(f, 1.9, .05), .5) for f in (131, 147, 185, 233, 277, 349, 415, 494, 622)]), 'crunch': lambda: seq(1.0, [(i * .24, filt(noise(.11), 900, 6500) * dec(.11, 28), 1) for i in range(4)]),
+ 'ticktock': lambda: seq(2.0, [(i * .25, filt(noise(.03), 1800 if i % 2 else 2700, 6000) * dec(.03, 130), 1) for i in range(8)]), 'arcade': lambda: seq(1.1, [(i * .07, env(np.sign(np.sin(2 * np.pi * f * T(.075))), .002, .01), .22) for i, f in enumerate([523, 659, 784, 1047, 784, 1047, 1319, 1568, 1319, 1568, 2093, 2637])]),
+ 'buzz': lambda: env(np.sign(np.sin(2 * np.pi * 150 * T(1.2) + 3 * np.sin(2 * np.pi * 7 * T(1.2)))) * .3, .05, .2), 'clank': lambda: seq(.9, [(0, bell(620, .8), .6), (0, bell(941, .6), .4), (0, filt(noise(.04), 2000) * dec(.04, 80), .8)]), 'alarm': lambda: seq(1.6, [(i * .2, env(np.sign(np.sin(2 * np.pi * (880 if i % 2 else 660) * T(.17))), .004, .02), .3) for i in range(8)]),
+ 'knock': lambda: seq(1.0, [(i * .22, thud(), .9) for i in range(3)]), 'pour': lambda: env(filt(noise(1.8), 700, 3200) * (.7 + .3 * np.sin(2 * np.pi * 11 * T(1.8))), .1, .3) * .6, 'blub': lambda: seq(1.4, [(i * .11 + R.uniform(0, .05), pop(R.uniform(160, 380)), .8) for i in range(11)]), 'hiss': lambda: env(filt(noise(.8), 3500, 10000), .08, .25) * .8,
+ 'ghost': lambda: (lambda t: env(np.sin(2 * np.pi * np.cumsum(420 + 170 * np.sin(2 * np.pi * .55 * t) + 9 * np.sin(2 * np.pi * 6 * t)) / SR), .2, .4) * .5)(T(1.8)), 'engine': lambda: env(filt(np.sign(np.sin(2 * np.pi * np.cumsum(np.linspace(60, 110, int(1.6 * SR))) / SR)), 60, 700), .1, .4) * .6,
 }
 # ---- nhạc nền: (nhịp độ, gốc, âm giai, hòa âm, nhạc cụ giai điệu, kiểu đệm)
 MAJ, MIN, PEN = [0, 2, 4, 5, 7, 9, 11], [0, 2, 3, 5, 7, 8, 11], [0, 3, 5, 7, 10]
-ST = {'main': (126, 60, MAJ, [0, 5, 3, 4], 'whistle', 2, 1), 'c': (138, 62, MAJ, [0, 3, 4, 0], 'pluck', 2, 2), 'f': (104, 57, MIN, [0, 3, 4, 0], 'organ', 2, 3), 'j': (120, 62, MIN, [0, 5, 3, 4], 'accord', 3, 4), 'g': (144, 57, PEN, [0, 0, 3, 4], 'fiddle', 2, 5), 'o': (132, 59, MIN, [0, 4, 3, 4], 'accord', 2, 6)}
+ST = {'main': (126, 60, MAJ, [0, 5, 3, 4], 'whistle', 2, 1), 'c': (138, 62, MAJ, [0, 3, 4, 0], 'pluck', 2, 2), 'f': (104, 57, MIN, [0, 3, 4, 0], 'organ', 2, 3), 'j': (120, 62, MIN, [0, 5, 3, 4], 'accord', 3, 4), 'g': (144, 57, PEN, [0, 0, 3, 4], 'fiddle', 2, 5), 'o': (132, 59, MIN, [0, 4, 3, 4], 'accord', 2, 6), 'spook': (116, 57, MIN, [0, 5, 3, 4], 'organ', 2, 8), 'funk': (134, 62, MAJ, [0, 0, 3, 4], 'pluck', 2, 9)}
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 def music(style, d):
     bpm, root, sc, prog, inst, met, seed = ST[style]; r = np.random.default_rng(seed); bt = 60 / bpm; b = np.zeros(int((d + 2) * SR)); C = {}
@@ -112,14 +120,15 @@ def main():
         put(fx, cache[n], t, v * peak)
     sty = lambda i: 'main' if i[0] in 'ie' else {'5': 'c', '4': 'f', '3': 'j', '2': 'g', '1': 'o'}[i[1]] if i[0] == 't' else i[0]
     runs = []
-    for i, t, d in E['scenes']:
-        if runs and runs[-1][0] == sty(i): runs[-1][2] = t + d
-        else: runs.append([sty(i), t, t + d])
+    for i, t, d, mus in E['scenes']:
+        q = mus or sty(i)
+        if runs and runs[-1][0] == q: runs[-1][2] = t + d
+        else: runs.append([q, t, t + d])
     for s, a, z in runs: put(mu, env(music(s, z - a), .15, .25), a)
     gate = np.ones(N) # im nhạc đúng khoảnh khắc "quê độ"
     for t, n, _ in E['sfx']:
         if n in ('scratch', 'crickets', 'static', 'drone'):
-            end = next(a + d for _, a, d in E['scenes'] if t < a + d - 1e-6); gate[int(t * SR):int(end * SR)] = 0
+            end = next(a + d for _, a, d, _ in E['scenes'] if t < a + d - 1e-6); gate[int(t * SR):int(end * SR)] = 0
     k = 2400; gate = fftconvolve(gate, np.ones(k) / k, 'same').clip(0, 1)
     e = np.sqrt(fftconvolve(vo * vo, np.ones(9600) / 9600, 'same').clip(0)); duck = 1 - .5 * np.clip(e / .05, 0, 1); mu *= .30 / (np.sqrt(np.mean(mu ** 2)) / .13)
     ir = noise(.35) * dec(.35, 16); ir /= np.sqrt((ir ** 2).sum()); mix = vo * 1.0 + fx * (1 - .25 * np.clip(e / .05, 0, 1)) + mu * gate * duck; mix += .05 * fftconvolve(vo + fx * .6, ir)[:N]

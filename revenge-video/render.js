@@ -1,7 +1,7 @@
 // node render.js <lang> <WORK> video <phần i> <tổng phần>  |  node render.js <lang> <WORK> sheet <file.png> <cảnh...>  |  ... frame <giây> <file.png>
 const fs = require('fs'), path = require('path'), { spawn } = require('child_process'); const L = require('./lib'); const { W, H, G } = L;
 const [, , lang, WORK, mode, ...a] = process.argv; const TL = require('./timeline')(lang, WORK); const { chunk } = require('./timeline');
-const COL = { N: '#ffffff', ST: '#7ff0df', PI: '#ffc06e', CA: '#ffe45c', PO: '#ffb3b3', JE: '#ffa3c4', KI: '#b9ceff', GK: '#ffd08a', GO: '#ffc49a', SH: '#ddb8ff', DR: '#c8ec92', OL: '#ff9fae' };
+const COL = { N: '#ffffff', ST: '#7ff0df', PI: '#ffc06e', CA: '#ffe45c', PO: '#ffb3b3', JE: '#ffa3c4', KI: '#b9ceff', GK: '#ffd08a', GO: '#ffc49a', SH: '#ddb8ff', DR: '#c8ec92', OL: '#ff9fae', ...TL.colors };
 for (const s of TL.scenes) for (const l of s.T.lines) l.ch = chunk(l);
 function captions(c, T, t) {
   for (const l of T.lines) for (const k of l.ch) if (t >= k.s && t < k.e + .05) {

@@ -1,0 +1,154 @@
+{
+  "title": {"en": "Extreme Vigilante Justice in History"},
+  "colors": {"GK": "#ffc06e", "RE": "#ffa3c4", "DO": "#c8ec92", "HU": "#b9ceff", "SA": "#ff8fd0", "CI": "#c8ec92", "VI": "#ffd08a", "SF": "#8fc7ff", "PL": "#ffe45c", "KM": "#ff9f9f", "CO": "#8fc7ff", "GR": "#ffc6ff", "TO": "#c8ec92", "JW": "#ffe45c", "CW": "#b9ceff", "MO": "#ffb37a", "TG": "#ff9fae"},
+  "scenes": [
+    { "id": "in1", "mus": "main", "lines": [
+      {"id": "a", "who": "N", "en": "Someone cuts in line at the store? You sigh very loudly, and hope they feel it."},
+      {"id": "b", "who": "N", "en": "But some people in history looked at the law and said, hold my beer."}
+    ]},
+    { "id": "in2", "mus": "main", "lines": [
+      {"id": "a", "who": "N", "en": "Welcome to extreme vigilante justice in history! This is Steve. Today, he protects the city."},
+      {"id": "b", "who": "ST", "en": "I am the night!"},
+      {"id": "c", "who": "N", "en": "Steve, it's two in the afternoon."}
+    ]},
+    { "id": "t6", "mus": "j", "lines": [
+      {"id": "a", "who": "N", "en": "Number six! Angry men in dresses."}
+    ]},
+    { "id": "r1", "mus": "j", "lines": [
+      {"id": "a", "who": "N", "en": "Wales, eighteen thirty-nine. Farmers are broke, and every road has a gate that wants money."},
+      {"id": "b", "who": "GK", "en": "Pay up! And the sheep pays, too!"}
+    ]},
+    { "id": "r2", "mus": "j", "lines": [
+      {"id": "a", "who": "N", "en": "So at night, the farmers put on dresses, and went out to smash the gates. They called themselves Rebecca and her daughters."},
+      {"id": "b", "who": "RE", "en": "Be honest. Does this dress make my axe look big?"}
+    ]},
+    { "id": "r3", "mus": "j", "lines": [
+      {"id": "a", "who": "N", "en": "And before smashing, they did a little play. Every single time."},
+      {"id": "b", "who": "RE", "en": "Oh dear! I'm just a poor old lady! Something is blocking my way!"},
+      {"id": "c", "who": "DO", "en": "Don't worry, Mommy! We'll move it!"}
+    ]},
+    { "id": "r4", "mus": "j", "lines": [
+      {"id": "a", "who": "N", "en": "They destroyed around two hundred and fifty toll houses. In the end, the government changed the law."},
+      {"id": "b", "who": "GK", "en": "I lost my job to a man in my wife's dress."}
+    ]},
+    { "id": "t5", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "Number five! The pink gang."}
+    ]},
+    { "id": "g1", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "India, two thousand six. Sampat Pal Devi sees a neighbor beating his wife. She asks him to stop. He tells her to get lost.", "say_en": "India, two thousand and six. Sam put Paul Day vee sees a neighbor beating his wife. She asks him to stop. He tells her to get lost."},
+      {"id": "b", "who": "HU", "en": "What are you gonna do about it, lady?"}
+    ]},
+    { "id": "g2", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "So the next day, she came back. With a stick. And five friends."},
+      {"id": "b", "who": "HU", "en": "Ladies! I can explain!"},
+      {"id": "c", "who": "SA", "en": "So can my stick."}
+    ]},
+    { "id": "g3", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "That became the Gulabi Gang. Thousands and thousands of women, in pink saris, with bamboo sticks."},
+      {"id": "b", "who": "HU", "en": "I did the dishes! I did all the dishes!"}
+    ]},
+    { "id": "g4", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "They even started a school for hundreds of girls. Batman never did that."},
+      {"id": "b", "who": "ST", "en": "Batman has a cool car."},
+      {"id": "c", "who": "SA", "en": "Say that again?"}
+    ]},
+    { "id": "t4", "mus": "c", "lines": [
+      {"id": "a", "who": "N", "en": "Number four! The neighborhood watch that ate a city."}
+    ]},
+    { "id": "f1", "mus": "c", "lines": [
+      {"id": "a", "who": "N", "en": "San Francisco, eighteen fifty-six. A politician shoots a newspaper editor in the street. And nobody trusts the sheriff to deal with it."},
+      {"id": "b", "who": "SF", "en": "Guys, relax. I put him in my nicest cell. It has a view."}
+    ]},
+    { "id": "f2", "mus": "c", "lines": [
+      {"id": "a", "who": "N", "en": "So twenty-five hundred armed men walked up to the jail."},
+      {"id": "b", "who": "VI", "en": "Hello! We would like to borrow your prisoners."},
+      {"id": "c", "who": "SF", "en": "Do you have a library card?"},
+      {"id": "d", "who": "VI", "en": "We have a cannon."}
+    ]},
+    { "id": "f3", "mus": "c", "lines": [
+      {"id": "a", "who": "N", "en": "They built a fortress out of sandbags, and called it Fort Gunnybags. That's the real name."},
+      {"id": "b", "who": "ST", "en": "Who named it? A toddler?"},
+      {"id": "c", "who": "N", "en": "They held their own trial, and hanged two men out the second-floor window."}
+    ]},
+    { "id": "f4", "mus": "c", "lines": [
+      {"id": "a", "who": "N", "en": "Then, after three months, they threw themselves a parade, and went home."},
+      {"id": "b", "who": "VI", "en": "Good job, everyone! Same time next year?"}
+    ]},
+    { "id": "t3", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "Number three! The sheriff who was the bad guy. Maybe."}
+    ]},
+    { "id": "p1", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "Gold country, eighteen sixty-three. Bandits rob the stagecoaches, and they always know who has the gold. People suspect the sheriff."},
+      {"id": "b", "who": "PL", "en": "Robbers? I'll investigate it myself. Okay. I checked. It's not me."}
+    ]},
+    { "id": "p2", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "So in January, the vigilantes hanged him. On the gallows he had built himself."},
+      {"id": "b", "who": "PL", "en": "Who built this stupid thing? Oh. Right."}
+    ]},
+    { "id": "p3", "mus": "g", "lines": [
+      {"id": "a", "who": "N", "en": "One small problem. They never had much proof. So in nineteen ninety-three, a school in Montana gave him a new trial. The jury was split. Six to six."},
+      {"id": "b", "who": "PL", "en": "You're a hundred and twenty-nine years late!"}
+    ]},
+    { "id": "t2", "mus": "f", "lines": [
+      {"id": "a", "who": "N", "en": "Number two! The town that saw nothing."}
+    ]},
+    { "id": "m1", "mus": "f", "lines": [
+      {"id": "a", "who": "N", "en": "Skidmore, Missouri. Ken McElroy is the town bully. He gets indicted twenty-one times, and he keeps walking free.", "say_en": "Skidmore, Missouri. Ken Mackel roy is the town bully. He gets indicted twenty-one times, and he keeps walking free."},
+      {"id": "b", "who": "KM", "en": "Twenty-one and oh, baby!"}
+    ]},
+    { "id": "m2", "mus": "f", "lines": [
+      {"id": "a", "who": "N", "en": "Then he shoots the old grocer, over a fight about candy. The grocer survives. A jury finally says guilty. And he still goes home on bail."},
+      {"id": "b", "who": "KM", "en": "Miss me?"}
+    ]},
+    { "id": "m3", "mus": "f", "lines": [
+      {"id": "a", "who": "N", "en": "July tenth, nineteen eighty-one. He sits in his truck, in the middle of town. In daylight. With more than thirty people around him."},
+      {"id": "b", "who": "N", "en": "So the police asked, who did it?", "gap": 1.2}
+    ]},
+    { "id": "m4", "mus": "f", "lines": [
+      {"id": "a", "who": "CO", "en": "Ma'am, what did you see?"},
+      {"id": "b", "who": "GR", "en": "I was tying my shoe."},
+      {"id": "c", "who": "CO", "en": "And you, sir?"},
+      {"id": "d", "who": "TO", "en": "I was also tying her shoe."},
+      {"id": "e", "who": "CO", "en": "All of you?"},
+      {"id": "f", "who": "GR", "en": "It's a very big shoe."}
+    ]},
+    { "id": "m5", "mus": "f", "lines": [
+      {"id": "a", "who": "N", "en": "More than thirty witnesses. Zero names. Nobody was ever charged."},
+      {"id": "b", "who": "ST", "en": "But I saw the whole th..."},
+      {"id": "c", "who": "GR", "en": "No, you didn't, sweetie."}
+    ]},
+    { "id": "t1", "mus": "o", "lines": [
+      {"id": "a", "who": "N", "en": "Number one! The mob that ate the prime minister."}
+    ]},
+    { "id": "w1", "mus": "o", "lines": [
+      {"id": "a", "who": "N", "en": "The Netherlands, sixteen seventy-two. Johan de Witt has run the country for almost twenty years. Then France attacks. England attacks. Even a bishop attacks.", "say_en": "The Netherlands, sixteen seventy-two. Yohan de Vitt has run the country for almost twenty years. Then France attacks. England attacks. Even a bishop attacks."},
+      {"id": "b", "who": "JW", "en": "Was it something I said?"}
+    ]},
+    { "id": "w2", "mus": "o", "lines": [
+      {"id": "a", "who": "N", "en": "Everybody blames him. His brother is thrown in jail on a fake charge, and sentenced to exile. So Johan goes to pick him up.", "say_en": "Everybody blames him. His brother is thrown in jail on a fake charge, and sentenced to exile. So Yohan goes to pick him up."},
+      {"id": "b", "who": "CW", "en": "Finally! Did you bring snacks?"},
+      {"id": "c", "who": "N", "en": "Bad choice of words."}
+    ]},
+    { "id": "w3", "mus": "o", "lines": [
+      {"id": "a", "who": "N", "en": "Outside, there's an angry mob. And they think exile is way too soft."},
+      {"id": "b", "who": "MO", "en": "Exile? Boo! We skipped lunch for this!"}
+    ]},
+    { "id": "w4", "mus": "o", "lines": [
+      {"id": "a", "who": "N", "en": "They killed both brothers, and sold the pieces as souvenirs. And eyewitnesses said that some people ate them."},
+      {"id": "b", "who": "ST", "en": "Do you have a vegan option?"}
+    ]},
+    { "id": "w5", "mus": "o", "lines": [
+      {"id": "a", "who": "N", "en": "Today, a museum in The Hague still keeps a tongue and a finger, said to be theirs."},
+      {"id": "b", "who": "TG", "en": "Thith ith tho embarrathing."}
+    ]},
+    { "id": "e1", "mus": "main", "lines": [
+      {"id": "a", "who": "N", "en": "So what did we learn? Vigilantes are sometimes heroes. Sometimes totally wrong. And sometimes hungry."},
+      {"id": "b", "who": "ST", "en": "So never skip lunch."},
+      {"id": "c", "who": "N", "en": "And if somebody wrongs you, please, just leave a bad review."}
+    ]},
+    { "id": "e2", "mus": "main", "lines": [
+      {"id": "a", "who": "ST", "en": "Hey! What did I do?"},
+      {"id": "b", "who": "N", "en": "You never paid the toll, Steve."}
+    ]}
+  ]
+}

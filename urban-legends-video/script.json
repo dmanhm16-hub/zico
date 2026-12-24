@@ -1,0 +1,230 @@
+{
+  "title": {"en": "Every Urban Legend in 8 Minutes"},
+  "colors": {"MA": "#ff9fae", "HK": "#ffc06e", "GI": "#b9ceff", "CO": "#8fc7ff", "AX": "#ffc49a", "BF": "#e0b080", "NE": "#8fe0a0", "MM": "#ff9f9f", "ML": "#ffd9a0", "JD": "#ff8f8f", "GO": "#ffffff", "KU": "#ffb3d0", "AK": "#ff8a8a", "FA": "#9fe4ff", "LL": "#b8d8ff", "GA": "#a8e07a", "DA": "#ffd08a", "SP": "#d0b0ff", "FR": "#a8ecff", "AL": "#9dff9d", "TR": "#8fd8e8", "LI": "#ffb0a0", "BU": "#ffc49a", "CL": "#ff9ff0", "DU": "#ffd23f", "RI": "#9dff9d", "RA": "#cfc4d9", "FM": "#8fe0d0", "CH": "#ff8a8a", "JA": "#e8c08a", "EW": "#d99a6a", "BN": "#ffc6e8", "CW": "#ffffff", "BK": "#c9c9d6", "SN": "#a8e07a"},
+  "scenes": [
+    { "id": "in1", "mus": "main", "lines": [
+      {"id": "a", "who": "N", "en": "Urban legends. True stories that definitely happened to your cousin's friend's dentist."},
+      {"id": "b", "who": "N", "en": "Today, we do every single one, in eight minutes. And my assistant Steve will test them all."},
+      {"id": "c", "who": "ST", "en": "Cool! Wait. Test?"},
+      {"id": "d", "who": "N", "en": "Start the clock!"}
+    ]},
+    { "id": "u1", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "Bloody Mary. Say her name three times in a dark mirror, and she comes to kill you."},
+      {"id": "b", "who": "ST", "en": "Bloody Mary, Bloody Mary, Bloody Mary!"},
+      {"id": "c", "who": "MA", "en": "Dude! I'm brushing my teeth!"}
+    ]},
+    { "id": "u2", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Hook. A couple parks in the woods. The radio says a killer with a hook hand escaped. They drive home, and the hook is stuck on the door."},
+      {"id": "b", "who": "HK", "en": "Can I have that back? I can't open my yogurt."}
+    ]},
+    { "id": "u3", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Vanishing Hitchhiker. You pick up a girl on a lonely road. You turn around, and she's gone. She died ten years ago."},
+      {"id": "b", "who": "ST", "en": "She didn't even pay for gas!"}
+    ]},
+    { "id": "u4", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Babysitter. A creepy guy keeps calling. So the police trace the call."},
+      {"id": "b", "who": "CO", "en": "Get out! The calls are coming from inside the house!"},
+      {"id": "c", "who": "ST", "en": "We have a landline?"}
+    ]},
+    { "id": "y2", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Strange Dog. You adopt a cute stray on vacation. The vet takes one look, and says, that's not a dog. That's a giant rat."},
+      {"id": "b", "who": "RA", "en": "Woof."},
+      {"id": "c", "who": "ST", "en": "See? Dog!"}
+    ]},
+    { "id": "u5", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Killer in the Back Seat. A truck keeps flashing its lights at you. Why? There's a man with an axe right behind you!"},
+      {"id": "b", "who": "AX", "en": "Seat belt, please."}
+    ]},
+    { "id": "x1", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Girl with the Green Ribbon. She never takes it off her neck. One night, her husband unties it, and her head falls off."},
+      {"id": "b", "who": "RI", "en": "This is why I have trust issues."}
+    ]},
+    { "id": "u6", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "Slender Man. Tall, no face, lives in the woods. The internet made him up in two thousand nine.", "say_en": "Slender Man. Tall, no face, lives in the woods. The internet made him up in two thousand and nine."},
+      {"id": "b", "who": "ST", "en": "Ha! He's not even old enough to vote!"}
+    ]},
+    { "id": "u7", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Bigfoot. Giant, hairy, and every camera near him turns into a potato."},
+      {"id": "b", "who": "BF", "en": "I'm not blurry! I'm just shy."}
+    ]},
+    { "id": "x2", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The Bunny Man. This one is kind of real! In nineteen seventy, a man in a bunny suit threw a hatchet at people in Virginia."},
+      {"id": "b", "who": "BN", "en": "Get off my property! Boing!"}
+    ]},
+    { "id": "u8", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The Loch Ness Monster. Her most famous photo, from nineteen thirty-four, was a toy submarine with a fake head.", "say_en": "The Lock Ness Monster. Her most famous photo, from nineteen thirty-four, was a toy submarine with a fake head."},
+      {"id": "b", "who": "NE", "en": "I had a cold that day. We used a stunt double."}
+    ]},
+    { "id": "u9", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Mothman. Giant wings, red eyes, terrified West Virginia in nineteen sixty-six. Now he has his own festival, and a shiny statue with abs."},
+      {"id": "b", "who": "MM", "en": "Is that... a lamp?"}
+    ]},
+    { "id": "y5", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The Fiji Mermaid! In eighteen forty-two, PT Barnum showed off a real mermaid. It was a monkey, sewn onto a fish.", "say_en": "The Fee jee Mermaid! In eighteen forty-two, P T Barnum showed off a real mermaid. It was a monkey, sewn onto a fish."},
+      {"id": "b", "who": "FM", "en": "And I look fabulous."}
+    ]},
+    { "id": "u10", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Jersey Devil. Seventeen thirty-five. Mother Leeds finds out she's pregnant. With baby number thirteen."},
+      {"id": "b", "who": "ML", "en": "Ugh! Let this one be the devil!"},
+      {"id": "c", "who": "JD", "en": "Hi, Mommy! I'm from New Jersey!"}
+    ]},
+    { "id": "u11", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The Chupacabra! It drinks goat blood. It got famous in Puerto Rico, in nineteen ninety-five.", "say_en": "The Choopa cabra! It drinks goat blood. It got famous in Puerto Rico, in nineteen ninety-five."},
+      {"id": "b", "who": "GO", "en": "Excuse me! I already donated this week!"}
+    ]},
+    { "id": "x3", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Cow tipping. You can't push over a sleeping cow. Cows sleep lying down. And they weigh more than your whole family."},
+      {"id": "b", "who": "CW", "en": "Try me."}
+    ]},
+    { "id": "u12", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "Japan. The Slit-Mouthed Woman. She has one question."},
+      {"id": "b", "who": "KU", "en": "Am I pretty?"},
+      {"id": "c", "who": "N", "en": "Say no, you die. Say yes, she takes off the mask, and you still die."},
+      {"id": "d", "who": "ST", "en": "Uh. You have a great personality?"},
+      {"id": "e", "who": "N", "en": "Dead."}
+    ]},
+    { "id": "u13", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "Also Japan. The ghost in the last toilet stall."},
+      {"id": "b", "who": "AK", "en": "Red paper? Or blue paper?"},
+      {"id": "c", "who": "N", "en": "Red, he slices you. Blue, he strangles you."},
+      {"id": "d", "who": "ST", "en": "I was just gonna use my sock!"}
+    ]},
+    { "id": "y4", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "Charlie, Charlie. Balance two pencils on a piece of paper, and ask a demon a question."},
+      {"id": "b", "who": "ST", "en": "Charlie, will I ever be rich?"},
+      {"id": "c", "who": "CH", "en": "No."}
+    ]},
+    { "id": "u14", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "South Korea. Fan death. Sleep with a fan on, in a closed room, and you never wake up."},
+      {"id": "b", "who": "FA", "en": "Good night, Steve."}
+    ]},
+    { "id": "x4", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Black-Eyed Kids. They knock on your door at night, and ask to come in. Never let them in."},
+      {"id": "b", "who": "BK", "en": "Sir, what is the wifi password?"}
+    ]},
+    { "id": "u15", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "Mexico. La Llorona. A ghost who walks by the river, crying for her lost children.", "say_en": "Mexico. La yo rona. A ghost who walks by the river, crying for her lost children."},
+      {"id": "b", "who": "LL", "en": "Where are my children?"},
+      {"id": "c", "who": "ST", "en": "Ma'am, have you tried calling them?"}
+    ]},
+    { "id": "u16", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Alligators in the New York sewers! And in nineteen thirty-five, some kids really did find one down a manhole."},
+      {"id": "b", "who": "GA", "en": "I pay three grand a month for this place!"}
+    ]},
+    { "id": "x5", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Snakes in the toilet! This one is real. It actually happens."},
+      {"id": "b", "who": "SN", "en": "Occupied!"}
+    ]},
+    { "id": "y6", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The Jackalope. A rabbit with antlers. It loves whiskey, and it can copy any human voice.", "say_en": "The Jack a lope. A rabbit with antlers. It loves whiskey, and it can copy any human voice."},
+      {"id": "b", "who": "JA", "en": "And it can copy any human voice."},
+      {"id": "c", "who": "N", "en": "Hey! Stop that!"}
+    ]},
+    { "id": "u17", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The Kidney Heist. You meet a stranger at a bar. You wake up in a bathtub full of ice, missing a kidney."},
+      {"id": "b", "who": "ST", "en": "Ha! Joke's on them! They took the bad one!"}
+    ]},
+    { "id": "u18", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Poisoned Halloween candy! Experts looked for decades. Strangers basically never did it."},
+      {"id": "b", "who": "DA", "en": "Dad still has to test all the chocolate. For safety."}
+    ]},
+    { "id": "u19", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Bubble gum made of spider eggs! In nineteen seventy-seven, the rumor got so big, the company bought newspaper ads to deny it."},
+      {"id": "b", "who": "ST", "en": "Mmm! Crunchy!"}
+    ]},
+    { "id": "x6", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Swallow gum, and it stays inside you for seven years! False. It comes out like everything else."},
+      {"id": "b", "who": "ST", "en": "Uh oh. I feel a bubble."}
+    ]},
+    { "id": "u20", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Pop Rocks and soda. They said a kid's stomach exploded. It didn't."},
+      {"id": "b", "who": "ST", "en": "See? I'm totally f..."},
+      {"id": "c", "who": "N", "en": "Relax. That was the burrito."}
+    ]},
+    { "id": "u21", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "You swallow eight spiders a year in your sleep. Fake! Spiders avoid you, because you snore."},
+      {"id": "b", "who": "SP", "en": "I'm not going in there, Kevin. You go in there."}
+    ]},
+    { "id": "y3", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Earwigs crawl into your ear, and eat your brain! No, they don't.", "say_en": "Ear wigs crawl into your ear, and eat your brain! No, they don't."},
+      {"id": "b", "who": "EW", "en": "I checked. There was nothing in there."}
+    ]},
+    { "id": "x7", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The pool has a secret chemical that turns purple when you pee. It does not exist."},
+      {"id": "b", "who": "ST", "en": "Oh, thank goodness."}
+    ]},
+    { "id": "u22", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Drop a penny off the Empire State Building, and it kills someone! Nope. It just goes bonk."},
+      {"id": "b", "who": "ST", "en": "Ow! Hey! That's not so bad!"},
+      {"id": "c", "who": "N", "en": "A piano, however..."}
+    ]},
+    { "id": "x8", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "You can see the Great Wall of China from space! Not really. It's long, but it's way too skinny."},
+      {"id": "b", "who": "AL", "en": "I can see Steve, though. Put on some pants!"}
+    ]},
+    { "id": "u23", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Walt Disney is frozen in ice! Actually, he was cremated. That is the exact opposite of frozen."},
+      {"id": "b", "who": "FR", "en": "Then who am I?"}
+    ]},
+    { "id": "u24", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Paul is dead. Fans said Paul McCartney died in the sixties, and got replaced by a lookalike."},
+      {"id": "b", "who": "ST", "en": "So the fake guy wrote Hey Jude? Give him a raise!"}
+    ]},
+    { "id": "u25", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "Area fifty-one. In twenty nineteen, two million people clicked \"going\" to storm the gate. About seventy-five made it there."},
+      {"id": "b", "who": "AL", "en": "But I made snacks for two million!"}
+    ]},
+    { "id": "u26", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The Bermuda Triangle. Ships vanish! But not more often than in any other busy ocean."},
+      {"id": "b", "who": "TR", "en": "Excuse me."}
+    ]},
+    { "id": "y1", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "The moon landing was fake! Nope. They left mirrors up there, and scientists still bounce lasers off them."},
+      {"id": "b", "who": "AL", "en": "Can you stop? I'm trying to sleep!"}
+    ]},
+    { "id": "u27", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "Polybius. A secret arcade game from nineteen eighty-one that melted kids' brains. Nobody has ever found one.", "say_en": "Poh lib ee us. A secret arcade game from nineteen eighty-one that melted kids' brains. Nobody has ever found one."},
+      {"id": "b", "who": "ST", "en": "New high score! What's my name?"}
+    ]},
+    { "id": "u28", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "Chain letters. Forward this to ten friends, or a ghost girl kills you at midnight."},
+      {"id": "b", "who": "ST", "en": "But I don't have ten friends."},
+      {"id": "c", "who": "N", "en": "And that is the real horror."}
+    ]},
+    { "id": "x9", "mus": "funk", "lines": [
+      {"id": "a", "who": "N", "en": "You only use ten percent of your brain! Wrong. You use all of it."},
+      {"id": "b", "who": "ST", "en": "What's a brain?"},
+      {"id": "c", "who": "N", "en": "Okay, most people use all of it."}
+    ]},
+    { "id": "u29", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Licked Hand. You're scared at night, so your dog licks your hand from under the bed. In the morning, there's a note. Humans can lick, too."},
+      {"id": "b", "who": "LI", "en": "You taste like chips."}
+    ]},
+    { "id": "u30", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Choking Dog. The vet pulls out three fingers. Which means the burglar is still in the closet."},
+      {"id": "b", "who": "BU", "en": "Hi. Anyone seen my pinky?"}
+    ]},
+    { "id": "xx", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Cactus. You buy a big cactus. It starts to shake. And then it explodes, full of baby tarantulas."},
+      {"id": "b", "who": "SP", "en": "Mommy!"}
+    ]},
+    { "id": "u31", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Clown Statue. The babysitter asks to cover the creepy clown statue. The dad says, we don't have a clown statue."},
+      {"id": "b", "who": "CL", "en": "Honk honk."}
+    ]},
+    { "id": "u32", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "The Backrooms. Fall through a wall, and you're trapped in empty yellow offices forever."},
+      {"id": "b", "who": "ST", "en": "So, it's just a job?"}
+    ]},
+    { "id": "u33", "mus": "spook", "lines": [
+      {"id": "a", "who": "N", "en": "And that's every urban legend! With ten seconds left! And... wait. Who keeps drawing that duck?"},
+      {"id": "b", "who": "ST", "en": "I thought you did."},
+      {"id": "c", "who": "N", "en": "Steve. There is no duck in the script."},
+      {"id": "d", "who": "DU", "en": "Quack.", "gap": 0.7}
+    ]},
+    { "id": "out", "mus": "main", "lines": [
+      {"id": "a", "who": "N", "en": "So. How many ducks did you count?"},
+      {"id": "b", "who": "N", "en": "Tell us in the comments. Or the duck comes at midnight."}
+    ]}
+  ]
+}

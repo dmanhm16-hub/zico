@@ -8,6 +8,7 @@ Video hoạt hình người que, 1920x1080, 24 fps, hai bản: tiếng Việt v�
 | `voices.json` | Phân vai: giọng, cao độ (nửa cung), tốc độ |
 | `lib.js` | Người que, biểu cảm, mũ, đạo cụ |
 | `scenes1.js`, `scenes2.js` | Hoạt cảnh và mốc hiệu ứng âm thanh |
+| `props.js` | Cảnh nền, đạo cụ, con vật dùng chung cho các video sau |
 | `tts.py`, `post.py` | Thu giọng, chọn bản rõ nhất, xử lý giọng |
 | `audio.py` | Nhạc nền, hiệu ứng, trộn âm |
 | `timeline.js`, `render.js`, `thumb.js`, `build.sh` | Ghép thời gian, render, thumbnail, xuất file |
@@ -24,6 +25,8 @@ python tts.py vi 2 0 1 && python post.py vi chon 0 1 && python post.py vi xuly
 ```
 
 Đổi thoại: sửa `script.json`, xóa file thô của câu đó trong `$WORK/raw/<ngôn ngữ>/`, rồi chạy lại từ `tts.py`.
+
+Bộ máy này cũng dựng `../urban-legends-video` và `../vigilante-video`: đặt `PROJ` là thư mục kịch bản, `NAME` là tên file xuất.
 
 ## Nguồn và độ chính xác
 

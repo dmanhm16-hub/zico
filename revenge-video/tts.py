@@ -1,9 +1,9 @@
 """Thu thô: python tts.py <en|vi> <số lần thu> <phần i> <tổng phần>  ->  $WORK/raw/<lang>/<cảnh>.<câu>.<k>.wav"""
 import json, os, sys
 import soundfile as sf, numpy as np
-here = os.path.dirname(os.path.abspath(__file__)); W = os.environ['WORK']
+here = os.path.dirname(os.path.abspath(__file__)); W = os.environ['WORK']; PROJ = os.environ.get('PROJ', here)
 lang, takes, i, n = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4])
-V = json.load(open(f'{here}/voices.json'))[lang]; S = json.load(open(f'{here}/script.json'))
+V = json.load(open(f'{PROJ}/voices.json'))[lang]; S = json.load(open(f'{PROJ}/script.json'))
 L = [(f"{s['id']}.{l['id']}", l['who'], l.get('say_' + lang, l[lang])) for s in S['scenes'] for l in s['lines']][i::n]
 only = set(os.environ.get('ONLY', '').split()); d = f'{W}/raw/{lang}'; os.makedirs(d, exist_ok=True)
 if lang == 'en':

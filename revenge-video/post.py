@@ -6,8 +6,8 @@ import numpy as np, soundfile as sf
 from math import gcd
 from difflib import SequenceMatcher
 from scipy.signal import resample_poly
-here = os.path.dirname(os.path.abspath(__file__)); W = os.environ['WORK']; lang, mode = sys.argv[1:3]
-S = json.load(open(f'{here}/script.json')); V = json.load(open(f'{here}/voices.json'))[lang]
+here = os.path.dirname(os.path.abspath(__file__)); W = os.environ['WORK']; PROJ = os.environ.get('PROJ', here); lang, mode = sys.argv[1:3]
+S = json.load(open(f'{PROJ}/script.json')); V = json.load(open(f'{PROJ}/voices.json'))[lang]
 L = [(f"{s['id']}.{l['id']}", l['who'], l.get('say_' + lang, l[lang])) for s in S['scenes'] for l in s['lines']]
 norm = lambda t: re.sub(r'[^\w ]', '', unicodedata.normalize('NFC', t.lower())).strip()
 def load(f):

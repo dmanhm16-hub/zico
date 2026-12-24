@@ -1,0 +1,10 @@
+// node thumb.js <en> <file.png>
+const E = '../revenge-video/', fs = require('fs'), L = require(E + 'lib'), C = require(E + 'scenes1'); const file = process.argv[3];
+const cv = L.createCanvas(1920, 1080), { rays, at, man, text, INK, oval, curve, line, rect, duck, fire, poly, HAT, P } = L; L.begin(cv.getContext('2d'), 1.31);
+rays(960, 620, '#d9641e', '#ea7a2c', 0); for (let i = 0; i < 10; i++) at(60 + i * 210, 1130, 0, 3 + (i % 3) * .6, () => fire());
+const axe = () => at(0, 0, .3, 1, () => { line(0, 50, 0, -96, { lw: 11, stroke: '#8a5a2b' }); curve([[0, -104], [60, -118], [68, -36], [0, -56]], { close: true, fill: '#cfd3da', lw: 6 }); });
+man({ x: 400, y: 1330, s: 2.7, robe: '#ff9fc4', beard: 'black', mouthY: 34, mood: 'mad', browW: 12, blink: false, lookX: .7, rh: [90, -50], rp: axe, onHead: () => { curve([[-66, 20], [-80, -40], [-40, -92], [40, -92], [80, -40], [66, 20], [46, -30], [0, -50], [-46, -30]], { close: true, fill: '#fff', lw: 7 }); } });
+man({ x: 1560, y: 1330, s: 2.7, flip: true, robe: '#ff5da8', sash: '#ffb3d6', skin: '#f0c8a0', mood: 'mad', mouth: 'grin', browW: 12, blink: false, rh: [84, -50], rp: () => { line(0, 80, 0, -130, { lw: 15 }); line(0, 80, 0, -130, { lw: 8, stroke: '#d9b45c' }); }, onHead: () => { curve([[-60, 60], [-78, 0], [-60, -60], [0, -84], [60, -60], [70, -10], [46, -34], [0, -56], [-44, -30], [-52, 20]], { close: true, fill: '#ff5da8', lw: 7 }); oval(4, -30, 7, 7, { fill: '#e0332f', lw: 3 }); } });
+C.steve({ x: 980, y: 1210, s: 1.9, cape: '#5a3f9c', mood: 'shock', mouth: 'scream', blink: false, sweat: true, lh: [-90, -60], rh: [90, -60], onHead: () => { rect(-62, -28, 122, 34, { fill: '#5a3f9c', lw: 5 }); for (const q of [-20, 24]) { oval(q, -10, 16, 16, { fill: '#fff', lw: 4 }); oval(q, -10, 4, 4, { fill: INK }); } HAT.propeller(); } });
+text('VIGILANTE', 960, 165, { size: 330, fill: '#ffd23f', stroke: INK, sw: 54, rot: -.02, max: 1600 }); text('JUSTICE GONE WRONG', 960, 390, { size: 150, fill: '#fff', stroke: INK, sw: 36, rot: -.02, max: 1300 });
+fs.writeFileSync(file, cv.toBuffer('image/png'));
