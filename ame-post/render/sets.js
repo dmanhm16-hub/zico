@@ -9,6 +9,7 @@ const MOOD = {
   storm: ['#141a33', '#2a3557', '#42507a', 'rgba(52,62,98,.85)', '#26315180', '#1d2743', '#1d3638'],
   night: ['#0f1840', '#243770', '#5a6aa8', 'rgba(90,108,170,.4)', '#2b3a70', '#1e2b56', '#23484c'],
   sunset: ['#d9735f', '#f4a068', '#ffdca4', 'rgba(255,220,180,.7)', '#b27a92', '#8d6480', '#8d9660'],
+  dawn: ['#6a82bc', '#e6a9a6', '#ffe0ae', 'rgba(255,214,200,.8)', '#8f8fb4', '#7a86a4', '#7f9a78'],
   clear: ['#4f9fe0', '#93cdf0', '#ffe9c4', 'rgba(255,255,255,.95)', '#8fb7c9', '#6ba38c', '#74b45c'],
 };
 const hills = (g, base, amp, seed, col, w = 2600) => { g.beginPath(); g.moveTo(0, H + 400); for (let x = 0; x <= w; x += 20) g.lineTo(x, base - amp * (.5 + .5 * Math.sin(x / 260 + seed)) - amp * .4 * Math.sin(x / 97 + seed * 2.3) - amp * .12 * noise(x / 23, seed)); g.lineTo(w, H + 400); g.closePath(); fs(g, col, null); };

@@ -39,4 +39,4 @@ const write = (x, str, X, Y, size, k, { col = '#3b4a6b', font = 'Klee', align = 
 const sheet = (x, X, Y, w, h, rot, fn, { col = '#fffdf4', edge = '#d6c39c', r = 8 } = {}) => { x.save(); x.translate(X, Y); x.rotate(rot); x.fillStyle = 'rgba(20,20,50,.28)'; rr(x, -w / 2 + 12, -h / 2 + 16, w, h, r); x.fill(); rr(x, -w / 2, -h / 2, w, h, r); fs(x, col, edge, 4); if (fn) fn(x); x.restore(); };
 const hop = (t, on, a = 14, f = 6) => on ? Math.abs(Math.sin(t * f)) * a : 0;
 const bob = (t, w = .28, f = 6) => 2.3 + w * Math.sin(t * f);
-module.exports = { Z, actors, RS, YS, RED, FX, HX, PX, FY, CO, pile, stream, memory, write, sheet, hop, bob, ...L, ...C, B, D, E, L, ...G, ref, sh, scRain, WARM, LEAF, leafU, env, title, credits, thumbText, saveThumb, shade };
+module.exports = { Y: require('./sets5'), Z, actors, RS, YS, RED, FX, HX, PX, FY, CO, pile, stream, memory, write, sheet, hop, bob, ...L, ...C, B, D, E, L, ...G, ref, sh, scRain, WARM, LEAF, leafU, env, title, credits, thumbText, saveThumb, shade };

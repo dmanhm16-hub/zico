@@ -31,11 +31,13 @@ def synth(lid, who, ja, o, seed=0):
         cache[m] = TTSModel(model_path=__import__("pathlib").Path(f"{d}/m.safetensors"),
             config_path=__import__("pathlib").Path(f"{d}/config.json"),
             style_vec_path=__import__("pathlib").Path(f"{d}/style_vectors.npy"), device="cpu")
+    st, sw = o.get("st", style), o.get("sw", w)
+    if st not in cache[m].style2id: st, sw = "Neutral", w      # not every model has every mood
     # raise pitch AND formants together by resampling; pre-stretch so tempo is unchanged
     k = 2 ** (semi / 12)
     np.random.seed(0); torch.manual_seed(o.get("seed", zlib.crc32(lid.encode()) % 1000) + seed * 1000)
     sr, a = cache[m].infer(o.get("say", ja), language=Languages.JP, speaker_id=0,
-        style=o.get("st", style), style_weight=o.get("sw", w),
+        style=st, style_weight=sw,
         length=length * k / o.get("sp", 1.0), noise=.6, noise_w=.7, sdp_ratio=.2,
         split_interval=.35, line_split=False)
     a = a.astype(np.float32); a /= max(1e-6, np.abs(a).max())
@@ -53,6 +55,6 @@ if __name__ == "__main__":
     for sid, _, _, lines in SHOTS:
         for i, (who, ja, vi, o) in enumerate(lines):
             lid = f"{sid}_{i}"
-            if CAST[who][1] not in models or (only and lid not in only): continue
+            if CAST[who][1] not in models or (only and lid not in only) or (os.environ.get("SKIP") and os.path.exists(f"{OUT}/{lid}.wav")): continue
             a, sr = synth(lid, who, ja, o, SEED); sf.write(f"{OUT}/{lid}.wav", a, sr)
             print(lid, who, round(len(a) / sr, 2), flush=True)

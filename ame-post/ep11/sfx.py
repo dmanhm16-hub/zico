@@ -1,0 +1,6 @@
+# Ambience of episode 11, run by mix.py; one-shot cues are in story.py (fx / fe)
+LV = {k: 0 for k in T}; LV.update(office=.4, forget=.4, bag=.4, letter_cu=.35, ask=.4, hat_off=.4, walk=.5, mike=.4, lost=.45, smell=.4, guilt=.5, mark=.4, gen=.5, gen2=.55, climb=.4, reveal=.3, count=.25, voice=.2, thanks=.15, why=.15, gift=.15, cry=.3, wait=.2, sun=.08, home=.3, rec1=.3, rec2=.2, rec3=.12, rec4=.25, epi_office=.3, closing=.4, title=.4)
+IN = {"office", "forget", "bag", "ask", "hat_off", "home", "rec1", "rec2", "rec4", "epi_office"}; DUCK = .6
+exec(open(os.path.join(os.path.dirname(EP), "autosfx.py")).read())
+bed(dict(fb_hide=.6, fb_snow=1.1, reveal=.6, count=.5, voice=.5, thanks=.5, why=.4, grew=.6, ba_tree=.6, cry=.4, wait=.5, sun=.7, names=.6, acorn=.6, answer=.6, plant=.5, epi_window=.6, credits=.5), 240, 1000, .008)
+cues({"village": [(.8, "bird"), (2.4, "bird")], "fb_ba": [(.5, "bird")], "fb_hide": [(1, "bird")], "reveal": [(4.5, "bird"), (6.4, "bird")], "ba_tree": [(1.2, "bird"), (6, "bird")], "sun": [(2.6, "bird"), (3.6, "bird")], "names": [(1, "bird"), (5, "bird")], "answer": [(.6, "bird")], "gift": [(3.6, "splash", .5)], "plant": [(.6, "bird"), (4, "bird")], "epi_window": [(8, "bird"), (13, "chime", .5)], "credits": [(2, "bird"), (6, "bird"), (12, "bird")]})
