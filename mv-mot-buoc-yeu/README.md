@@ -5,12 +5,15 @@ File nhạc (ca khúc của Mr. Siro) **không** có trong kho vì là tác ph�
 
 | Giây | Hình |
 |---|---|
-| 0–8,5 | Nâu và Thỏ nối nhau bằng sợi tơ đỏ; máy lùi ra, lộ khe núi, Nâu suýt trượt chân |
-| 8,5–15,8 | Tháo khăn đan cầu, bước theo nhịp; với lên đám mây nhưng không tới |
-| 15,8–22,8 | Thỏ lắc đầu, vẫy chào; khăn hết len, cầu thiếu một đoạn |
-| 22,8–31 | Cầu tuột từng hàng; sợi tơ căng, tước từng tao |
-| 31–33 | Nhạc lặng: sợi tơ đứt, tuyết đứng yên |
-| 33–48 | Đêm: mỗi bạn ôm một mẩu tơ ở hai bờ |
-| 48–60 | Hai đầu tơ bay lên, gặp nhau thành trái tim |
+| 0–5,2 | Câu 1: Nâu và Thỏ nối nhau bằng sợi tơ đỏ, đứng hai bờ |
+| 5,2–8,9 | Câu 2: máy lùi ra, lộ khe núi; Nâu bước tới và suýt trượt chân |
+| 8,9–12,8 | Câu 3: ngọn cỏ bên đường; Nâu tháo khăn đan cầu |
+| 12,8–15,8 | Câu 4: nhảy với đám mây nhưng không tới |
+| 15,8–19 | Câu 5: Thỏ khóc, vẫy chào |
+| 19–23,5 | Câu 6: bão tuyết, cầu tuột từng hàng; Nâu ôm ngực giữa bão |
+| 23,5–27 | Câu 7: giấc mơ trên mây, Thỏ trôi xa, Nâu mở miệng rồi lại thôi |
+| 27–33 | Sợi tơ tước từng tao rồi đứt đúng lúc nhạc lặng |
+| 33–48 | Câu 8: đêm, mỗi bạn ôm một mẩu tơ |
+| 48–60 | Nhạc dâng: hai đầu tơ gặp nhau thành trái tim |
 
 Chạy: `python mv.py <thư mục ra> <hình đầu> <hình cuối> [bước] [rộng] [số mẫu]` (720 hình).
