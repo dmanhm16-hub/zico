@@ -164,8 +164,8 @@ def campfire(p):
     l = bpy.data.lights.new('lua', 'POINT'); l.color = (1, .42, .12); l.shadow_soft_size = .16; q = link('luaL', l, o); q.location = (0, -.1, .62)
     return o, fl, l
 
-def world():
-    # thảm tuyết đan
+def ground():
+    """Thảm tuyết đan."""
     sw = .19; sh = .155
     xs = np.arange(-13, 13, sw); ys = np.arange(-4.4, 8.5, sh); X, Y = np.meshgrid(xs, ys); x, y = X.ravel(), Y.ravel()
     keep = np.abs(x) < 3.8 + (y + 6) * .68; x, y = x[keep], y[keep]
@@ -174,6 +174,10 @@ def world():
     near = np.hypot(x - .4, y) < 4.2
     for nm, k, fz, tp in (('tuyet', near, 9, T_HI), ('tuyetxa', ~near, 1, T_LO)):
         stitches(nm, P[k], (f(x + e, y) - P)[k], (f(x, y + e) - P)[k], sw, sh, tint[k], None, tp, fz, .55, rad=.0022)
+TREE0 = (3.7, 3.6); HOUSE = (-2.0, 6.3)
+TREES = ((-3.5, 5.0, 1.05, 1), (5.3, 5.6, 1.3, 2), (-5.6, 6.2, 1.2, 3), (2.2, 6.6, .85, 4), (-.3, 7.6, .7, 5), (7.3, 4.6, 1.15, 6), (-7.6, 4.9, 1.1, 7), (8.8, 6.8, 1.3, 8))
+def world():
+    ground()
     # nền trời đan, cong nhẹ
     sw = .27; sh = .22; X, Z = np.meshgrid(np.arange(-15, 15, sw), np.arange(-.5, 13.5, sh)); x, z = X.ravel(), Z.ravel()
     f = lambda x, z: np.stack([x, 11 - .02 * x ** 2, z], 1); P = f(x, z); g = np.clip(z / 9, 0, 1)[:, None]
@@ -192,10 +196,10 @@ def world():
     for (x, z, s) in ((-3.9, 6.0, 1.0), (.2, 7.0, .7)):
         for (dx, dz, r) in ((-.75, -.06, .42), (0, .1, .62), (.75, -.04, .45)):
             o = empty('may', None, (x + dx * s, 9.2 - .2 * r, z + dz * s)); revolve('may', ell(r * s * 1.1, r * s), .15, SNOW * .95, .6, o, T_LO, 5)
-    t = tree(); t.location = (3.7, 3.6, gz(3.7, 3.6) - .22); t.rotation_euler = (0, .02, .4)
-    for x, y, s, r in ((-3.5, 5.0, 1.05, 1), (5.3, 5.6, 1.3, 2), (-5.6, 6.2, 1.2, 3), (2.2, 6.6, .85, 4), (-.3, 7.6, .7, 5), (7.3, 4.6, 1.15, 6), (-7.6, 4.9, 1.1, 7), (8.8, 6.8, 1.3, 8)):
+    t = tree(); t.location = (*TREE0, float(gz(*TREE0)) - .22); t.rotation_euler = (0, .02, .4)
+    for x, y, s, r in TREES:
         dup(t, (x, y, float(gz(x, y)) - .25 * s), s, r)
-    house((-2.0, 6.3))
+    house(HOUSE)
 
 def lights():
     def area(n, loc, size, power, col, tgt=(0, 0, 1)):
