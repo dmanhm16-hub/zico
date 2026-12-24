@@ -1,0 +1,4 @@
+{
+  "en": { "N": ["am_puck", 0, 1.12], "ST": ["am_echo", 4, 1.1], "PI": ["am_onyx", -2, 1.1], "CA": ["bm_fable", 1, 1.05], "PO": ["bm_george", 3, 1.1], "JE": ["bf_isabella", 0, 1.0], "KI": ["bm_daniel", 1, 0.95], "GK": ["am_onyx", -5, 0.95], "GO": ["am_eric", 4, 1.1], "SH": ["bm_lewis", 2, 0.95], "DR": ["am_liam", 3, 1.12], "OL": ["af_bella", 0, 1.0] },
+  "vi": { "N": ["Adam bựa", 0, 1.08], "ST": ["Đức Trí", 4, 1.08], "PI": ["Thái Sơn", -2, 1.1], "CA": ["Phạm Tuyên", 1, 1.05], "PO": ["Thiền Tâm Đức", 3, 1.15], "JE": ["Thục Đoan", 0, 1.0], "KI": ["Thanh Bình", 1, 1.0], "GK": ["Minh Triết", -5, 1.0], "GO": ["Quang Sơn", 4, 1.1], "SH": ["Quốc Tuấn", 2, 1.0], "DR": ["Xuân Vĩnh", 3, 1.1], "OL": ["Ngọc Huyền", 0, 1.0] }
+}

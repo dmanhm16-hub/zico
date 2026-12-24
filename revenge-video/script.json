@@ -1,0 +1,157 @@
+{
+  "title": {"en": "Extreme Stories of Revenge from History", "vi": "Những Màn Trả Thù Khét Lẹt Nhất Lịch Sử"},
+  "scenes": [
+    { "id": "in1", "lines": [
+      {"id": "a", "who": "N", "en": "Someone steals your parking spot? You write an angry note, then go home and cry.", "vi": "Bị giành chỗ đậu xe, bạn viết một tờ giấy chửi, rồi về nhà ngồi khóc."},
+      {"id": "b", "who": "N", "en": "People in history? They burned down your whole city. With pigeons. Flaming pigeons.", "vi": "Còn người xưa á? Họ đốt luôn cả thành phố của bạn. Bằng bồ câu. Bồ câu đang cháy."}
+    ]},
+    { "id": "in2", "lines": [
+      {"id": "a", "who": "N", "en": "Welcome to the most extreme stories of revenge in history! This is Steve, my assistant. I pay him in noodles.", "vi": "Chào mừng đến với những màn trả thù khét lẹt nhất lịch sử! Đây là thằng Tèo, trợ lý của tôi. Lương của nó là mì gói."},
+      {"id": "b", "who": "ST", "en": "Hey! You still owe me two packs!", "vi": "Ê! Anh còn nợ em hai gói đó nha!"},
+      {"id": "c", "who": "N", "en": "Relax. This job is totally safe.", "vi": "Bình tĩnh em. Việc này an toàn tuyệt đối."}
+    ]},
+    { "id": "t5", "lines": [
+      {"id": "a", "who": "N", "en": "Number five! The most annoying hostage ever.", "vi": "Hạng năm! Con tin phiền phức nhất mọi thời đại."}
+    ]},
+    { "id": "c1", "lines": [
+      {"id": "a", "who": "N", "en": "It's seventy-five B.C. Pirates kidnap a young Roman named Julius Caesar.", "say_en": "It's seventy-five B C. Pirates kidnap a young Roman named Julius Caesar.", "vi": "Năm 75 trước Công nguyên, cướp biển bắt cóc một thanh niên La Mã, tên là Xê-da.", "say_vi": "Năm bảy mươi lăm trước Công nguyên, cướp biển bắt cóc một thanh niên La Mã, tên là Xê da."},
+      {"id": "b", "who": "PI", "en": "Twenty talents of silver, or he becomes a shark sandwich!", "vi": "Đưa hai mươi ta-lăng bạc đây! Không là tao cho nó làm bánh mì kẹp cá mập!", "say_vi": "Đưa hai mươi ta lăng bạc đây! Không là tao cho nó làm bánh mì kẹp cá mập!"},
+      {"id": "c", "who": "CA", "en": "Only twenty? My butt alone is worth fifty!", "vi": "Có hai mươi? Khinh nhau à! Riêng cái mông tôi, đã đáng năm mươi rồi!"},
+      {"id": "d", "who": "PI", "en": "Wait. Did he just raise his own price? Is he okay?", "vi": "Khoan. Nó vừa tự tăng giá hả? Thằng này bị khùng."}
+    ]},
+    { "id": "c2", "lines": [
+      {"id": "a", "who": "N", "en": "For thirty-eight days, he treated the pirates like his maids. And during nap time, nobody was allowed to breathe.", "vi": "Suốt ba mươi tám ngày, hắn sai bọn cướp như ô sin. Tới giờ ngủ trưa, đứa nào thở mạnh là ăn chửi."},
+      {"id": "b", "who": "CA", "en": "Shhh! Caesar is sleeping!", "vi": "Suỵt! Im coi! Xê-da đang ngủ!", "say_vi": "Suỵt! Im coi! Xê da đang ngủ!"}
+    ]},
+    { "id": "c6", "lines": [
+      {"id": "a", "who": "N", "en": "If he had a phone, he would have left a review.", "vi": "Hắn mà có điện thoại, chắc chắn đã đánh giá một sao."},
+      {"id": "b", "who": "CA", "en": "Smells like fish. Terrible massage. One star.", "vi": "Phòng thì thúi cá. Mát xa thì dở. Một sao!"}
+    ]},
+    { "id": "c3", "lines": [
+      {"id": "a", "who": "N", "en": "Then he forced them to listen to his poetry.", "vi": "Chưa hết, hắn còn bắt chúng ngồi nghe thơ tự sáng tác."},
+      {"id": "b", "who": "CA", "en": "Roses are red, and I am hot. You smell like fish. And I do not.", "vi": "Hoa hồng thì đỏ, trời thì trong. Tôi thì đẹp trai, còn mấy anh như cái mông."},
+      {"id": "c", "who": "N", "en": "Anyone who didn't clap was called an illiterate barbarian.", "vi": "Đứa nào không vỗ tay thì bị chửi là đồ man di mù chữ."}
+    ]},
+    { "id": "c4", "lines": [
+      {"id": "a", "who": "N", "en": "He also joked that one day, he would come back and crucify them all.", "vi": "Hắn còn hay đùa rằng, sau này sẽ quay lại đóng đinh cả lũ."},
+      {"id": "b", "who": "PI", "en": "Ha ha ha! This guy is hilarious!", "vi": "Ha ha ha! Thằng này hài dễ sợ!"},
+      {"id": "c", "who": "CA", "en": "Ha ha. Who's joking?", "vi": "Ha ha. Ủa, ai giỡn?"}
+    ]},
+    { "id": "c5", "lines": [
+      {"id": "a", "who": "N", "en": "The ransom was paid. Caesar went free, borrowed some ships, and sailed right back.", "vi": "Tiền chuộc được trả. Xê-da được thả, đi mượn vài chiếc tàu, rồi quay lại ngay lập tức.", "say_vi": "Tiền chuộc được trả. Xê da được thả, đi mượn vài chiếc tàu, rồi quay lại ngay lập tức."},
+      {"id": "b", "who": "PI", "en": "Oh, look! It's the poetry guy!", "vi": "Ê tụi bay! Ông nhà thơ sến súa kìa!"},
+      {"id": "c", "who": "N", "en": "And he did exactly what he promised.", "vi": "Và hắn làm đúng y như những gì đã hứa."},
+      {"id": "d", "who": "ST", "en": "But I clapped! I clapped so hard!", "vi": "Em vỗ tay rồi mà! Vỗ nát cả tay luôn á!"}
+    ]},
+    { "id": "t4", "lines": [
+      {"id": "a", "who": "N", "en": "Number four! Suing a dead guy.", "vi": "Hạng tư! Kiện cả người chết."}
+    ]},
+    { "id": "f1", "lines": [
+      {"id": "a", "who": "N", "en": "Rome, eight ninety-seven. Pope Stephen the Sixth hates an old pope named Formosus. One tiny problem. Formosus is already dead.", "vi": "Rô-ma, năm 897. Giáo hoàng Stê-pha-nô căm thù một giáo hoàng cũ, tên là Phoóc-mô. Vấn đề nhỏ thôi. Ông này chết mất rồi.", "say_vi": "Rô ma, năm tám trăm chín mươi bảy. Giáo hoàng Sờ tê pha nô căm thù một giáo hoàng cũ, tên là Phoóc mô. Vấn đề nhỏ thôi. Ông này chết mất rồi."},
+      {"id": "b", "who": "PO", "en": "Dead? Nice try. Dig him up!", "vi": "Chết rồi hả? Chết cũng không thoát! Đào nó lên!"}
+    ]},
+    { "id": "f2", "lines": [
+      {"id": "a", "who": "N", "en": "So they dug up the body, dressed it in fancy robes, sat it on a throne, and put it on trial. For real.", "vi": "Thế là họ đào xác lên, mặc áo lễ đàng hoàng, đặt ngồi lên ngai, rồi xét xử. Chuyện thật nha!"},
+      {"id": "b", "who": "PO", "en": "How do you plead?", "vi": "Bị cáo có nhận tội không?"},
+      {"id": "c", "who": "PO", "en": "Aha! He farted! That's a confession!", "vi": "A ha! Nó xì hơi! Vậy là nhận tội rồi!", "gap": 3.5}
+    ]},
+    { "id": "f3", "lines": [
+      {"id": "a", "who": "N", "en": "One poor deacon had to stand there and answer for the corpse.", "vi": "Một thầy phó tế xui xẻo phải đứng đó, trả lời thay cho cái xác."},
+      {"id": "b", "who": "ST", "en": "Um, your honor, my client is super dead. Also, he stinks.", "vi": "Dạ thưa tòa, thân chủ em chết queo rồi. Với lại, ảnh thúi quá."},
+      {"id": "c", "who": "PO", "en": "Guilty!", "vi": "Có tội!"}
+    ]},
+    { "id": "f4", "lines": [
+      {"id": "a", "who": "N", "en": "They chopped off three of his fingers, and threw him in the river.", "vi": "Họ chặt ba ngón tay của cái xác, rồi quăng luôn xuống sông."},
+      {"id": "b", "who": "N", "en": "But the people were furious. Months later, Stephen was thrown in jail, and never came out.", "vi": "Nhưng dân chúng nổi điên. Vài tháng sau, Stê-pha-nô bị tống vào ngục, và không bao giờ trở ra.", "say_vi": "Nhưng dân chúng nổi điên. Vài tháng sau, Sờ tê pha nô bị tống vào ngục, và không bao giờ trở ra."},
+      {"id": "c", "who": "N", "en": "Final score: dead guy one, Stephen zero. Imagine losing to a corpse.", "vi": "Tỉ số chung cuộc: xác chết một, Stê-pha-nô không. Thua cả cái xác, nhục chưa?", "say_vi": "Tỉ số chung cuộc. Xác chết, một. Sờ tê pha nô, không. Thua cả cái xác, nhục chưa?"}
+    ]},
+    { "id": "t3", "lines": [
+      {"id": "a", "who": "N", "en": "Number three! Never make a wife angry.", "vi": "Hạng ba! Đừng bao giờ chọc giận vợ người ta."}
+    ]},
+    { "id": "j1", "lines": [
+      {"id": "a", "who": "N", "en": "France, thirteen forty-three. The king chops off a nobleman's head. His wife, Jeanne de Clisson, takes it very calmly.", "say_en": "France, thirteen forty-three. The king chops off a nobleman's head. His wife, Zhahn de Clee-sohn, takes it very calmly.", "vi": "Nước Pháp, năm 1343. Nhà vua chém đầu một ông quý tộc. Vợ ông là bà Gian, đón nhận tin này rất bình tĩnh.", "say_vi": "Nước Pháp, năm một ngàn ba trăm bốn mươi ba. Nhà vua chém đầu một ông quý tộc. Vợ ông là bà Gian, đón nhận tin này rất bình tĩnh."},
+      {"id": "b", "who": "JE", "en": "I'm fine. Everything is fine. I'm fine!", "vi": "Tôi ổn. Tôi hoàn toàn ổn. Ổn mà!"}
+    ]},
+    { "id": "j2", "lines": [
+      {"id": "a", "who": "N", "en": "She sold everything she owned, bought three warships, painted them black, and gave them blood red sails.", "vi": "Bà bán sạch gia tài, mua ba chiếc tàu chiến, sơn đen thui, rồi căng buồm đỏ như máu."},
+      {"id": "b", "who": "N", "en": "Her flagship was called, My Revenge. Very subtle.", "vi": "Tàu chỉ huy tên là, Sự Trả Thù Của Tôi. Kín đáo dữ chưa."}
+    ]},
+    { "id": "j3", "lines": [
+      {"id": "a", "who": "N", "en": "For thirteen years, she hunted the king's ships. And she always left a survivor or two, to deliver a message.", "vi": "Suốt mười ba năm, bà săn lùng tàu của nhà vua. Lần nào cũng chừa lại một hai mạng, để về báo tin."},
+      {"id": "b", "who": "JE", "en": "Tell your king I said hi! Mwah!", "vi": "Về nói với vua, là chị gửi lời chào nha cưng!"}
+    ]},
+    { "id": "j4", "lines": [
+      {"id": "a", "who": "KI", "en": "Her again? I'm pooping!", "vi": "Trời ơi! Lại là bả nữa hả? Trẫm đang đi nặng mà!"},
+      {"id": "b", "who": "ST", "en": "She says hi.", "vi": "Dạ, chị gửi lời chào nha cưng."}
+    ]},
+    { "id": "j5", "lines": [
+      {"id": "a", "who": "N", "en": "Then the king died. Did she stop? Ha! No. She kept going for years. Then she retired, and lived in a castle.", "vi": "Rồi nhà vua hẹo. Bà có dừng không? Còn lâu! Bà đánh tiếp thêm mấy năm nữa, rồi mới về hưu, sống trong lâu đài."},
+      {"id": "b", "who": "JE", "en": "Everyone needs a hobby.", "vi": "Ai cũng cần có một thú vui mà."}
+    ]},
+    { "id": "t2", "lines": [
+      {"id": "a", "who": "N", "en": "Number two! The worst customer service in history.", "vi": "Hạng nhì! Dịch vụ khách hàng tệ nhất lịch sử."}
+    ]},
+    { "id": "g1", "lines": [
+      {"id": "a", "who": "N", "en": "Twelve eighteen. Genghis Khan sends a peaceful trade caravan to the Khwarazmian Empire.", "say_en": "Twelve eighteen. Genghis Khan sends a peaceful trade caravan to the Kwa-raz-mian Empire.", "vi": "Năm 1218. Thành Cát Tư Hãn gửi một đoàn buôn hòa bình, đến đế quốc Hoa Thích Tử Mô.", "say_vi": "Năm một ngàn hai trăm mười tám. Thành Cát Tư Hãn gửi một đoàn buôn hòa bình, đến đế quốc Hoa Thích Tử Mô."},
+      {"id": "b", "who": "GK", "en": "Just business. When have I ever hurt anyone?", "vi": "Làm ăn thôi mà. Anh hiền khô, có đánh ai bao giờ."},
+      {"id": "c", "who": "N", "en": "The local governor kills the merchants, and keeps all their stuff.", "vi": "Tên quan trấn thủ giết sạch đoàn buôn, rồi cướp hết hàng hóa."},
+      {"id": "d", "who": "GO", "en": "Ooh! Free camels! Kiss kiss!", "vi": "Ố là la! Lạc đà miễn phí! Hun cái coi!"}
+    ]},
+    { "id": "g2", "lines": [
+      {"id": "a", "who": "N", "en": "Genghis politely sends three ambassadors to complain. The Shah beheads one, and shaves the other two.", "vi": "Đại Hãn lịch sự gửi ba sứ giả sang khiếu nại. Quốc vương chém một ông, rồi cạo râu hai ông còn lại."},
+      {"id": "b", "who": "ST", "en": "Oh no. My chin looks like a butt!", "vi": "Trời ơi! Cằm em nhìn y chang cái mông!"}
+    ]},
+    { "id": "g3", "lines": [
+      {"id": "a", "who": "GK", "en": "Get. My. Horse.", "vi": "Dắt ngựa. Ra đây."},
+      {"id": "b", "who": "N", "en": "He came back with around a hundred thousand horsemen. And one duck.", "vi": "Ông quay lại, với khoảng một trăm ngàn kỵ binh. Và một con vịt."}
+    ]},
+    { "id": "g4", "lines": [
+      {"id": "a", "who": "N", "en": "A few years later, the entire empire was gone. Even from the recycle bin.", "vi": "Vài năm sau, cả đế quốc bay màu. Xóa luôn khỏi thùng rác."},
+      {"id": "b", "who": "N", "en": "The Shah ran away to a tiny island, and died there, completely broke.", "vi": "Quốc vương chạy trốn ra một hòn đảo tí hon, rồi chết ở đó, không còn một xu."},
+      {"id": "c", "who": "SH", "en": "I should have just said sorry.", "vi": "Biết vậy, xin lỗi cho rồi. Hu hu."}
+    ]},
+    { "id": "t1", "lines": [
+      {"id": "a", "who": "N", "en": "And number one! The queen of revenge.", "vi": "Và hạng nhất! Nữ hoàng trả thù."}
+    ]},
+    { "id": "o1", "lines": [
+      {"id": "a", "who": "N", "en": "Nine forty-five. A tribe called the Drevlians kills Prince Igor of Kyiv. Then they send his widow, Olga, a marriage proposal.", "say_en": "Nine forty-five. A tribe called the Drev-lee-uns kills Prince Igor of Keev. Then they send his widow, Olga, a marriage proposal.", "vi": "Năm 945. Bộ tộc Đrép-li giết chết hoàng thân I-go xứ Ki-ép. Xong họ gửi lời cầu hôn, tới bà vợ góa là Ôn-ga.", "say_vi": "Năm chín trăm bốn mươi lăm. Bộ tộc Đờ rép li giết chết hoàng thân I go xứ Ki ép. Xong họ gửi lời cầu hôn, tới bà vợ góa là Ôn ga."},
+      {"id": "b", "who": "DR", "en": "Oopsie, we killed your husband! Wanna marry our prince? He's got abs!", "vi": "Chị ơi, tụi em lỡ giết chồng chị rồi! Đền chị hoàng tử bên em nha? Sáu múi luôn!"},
+      {"id": "c", "who": "OL", "en": "What a lovely idea! My people will carry you in, boat and all.", "vi": "Ý hay quá! Để người của ta khiêng các anh vào, khiêng luôn cả thuyền."}
+    ]},
+    { "id": "o2", "lines": [
+      {"id": "a", "who": "DR", "en": "Wheee! First class, baby!", "vi": "Yê! Đi thuyền trên cạn nha tụi bay!"},
+      {"id": "b", "who": "N", "en": "They were carried straight into a giant hole, and buried alive.", "vi": "Họ được khiêng thẳng xuống một cái hố khổng lồ, và bị chôn sống."},
+      {"id": "c", "who": "OL", "en": "Are you enjoying the honor?", "vi": "Vinh dự này, vừa ý các anh chứ?"}
+    ]},
+    { "id": "o3", "lines": [
+      {"id": "a", "who": "N", "en": "Next, she invited more ambassadors, and offered them a nice hot bath. Then she set the bathhouse on fire.", "vi": "Tiếp theo, bà mời thêm sứ giả, đãi họ tắm nước nóng thư giãn. Rồi bà đốt luôn nhà tắm."},
+      {"id": "b", "who": "DR", "en": "Is it hot in here? Who farted?", "vi": "Ủa, sao nóng dữ vậy? Đứa nào xì hơi hả?"}
+    ]},
+    { "id": "o4", "lines": [
+      {"id": "a", "who": "N", "en": "Then came the funeral feast. She got thousands of Drevlians very, very drunk, and...", "say_en": "Then came the funeral feast. She got thousands of Drev-lee-uns very, very drunk, and", "vi": "Rồi tới tiệc đám tang. Bà chuốc cho mấy ngàn người Đrép-li say bí tỉ, và...", "say_vi": "Rồi tới tiệc đám tang. Bà chuốc cho mấy ngàn người Đờ rép li say bí tỉ, và"},
+      {"id": "b", "who": "N", "en": "Let's just say, nobody woke up with a hangover.", "vi": "Nói chung là, sáng hôm sau không ai bị nhức đầu cả.", "gap": 1.9}
+    ]},
+    { "id": "o5", "lines": [
+      {"id": "a", "who": "N", "en": "But Olga was just warming up. She surrounded their capital, and asked for a tiny gift. Three pigeons and three sparrows from every house.", "vi": "Nhưng đó mới là khởi động. Bà vây kín kinh đô của họ, rồi xin một món quà nhỏ xíu. Mỗi nhà ba con bồ câu, và ba con chim sẻ.", "say_vi": "Nhưng đó mới là khởi động. Bà vây kín kinh đô của họ, rồi xin một món quà nhỏ xíu. Mỗi nhà ba con bồ câu, và ba con chim sẻ."},
+      {"id": "b", "who": "DR", "en": "Just some birds? She's so dumb! Ha ha!", "vi": "Có mấy con chim thôi hả? Bả khờ quá tụi bay ơi!"}
+    ]},
+    { "id": "o6", "lines": [
+      {"id": "a", "who": "N", "en": "Her soldiers tied burning sulfur to every single bird, and let them fly home. To every house. At the same time.", "vi": "Lính của bà buộc lưu huỳnh cháy vào từng con chim, rồi thả cho bay về nhà. Tất cả các nhà. Cùng một lúc."},
+      {"id": "b", "who": "ST", "en": "Aww, my pigeon came back! With a little candle!", "vi": "A, bồ câu về rồi nè! Nó mang cả nến sinh nhật luôn!"}
+    ]},
+    { "id": "o7", "lines": [
+      {"id": "a", "who": "N", "en": "The whole city burned down. And the best part? The church made her a saint.", "vi": "Cả thành phố cháy rụi. Và khúc hay nhất là gì? Sau này, bà được phong thánh."},
+      {"id": "b", "who": "OL", "en": "Bless you all. Hee hee.", "vi": "Chúc các con bình an. Hi hi."}
+    ]},
+    { "id": "e1", "lines": [
+      {"id": "a", "who": "N", "en": "So, what did we learn? Always clap for Caesar. Never shave a Mongol. And never, ever, accept a free bath.", "vi": "Vậy hôm nay ta học được gì? Nghe thơ thì phải vỗ tay. Đừng cạo râu người Mông Cổ. Và đừng bao giờ, nhận lời tắm miễn phí."},
+      {"id": "b", "who": "N", "en": "And remember, revenge is never the answer.", "vi": "Và hãy nhớ, trả thù không bao giờ là câu trả lời."},
+      {"id": "c", "who": "ST", "en": "Totally safe, huh?", "vi": "An toàn tuyệt đối, hả anh?"},
+      {"id": "d", "who": "N", "en": "Steve? Why do you have pigeons? Steve, I'll pay you! Steve!", "vi": "Tèo? Sao em lại cầm bồ câu? Tèo ơi, anh trả mì mà! Tèo ơi!"}
+    ]},
+    { "id": "e2", "lines": [
+      {"id": "a", "who": "ST", "en": "Subscribe. Or I send pigeons to your house.", "vi": "Đăng ký kênh đi. Không là em thả bồ câu tới nhà đó."},
+      {"id": "b", "who": "N", "en": "Fine. Three packs.", "vi": "Thôi được rồi. Anh trả ba gói."}
+    ]}
+  ]
+}
