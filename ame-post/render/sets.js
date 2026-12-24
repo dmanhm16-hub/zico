@@ -8,6 +8,7 @@ const MOOD = {
   rain: ['#5b7290', '#8aa3b5', '#c6d3d2', 'rgba(225,234,240,.6)', '#7e99a8', '#5d8285', '#5b8f62'],
   storm: ['#141a33', '#2a3557', '#42507a', 'rgba(52,62,98,.85)', '#26315180', '#1d2743', '#1d3638'],
   night: ['#0f1840', '#243770', '#5a6aa8', 'rgba(90,108,170,.4)', '#2b3a70', '#1e2b56', '#23484c'],
+  sunset: ['#d9735f', '#f4a068', '#ffdca4', 'rgba(255,220,180,.7)', '#b27a92', '#8d6480', '#8d9660'],
   clear: ['#4f9fe0', '#93cdf0', '#ffe9c4', 'rgba(255,255,255,.95)', '#8fb7c9', '#6ba38c', '#74b45c'],
 };
 const hills = (g, base, amp, seed, col, w = 2600) => { g.beginPath(); g.moveTo(0, H + 400); for (let x = 0; x <= w; x += 20) g.lineTo(x, base - amp * (.5 + .5 * Math.sin(x / 260 + seed)) - amp * .4 * Math.sin(x / 97 + seed * 2.3) - amp * .12 * noise(x / 23, seed)); g.lineTo(w, H + 400); g.closePath(); fs(g, col, null); };
@@ -173,7 +174,7 @@ function bridge(ctx, t, { mood = 'rain', amt = 1, sway = 0, open = 0 } = {}) {
   return { Y, front: () => { ctx.save(); ctx.translate(0, 30); rail(112, 8); ctx.restore(); } };
 }
 // --- rooms -----------------------------------------------------------------------------------------
-function room(ctx, t, kind) {
+function room(ctx, t, kind, { amt = 1, win = null } = {}) { // win = [top, bottom] sky colours seen through the window
   ctx.drawImage(cache('room' + kind, W, H, g => {
     if (kind === 'kitchen') {
       g.fillStyle = lin(g, 0, 800, ['#c79a6b', '#ecd1a0']); g.fillRect(0, 0, W, 800); g.fillStyle = '#a87a50'; g.fillRect(0, 800, W, 280); for (let i = 0; i < 8; i++) { g.fillStyle = 'rgba(90,55,35,.3)'; g.fillRect(0, 806 + i * i * 5, W, 3); } g.fillStyle = '#7a5138'; for (const x of [0, 620, 1240, 1880]) g.fillRect(x, 0, 38, 800); g.fillRect(0, 96, W, 26);
@@ -188,7 +189,7 @@ function room(ctx, t, kind) {
       g.fillStyle = lin(g, 0, H, ['#2f2c4a', '#51406040', '#6b4d55']); g.fillStyle = lin(g, 0, H, ['#2b2946', '#553f58']); g.fillRect(0, 0, W, H); g.fillStyle = '#7a5a4c'; g.fillRect(0, 860, W, 220); g.fillStyle = '#94705c'; g.fillRect(0, 850, W, 24);
     }
   }), 0, 0);
-  if (kind !== 'window') { ctx.save(); const [x, y, w, h] = kind === 'kitchen' ? [158, 218, 384, 284] : [789, 169, 442, 352]; ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip(); rain(ctx, t, 1, { a: .8 }); ctx.restore(); line(ctx, kind === 'kitchen' ? [[350, 210], [350, 510]] : [[1010, 160], [1010, 530]], '#7a5138', 10); glow(ctx, 960, 60, 1000, .42); }
+  if (kind !== 'window') { ctx.save(); const [x, y, w, h] = kind === 'kitchen' ? [158, 218, 384, 284] : [789, 169, 442, 352]; ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip(); if (win) { ctx.fillStyle = lin(ctx, y, y + h, win); ctx.fillRect(x, y, w, h); clouds(ctx, t, y + 60, 'rgba(255,255,255,.5)', 3, 6, .5); } if (amt) rain(ctx, t, amt, { a: .8 }); ctx.restore(); line(ctx, kind === 'kitchen' ? [[350, 210], [350, 510]] : [[1010, 160], [1010, 530]], '#7a5138', 10); glow(ctx, 960, 60, 1000, .42); }
 }
 // --- winter-only sets ---------------------------------------------------------------------------------
 function fir(ctx, x, y, s, t, lit = 0, { snowy = 1, star = 0 } = {}) { // Christmas tree, y = base
@@ -206,9 +207,9 @@ function firHill(ctx, t, { lit = 0, star = 0, amt = .8, dawn = 0, tree: showTree
 function nightSky(ctx, t) { // flying above the town
   sky(ctx, t, 'snow', { cl: 0, moon: 1, stars: 1 }); ctx.save(); const o = (t * 60) % 2600; for (const k of [0, 1]) ctx.drawImage(cache('ns', 2600, 620, g => { g.fillStyle = lin(g, 0, 620, ['rgba(58,72,136,0)', '#3a4888', '#2b3670']); g.fillRect(0, 0, 2600, 620); for (let i = 0; i < 420; i++) { const y = 150 + hash(i * 3) ** .7 * 460, z = .5 + (y - 150) / 330, x = hash(i) * 2600, c = ['255,212,125', '255,150,120', '150,205,255', '255,232,180'][Math.floor(hash(i * 9) * 4)]; g.fillStyle = `rgba(${c},1)`; el(g, x, y, 3.4 * z); g.fill(); glow(g, x, y, 25 * z, .7, c); } }), k * 2600 - o, 470); ctx.restore(); clouds(ctx, t * 9, 610, 'rgba(150,164,220,.42)', 5, 16, 1);
 }
-function hollow(ctx, t) { // the hole in the camphor tree, long ago
+function hollow(ctx, t, { wet = 0 } = {}) { // the hole in the camphor tree, long ago
   ctx.drawImage(cache('hol', W, H, g => { g.fillStyle = lin(g, 0, H, ['#2b2036', '#4a3340', '#33242f']); g.fillRect(0, 0, W, H); for (let i = 0; i < 46; i++) { g.beginPath(); g.moveTo(i * 44, -10); g.bezierCurveTo(i * 44 + 40 * Math.sin(i), 350, i * 44 - 40 * Math.sin(i * 2), 700, i * 44 + 20, 1090); g.strokeStyle = i % 2 ? 'rgba(20,12,26,.35)' : 'rgba(150,110,100,.14)'; g.lineWidth = 5 + hash(i) * 12; g.stroke(); } g.beginPath(); g.moveTo(-10, 850); g.quadraticCurveTo(960, 800, W + 10, 860); g.lineTo(W + 10, H + 10); g.lineTo(-10, H + 10); fs(g, lin(g, 820, H, ['#5b4048', '#38262f']), null); el(g, 1420, 380, 235, 265); fs(g, '#241a2c', '#1a1220', 14); }), 0, 0);
-  ctx.save(); el(ctx, 1420, 380, 215, 245); ctx.clip(); ctx.fillStyle = lin(ctx, 130, 630, ['#1d2a60', '#5566a6']); ctx.fillRect(1180, 100, 480, 560); ctx.fillStyle = '#c4d2f0'; el(ctx, 1420, 650, 320, 110); ctx.fill(); snow(ctx, t, 1); ctx.restore(); glow(ctx, 1420, 420, 620, .28, '170,190,255');
+  ctx.save(); el(ctx, 1420, 380, 215, 245); ctx.clip(); ctx.fillStyle = lin(ctx, 130, 630, ['#1d2a60', '#5566a6']); ctx.fillRect(1180, 100, 480, 560); ctx.fillStyle = wet ? '#4d7360' : '#c4d2f0'; el(ctx, 1420, 650, 320, 110); ctx.fill(); if (wet) rain(ctx, t, 1, { a: .7 }); else snow(ctx, t, 1); ctx.restore(); glow(ctx, 1420, 420, 620, .28, '170,190,255');
 }
 function winterOffice(ctx, t, { day = 0, lit = 1, amt = 1, star = 1, tree: showTree = true } = {}) {
   office(ctx, t, { day, winter: 1, amt }); bulbs(ctx, [[60, 90], [420, 60], [800, 84], [1180, 60], [1560, 90], [1900, 60]], t, 46, 7, 9);

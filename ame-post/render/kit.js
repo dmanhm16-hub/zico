@@ -1,7 +1,7 @@
 // Shared kit for seasonal episodes: camera key-frames, timed expressions, title and credits.
 const L = require('./lib'), C = require('./chars'), B = require('./sets'), G = require('./shots')._h; const { W, H, TAU, clamp, lerp, ease, seg, back, hash, el, rr, poly, fs, line, glow, tint, cam, rain, text } = L;
 // time reference: number = seconds, 'a1' = line 1 starts, 'b1' = line 1 ends, 'd' = end of shot; may carry an offset: 'a1-.3'
-const ref = (v, d, s) => { if (typeof v === 'number') return v; const m = /^([abd])(\d*)([+-][\d.]+)?$/.exec(v); return (m[1] === 'd' ? d : s.L[+m[2]][m[1]]) + (m[3] ? +m[3] : 0); };
+const ref = (v, d, s) => { if (typeof v === 'number') return v; const m = /^([abd])(\d*)((?:[+-][\d.]+)*)$/.exec(v); return (m[1] === 'd' ? d : s.L[+m[2]][m[1]]) + (m[3].match(/[+-][\d.]+/g) || []).reduce((q, u) => q + +u, 0); };
 // sh([[time, x, y, zoom, cut?], ...], draw) : eased camera moves between keys; a key flagged 1 is a hard cut
 const camAt = (keys, t, d, s) => { const K = keys.map(k => [ref(k[0], d, s), ...k.slice(1)]); let i = 0; while (i < K.length - 1 && t >= K[i + 1][0]) i++; const p = K[i], n = K[i + 1]; if (!n || n[4]) return p.slice(1, 4); const k = seg(t, p[0], n[0]); return [1, 2, 3].map(q => lerp(p[q], n[q], k)); };
 const sh = (keys, fn, over) => (x, t, d, s) => { s.t = r => ref(r, d, s); s.k = (a, b) => seg(t, ref(a, d, s), ref(b, d, s)); s.on = (a, b = 'd+9') => t >= ref(a, d, s) && t < ref(b, d, s); s.e = (def, ...L) => { let v = def; for (const [r, e] of L) if (t >= ref(r, d, s)) v = e; return v; }; const [a, b, z] = camAt(keys, t, d, s); cam(x, a, b, z, () => fn(x, t, s, d)); if (over) over(x, t, s, d); };
@@ -25,7 +25,7 @@ const credits = (no, others, last, bg, { X = 1270, end = 'また、雨の日に�
 const thumbText = (x, rows, ribbon, { ink = '#1b2660', col = '#c9423c', rs = 56 } = {}) => { const T = (s, y, z, f, st) => { text(x, s, 60, y, z, 'ZenB', f, { align: 'left', stroke: '#fff', sw: 44 }); text(x, s, 60, y, z, 'ZenB', f, { align: 'left', stroke: st, sw: 28 }); }; rows.forEach(([s, z, hot], i) => T(s, 200 + i * 198, z, hot ? '#ffe14d' : '#fffdf2', hot ? '#b3322f' : ink)); x.font = `${rs}px ZenB`; const w = x.measureText(ribbon).width + 90; x.fillStyle = col; rr(x, 60, 850, w, 130, 26); x.fill(); text(x, ribbon, 60 + w / 2, 917, rs, 'ZenB', '#fff'); };
 const saveThumb = (c, out) => { const o = L.createCanvas(1280, 720); o.getContext('2d').drawImage(c, 0, 0, 1280, 720); require('fs').writeFileSync(out, o.toBuffer('image/jpeg', 92)); };
 const shade = (x, c = '14,20,62', w = 1000) => { const v = x.createLinearGradient(0, 0, w, 0); v.addColorStop(0, `rgba(${c},.85)`); v.addColorStop(1, `rgba(${c},0)`); x.fillStyle = v; x.fillRect(0, 0, w, H); };
-const D = require('./sets2');
+const D = require('./sets2'), E = require('./sets3'); const Z = require('./sets4');
 // actors: cfg = { P: ['poko', 'PO', {defaults}], ... } ; const a = A(x, t, s); a.P(X, Y, scale, {emo...}) lip-syncs by speaker code
 const actors = cfg => (x, t, s) => Object.fromEntries(Object.entries(cfg).map(([k, [fn, sp, base]]) => [k, (X, Y, sc, o = {}) => C[fn](x, { ...base, x: X, y: Y, s: sc, t: t + k.charCodeAt(0) * .37, m: s && s.m ? s.m(sp) : 0, ...o })]));
 const RS = ['#d9534a', '#8a2c28'], YS = ['#f2c14a', '#a87a1f'], RED = '#d9534a', FX = 580, HX = 960, PX = 1230, FY = 930;
@@ -39,4 +39,4 @@ const write = (x, str, X, Y, size, k, { col = '#3b4a6b', font = 'Klee', align = 
 const sheet = (x, X, Y, w, h, rot, fn, { col = '#fffdf4', edge = '#d6c39c', r = 8 } = {}) => { x.save(); x.translate(X, Y); x.rotate(rot); x.fillStyle = 'rgba(20,20,50,.28)'; rr(x, -w / 2 + 12, -h / 2 + 16, w, h, r); x.fill(); rr(x, -w / 2, -h / 2, w, h, r); fs(x, col, edge, 4); if (fn) fn(x); x.restore(); };
 const hop = (t, on, a = 14, f = 6) => on ? Math.abs(Math.sin(t * f)) * a : 0;
 const bob = (t, w = .28, f = 6) => 2.3 + w * Math.sin(t * f);
-module.exports = { actors, RS, YS, RED, FX, HX, PX, FY, CO, pile, stream, memory, write, sheet, hop, bob, ...L, ...C, B, D, L, ...G, ref, sh, scRain, WARM, LEAF, leafU, env, title, credits, thumbText, saveThumb, shade };
+module.exports = { Z, actors, RS, YS, RED, FX, HX, PX, FY, CO, pile, stream, memory, write, sheet, hop, bob, ...L, ...C, B, D, E, L, ...G, ref, sh, scRain, WARM, LEAF, leafU, env, title, credits, thumbText, saveThumb, shade };

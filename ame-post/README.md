@@ -11,6 +11,8 @@ Phim hoạt hình gốc tiếng Nhật, 8 phút 44 giây, 1920×1080, 24 fps. H�
 | `render/` | `chars.js` nhân vật, `sets.js` và `sets2.js` bối cảnh, `kit.js` công cụ dựng cảnh, `shots.js` từng cảnh, `render.js` xuất khung hình |
 | `music.py`, `mix.py`, `check_mix.py` | Nhạc nền, hiệu ứng, hoà âm, kiểm tra âm lượng |
 | `setup.sh`, `build.sh` | Cài công cụ / dựng lại toàn bộ phim |
+| `render/quick.js`, `render/sets3.js`, `render/sets4.js`, `prev.sh` | Công cụ dựng cảnh nhanh (camera và ánh mắt tự theo người nói), bối cảnh của các tập ngày lễ, ảnh xem thử từng cảnh |
+| `autosfx.py`, `ytdoc.py` | Hiệu ứng ghi ngay trong `story.py` (`fx`/`fe`), mẫu nội dung đăng YouTube |
 | `finish.sh`, `contact.sh`, `ytch.py`, `faketl.py` | Xuất và kiểm tra bản phát hành, ảnh tổng hợp, điền chương vào mô tả, timeline tạm để xem hình trước khi có giọng |
 
 ## Dựng lại
@@ -32,11 +34,12 @@ Xem thử một khung hình: `node render/render.js still out.png 130`
 | 5. 鬼は、そと？, tập Setsubun (8:21) | `ep5/` | `EP=ep5 WORK=$PWD/work5 ./build.sh` |
 | 6. とまった時計と、チョコレート, tập Valentine (8:44) | `ep6/` | `EP=ep6 WORK=$PWD/work6 ./build.sh` |
 | 7. おひなさま、海へ行く, tập Lễ Búp bê (8:44) | `ep7/` | `EP=ep7 WORK=$PWD/work7 ./build.sh` |
+| Đặc biệt 1. はじめての、こんにちは, ngày Quốc khánh 11/2 (9:02) | `sp1/` | `EP=sp1 WORK=$PWD/work_sp1 ./build.sh` |
 
 Mỗi tập có `story.py` (thoại), `score.py` (nhạc), `sfx.py` (hiệu ứng), `shots.js` (từng cảnh), `voice/`, `output/`. Công cụ, nhân vật và bối cảnh dùng chung. Mỗi tập cần một thư mục `WORK` riêng: `voice/`, `seg/` và `timeline.json` không dùng chung được, còn `venv`, `models`, `fonts`, `node_modules` thì có thể tạo liên kết (`ln -s`) từ tập trước.
 
 ## Làm tập mới
-Chép `ep7/` thành `ep8/`, viết lại các file trên, chạy `voices.sh` rồi `timeline.py`, `export.py`, `music.py`, `mix.py`, cuối cùng là `finish.sh` (đều đặt `EP=ep8 WORK=...`).
+Chép `sp1/` sang thư mục mới, viết lại các file trên, chạy `voices.sh` rồi `timeline.py`, `export.py`, `music.py`, `mix.py`, cuối cùng là `finish.sh` (đều đặt `EP=... WORK=...`). Xem thử hình trước khi có giọng: `faketl.py` rồi `./prev.sh <tập> <WORK> <ảnh ra>`.
 
 ## Giấy phép nguồn dùng trong phim
 - Giọng 小春音アミ / あみたろ: [あみたろの声素材工房](https://amitaro.net/), dùng thương mại được, bắt buộc ghi credit, không dùng cho nội dung 18+, tôn giáo hay chính trị.

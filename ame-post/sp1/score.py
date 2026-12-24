@@ -1,0 +1,6 @@
+# Cue sheet of special 1, run by music.py (presets: see STY there)
+jobs = [M("01", "open", .6, end("title") - .2, form="spring"), M("02", "play", "office", line("office", 3) + 2), M("03", "talk", "silence", "sender"), M("04", "sad", "kei", "kei_try"), M("05", "memory", "wait_poko", "fb_valley"),
+ M("06", "funny", "fb_shout", "fb_shout", key=-2), M("07", "tender", "fb_hollow", "fb_first"), M("08", "talk", "fb_stones", "fb_rule", form="autumn"), M("09", "run", "fb_swim", "fb_swim"), M("10", "tender", "fb_arrive", "fb_read", form="spring"), M("11", "play", "fb_many", "fb_many", form="spring"),
+ M("12", "tense", "fb_fever", "fb_adults"), M("13", "sad", "fb_quiet", "fb_quiet", gain=.44), M("14", "run", "fb_build", line("fb_build", 1) - .3, bpm=126), M("15", "climax", line("fb_build", 1) - .2, "fb_town", form="spring"), M("16", "talk", "office2", "go"),
+ M("17", "sad", "park", "haru_tell", form="b"), M("18", "tense", "fade", line("fade", 1)), M("19", "piano", line("fade", 1) + .3, line("hello", 0) - .2), M("20", "climax", line("hello", 1), "two", form="spring", bpm=84), M("21", "walk", "play", "plaque", form="spring"), M("22", "funny", "epi_office", "epi_office"),
+ M("23", "window", "epi_window", end("closing") - 1.6, form="spring"), M("24", "credits", end("closing") - 1.6, TL["total"] - .1)]

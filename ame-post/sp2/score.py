@@ -1,0 +1,5 @@
+# Cue sheet of special 2, run by music.py (presets: see STY there)
+jobs = [M("01", "open", .6, end("title") - .2), M("02", "play", "office", line("office", 1) + 1), M("03", "talk", "rain_in", "read"), M("04", "tender", "why", "jar"), M("05", "sad", "sota", "memo"), M("06", "memory", "fb_crown", "fb_clap", form="spring"), M("07", "sad", "fb_say", "sota2"),
+ M("08", "talk", "one_more", line("late", 1) - .2), M("09", "walk", line("late", 1), "run", form="spring"), M("10", "play", "yuta_door", "tome"), M("11", "tense", "weak", "weak"), M("12", "sad", "water", "ha_look", gain=.5),
+ M("13", "climax", line("open", 1) - .1, "yuta_say", form="spring", bpm=88), M("14", "piano", "crown", "crown"), M("15", "climax", "jar_light", "rainbow"), M("16", "play", "party", "party", form="spring"), M("17", "talk", "mama_home", "cake"), M("18", "memory", "fb_birth", "sota_smile", bpm=62),
+ M("19", "funny", "epi_office", "epi_crown"), M("20", "window", "epi_window", end("closing") - 1.6), M("21", "credits", end("closing") - 1.6, TL["total"] - .1, form="spring")]

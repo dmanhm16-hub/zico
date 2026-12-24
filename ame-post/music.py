@@ -24,7 +24,15 @@ FUN = [("D5",.5),(R,.5),("F#5",.5),("A5",.5),(R,.5),("F#5",.5),("D5",1), (R,.5),
 XA = [("F#5",1),("A5",1),("G5",.5),("F#5",.5),("E5",1), ("D5",1.5),("E5",.5),("F#5",2), ("B4",1),("D5",1),("G5",1),("F#5",1), ("E5",3),(R,1), ("F#5",1),("A5",1),("B5",.5),("A5",.5),("F#5",1), ("G5",1.5),("F#5",.5),("D5",2), ("E5",1),("G5",1),("F#5",.5),("E5",.5),("C#5",1), ("D5",3),(R,1)]
 XB = [("B5",1.5),("A5",.5),("G5",1),("D5",1), ("A5",1.5),("F#5",.5),("D5",2), ("G5",1),("F#5",.5),("E5",.5),("B4",2), ("C#5",1),("E5",1),("A5",2), ("B5",1),("A5",.5),("G5",.5),("D5",2), ("A5",1),("F#5",1),("C#5",2), ("E5",1),("F#5",1),("G5",1),("B5",1), ("A5",3),(R,1)]
 PXA = "D Bm G A D/F# G A D".split(); PXB = "G D/F# Em A G F#m Em A".split()
-FORM = {"xmas": [(PXA, XA), (PXA, XA), (PXB, XB), (PXA, XA)], "xb": [(PXB, XB), (PXA, XA)], "theme": [(PA, TA), (PA2, TA2)], "full": [(PA, TA), (PA2, TA2), (PB, TB), (PA2, TA2)], "b": [(PB, TB), (PA2, TA2)], "minor": [(MINOR, MOT)], "play": [(PLAY, FUN)]}
+# seasonal melodies (all original): spring, matsuri (pentatonic festival), summer, autumn
+SPR = [("F#5",1),("G5",.5),("A5",.5),("D5",2), ("B5",1.5),("A5",.5),("G5",2), ("F#5",1),("E5",.5),("D5",.5),("F#5",2), ("E5",3),(R,1), ("D5",1),("E5",.5),("F#5",.5),("B5",2), ("A5",1),("G5",1),("D5",2), ("E5",1),("G5",1),("F#5",1),("E5",1), ("C#5",2),("E5",2)]
+SPR2 = SPR[:-6] + [("E5",1),("G5",1),("F#5",.5),("E5",.5),("C#5",1), ("D5",4)]
+MTS = [("A5",.5),("A5",.5),("B5",.5),("A5",.5),("F#5",1),(R,1), ("F#5",.5),("A5",.5),("F#5",.5),("E5",.5),("D5",2), ("B4",.5),("D5",.5),("E5",.5),("D5",.5),("B4",1),("D5",1), ("A4",.5),("B4",.5),("D5",1),("E5",1),(R,1), ("F#5",.5),("F#5",.5),("A5",.5),("F#5",.5),("B5",1),(R,1), ("B5",.5),("A5",.5),("F#5",.5),("E5",.5),("F#5",1),("E5",1), ("E5",.5),("F#5",.5),("A5",.5),("F#5",.5),("E5",1),("B4",1), ("D5",3),(R,1)]
+SUM = [("D5",.5),("F#5",.5),("A5",1.5),("G5",.5),("F#5",1), ("E5",1.5),("C#5",.5),("A4",2), ("B4",.5),("D5",.5),("F#5",1.5),("E5",.5),("D5",1), ("G5",2),("F#5",1),("E5",1), ("F#5",.5),("A5",.5),("D5",1.5),("E5",.5),("F#5",1), ("E5",1),("A5",1),("C#5",2), ("B4",1),("D5",1),("G5",1),("F#5",1), ("E5",3),(R,1)]
+AUT = [("F#5",1.5),("D5",.5),("B4",2), ("C#5",1),("A4",1),("F#4",2), ("B4",1),("D5",1),("G5",1.5),("F#5",.5), ("F#5",1),("E5",.5),("D5",.5),("A4",2), ("G4",1),("B4",1),("E5",1.5),("D5",.5), ("D5",1),("C#5",.5),("B4",.5),("F#4",2), ("G4",1),("B4",1),("D5",1),("E5",1), ("C#5",3),(R,1)]
+AUT2 = [("D5",1),("E5",.5),("F#5",.5),("A5",2), ("G5",1),("F#5",.5),("E5",.5),("D5",2), ("E5",1),("G5",1),("B5",1.5),("A5",.5), ("F#5",3),(R,1), ("G5",1),("F#5",.5),("E5",.5),("B4",2), ("A4",1),("D5",1),("F#5",2), ("E5",1),("F#5",.5),("G5",.5),("C#5",2), ("D5",4)]
+PS = "D G D A Bm G Em A".split(); PS2 = "D G D A Bm G Em D".split(); PM = "D D G D Bm Em A D".split(); PU = "D A Bm G D A G A".split(); PT = "Bm F#m G D Em Bm G A".split(); PT2 = "D G Em D G D A D".split()
+FORM = {"spring": [(PS, SPR), (PS2, SPR2), (PB, TB), (PS2, SPR2)], "matsuri": [(PM, MTS)], "summer": [(PU, SUM), (PA2, TA2)], "autumn": [(PT, AUT), (PT2, AUT2)], "xmas": [(PXA, XA), (PXA, XA), (PXB, XB), (PXA, XA)], "xb": [(PXB, XB), (PXA, XA)], "theme": [(PA, TA), (PA2, TA2)], "full": [(PA, TA), (PA2, TA2), (PB, TB), (PA2, TA2)], "b": [(PB, TB), (PA2, TA2)], "minor": [(MINOR, MOT)], "play": [(PLAY, FUN)]}
 def oct_(chord, base):  # voice a chord upward from midi `base`
     out, last = [], base
     for n in CH[chord].split():
@@ -87,6 +95,27 @@ def cue(name, t0, t1, bpm, form, layers, key=0, gain=.6, fin=.3, fout=2.0, resol
     return dict(name=name, t0=t0, t1=t1, gain=gain, fin=fin, fout=fout)
 # programs: 0 piano 4 epiano 8 celesta 9 glock 10 musicbox 12 marimba 24 nylon 32 acbass 45 pizz 46 harp 48 strings 49 slowstr 42 cello 71 clarinet 73 flute 77 shaku 107 koto 11 vibes 21 accordion 13 xylo 44 tremolo 68 oboe
 P = lambda *a: a
+def L0(a, b): return [a, b]
+# M(name, style, from, to, form=None, lead=None, key=0, gain=None): cue from a preset; from/to are shot ids or seconds
+LEAD = 107; STY = {
+ "open": (80, "theme", lambda l: [("mel",l,.8),("arp",46,.65),("pad",49,.5),("mel",73,.55,0,(.35,1)),("bass",32,.5,0,(.5,1)),("bell",9,.35)], .74, .8, 1.4),
+ "talk": (92, "b", lambda l: [("mel",l,.65),("arp",46,.5),("mel",73,.35)], .48, .5, 1.0),
+ "play": (108, "play", lambda l: [("mel",71,.7,-1),("off",45,.95),("mel",12,.45)], .48, .3, .8),
+ "funny": (124, "play", lambda l: [("mel",13,.5),("off",45,1.0),("mel",71,.6,-1),("bell",9,.3)], .5, .2, .7),
+ "sad": (58, "minor", lambda l: [("mel",0,.7),("pad",49,.6),("count",42,.5,0,(.4,1))], .54, .9, 1.6),
+ "tender": (66, "b", lambda l: [("mel",0,.75),("arp",24,.5),("pad",49,.5,0,(.3,1)),("mel",68,.35,0,(.5,1))], .54, .8, 1.5),
+ "memory": (70, "theme", lambda l: [("mel",10,.9),("pad",49,.6),("arp",46,.5)], .58, .7, 1.6),
+ "walk": (104, "theme", lambda l: [("mel",73,.7),("off",45,.8),("arp",46,.55),("bass",32,.65),("mel",l,.35)], .56, .4, 1.0),
+ "run": (140, "b", lambda l: [("ost",48,.85),("bass",32,.85),("mel",60,.55),("off",45,.55)], .6, .2, .9),
+ "tense": (116, "minor", lambda l: [("ost",48,.8),("trem",44,.6),("bass",42,.8)], .54, .3, 1.0),
+ "climax": (72, "full", lambda l: [("mel",48,.85),("pad",48,.65),("arp",46,.75),("bass",42,.7),("mel",73,.45,0,(.3,1)),("mel",0,.45,0,(0,.6))], .74, 1.0, 1.8),
+ "piano": (60, "theme", lambda l: [("mel",0,.8),("arp",0,.42),("pad",49,.55,0,(.4,1)),("count",42,.45,0,(.5,1))], .56, .9, 1.8),
+ "fest": (120, "matsuri", lambda l: [("mel",73,.85),("mel",l,.6),("off",45,.8),("bass",32,.7),("bell",9,.35)], .66, .4, 1.2),
+ "window": (64, "theme", lambda l: [("mel",0,.8),("arp",0,.5),("pad",49,.55,0,(.35,1)),("mel",10,.45,0,(.55,1))], .6, .8, 2.0),
+ "credits": (98, "full", lambda l: [("mel",73,.75),("mel",l,.6),("mel",48,.55),("arp",46,.85),("off",45,.7),("bass",32,.8),("bell",9,.35)], 1.0, .3, 2.5)}
+def M(name, style, a, b, form=None, lead=None, key=0, gain=None, bpm=None):
+    q, f, lay, g, fi, fo = STY[style]; ta = at(a, None, .1) if isinstance(a, str) else a; tb = end(b) + .2 if isinstance(b, str) else b
+    return (name, max(0, ta), min(tb, TL["total"] - .1), bpm or q, form or f, lay(lead or LEAD), key, gain or g, fi, fo)
 exec(open(f"{EP}/score.py").read())
 with ThreadPoolExecutor(2) as ex: out = list(ex.map(lambda j: cue(*j), jobs))
 json.dump(out, open(f"{W}/cues.json", "w")); print(len(out), "cues")

@@ -60,7 +60,7 @@ function scarf(ctx, y, w, col, dark, look = 0, t = 0) { // muffler, drawn betwee
 // ---- Poko the tanuki -----------------------------------------------------------
 function poko(ctx, o) {
   const { t = 0, walk = null, emo = 'normal', m = 0, look = 0, lookY = 0, armL = .35, armR = .35, hat = true, bag = true, holdL, holdR, wet = 0, sit = false, headRot = 0 } = o;
-  const F = '#b27d55', D = '#6a4636', L = '#f5e3c6', E = '#5b3a30', bl = o.blink ?? blink(t, o.seed || 1);
+  const [F, D] = o.fur || ['#b27d55', '#6a4636'], L = '#f5e3c6', E = '#5b3a30', bl = o.blink ?? blink(t, o.seed || 1);
   wrap(ctx, o, () => {
     const ph = walk === null ? 0 : walk * TAU, bob = walk === null ? Math.sin(t * 2.1) * 2 : -Math.abs(Math.sin(ph)) * 11, br = 1 + Math.sin(t * 2.1) * .012;
     const td = look >= 0 ? -1 : 1; ctx.save(); ctx.translate(td * 48, -58 + bob); ctx.rotate(td * (.5 + Math.sin(t * 2.6 + ph) * .1)); el(ctx, 0, -34, 30, 52); fs(ctx, F, E, 4); ctx.save(); ctx.clip(); ctx.fillStyle = D; ctx.fillRect(-50, -100, 100, 42); ctx.restore(); ctx.restore();
@@ -82,7 +82,7 @@ function poko(ctx, o) {
     el(ctx, look * 11, 16, 12, 8.5); fs(ctx, '#33211f', null); ctx.fillStyle = 'rgba(255,255,255,.6)'; el(ctx, look * 11 - 3, 13, 4, 2.4); ctx.fill();
     mouth(ctx, look * 11, 32, 30, m, emo); if (emo === 'cry') tears(ctx, t, 16, 38, look);
     if (hat) { ctx.save(); ctx.translate(look * 4, -64); ctx.rotate(-.05); ctx.beginPath(); ctx.moveTo(-58, 4); ctx.bezierCurveTo(-72, -46, 72, -46, 58, 4); ctx.closePath(); fs(ctx, '#34508a', '#1f2f57', 4); rr(ctx, -58, -6, 116, 15, 7); fs(ctx, '#27406f', '#1f2f57', 3); ctx.beginPath(); ctx.moveTo(-50, 8); ctx.quadraticCurveTo(0, 30, 50, 8); ctx.quadraticCurveTo(0, 14, -50, 8); fs(ctx, '#1f2f57', '#1f2f57', 3); el(ctx, 0, -15, 10); fs(ctx, '#ffd46b', '#c08a2e', 3); ctx.restore(); }
-    else { ctx.beginPath(); ctx.moveTo(-10, -76); ctx.quadraticCurveTo(-8, -98, 8, -94); ctx.quadraticCurveTo(2, -88, 12, -76); fs(ctx, F, E, 4); }
+    else { ctx.beginPath(); ctx.moveTo(-10, -76); ctx.quadraticCurveTo(-8, -98, 8, -94); ctx.quadraticCurveTo(2, -88, 12, -76); fs(ctx, F, E, 4); } if (o.mask) o.mask(ctx, look);
     ctx.restore();
     if (wet) for (let i = 0; i < 7; i++) { const k = (t * 1.1 + hash(i)) % 1; ctx.save(); ctx.globalAlpha *= wet * (1 - k); ctx.fillStyle = '#cfeaff'; el(ctx, (hash(i * 3) - .5) * 170, -250 + hash(i * 5) * 160 + k * 70, 4, 7); ctx.fill(); ctx.restore(); }
     if (holdL) holdL(ctx, hl[0], hl[1]); if (holdR) holdR(ctx, hr[0], hr[1]); ctx.restore();
@@ -136,6 +136,30 @@ const PEOPLE = {
   setsu: { hair: '#e6e0de', hd: '#a89d9b', style: 'bun', top: '#c987a0', td: '#87536a', blouse: '#f0dfe4', boots: '#8a5a5a', eye: '#3a2d2c', old: 1 },
   setsuY: { hair: '#6b4438', hd: '#452a22', style: 'pony', top: '#d987a0', td: '#93506a', blouse: '#fff0f0', boots: '#8a5a5a', eye: '#3a2420' },
   mama: { hair: '#4a302b', hd: '#2f1d1a', style: 'long', top: '#e7cfa2', td: '#a08355', blouse: '#fff6e6', boots: '#7a5548', eye: '#3a2420' },
+  // ---- cast of the "every holiday" episodes
+  kei: { hair: '#6a4a58', hd: '#452e3a', style: 'twin', top: '#e8c25a', td: '#a8842c', blouse: '#fffaf0', boots: '#6fa3c8', eye: '#3a2430' },
+  tasuke: { hair: '#2f2a30', hd: '#1c191d', style: 'short', top: '#4f86b0', td: '#2f5674', blouse: '#4f86b0', boots: '#c9a877', eye: '#241c1e', pants: '#5a6a86' },
+  chiyo: { hair: '#33282c', hd: '#1f181b', style: 'long', top: '#cf4a42', td: '#852a28', blouse: '#cf4a42', boots: '#c9a877', eye: '#2a1e20', kimono: '#e9b96a' },
+  osa: { hair: '#8d8886', hd: '#5d5856', style: 'bald', top: '#6b5a48', td: '#40342a', blouse: '#6b5a48', boots: '#b8986a', eye: '#2f2626', old: 1, kimono: '#a08a60', stubble: 1 },
+  osaB: { hair: '#5a5452', hd: '#353130', style: 'short', top: '#4f6470', td: '#2c3a44', blouse: '#4f6470', boots: '#b8986a', eye: '#2a2424', old: 1, kimono: '#8fa0a0', stubble: 1 },
+  sota: { hair: '#5b4a3a', hd: '#3a2e24', style: 'short', top: '#7a8fd0', td: '#4a5a94', blouse: '#7a8fd0', boots: '#f0ece0', eye: '#2f2420', pants: '#6b5c50' },
+  sensei: { hair: '#6b4a3a', hd: '#462e24', style: 'pony', top: '#8fb8a0', td: '#557a66', blouse: '#fff8ec', boots: '#8a5a4a', eye: '#3a2420', glasses: '#a05a4a' },
+  kidA: { hair: '#7a5a40', hd: '#4f3a28', style: 'bob', top: '#c98fc0', td: '#865a80', blouse: '#fff4fa', boots: '#c98fc0', eye: '#3a2824' },
+  kidB: { hair: '#2f2c34', hd: '#1d1b21', style: 'short', top: '#e09a4a', td: '#94602a', blouse: '#e09a4a', boots: '#fff', eye: '#2a2226', pants: '#4f5a6a', glasses: '#3a4a6a' },
+  nurse: { hair: '#5a3f38', hd: '#3a2824', style: 'bun', top: '#f4a9b8', td: '#b06a7c', blouse: '#f4a9b8', boots: '#fff', eye: '#3a2420' },
+  yoru: { hair: '#36427f', hd: '#1c244f', style: 'short', top: '#3a4896', td: '#1f2858', blouse: '#3a4896', boots: '#8fa0e8', eye: '#22285a', kimono: '#ffe08a', skin: '#e9e6fb' },
+  hiru: { hair: '#f7bd4a', hd: '#c07f22', style: 'twin', top: '#ff9f5c', td: '#c4602c', blouse: '#ff9f5c', boots: '#ffe9b0', eye: '#7a4320', kimono: '#fff0b8', skin: '#ffe2c4' },
+  yui: { hair: '#4a3438', hd: '#2d1f22', style: 'pony', top: '#f0a0a8', td: '#a85f6c', blouse: '#fff6f0', boots: '#b86a78', eye: '#33242a' },
+  driver: { hair: '#4a4046', hd: '#2d262b', style: 'short', top: '#3f5a86', td: '#253858', blouse: '#3f5a86', boots: '#2b2b33', eye: '#2a2226', pants: '#33415c', tie: '#c9554c' },
+  ume: { hair: '#efeae6', hd: '#ada39e', style: 'bun', top: '#fffaf0', td: '#b5a994', blouse: '#6f8a9a', boots: '#7a5548', eye: '#3a2d2c', old: 1, glasses: '#8d6824' },
+  umeY: { hair: '#4a3530', hd: '#2d1f1c', style: 'bun', top: '#fffaf0', td: '#b5a994', blouse: '#c9705a', boots: '#7a5548', eye: '#3a2420' },
+  masaru: { hair: '#d6d2ce', hd: '#96908c', style: 'short', top: '#6b7a5a', td: '#434f38', blouse: '#6b7a5a', boots: '#4a3a30', eye: '#33272a', pants: '#5b5a60', old: 1 },
+  masaruK: { hair: '#2f2a30', hd: '#1c191d', style: 'short', top: '#e6dcc4', td: '#9a8a6a', blouse: '#e6dcc4', boots: '#8a6a4c', eye: '#241c1e', pants: '#6b5a4a' },
+  oldboy: { hair: '#4a4448', hd: '#2d282c', style: 'short', top: '#b5804a', td: '#6f4a26', blouse: '#b5804a', boots: '#4a3a30', eye: '#2a2226', pants: '#4f5a6a', glasses: '#3a3038', stubble: 1 },
+  genK: { hair: '#3a3034', hd: '#221b1e', style: 'short', top: '#4f7fa8', td: '#2f5270', blouse: '#4f7fa8', boots: '#c9a877', eye: '#33272a', pants: '#6b5a4a', skin: '#e8b48c' },
+  littleT: { hair: '#4a3530', hd: '#2d1f1c', style: 'bob', top: '#c98fb0', td: '#86567a', blouse: '#fff4fa', boots: '#c9a877', eye: '#3a2420' },
+  little: { hair: '#7a4f38', hd: '#4f3222', style: 'twin', top: '#e88fb0', td: '#a0567a', blouse: '#fff8fb', boots: '#e8596a', eye: '#3a2420' },
+  guest: { hair: '#7a5548', hd: '#4f342b', style: 'bob', top: '#7fa08a', td: '#4c6a58', blouse: '#7fa08a', boots: '#6b4f45', eye: '#3a2824', coat: 0 },
 };
 function human(ctx, o) {
   const P = PEOPLE[o.who], { t = 0, m = 0, emo = 'normal', look = 0, lookY = 0, armL = .22, armR = .22, walk = null, sit = false, holdL, holdR, wet = 0, headRot = 0 } = o, S = P.skin || '#ffdcc2', SD = '#a9705c', bl = o.blink ?? blink(t, o.seed || o.who.length);
@@ -180,7 +204,7 @@ function human(ctx, o) {
     if (P.glasses) { for (const q of [-1, 1]) { rr(ctx, q * 33 + look * 9 - 25, -14, 50, 40, 16); fs(ctx, 'rgba(255,255,255,.12)', P.glasses, 4.5); } line(ctx, [[-8 + look * 9, 2], [8 + look * 9, 2]], P.glasses, 4.5); }
     // front hair
     if (P.style === 'bald') { for (const q of [-1, 1]) { el(ctx, q * 78, -8, 15, 30); fs(ctx, P.hair, P.hd, 3); } if (P.old) for (const q of [-1, 1]) line(ctx, [[q * 22 + look * 8, -26], [q * 46 + look * 8, -26]], P.hd, 8); }
-    if (['bob', 'long', 'pony', 'twin', 'up'].includes(P.style)) { ctx.beginPath(); ctx.moveTo(-84, 34); ctx.bezierCurveTo(-100, -40, -84, -104, 0, -104); ctx.bezierCurveTo(84, -104, 100, -40, 84, 34); ctx.quadraticCurveTo(74, 8, 70, -22); ctx.quadraticCurveTo(48, -20, 34, -40); ctx.quadraticCurveTo(24, -20, -2, -18); ctx.quadraticCurveTo(-8, -28, -10, -40); ctx.quadraticCurveTo(-30, -18, -68, -18); ctx.quadraticCurveTo(-74, 10, -84, 34); ctx.closePath(); fs(ctx, P.hair, P.hd, 4); ctx.beginPath(); ctx.arc(0, -20, 68, -2.4, -1.4); fs(ctx, null, 'rgba(255,215,180,.3)', 9); if (P.style === 'bob') { poly(ctx, [[52, -78], [76, -92], [76, -60]]); fs(ctx, '#f2b93f', '#a87a1f', 3); poly(ctx, [[52, -78], [30, -96], [30, -64]]); fs(ctx, '#f2b93f', '#a87a1f', 3); el(ctx, 52, -78, 8); fs(ctx, '#ffd977', '#a87a1f', 3); } }
+    if (['bob', 'long', 'pony', 'twin', 'up'].includes(P.style)) { ctx.beginPath(); ctx.moveTo(-84, 34); ctx.bezierCurveTo(-100, -40, -84, -104, 0, -104); ctx.bezierCurveTo(84, -104, 100, -40, 84, 34); ctx.quadraticCurveTo(74, 8, 70, -22); ctx.quadraticCurveTo(48, -20, 34, -40); ctx.quadraticCurveTo(24, -20, -2, -18); ctx.quadraticCurveTo(-8, -28, -10, -40); ctx.quadraticCurveTo(-30, -18, -68, -18); ctx.quadraticCurveTo(-74, 10, -84, 34); ctx.closePath(); fs(ctx, P.hair, P.hd, 4); ctx.beginPath(); ctx.arc(0, -20, 68, -2.4, -1.4); fs(ctx, null, 'rgba(255,215,180,.3)', 9); if (P.style === 'bob' && (o.bow ?? o.who.startsWith('haru'))) { poly(ctx, [[52, -78], [76, -92], [76, -60]]); fs(ctx, '#f2b93f', '#a87a1f', 3); poly(ctx, [[52, -78], [30, -96], [30, -64]]); fs(ctx, '#f2b93f', '#a87a1f', 3); el(ctx, 52, -78, 8); fs(ctx, '#ffd977', '#a87a1f', 3); } }
     if (P.coat) { ctx.beginPath(); ctx.arc(0, -14, 91, Math.PI * 1.06, Math.PI * 1.94); fs(ctx, null, '#8f302f', 9); for (const q of [-1, 1]) { el(ctx, q * 90, 2, 21, 24); fs(ctx, '#fffaf0', '#cfc4b4', 4); } }
     if (P.style === 'short') { ctx.beginPath(); ctx.moveTo(-82, 4); ctx.bezierCurveTo(-98, -110, 98, -110, 82, 4); ctx.lineTo(68, -26); ctx.lineTo(46, -18); ctx.lineTo(30, -42); ctx.lineTo(6, -20); ctx.lineTo(-16, -44); ctx.lineTo(-40, -18); ctx.lineTo(-66, -28); ctx.closePath(); fs(ctx, P.hair, P.hd, 4); }
     if (P.style === 'bun') { ctx.beginPath(); ctx.moveTo(-82, 6); ctx.bezierCurveTo(-94, -100, 94, -100, 82, 6); ctx.bezierCurveTo(70, -40, 30, -54, 0, -54); ctx.bezierCurveTo(-30, -54, -70, -40, -82, 6); fs(ctx, P.hair, P.hd, 4); }
@@ -269,4 +293,4 @@ function doll(ctx, o) { // seated hina doll; who: hime | tono | lady ; y = base
     if (who !== 'tono') { ctx.beginPath(); ctx.moveTo(-62, 10); ctx.bezierCurveTo(-68, -66, 68, -66, 62, 10); ctx.quadraticCurveTo(56, -24, 0, -42); ctx.quadraticCurveTo(-56, -24, -62, 10); fs(ctx, '#2d2630', '#1b161d', 3); } if (who === 'hime') { poly(ctx, [[-40, -50], [-30, -84], [-14, -62], [0, -98], [14, -62], [30, -84], [40, -50]]); fs(ctx, '#ffd46b', '#a8781f', 3); el(ctx, 0, -66, 6); fs(ctx, '#d9485a', null); } if (who === 'tono') { ctx.beginPath(); ctx.moveTo(-58, -18); ctx.bezierCurveTo(-50, -64, 50, -64, 58, -18); ctx.quadraticCurveTo(0, -42, -58, -18); fs(ctx, '#2d2630', '#1b161d', 3); if (!worn) { rr(ctx, -20, -86, 40, 36, 8); fs(ctx, '#2d2630', '#1b161d', 3); ctx.beginPath(); ctx.moveTo(12, -80); ctx.quadraticCurveTo(26, -140, 6, -160); fs(ctx, null, '#2d2630', 11); } } ctx.restore();
   });
 }
-module.exports = { oni, oniMask, doll, PEOPLE, scarf, santa, deer, sleigh, poko, frog, human, cat, umbrella, leaf, envelope, INK };
+module.exports = { eyes, brows, mouth, tears, blink, oni, oniMask, doll, PEOPLE, scarf, santa, deer, sleigh, poko, frog, human, cat, umbrella, leaf, envelope, INK };

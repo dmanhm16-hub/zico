@@ -1,0 +1,5 @@
+# Cue sheet of episode 10, run by music.py (presets: see STY there)
+jobs = [M("01", "open", .6, end("title") - .2, lead=11), M("02", "funny", "office", "office"), M("03", "piano", "letter", "ask"), M("04", "memory", "arrive", "board", key=-2), M("05", "funny", "rules", "rules", key=2), M("06", "talk", "talk", "why"), M("07", "play", "fb_ball", "fb_noise", form="spring", key=-1), M("08", "sad", "fb_more", "fb_last"), M("09", "window", "seasons", "wish"),
+ M("10", "funny", "sneeze", "sneeze"), M("11", "talk", "peel", "gen_come", form="spring"), M("12", "memory", "fb_swing", "fb_cry", form="b"), M("13", "tender", "fb_carve", "means"), M("14", "walk", "idea", "deliver"), M("15", "talk", "meet1", "meet1", key=2), M("16", "sad", "meet2", "quiet", form="b"), M("17", "play", "meet3", "meet4", form="spring"),
+ M("18", "climax", "peel2", "board_cu"), M("19", "play", "laugh", "laugh", key=2), M("20", "tender", "thanks", "thanks", form="autumn"), M("21", "fest", "girl", "play"), M("22", "funny", "epi_office", "epi_office"),
+ M("23", "window", "epi_window", end("closing") - 1.6), M("24", "credits", end("closing") - 1.6, TL["total"] - .1)]
