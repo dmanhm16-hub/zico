@@ -1,6 +1,6 @@
 # Extreme Vigilante Justice in History
 
-Video hoạt hình người que tiếng Anh, 1920x1080, 24 fps, khoảng 5 phút. Sáu vụ dân tự xử có thật.
+Video hoạt hình người que tiếng Anh, 1920x1080, 24 fps, khoảng 7 phút. Sáu vụ dân tự xử có thật, kể xen với vụ án ai đã ăn bánh mì của Steve.
 
 Hình, nhạc và hiệu ứng được tạo bằng code, dùng chung bộ máy ở [`../revenge-video`](../revenge-video).
 
@@ -19,6 +19,10 @@ export PROJ=$PWD/../vigilante-video NAME=vigilante WORK=/thư/mục/tạm
 python tts.py en 2 0 1 && python post.py en chon 0 1 && python post.py en xuly
 ./build.sh en
 ```
+
+## Nhạc
+
+Các bản cổ điển và dân ca đã hết bản quyền, được chép lại thành nốt trong [`orchestra.py`](../revenge-video/orchestra.py) và chơi bằng FluidSynth với bộ tiếng FluidR3_GM (Frank Wen, giấy phép MIT). Mỗi cảnh có `cue`: bản nào vào lúc nào, tắt lúc nào.
 
 ## Nguồn
 

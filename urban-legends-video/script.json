@@ -57,7 +57,8 @@
     ]},
     { "id": "u7", "lines": [
       {"id": "a", "who": "N", "en": "Bigfoot. Giant, hairy, and every camera near him turns into a potato."},
-      {"id": "b", "who": "BF", "en": "I'm not blurry! I'm just shy."}
+      {"id": "b", "who": "BF", "en": "I'm not blurry! I'm just shy."},
+      {"id": "c", "who": "ST", "en": "Dude. Where are your pants?", "gap": 0.4}
     ]},
     { "id": "x2", "lines": [
       {"id": "a", "who": "N", "en": "The Bunny Man. This one is kind of real! In nineteen seventy, a man in a bunny suit threw a hatchet at people in Virginia."},
@@ -70,10 +71,6 @@
     { "id": "u9", "lines": [
       {"id": "a", "who": "N", "en": "Mothman. Giant wings, red eyes, terrified West Virginia in nineteen sixty-six. Now he has his own festival, and a shiny statue with abs."},
       {"id": "b", "who": "MM", "en": "Is that... a lamp?"}
-    ]},
-    { "id": "y5", "lines": [
-      {"id": "a", "who": "N", "en": "The Fiji Mermaid! In eighteen forty-two, PT Barnum showed off a real mermaid. It was a monkey, sewn onto a fish.", "say_en": "The Fee jee Mermaid! In eighteen forty-two, P T Barnum showed off a real mermaid. It was a monkey, sewn onto a fish."},
-      {"id": "b", "who": "FM", "en": "And I look fabulous."}
     ]},
     { "id": "u10", "lines": [
       {"id": "a", "who": "N", "en": "The Jersey Devil. Seventeen thirty-five. Mother Leeds finds out she's pregnant. With baby number thirteen."},
@@ -194,10 +191,6 @@
     { "id": "u23", "lines": [
       {"id": "a", "who": "N", "en": "Walt Disney is frozen in ice! Actually, he was cremated. That is the exact opposite of frozen."},
       {"id": "b", "who": "FR", "en": "Then who am I?"}
-    ]},
-    { "id": "u24", "lines": [
-      {"id": "a", "who": "N", "en": "Paul is dead. Fans said Paul McCartney died in the sixties, and got replaced by a lookalike."},
-      {"id": "b", "who": "ST", "en": "So the fake guy wrote Hey Jude? Give him a raise!"}
     ]},
     { "id": "u25", "lines": [
       {"id": "a", "who": "N", "en": "Area fifty-one. In twenty nineteen, two million people clicked \"going\" to storm the gate. About seventy-five made it there."},

@@ -11,13 +11,15 @@ Video hoạt hình người que, 1920x1080, 24 fps, hai bản: tiếng Việt v�
 | `props.js` | Cảnh nền, đạo cụ, con vật dùng chung cho các video sau |
 | `tts.py`, `post.py` | Thu giọng, chọn bản rõ nhất, xử lý giọng |
 | `audio.py` | Nhạc nền, hiệu ứng, trộn âm |
+| `orchestra.py` | Dàn nhạc cho cảnh có `cue`: chép nốt các bản hết bản quyền, chơi bằng FluidSynth. Chạy thẳng để kiểm tra đủ phách |
 | `timeline.js`, `render.js`, `thumb.js`, `build.sh` | Ghép thời gian, render, thumbnail, xuất file |
 
 ## Dựng lại
 
 ```bash
 npm install && export WORK=$PWD/work
-pip install kokoro-onnx vieneu faster-whisper soundfile scipy   # kèm ffmpeg có rubberband
+apt install fluidsynth fluid-soundfont-gm
+pip install kokoro-onnx vieneu faster-whisper soundfile scipy mido   # kèm ffmpeg có rubberband
 # Đặt vào $WORK/models: kokoro.onnx, voices.bin (bản phát hành model-files-v1.0 của thewh1teagle/kokoro-onnx)
 # và thư mục whisper/ (Systran/faster-whisper-small)
 python tts.py vi 2 0 1 && python post.py vi chon 0 1 && python post.py vi xuly
