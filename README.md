@@ -2,7 +2,7 @@
 
 Phim hoạt hình người que hài Giáng sinh, thoại và phụ đề tiếng Anh.
 
-- [`a-very-stupid-christmas-16x9.mp4`](a-very-stupid-christmas-16x9.mp4): bản ngang 1920x1080, 3:50, 9 tiểu phẩm (YouTube)
+- [`a-very-stupid-christmas-16x9.mp4`](a-very-stupid-christmas-16x9.mp4): bản ngang 1920x1080, 3:49, 9 tiểu phẩm (YouTube)
 - [`a-very-stupid-christmas.mp4`](a-very-stupid-christmas.mp4): bản dọc 1080x1920, 2:17, 6 tiểu phẩm (TikTok/Reels/Shorts)
 
 Mã nguồn hiện tại dựng bản ngang. Mã của bản dọc nằm ở commit đầu tiên thêm phim.
