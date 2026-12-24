@@ -34,16 +34,17 @@ from phim import *
 phim.gz = gz
 
 BEAT = .4412; B0 = 1.51
-CUTS = [('a', 0), ('b', 3.83), ('c', 8.5), ('d', 12.33), ('e', 15.83), ('g', 19.33), ('h', 22.75), ('i', 27.08), ('j', 31.08), ('k', 33.25), ('l', 38.42), ('m', 43.25), ('n', 48.0), ('o', 53.25)]
+CUTS = [('a', 0), ('b', 5.25), ('c', 8.92), ('d', 12.83), ('e', 15.83), ('g', 19.08), ('h', 23.5), ('i', 27.08), ('j', 31.08), ('k', 33.25), ('l', 38.42), ('m', 43.25), ('n', 48.0), ('o', 53.25)]
 TOTAL = 720
-PHR = ((1.2, 8.4), (8.75, 15.4), (15.8, 22.5), (22.85, 30.6), (33.35, 35.9))   # các câu hát
-
+# mốc bắt đầu từng chữ hát (căn tự động theo lời), kèm mốc hết câu
+WORDS = [(1.2, 2.13, 2.57, 3.11, 3.54, 3.83, 4.13, 4.5, 5.0), (5.2, 5.57, 6.1, 6.37, 6.93, 7.26, 7.66, 8.06, 8.8), (9.54, 10.42, 10.86, 11.28, 11.74, 12.28, 12.75), (12.95, 13.81, 14.19, 14.65, 15.09, 15.68),
+         (15.75, 16.06, 16.43, 16.97, 17.36, 17.73, 18.18, 18.55, 19.03), (19.2, 19.61, 20.01, 20.46, 20.98, 21.24, 21.54, 22.01, 23.1), (23.95, 24.36, 24.73, 25.2, 25.55, 25.95, 26.42, 27.06, 27.81, 30.6), (33.2, 33.6, 34.05, 34.7)]
 def bob(t, k=2): return abs(np.sin(np.pi * (t - B0) / (BEAT * k)))
-def sing(t): return any(a < t < b for a, b in PHR) and ((t - B0) / BEAT * 2 % 2) < 1.05
+def sing(t): return any(a - .03 <= t < b - .13 for L in WORDS for a, b in zip(L, L[1:]))
 def pulse(t, t0, w): return max(0., 1 - abs(t - t0) / w)
 
 class MV(Film):
-    NB = 24
+    NB = 24; CO = (-2.62, -2.05)
     def __init__(s):
         world(); s.L, s.bg = lights(); s.cam = camera(); s.b = Puppet('gau'); s.r = Puppet('tho')
         s.br = empty('bong'); s.bl = ball('cuon', s.R, .03, RED, s.br); s.bl.rotation_mode = 'QUATERNION'; s.bl.location = (0, 0, s.R)
@@ -65,6 +66,13 @@ class MV(Film):
         for i in range(s.NB):
             P = np.stack([np.full(8, s.bx(i)), -.2 + w, np.full(8, s.bz(i)) + .02 * np.abs(w / .4) ** 3], 1); c = np.tile(RED if (i // 4) % 2 == 0 else CREAM, (8, 1)); sl = s.bz(i + .5) - s.bz(i - .5)
             s.deck.append(stitches('cau', P, np.tile([0, -1., 0], (8, 1)), np.tile([.085, 0, sl], (8, 1)), sw, .085, c, None, T_HI, 14))
+        # ngọn cỏ ven đường
+        s.co = empty('co', None, (*s.CO, float(gz(*s.CO)) - .04)); s.la = []
+        for k, (h, b, a) in enumerate(((.68, .16, 0), (.46, -.17, 2.2), (.36, .24, 4.0), (.24, -.22, 1.2), (.52, .03, 5.2))):
+            e = empty('la', s.co); w = np.linspace(0, 1, 40); s.la.append(e); G = np.array([.20, .46, .13]) * (1 + .12 * k)
+            yarn('co', np.stack([b * w ** 2 + .03 * np.cos(a) * (1 - w), .03 * np.sin(a) + 0 * w, h * w], 1), .034 * (1 - .15 * k), G, (0, -1, 0), e, fuzz=420)
+        # tuyết bão
+        s.bao = [(link('bt', p.data), g.uniform(0, 12), g.uniform(-2.6, 4.5), g.uniform(-.6, 4.6), g.uniform(7, 12), g.uniform(.5, 1.15)) for _ in range(230)]
         # đèn lồng len
         s.lamp = []
         for sg in (-1, 1):
@@ -98,14 +106,25 @@ class MV(Film):
         Tf = t if t < 31.05 else 31.05 + max(0, t - 33.6) * .7                     # tuyết đứng yên khi sợi tơ đứt
         for o, x, y, z0, v, ph in s.fl:
             z = (z0 - v * Tf) % 7.5; X = x + .22 * np.sin(Tf * 1.1 + ph); gap = abs(X) < 1.6; o.location = (X, y, float(gz(x, y)) + z - .05 - 1.6 * gap); o.rotation_euler = (Tf + ph, ph, Tf * .6)
-            hx = {'k': -2.2, 'l': 2.2, 'd': 0, 'g': .4, 'e': 2.2, 'i': 0}.get(n); o.hide_render = bool(y < 1 and ((abs(abs(X) - 2.2) < 1.3) if hx is None else abs(X - hx) < 1.9))
+            hx = {'k': -2.2, 'l': 2.2, 'd': 0, 'g': .4, 'e': 2.2, 'i': 0}.get(n); o.hide_render = bool((n == 'h' and y < 3.5) or y < 1 and ((abs(abs(X) - 2.2) < 1.3) if hx is None else abs(X - hx) < 1.9))
         for i, o in enumerate(s.smoke):
             q = (Tf * .28 + i / 6) % 1; hx, hy = canh.HOUSE; o.location = (hx + .62 + .5 * q + .12 * np.sin(q * 9), hy + .1, float(gz(hx, hy)) + 2.25 + 2.3 * q); o.scale = ((.35 + 1.0 * q) * (1 - q ** 5),) * 3
         for e, x, y, z, k, ph in s.fog: e.location = (x + .12 * np.sin(Tf * .5 + ph), y + .1 * np.sin(Tf * .4 + ph * 2), z + .06 * np.sin(Tf * .8 + ph))
-        s.cloud.location = (0, 0, -60)
+        s.cloud.location = (0, 0, -60); sw = np.sin(np.pi * (t - B0) / (2 * BEAT))
+        for k, e in enumerate(s.la): e.rotation_euler = (0, .13 * sw + .05 * np.sin(t * 5 + k * 2) + (-.5 * K(t, (19.5, 0), (20.4, 1)) if n == 'g' else 0), 0); e.scale = (1, 1, 1 + (.35 * K(t, (12.9, 0), (14.6, 1), (15.2, 1), (15.8, 0)) if n == 'd' and k == 0 else 0))
+        s.co.location.z = -50 if n in 'khl' else float(gz(*s.CO)) - .04
+        W = K(t, (19.2, 0), (20.2, 1)) if n == 'g' else 0
+        for i, (o, x, y, z, v, k) in enumerate(s.bao): o.hide_render = bool(n != 'g' or i > 230 * W); o.location = ((x - v * t) % 12 - 6 - .8, y, z + .22 * np.sin(t * 4 + i) + .02 * ((x - v * t) % 12)); o.scale = (1.9 * k, .75 * k, .75 * k); o.rotation_euler = (0, .16, 0)
         for l in s.lamp: l.energy = 0 if not night else 46 * K(t, (31.6, 0), (33.0, 1)) * (1 + .05 * np.sin(t * 13) + .03 * np.sin(t * 31))
         power('den', .12 if not night else K(t, (31.6, .12), (33, 1.5)))
         s.vis(False); s.bridge(0); s.b.show(); s.r.show(); getattr(s, 'c_' + n)(t, t - t0, f)
+        if n == 'g':                                          # tuyết bão không che mặt
+            bpy.context.view_layer.update(); c = np.array(s.cam.location)
+            for b in (s.b, s.r):
+                h = np.array(b.head.matrix_world.translation); d = h - c; L = np.linalg.norm(d); d /= L
+                for q in s.bao:
+                    v = np.array(q[0].location) - c; k = v @ d
+                    if 0 < k < L + .3 and np.linalg.norm(v - k * d) < .72 * k / L: q[0].hide_render = True
 
     BX, RX, Y0 = -2.42, 2.36, -.2
     def nau(s, f, **k): s.pose(s.b, f, **{**dict(x=s.BX, y=s.Y0), **k})
@@ -117,34 +136,34 @@ class MV(Film):
         s.b.show('happy' if 1.0 < t < 2.3 else 'shut' if s.blink(t, 3.2) else 'open', 'o' if sing(t) else 'smile', 64); s.r.show('happy' if t > 2.4 else 'shut' if s.blink(t, .7) else 'open', 'smile')
         s.nau(f, z=.05 * b, sq=1 + .03 * (b - .5), rz=.42, look=(-.03, .08 * sw, .35), side=.05 * sw, L=(.15 + 1.5 * wv, .1 + .1 * wv), R=(.5, .55), brow=(.16, .05), swing=.08 * sw)
         s.tho(f, z=.05 * b, sq=1 + .03 * (b - .5), rz=-.42, look=(-.10, -.08 * sw, -.35), side=-.05 * sw, L=(.5, .6), R=(.2 + 1.5 * K(t, (1.9, 0), (2.3, 1)) + .3 * np.sin(t * 12) * (t > 2.3), .1), brow=(.16, .05), ear=.05 + .1 * b)
-        s.string(s.hand(s.b, 1), s.hand(s.r, 0), .22 + .05 * b); aim(s.cam, (K(u, (0, -.5), (4, .1)), K(u, (0, -6.3), (4, -6.9)), 1.0), (0, 0, 1.95), 28.5, 1.8, (-1.6, -.5, 1.4))
+        s.string(s.hand(s.b, 1), s.hand(s.r, 0), .22 + .05 * b); aim(s.cam, (K(u, (0, -.5), (5.2, .1)), K(u, (0, -6.3), (5.2, -6.9)), 1.0), (0, 0, 1.95), 28.5, 1.8, (-1.6, -.5, 1.4))
     # ...nhưng không thể nào bước qua: máy lùi lên cao, lộ ra khe núi
     def c_b(s, t, u, f):
+        ts, t = t, t - 1.4; u *= 1.3                        # ts: giờ nhạc, t: giờ diễn
         mood(s.L, s.bg, 'am', 'lanh', K(t, (4, 0), (7.5, 1))); x = K(t, (4.6, s.BX), (5.0, -2.25), (5.5, -2.25), (5.9, -2.05), (6.9, -2.05), (7.3, -2.4)); lean = K(t, (6.1, 0), (6.45, .20), (6.75, .20), (7.1, -.14), (7.7, 0)); z = hop(t, 4.6, .4, .1)[0] + hop(t, 5.5, .4, .1)[0] + hop(t, 6.85, .42, .16)[0]
         s.puff(t, 6.35, (-1.75, -.35, .0), 12, .9, (1.1, -.2, .1), 3, .75); al = K(t, (6.3, 0), (6.6, 1))
-        s.b.show('shut' if s.blink(t, 5.2) else 'open', 'o' if sing(t) or 6.3 < t < 7.2 else 'sad' if t > 7.2 else 'smile', 64); s.r.show('shut' if s.blink(t, 4.7, 7.6) else 'open', 'o' if 6.3 < t < 7.3 else 'sad' if t > 7.3 else 'smile')
+        s.b.show('shut' if s.blink(t, 5.2) else 'open', 'o' if sing(ts) or 6.3 < t < 7.2 else 'sad' if t > 7.2 else 'smile', 64); s.r.show('shut' if s.blink(t, 4.7, 7.6) else 'open', 'o' if 6.3 < t < 7.3 else 'sad' if t > 7.3 else 'smile')
         s.nau(f, x=x, z=z, rz=.62, lean=lean, look=(K(t, (5.4, 0), (6, .42), (7.2, .3), (7.8, -.02)), 0, .3), L=(.2 + 1.2 * al * (t < 7.4), .2), R=(.5 + .8 * al * (t < 7.4), .5), brow=(.16 + .26 * al, .04), swing=.1 * np.sin(t * 7))
         s.tho(f, rz=-.55, z=hop(t, 6.4, .3, .1)[0], look=(K(t, (6.2, -.1), (6.6, .1)), 0, -.3), L=(.5, .7 + .5 * al), R=(.2, .3 + .7 * al), brow=(.16 + .3 * al, .04), ear=.08 + .5 * al)
         s.string(s.hand(s.b, 1), s.hand(s.r, 0), .30 + .06 * np.sin(t * 3)); aim(s.cam, (K(u, (0, .1), (4.8, .9)), K(u, (0, -6.9), (3.6, -9.6), (4.8, -9.9)), K(u, (0, 1.6), (3.6, 5.6), (4.8, 5.9))), (0, K(u, (0, 0), (3.6, .55)), K(u, (0, 1.6), (3.6, .45))), 36, 2.4, (0, -.2, 1))
     # Câu 2: ngỡ chỉ là một đoạn đường: tháo khăn đan cầu, bước đi theo nhịp
     def c_c(s, t, u, f):
-        mood(s.L, s.bg, 'lanh', 'am', K(u, (0, .1), (1.5, .75))); st = np.floor((t - B0) / BEAT * 2) ; n = int(np.clip(K(u, (.35, 0), (3.2, s.NB)), 0, s.NB)); x = min(K(u, (.9, s.BX), (3.55, -.2)), max(s.bx(n) - .42, s.BX)); ph = np.pi * (t - B0) / BEAT; w = K(u, (.7, 0), (1.1, 1)); sc = int(K(u, (.35, 64), (3.2, 22)))
-        s.b.show('open' if not s.blink(t, 9.6) else 'shut', 'o' if sing(t) else 'smile', max(sc, 1)); s.r.show('open', 'o' if u < 2.4 else 'smile')
-        s.nau(f, x=x, z=s.floor(x) + .07 * abs(np.sin(ph)) * w, rz=.95 * w + .5 * (1 - w), side=.07 * np.sin(ph) * w, look=(.10, -.05 * np.sin(ph), -.12), leg=.0, L=(.3, .3 + .45 * np.sin(ph) * w), R=(.35, .5 - .45 * np.sin(ph) * w), brow=(.12, .06), swing=.12 * np.sin(ph))
+        mood(s.L, s.bg, 'lanh', 'am', K(u, (0, .3), (1.5, .75))); n = int(np.clip(K(u, (1.0, 0), (3.5, s.NB)), 0, s.NB)); x = min(K(u, (1.5, s.BX), (3.85, -.2)), max(s.bx(n) - .42, s.BX)); ph = np.pi * (t - B0) / BEAT; w = K(u, (1.4, 0), (1.7, 1)); sc = int(K(u, (1.0, 64), (3.5, 22)))
+        s.b.show('open' if not s.blink(t, 9.6) else 'shut', 'o' if sing(t) else 'smile', max(sc, 1)); s.r.show('open', 'o' if u < 3 else 'smile'); g = K(u, (.9, 1), (1.4, 0))
+        s.nau(f, x=x, z=s.floor(x) + .07 * abs(np.sin(ph)) * w, rz=.95 * w + (.2 + .3 * (1 - g)) * (1 - w), side=.07 * np.sin(ph) * w, look=(.10 + .22 * g, -.05 * np.sin(ph), -.12 * (1 - g) - .25 * g), L=(.3, .3 + .45 * np.sin(ph) * w), R=(.35, .5 - .45 * np.sin(ph) * w), brow=(.12, .06), swing=.12 * np.sin(ph))
         for l, k in zip(s.b.legs, (1, -1)): l.rotation_euler = (-.55 * k * np.sin(ph) * w, 0, 0)
-        s.tho(f, rz=-.7, z=.05 * bob(t), look=(-.08, 0, -.15), L=(.5, .9), R=(.4, .8), brow=(.2, .06), ear=.12 + .1 * bob(t))
-        ex, h = s.bx(n) + .30, .10 * abs(np.sin(ph * 2)); s.ballat((ex, -.2, s.bz(n) + .02 + h), .55, 1 + .1 * np.cos(ph * 4), ((0, 1, 0), ex * 4))
-        e = np.array([s.bx(n), -.2, s.bz(n) + .05]); tl = s.hand(s.b, 1)
-        if 0 < n: s.string(tl, np.array([ex, -.2, s.bz(n) + .25 + h]), .16, r=.024)
-        s.bridge(n); aim(s.cam, (K(u, (0, -2.6), (3.55, .2)), K(u, (0, -6.0), (3.55, -6.9)), K(u, (0, 2.6), (3.55, 2.4))), (K(u, (0, -1.5), (3.55, .15)), -.1, .95), 36, 1.8, (x, -.6, 1.2))
+        s.tho(f, rz=-.7, z=.05 * bob(t), look=(-.08, 0, -.15), L=(.5, .9), R=(.4, .8), brow=(.2, .06), ear=.12 + .1 * bob(t)); s.bridge(n)
+        if n > 0: ex, h = s.bx(n) + .30, .10 * abs(np.sin(ph * 2)); s.ballat((ex, -.2, s.bz(n) + .02 + h), .55, 1 + .1 * np.cos(ph * 4), ((0, 1, 0), ex * 4)); s.string(s.hand(s.b, 1), np.array([ex, -.2, s.bz(n) + .25 + h]), .16, r=.024)
+        m = K(u, (.9, 0), (1.6, 1)); fc = np.array([*s.CO, .4]) * (1 - m) + np.array([x, -.6, 1.2]) * m
+        aim(s.cam, (K(u, (0, -3.0), (.8, -2.95), (3.9, .2)), K(u, (0, -3.65), (.8, -3.8), (3.9, -6.9)), K(u, (0, .42), (.8, .48), (3.9, 2.4))), (K(u, (0, -2.5), (.8, -2.45), (3.9, .15)), K(u, (0, -1.6), (3.9, -.1)), K(u, (0, .46), (.8, .52), (1.7, .9), (3.9, .95))), 36, K(u, (0, .9), (1.5, 1.8)), tuple(fc))
     # ...làm sao với tới được mây
     def c_d(s, t, u, f):
-        mood(s.L, s.bg, 'am', 'lanh', .3 * K(u, (1, 0), (3.4, 1))); J = ((.85, .5, .42), (1.75, .52, .62)); z = sum(hop(u, *j)[0] for j in J); sq = np.prod([hop(u, a, w, 1)[1] for a, w, _ in J]); up = K(u, (.2, 0), (.6, 1), (2.45, 1), (3.0, .1)); x = -.2
-        s.cloud.location = (K(u, (0, -.35), (1.7, .1), (3.45, 1.5)), -.45, 3.42 + K(u, (0, 0), (.8, .0), (1.3, .28), (1.8, .28), (2.4, .85), (3.45, 1.3)) + .05 * np.sin(u * 3)); s.bridge(s.NB)
-        s.b.show('shut' if s.blink(t, 14.7) else 'open', 'o' if sing(t) and u < 2.6 else 'sad' if u > 2.5 else 'smile', 22); s.r.show('open', 'smile')
-        s.nau(f, x=x, z=s.floor(x) + z, sq=sq, rz=.25, look=(K(u, (0, -.2), (.6, -.55), (2.5, -.55), (3.1, .22)), .06 * np.sin(u * 4), .12), L=(.3 + 1.45 * up, .3), R=(.3 + 1.55 * up + .15 * np.sin(u * 14) * up, .25), leg=min(z, .4), brow=(.2 + .2 * (u > 2.5), .06), side=.06 * np.sin(u * 3))
+        mood(s.L, s.bg, 'am', 'lanh', .3 * K(u, (1, 0), (3.4, 1))); J = ((.55, .5, .42), (1.32, .52, .62)); z = sum(hop(u, *j)[0] for j in J); sq = np.prod([hop(u, a, w, 1)[1] for a, w, _ in J]); up = K(u, (.2, 0), (.6, 1), (2.05, 1), (2.6, .1)); x = -.2
+        s.cloud.location = (K(u, (0, -.35), (1.4, .1), (3.0, 1.5)), -.45, 3.42 + K(u, (0, 0), (.5, .0), (.9, .28), (1.35, .28), (1.95, .85), (3.0, 1.3)) + .05 * np.sin(u * 3)); s.bridge(s.NB)
+        s.b.show('shut' if s.blink(t, 14.7) else 'open', 'o' if sing(t) and u < 2.75 else 'sad' if u > 2.1 else 'smile', 22); s.r.show('open', 'smile')
+        s.nau(f, x=x, z=s.floor(x) + z, sq=sq, rz=.25, look=(K(u, (0, -.2), (.6, -.55), (2.1, -.55), (2.8, .22)), .06 * np.sin(u * 4), .12), L=(.3 + 1.45 * up, .3), R=(.3 + 1.55 * up + .15 * np.sin(u * 14) * up, .25), leg=min(z, .4), brow=(.2 + .2 * (u > 2.1), .06), side=.06 * np.sin(u * 3))
         s.tho(f, rz=-.7, look=(-.35 * up, 0, -.1), L=(.4, .9), R=(.4, .8), brow=(.25, .05), ear=.2)
-        aim(s.cam, (K(u, (0, -.6), (3.45, -.2)), -5.6, K(u, (0, 1.0), (3.45, 1.35))), (K(u, (0, .1), (3.45, .35)), 0, K(u, (0, 2.15), (2.4, 2.4), (3.45, 2.1))), 28, 1.8, (-.2, -.6, 1.7))
+        aim(s.cam, (K(u, (0, -.6), (3.0, -.2)), -5.6, K(u, (0, 1.0), (3.0, 1.35))), (K(u, (0, .1), (3.0, .35)), 0, K(u, (0, 2.15), (2.0, 2.4), (3.0, 2.1))), 28, 1.8, (-.2, -.6, 1.7))
     # Câu 3: lời giã từ của Thỏ
     def c_e(s, t, u, f):
         mood(s.L, s.bg, 'lanh', 'am', .15); wv = K(u, (1.5, 0), (1.9, 1), (2.9, 1), (3.3, 0)); s.b.show('open', 'sad', 22); s.bridge(s.NB); s.nau(f, x=-.2, z=s.floor(-.2), rz=1.0, look=(0, 0, 0), L=(.2, .3), R=(.4, .9), brow=(.4, .02))
@@ -153,23 +172,29 @@ class MV(Film):
         aim(s.cam, (K(u, (0, 1.7), (3.6, 2.05)), K(u, (0, -4.5), (3.6, -3.9)), 1.35), (K(u, (0, 2.05), (3.6, 2.2)), 0, 1.10), 48, 1.4, (2.3, -.7, 1.2))
     # ...cầu thiếu một đoạn, khăn đã hết len
     def c_g(s, t, u, f):
-        mood(s.L, s.bg, 'lanh'); x = K(u, (0, -.2), (.8, .0)); rc = K(u, (.3, 0), (.9, 1), (2.2, 1), (2.7, .3)); tr = .02 * np.sin(u * 40) * rc; n = int(K(u, (0, s.NB), (2.45, s.NB), (3.43, 20))); s.bridge(n); sc = int(K(u, (0, 22), (1.2, 0)))
-        s.b.show('shut' if s.blink(t, 21.2) else 'open', 'o' if sing(t) else 'sad', sc); s.r.show('shut' if s.blink(t, 20.6) else 'open', 'sad')
-        s.nau(f, x=x, z=s.floor(x) - .03 * bob(t), rz=.95, lean=.16 * rc, look=(-.08 + .5 * K(u, (2.5, 0), (2.8, 1)), tr, -.05), L=(.3 + .3 * rc, .3 + 1.15 * rc + tr), R=(.2, .4 + 1.2 * rc + tr), brow=(.42, .03))
-        s.tho(f, x=2.14, rz=-1.0, lean=.14 * rc, look=(-.12, 0, .05), L=(.1, .4 + 1.15 * rc - tr), R=(.3, .4 + 1.1 * rc), brow=(.46, .03), ear=.5)
-        if u > 2.45: q = np.linspace(0, 1, 40); e = np.array([s.bx(n), .1, s.bz(n) + .04]); s.strand(np.stack([e[0] + .18 * np.sin(q * 5 + u * 9) * q, e[1] - .2 * q, e[2] - 1.5 * q * min(1, (u - 2.45) * 2)], 1), .024, (0, -1, 0))
-        aim(s.cam, (K(u, (0, .7), (3.4, .9)), K(u, (0, -6.0), (2.2, -5.5), (3.4, -5.9)), 1.75), (K(u, (0, .95), (3.4, .9)), 0, .98), 38, 1.7, (1.0, -.4, 1.1))
-    # Câu 4: cầu tuột từng hàng, Nâu chạy lùi lại rồi ngã xuống bên bờ
-    def c_h(s, t, u, f):
-        mood(s.L, s.bg, 'lanh'); n = int(K(u, (0, 20), (.4, 19), (2.75, 0))); s.bridge(n); x = K(u, (.15, .0), (2.35, -1.75), (2.8, -2.5)); ph = np.pi * (t - B0) / BEAT * 2; run = K(u, (.1, 0), (.3, 1), (2.3, 1), (2.5, 0)); jp = hop(u, 2.3, .5, .45); fall = K(u, (2.75, 0), (3.0, 1))
-        s.puff(t, 22.75 + 2.85, (-2.5, -.2, .15), 18, 1.4, (0, -.2, 1), 77); x = min(x, s.bx(n) - .12) if u < 2.3 and n > 0 else x
-        s.b.show('shut' if 2.85 < u < 3.1 else 'open', 'o' if u < 3.1 or sing(t) else 'sad'); s.r.show('open', 'o' if u < 2.9 else 'sad')
-        s.nau(f, x=x, z=(s.floor(x) if u < 2.4 else 0) + .09 * abs(np.sin(ph)) * run + jp[0], sq=jp[1] * (1 - .14 * float(np.exp(-(u - 2.9) * 7)) * (u > 2.9)), rz=K(u, (0, .9), (.25, -.95), (2.3, -.95), (2.8, .55)), side=.08 * np.sin(ph) * run, sit=fall, look=(-.05 + .25 * K(u, (3.3, 0), (3.8, 1)), .0, .25 * fall), L=(.3 + 1.0 * run + .3 * fall, .3 + .5 * np.sin(ph) * run), R=(.3 + 1.0 * run + .3 * fall, .3 - .5 * np.sin(ph) * run), brow=(.42, .05))
+        mood(s.L, s.bg, 'lanh', 'dem', .42 * K(u, (0, 0), (1.2, 1))); n = int(K(u, (0, s.NB), (.9, s.NB), (2.75, 0))); s.bridge(n); x = K(u, (0, -.2), (.45, -.05), (.95, -.05), (2.45, -1.8), (2.85, -2.45)); ph = np.pi * (t - B0) / BEAT * 2; run = K(u, (.9, 0), (1.05, 1), (2.4, 1), (2.6, 0)); jp = hop(u, 2.4, .48, .42); fall = K(u, (2.82, 0), (3.05, 1)); rc = K(u, (.05, 0), (.4, 1), (.75, 1), (.95, 0)); hg = K(u, (3.1, 0), (3.6, 1)); W = K(u, (.1, 0), (1.1, 1)); sh = s.shiver(f, .012) * W
+        if u < 2.4 and n > 0: x = min(x, s.bx(n) - .12)
+        s.puff(t, 19.08 + 2.88, (-2.5, -.2, .15), 18, 1.4, (-.6, -.2, .8), 77)
+        s.b.show('shut' if 2.88 < u < 3.05 or u > 3.65 else 'open', 'o' if sing(t) else 'sad', int(K(u, (.3, 22), (2.5, 0)))); s.r.show('shut' if s.blink(t, 20.6, 22.4) else 'open', 'o' if 1 < u < 2.9 else 'sad')
+        s.nau(f, x=x, z=(s.floor(x) if u < 2.45 else 0) + .09 * abs(np.sin(ph)) * run + jp[0], sq=jp[1], rz=K(u, (0, .95), (.9, .95), (1.1, -.95), (2.45, -.95), (2.85, .4)), side=.08 * np.sin(ph) * run - .07 * W + sh, sit=fall, lean=.14 * rc + .05 * hg, look=(-.05 + .42 * hg, sh, .1 * fall), swing=-.5 * W,
+              L=(.3 + 1.0 * run - .62 * hg, .3 + 1.0 * rc + .5 * np.sin(ph) * run + .75 * hg), R=(.2 + 1.1 * run - .55 * hg, .4 + 1.15 * rc - .5 * np.sin(ph) * run + .65 * hg), brow=(.45, .03))
         if run > .2:
             for l, k in zip(s.b.legs, (1, -1)): l.rotation_euler = (-.75 * k * np.sin(ph) * run, 0, 0)
-        s.tho(f, x=2.12, rz=-.9, z=hop(u, .4, .3, .1)[0], look=(-.05, 0, 0), L=(.4, 1.3), R=(.4, 1.2), brow=(.46, .05), ear=.35 + .4 * K(u, (2.8, 0), (3.4, 1)))
-        if n > 0: q = np.linspace(0, 1, 60); e = np.array([s.bx(n), -.2, s.bz(n) + .04]); s.strand(np.stack([e[0] + .30 * np.sin(q * 7 - u * 14) * q + .2 * q, e[1] + .35 * np.cos(u * 11) * q, e[2] - 1.7 * q], 1), .024, (0, -1, 0))
-        aim(s.cam, (K(u, (0, .3), (2.6, -.9), (4.3, -1.2)), K(u, (0, -8.0), (2.6, -7.4), (4.3, -6.4)), K(u, (0, 3.4), (4.3, 2.4))), (K(u, (0, .1), (2.6, -.8), (4.3, -1.0)), 0, .75), 38, 1.8, (-1, -.4, 1))
+        s.tho(f, x=2.14 + .12 * W, rz=-.95, lean=.10 * rc, side=.10 * W + sh, look=(-.05 + .12 * W, 0, 0), L=(.3, .5 + .9 * max(rc, W * .9)), R=(.3, .4 + .9 * max(rc, W * .7)), brow=(.48, .04), ear=.45 + .25 * W + .06 * np.sin(t * 17) * W, swing=-.3 * W)
+        if 0 < n < s.NB: q = np.linspace(0, 1, 60); e = np.array([s.bx(n), -.2, s.bz(n) + .04]); s.strand(np.stack([e[0] - .9 * W * q ** 1.5 + .22 * np.sin(q * 7 - u * 14) * q, e[1] - .5 * q, e[2] - .5 * q + .35 * np.sin(q * 5 + u * 12) * q], 1), .024, (0, -1, 0))
+        aim(s.cam, (K(u, (0, .7), (2.5, -.8), (4.4, -1.75)) + sh, K(u, (0, -6.4), (1.3, -7.6), (2.5, -7.3), (4.4, -4.9)), K(u, (0, 1.9), (1.3, 2.9), (2.5, 2.7), (4.4, 1.5))), (K(u, (0, .9), (1.3, .15), (2.5, -.9), (4.4, -2.3)), 0, K(u, (0, .98), (1.3, .8), (4.4, .98))), 38, 1.9, (x, -.5, 1.1))
+    # Câu 4: cầu tuột từng hàng, Nâu chạy lùi lại rồi ngã xuống bên bờ
+    def c_h(s, t, u, f):
+        """Giấc mơ: gặp nhau trên mây, muốn gọi mà không dám."""
+        mood(s.L, s.bg, 'dem', 'am', .5 * K(u, (0, .6), (1.4, 1), (3.5, .5))); s.bridge(0); H = 4.1; dr = K(u, (1.75, 0), (3.58, 1.25)); g = np.random.default_rng(8)
+        for i, (e, *_) in enumerate(s.fog):
+            a, r = i * 2.4, np.sqrt((i + .5) / 46); x = 1.95 * r * np.cos(a); e.location = (x + (dr if x > 0 else -.25 * dr), -.05 + .85 * r * np.sin(a), H - .44 - .18 * r + g.uniform(-.05, .05) + .02 * np.sin(t * 2 + i))
+        bx, rx = -.72 - .25 * dr, .70 + dr; up = lambda x: H - float(gz(x, -.2)) + .03 * np.sin(u * 2.2); rc = K(u, (1.9, 0), (2.4, 1), (3.0, 1), (3.35, .0)); cv = K(u, (3.0, 0), (3.35, 1)); hp = K(u, (.2, 0), (.6, 1), (1.7, 1), (2.0, 0))
+        s.b.show('happy' if .5 < u < 1.4 else 'shut' if s.blink(t, 25.1) or u > 3.3 else 'open', 'o' if sing(t) and u < 3.05 else 'smile' if u < 1.8 else 'sad'); s.r.show('happy' if .6 < u < 1.7 else 'open' if not s.blink(t, 25.6) else 'shut', 'smile' if u < 2.4 else 'sad')
+        s.nau(f, x=bx, z=up(bx) + .04 * bob(t) * hp, rz=.75, lean=.16 * rc, look=(-.05 + .28 * cv, .05 * hp, .1), L=(.2, .3 + .85 * hp + 1.1 * rc + .75 * cv), R=(.25 - .5 * cv, .4 + .75 * hp + 1.15 * rc + 1.35 * cv), brow=(.14 + .32 * K(u, (1.8, 0), (2.2, 1)), .05))
+        s.tho(f, x=rx, z=up(rx) + .04 * bob(t) * hp, rz=-.75 + .35 * min(dr, 1), look=(-.08, -.05 * hp, -.15 * min(dr, 1)), L=(.25, .4 + .75 * hp + .5 * rc), R=(.2, .3 + .85 * hp), brow=(.16 + .3 * K(u, (2.2, 0), (2.6, 1)), .05), ear=.06 + .5 * K(u, (2.1, 0), (2.9, 1)))
+        s.string(s.hand(s.b, 1), s.hand(s.r, 0), .16 * (1 - min(dr, 1)) + .04)
+        aim(s.cam, (K(u, (0, -.15), (3.6, .25)), K(u, (0, -5.4), (1.6, -5.0), (3.6, -5.9)), H + .95), (K(u, (0, 0), (3.6, .22)), 0, H + .80), 31, 1.7, (0, -.5, H + .9))
     # ...sợi tơ căng rồi tước từng tao
     BRK = (28.47, 29.77, 31.05)
     def c_i(s, t, u, f):
