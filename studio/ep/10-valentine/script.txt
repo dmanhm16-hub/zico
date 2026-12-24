@@ -58,7 +58,7 @@ M||ハート形の入れものに、チョコレート。\nでも、すぐには
 @fx
 @bg c03 dust
 @fx tag 1958年|東京のデパートで、3日間のセール
-M||{1958年}。東京の新宿のデパートで、\n{バレンタインセール}が開かれたの|せんきゅうひゃくごじゅうはちねん。東京の、新宿のデパートで、バレンタインセールが、開かれたの。|Năm 1958, một bách hóa ở Shinjuku, Tokyo mở đợt bán hàng Valentine.
+M||{1958年}。東京の新宿のデパートで、\n{バレンタインセール}が開かれたの|せんきゅうひゃくごじゅうハチねん。東京の、新宿のデパートで、バレンタインセールが、開かれたの。|Năm 1958, một bách hóa ở Shinjuku, Tokyo mở đợt bán hàng Valentine.
 Z|happy|{大行列}\nなのだ！？||Xếp hàng dài chứ!?
 M|scary|3日間で、売れたのは……\n{ほんの数枚}だったと、伝えられているわ|みっかかんで、売れたのは、ほんの数枚だったと、伝えられているわ。|Trong 3 ngày, kể lại là chỉ bán được… vài thanh.
 Z|shock|ボクの{おやつ}より\n少ないのだ！！||Còn ít hơn bữa xế của tớ!!
@@ -95,7 +95,7 @@ Z|happy|人間に食べられるために、\n{生まれてきた}温度なの�
 M||日本だけの文化といえば、「{義理チョコ}」。\n友だちや、職場の人に配るチョコね||Nét riêng của Nhật là “giri-choco”: sô-cô-la xã giao cho bạn bè, đồng nghiệp.
 Z|happy|ボクは{義理}でも、\n大歓迎なのだ！||Xã giao tớ cũng hoan nghênh hết!
 @fx tag 2018年2月1日|「日本は、義理チョコをやめよう。」
-M||ところが{2018年}。新聞に、\nこんな広告がのって、大きな話題になったの|ところが、にせんじゅうはちねん。新聞に、こんな広告がのって、大きな話題になったの。|Nhưng năm 2018, một quảng cáo trên báo gây xôn xao:
+M||ところが{2018年}。新聞に、\nこんな広告がのって、大きな話題になったの|ところが、にせんじゅうハチねん。新聞に、こんな広告がのって、大きな話題になったの。|Nhưng năm 2018, một quảng cáo trên báo gây xôn xao:
 M|point|「日本は、{義理チョコをやめよう}。」\n出したのは、なんと、{チョコレートの会社}よ||“Nước Nhật, hãy bỏ giri-choco đi.” Mà người đăng lại là… một hãng sô-cô-la!
 Z|shock|{自分で}\n言っちゃうのだ！？||Tự mình nói luôn á!?
 M||「{本当に贈りたい人}に、贈ってほしい」\nという気持ちだったのね||Ý là mong mọi người tặng cho người mình thật sự muốn tặng.
@@ -163,7 +163,7 @@ N||目にとまったのは、\n{読者からの、小さな投稿}||Ông dừng
 N||バレンタインに贈っても、{お返しがない}のは、\n不公平です|バレンタインに贈っても、お返しがないのは、ふこうへいです。|“Tặng Valentine mà không được đáp lại thì thật bất công.”
 N||ハンカチや、キャンディ。\n「せめて、{マシュマロでも}」||Khăn tay hay kẹo. “Ít ra, dù chỉ là marshmallow…”
 @bg c12 dust
-N||社長は、思いつきます。\nもらった{チョコレート}を、白いマシュマロで包もう|社長は、思いつきます。もらったチョコレートを、白いマシュマロで、包もう。|Ông nảy ra ý: bọc sô-cô-la đã nhận trong marshmallow trắng.
+N||社長は、思いつきます。\nもらった{チョコレート}を、白いマシュマロで包もう|社長は、思いつきます。もらったチョコレートを、白いマシュマロで、つつもう。|Ông nảy ra ý: bọc sô-cô-la đã nhận trong marshmallow trắng.
 N||こめた言葉は、こうでした||Thông điệp gửi trong đó là:
 @sfx reveal
 N||「君からもらったチョコレートを、\n{ぼくのやさしさ}で、包んでお返しするよ」|きみからもらったチョコレートを、ぼくの優しさで、包んで、お返しするよ。|“Anh sẽ gói sô-cô-la em tặng trong sự dịu dàng của anh để đáp lại.”

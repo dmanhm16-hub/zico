@@ -1,7 +1,7 @@
 # W|mood|phụ đề ({}=tô màu)|cách đọc (trống = như phụ đề)|bản dịch    W: Z=Cừu M=Cú N=người dẫn
 @music wa_open
 @bg w01 sun
-N||7月の、{海の日}。\n8月の、{山の日}|しちがつの、海の日。はちがつの、山の日。|Ngày Biển tháng Bảy, Ngày Núi tháng Tám.
+N||7月の、{海の日}。\n8月の、{山の日}|しちがつの、海の日。8月の、山の日。|Ngày Biển tháng Bảy, Ngày Núi tháng Tám.
 @bg w02 sun
 N||海の日の始まりは、{ある1せきの船}でした|海の日の始まりは、ある、いっせきの船でした。|Ngày Biển bắt đầu từ một con tàu.
 @bg w06 sun
@@ -75,16 +75,16 @@ Z|shock|ボクには、\n{無理}なのだ！！||Tớ chịu thôi!!
 @music wa_play
 @bg w08 sun
 M||さあ、ここからは{山}。\n山の日は2016年にできた、{いちばん新しい祝日}よ|さあ、ここからは山。山の日は、にせんじゅうろくねんにできた、いちばん新しい祝日よ。|Giờ tới núi. Ngày Núi ra đời năm 2016, ngày lễ mới nhất.
-Z||{8月11日}に、\n何があったのだ？|はちがつじゅういちにちに、何があったのだ？|Ngày 11/8 có chuyện gì?
+Z||{8月11日}に、\n何があったのだ？|8月11日に、何があったのだ？|Ngày 11/8 có chuyện gì?
 M|happy|それが……。\n{とくに、何もない}の||Thật ra… chẳng có gì đặc biệt.
 Z|shock|ないのだ！？||Không có!?
-M||{お盆休み}につなげやすい、という理由が大きいの。\n「八」が山の形、というのは、{後からの話}みたい|お盆休みに、つなげやすい、という理由が大きいの。漢数字のはちが、山の形、というのは、後からの話みたい。|Lý do lớn là dễ nối với kỳ nghỉ Obon. Chuyện chữ “bát 八” giống hình núi có vẻ là nói thêm sau này.
+M||{お盆休み}につなげやすい、という理由が大きいの。\n「八」が山の形、というのは、{後からの話}みたい|お盆休みに、つなげやすい、という理由が大きいの。漢数字のハチが、山の形、というのは、後からの話みたい。|Lý do lớn là dễ nối với kỳ nghỉ Obon. Chuyện chữ “bát 八” giống hình núi có vẻ là nói thêm sau này.
 Z|happy|{休みのための休み}。\n正直で、いいのだ！||Nghỉ để được nghỉ. Thật thà, tốt!
 @chapter 6|富士山の頂上は、だれのもの？|w06|sun
 @music koto
 @bg w06 sun
 @fx quiz 富士山の、8合目から上は？|国の土地|神社の土地
-M|point|クイズ。富士山の{8合目から上}は、\n{だれのもの}でしょう？|クイズ。富士山の、はちごうめから上は、だれのものでしょう？|Đố nhé: từ trạm số 8 trở lên của núi Phú Sĩ là của ai?
+M|point|クイズ。富士山の{8合目から上}は、\n{だれのもの}でしょう？|クイズ。富士山の、ハチごうめから上は、だれのものでしょう？|Đố nhé: từ trạm số 8 trở lên của núi Phú Sĩ là của ai?
 Z||日本のシンボルなのだ。\n{国}に決まってるのだ！||Biểu tượng nước Nhật mà. Chắc chắn của nhà nước!
 @sfx reveal
 M|happy|答えは、{神社}。静岡県の、\n{富士山本宮浅間大社}の土地なの|答えは、神社。静岡県の、ふじさんほんぐうせんげんたいしゃの土地なの。|Đáp án: đền thờ. Đất của đền Fujisan Hongū Sengen Taisha ở Shizuoka.
