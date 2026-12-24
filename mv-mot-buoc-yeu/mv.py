@@ -130,10 +130,10 @@ class MV(Film):
         if n != 'i':                                          # tuyết không che mặt
             bpy.context.view_layer.update(); c = np.array(s.cam.location)
             for b in (s.b, s.r):
-                h = np.array(b.head.matrix_world.translation); d = h - c; L = np.linalg.norm(d); d /= L
+                h = np.array(b.hc.matrix_world.translation); d = h - c; L = np.linalg.norm(d); d /= L
                 for q in (s.bao if n == 'g' else []) + s.fl:
                     v = np.array(q[0].location) - c; k = v @ d
-                    if 0 < k < L + .3 and np.linalg.norm(v - k * d) < (.72 + .1) * k / L: q[0].hide_render = True
+                    if 0 < k < L + .3 and np.linalg.norm(v - k * d) < (.80 * b.k + .12) * k / L: q[0].hide_render = True
 
     BX, RX, Y0 = -2.42, 2.36, -.2
     def nau(s, f, **k): s.pose(s.b, f, **{**dict(x=s.BX, y=s.Y0), **k})
