@@ -1,0 +1,404 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, lies come true!",
+  "gap": 0.14,
+  "hit": {
+   "true": 4.5
+  }
+ },
+ {
+  "id": "first",
+  "act": 1,
+  "t": "But only your first one.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy?",
+  "gap": 0.06,
+  "hit": {}
+ },
+ {
+  "id": "asked",
+  "act": 1,
+  "t": "Somebody asked him, \"How are you?\"",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "fire",
+  "act": 1,
+  "t": "He said, \"I am on fire!\"",
+  "gap": 0.36,
+  "hit": {
+   "fire": 5.0
+  }
+ },
+ {
+  "id": "six",
+  "act": 1,
+  "t": "That was six years ago.",
+  "gap": 0.26,
+  "hit": {
+   "six": 3.5
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is my frog, Waffles.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma said, \"I am twenty-nine!\"",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "flips",
+  "act": 2,
+  "t": "Now she does backflips!",
+  "gap": 0.26,
+  "hit": {
+   "backflips": 4.5
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher said, \"I have eyes in the back of my head.\"",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "eyes",
+  "act": 2,
+  "t": "She does now!",
+  "gap": 0.26,
+  "hit": {
+   "now": 4.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor did not want to work.",
+  "gap": 0.08,
+  "hit": {}
+ },
+ {
+  "id": "nothere",
+  "act": 2,
+  "t": "So he yelled, \"I am not here!\"",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "looking",
+  "act": 2,
+  "t": "We are still looking for him!",
+  "gap": 0.24,
+  "hit": {
+   "still": 4.0
+  }
+ },
+ {
+  "id": "boy",
+  "act": 2,
+  "t": "And one boy said, \"My dog ate my homework.\"",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "nodog",
+  "act": 2,
+  "t": "He did not have a dog.",
+  "gap": 0.36,
+  "hit": {}
+ },
+ {
+  "id": "dog",
+  "act": 2,
+  "t": "Now he does!",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "school",
+  "act": 2,
+  "t": "It also ate the school!",
+  "gap": 0.34,
+  "hit": {
+   "school": 5.5
+  }
+ },
+ {
+  "id": "mine",
+  "act": 2,
+  "t": "Me? I still have mine.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "saving",
+  "act": 2,
+  "t": "I am saving it for something big.",
+  "gap": 0.28,
+  "hit": {}
+ },
+ {
+  "id": "night",
+  "act": 3,
+  "t": "Then one night, a girl wanted to scare her brother.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "behind",
+  "act": 3,
+  "t": "She said, \"There is a monster behind you!\"",
+  "gap": 0.5,
+  "hit": {
+   "behind": 4.0
+  }
+ },
+ {
+  "id": "was",
+  "act": 3,
+  "t": "There was!",
+  "gap": 0.34,
+  "hit": {
+   "was": 6.0
+  }
+ },
+ {
+  "id": "bakery",
+  "act": 3,
+  "t": "It ate the bakery.",
+  "gap": 0.06,
+  "hit": {}
+ },
+ {
+  "id": "bank",
+  "act": 3,
+  "t": "It ate the bank.",
+  "gap": 0.08,
+  "hit": {}
+ },
+ {
+  "id": "bus",
+  "act": 3,
+  "t": "It ate a bus, and it did not even pay!",
+  "gap": 0.26,
+  "hit": {
+   "pay": 4.5
+  }
+ },
+ {
+  "id": "yelled",
+  "act": 3,
+  "t": "Everybody yelled, \"There is no monster!\"",
+  "gap": 0.3,
+  "hit": {}
+ },
+ {
+  "id": "nothing",
+  "act": 3,
+  "t": "Nothing happened.",
+  "gap": 0.3,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "used",
+  "act": 3,
+  "t": "They had all used their lie.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "me",
+  "act": 3,
+  "t": "Then everybody looked at me!",
+  "gap": 0.34,
+  "hit": {
+   "me": 5.0
+  }
+ },
+ {
+  "id": "climbed",
+  "act": 4,
+  "t": "So I climbed the clock tower.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "nomon",
+  "act": 4,
+  "t": "I yelled, \"There is no monster!\"",
+  "gap": 0.4,
+  "hit": {
+   "no": 4.5
+  }
+ },
+ {
+  "id": "there",
+  "act": 4,
+  "t": "And it was still there.",
+  "gap": 0.34,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "lied",
+  "act": 4,
+  "t": "Because I lied to you!",
+  "gap": 0.42,
+  "hit": {
+   "lied": 6.0
+  }
+ },
+ {
+  "id": "used2",
+  "act": 4,
+  "t": "I used mine on my first day here.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "friends",
+  "act": 4,
+  "t": "The kids asked me, \"Do you have any friends?\"",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "didnot",
+  "act": 4,
+  "t": "I did not.",
+  "gap": 0.24,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "best",
+  "act": 4,
+  "t": "But I said, \"Yes. I have a best friend.\"",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "ribbit",
+  "act": 4,
+  "t": "And then I heard, ribbit!",
+  "gap": 0.4,
+  "hit": {
+   "ribbit": 5.0
+  }
+ },
+ {
+  "id": "mouth",
+  "act": 5,
+  "t": "The monster opened its mouth.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "closed",
+  "act": 5,
+  "t": "I closed my eyes.",
+  "gap": 0.3,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "somebody",
+  "act": 5,
+  "t": "And then somebody said,",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "bigfrog",
+  "act": 5,
+  "t": "\"I am a very big frog!\"",
+  "gap": 0.34,
+  "hit": {},
+  "base": -4,
+  "slow": 1.0
+ },
+ {
+  "id": "waffles",
+  "act": 5,
+  "t": "It was Waffles!",
+  "gap": 0.12,
+  "hit": {
+   "waffles": 5.0
+  }
+ },
+ {
+  "id": "talk",
+  "act": 5,
+  "t": "He could talk the whole time!",
+  "gap": 0.24,
+  "hit": {
+   "talk": 4.5
+  }
+ },
+ {
+  "id": "gulp",
+  "act": 5,
+  "t": "Bigger. Bigger. And then, gulp!",
+  "gap": 0.46,
+  "hit": {
+   "gulp": 6.0
+  }
+ },
+ {
+  "id": "fit",
+  "act": 5,
+  "t": "Now he does not fit on my shoulder.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "his",
+  "act": 5,
+  "t": "So I sit on his.",
+  "gap": 0.34,
+  "hit": {
+   "his": 3.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "andyou",
+  "act": 5,
+  "t": "And you? Last night, you said, \"Just one more video.\"",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "bad",
+  "act": 5,
+  "t": "Bad news.",
+  "gap": 0.18,
+  "hit": {}
+ },
+ {
+  "id": "loop",
+  "act": 5,
+  "t": "It came true! Because in this town...",
+  "gap": 0.05,
+  "hit": {
+   "true": 4.5
+  }
+ }
+]

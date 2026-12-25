@@ -1,4 +1,4 @@
-# In This Town, Your First Lie Comes True (bản nháp, chờ duyệt)
+# In This Town, Your First Lie Comes True (đã duyệt)
 
 Giọng Aiden, 262 từ/phút, nhạc nền của bạn, cùng Nico và Waffles.
 
@@ -72,7 +72,7 @@ Giọng Aiden, 262 từ/phút, nhạc nền của bạn, cùng Nico và Waffles.
 | And then somebody said, "I am a very big frog!" | Rồi có ai đó nói: "Tôi là một con ếch rất to!" | big (twist) | Waffles đứng thẳng, nói bằng giọng trầm. Bong bóng nhỏ xíu sau vương miện vỡ. |
 | It was Waffles! | Là Waffles! | Waffles | Nico há hốc miệng. |
 | He could talk the whole time! | Nó biết nói từ đầu tới giờ! | talk | Waffles nhún vai. |
-| Bigger. Bigger. Gulp! | To dần. To dần. Ực! | gulp (twist) | Ếch cao hơn cả tháp, thè lưỡi, nuốt con quái vật một miếng. |
+| Bigger. Bigger. And then, gulp! | To dần. To dần. Rồi, ực! | gulp (twist) | Ếch cao hơn cả tháp, thè lưỡi, nuốt con quái vật một miếng. |
 | Now he does not fit on my shoulder. | Giờ nó không ngồi vừa vai tôi nữa. | - | Bình minh. Ếch khổng lồ cố đặt một chân lên vai Nico. |
 | So I sit on his. | Nên tôi ngồi trên vai nó. | his | Hai đứa ngắm thị trấn, bàn chân đung đưa. |
 | And you? Last night, you said, "Just one more video." | Còn bạn? Tối qua bạn nói: "Xem nốt một video nữa thôi." | - | Nico chỉ vào ống kính. Điện thoại sáng trong phòng tối, trên màn hình là chính phim này. |
@@ -81,9 +81,37 @@ Giọng Aiden, 262 từ/phút, nhạc nền của bạn, cùng Nico và Waffles.
 
 ## Nâng cấp so với tập trước
 
-1. **Diễn xuất:** thêm khuỷu tay, đầu gối và ngón tay cử động. Hiện tay chân là khối liền.
+1. **Diễn xuất:** thêm khuỷu tay, đầu gối và ngón tay cử động. Trước đây tay chân là khối liền.
 2. **Miệng khớp lời:** nhân vật mấp máy theo đúng từng từ khi họ nói.
 3. **Thị trấn mới:** quảng trường có tháp đồng hồ, tiệm bánh, ngân hàng, bến xe buýt, vỉa hè và biển hiệu. Bốn tập trước dùng chung một con phố.
 4. **Phố có người sống:** người đi lại, chim bay, khói bếp, rèm cửa lay ở hậu cảnh.
 5. **Chất liệu:** lông thật cho chó và quái vật, đường ướt phản chiếu và sương mù trong cảnh đêm.
 6. **Ánh sáng:** tính lại bằng Blender cho thị trấn mới ở độ nét cao hơn.
+7. **Góc máy:** gần như mỗi cảnh một chỗ đứng riêng: từ trên trời cạnh con bò, qua vai, dưới gầm bàn, sát mặt đường, trong miệng quái vật, sau vai quái vật, từ lòng tháp nhìn xuống, quay vòng quanh nhân vật.
+
+## Đăng video
+
+**Tiêu đề:** In This Town, Your First Lie Comes True 🤥🐸
+
+**Mô tả:**
+
+> In this town, lies come true. But only your first one. One guy said he was on fire. One boy said his dog ate his homework. I'm still saving mine for something big... 👀
+>
+> What would YOUR first lie be? Tell me below 👇
+
+**Hashtag:** #inthistown #story #storytime #3danimation #shorts #fyp
+
+## Dựng lại ánh sáng
+
+Đổi hình khối trong `town.js` hoặc `world.js` thì phải tính lại ánh sáng:
+
+1. Chạy máy chủ tĩnh ở thư mục này: `python3 -m http.server 8131`
+2. Xuất hình khối: `node tools/bake_export.cjs 8131 <thư mục tạm>`
+3. Tính ánh sáng: `python tools/bake.py <thư mục tạm> assets/bake 3072 48` (cần `bpy` và `pillow`)
+
+## Âm thanh
+
+Nhạc nền là tệp của bạn, không đưa lên kho mã vì kho này công khai. Dựng lại bản trộn:
+
+1. `python tools/bed.py assets/audio/words.json <nhạc> <bed.wav>`
+2. `python tools/mix.py . <bed.wav> assets/audio/mix.wav`
