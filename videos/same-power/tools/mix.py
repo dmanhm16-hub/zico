@@ -124,17 +124,17 @@ put('head scratch', nrm(flt(nz(.3), 900, 5000) * np.abs(np.sin(2 * np.pi * 9 * T
 L_ = s('sides') - s('same')
 for i, c in enumerate((0, .2, .4, .6)): put(f'photo again {i + 1}', nrm(click() if i < 3 else boom(.5, 80)), s('same') + c * L_ - .04, .42)
 # act 5
-put('meteor falls', nrm(slide(900, 160, 1.2) * .5 + rumble(1.2)), s('sides'), .36); put('CATCH boom', punch_hit(1.6, 48), e_('sides') - .15, .9); put('strain', rumble(e_('apart') - s('apart') + .1), s('apart'), .34)
+put('meteor falls', nrm(slide(900, 160, 1.2) * .5 + rumble(1.2)), s('sides') + .25, .22); put('CATCH boom', punch_hit(1.6, 48), e_('sides') - .15, .9); put('strain', rumble(e_('apart') - s('apart') + .1), s('apart'), .34)
 h = W_('threw', 'threw'); put('THROW boom', nrm(punch_hit(1.2, 60)), h - .04, .85); put('throw whoosh', whoosh(.6, 300, 7000, .3), h, .45)
 for i in range(4): put(f'firework {i + 1}', firework(), h + .4 + i * .17, .62 - .11 * i, .5 * (-1) ** i)
 put('crowd cheers', cheer(1.6), s('strongest') - .1, .3); put('trophy', shimmer(.9), W_('strongest', 'strongest'), .22); put('sad chime', ding(523, 1.6), W_('away', 'away'), .22); put('sad ribbit', nrm(ribbit() * 1.), W_('away', 'best'), .16, -.4)
-put('hop home', boing(), s('back') - .02, .3); put('trophy drops', clang(.9, 700), s('back') + .52, .16); put('happy chime', shimmer(.9), s('back') + .5, .26); put('ribbit happy', ribbit(), W_('back', 'shoulder') + .1, .3, -.3)
-loop('jar squeaks', lambda k: squeak(.17, k % 2), s('still') + .1, e_('still'), .24, .22); put('rewind', slide(300, 2400, .4), s('check') - .32, .16); put('clue crack', nrm(glass(.25)[:int(.35 * SR)]), W_('check', 'jumps') - .3, .26); put('circle draw', unwind(.3), W_('check', 'jar') - .08, .2)
+put('hop home', boing(), s('back') + .12, .16); put('trophy drops', clang(.9, 700), s('back') + .52, .16); put('happy chime', shimmer(.9), s('back') + .5, .26); put('ribbit happy', ribbit(), W_('back', 'shoulder') + .1, .3, -.3)
+loop('jar squeaks', lambda k: squeak(.17, k % 2), W_('still', 'still') + .35, e_('still'), .3, .09); put('rewind', slide(300, 2400, .4), s('check') - .32, .16); put('clue crack', nrm(glass(.25)[:int(.35 * SR)]), W_('check', 'jumps') - .3, .26); put('circle draw', unwind(.3), W_('check', 'jar') - .08, .2)
 put('point', whoosh(.3, 500, 5000, .6), W_('you', 'you') - .2, .3); put('look ribbit', ribbit(), W_('who', 'next') - .05, .3, -.3); put('loop riser', whoosh(.6, 250, 6500, .97), D['duration'] - .6, .32)
 def sting(): return nrm(boom(.9, 80) + .5 * np.pad(flt(nz(.3), 1500, 7000) * env(.3, .001, 9), (0, int(.9 * SR) - int(.3 * SR))) + .25 * nrm(sum(sweep(f, f * .97, .9) * env(.9, .003, 6) for f in (311, 440, 622))))
 for t0, h, k, w0 in D['punch']:                       # the voice bursts
     if h >= 5: put('twist sting', sting(), t0 - .03, .5)
-    elif h >= 4 and k in ('nico', 'still', 'you', 'who'): put('punch pop', nrm(np.pad(pop(300), (0, int(.4 * SR) - int(.09 * SR))) + .8 * boom(.4, 100)), t0 - .02, .36)
+    elif h >= 4 and k in ('nico', 'you', 'who'): put('punch pop', nrm(np.pad(pop(300), (0, int(.4 * SR) - int(.09 * SR))) + .8 * boom(.4, 100)), t0 - .02, .36)
 sfx = sfx[:N]
 # --- room reverb on sfx
 ir = np.stack([R.standard_normal(int(.7 * SR)) * np.exp(-T(.7) * 9) for _ in range(2)], 1); ir /= np.sqrt((ir ** 2).sum(0)); wet = np.stack([fftconvolve(flt(sfx[:, c], 250), ir[:, c])[:N] for c in range(2)], 1); sfx = sfx + .16 * wet
