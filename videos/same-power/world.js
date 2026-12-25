@@ -3,6 +3,7 @@ import * as THREE from './assets/vendor/three.module.js';
 import { createStarShirtTexture, createFrogMascot } from './world-3d.js'; // skill template kit
 import { RoundedBoxGeometry } from './assets/vendor/RoundedBoxGeometry.js';
 import { dressCast, dressPowers, person } from './cast.js';
+import { cobbleTex } from './toon.js';
 export { person };
 
 export const clamp01 = v => Math.max(0, Math.min(1, v));
@@ -14,7 +15,7 @@ export const inCubic = x => Math.pow(clamp01(x), 3);
 export function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
-export const mat = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.38, metalness: 0.02, ...o });
+export const mat = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.8, metalness: 0, ...o });
 export const glow = (color, k = 1, o = {}) => new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: k, roughness: 0.6, ...o });
 export function mesh(geo, m, x = 0, y = 0, z = 0, cast = true) {
   const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = cast; o.receiveShadow = true; return o;
@@ -93,10 +94,10 @@ export function sign(lines, { w = 4, h = 2.4, bg = '#9a6235', fg = '#fff6dc', ed
 // ---------- cast ----------
 
 export function frog() {
-  const g = grp(), b = grp(); g.add(b); const f = createFrogMascot(THREE, { crown: true }); f.scale.setScalar(1.25); b.add(f); const G = mat(0x39c94a, { roughness: .28 }), Dk = mat(0x14532d);
-  f.traverse(o => { if (o.isMesh) { o.castShadow = true; if (o.geometry.parameters.radius === .12) o.scale.set(1.15, 1.2, .8); if (o.geometry.parameters.radius === .065) o.scale.set(1.35, 1.45, .7); if (o.geometry.parameters.radiusTop === .13) { o.scale.setScalar(1.55); o.position.set(0, .74, .02); } } });
+  const g = grp(), b = grp(); g.add(b); const f = createFrogMascot(THREE, { crown: true }); f.scale.setScalar(1.25); b.add(f); const G = mat(0x46d254, { roughness: .75 }), Dk = mat(0x141014), Dks = mat(0x259a3a);
+  f.traverse(o => { if (o.isMesh) { o.castShadow = true; if (o.geometry.parameters.radius === .12) o.scale.set(1.15, 1.2, .8); if (o.geometry.parameters.radius === .065) o.scale.set(.72, 1.35, .6); if (o.geometry.parameters.radius === .36 || o.geometry.parameters.radius === .16) o.material = G; if (o.geometry.parameters.radiusTop === .13) { o.scale.setScalar(1.55); o.position.set(0, .74, .02); } } });
   for (const s of [-1, 1]) { const hl = new THREE.Mesh(sph(.026, 8, 8), new THREE.MeshBasicMaterial({ color: 0xffffff })); hl.position.set(s * .19 - .03, .62, .375); f.add(hl); const leg = mesh(sph(.17, 14, 10), G, s * .33, .13, .04); leg.scale.set(.9, .75, 1.3); f.add(leg); const ft = mesh(sph(.1, 10, 8), G, s * .3, .04, .26); ft.scale.set(1.3, .45, 1.3); f.add(ft); const ck = mesh(sph(.05, 8, 8), mat(0xff8fa8), s * .27, .33, .24); ck.scale.set(1, .7, .5); f.add(ck); }
-  const sm = mesh(new THREE.TorusGeometry(.15, .018, 6, 20, Math.PI * .8), Dk, 0, .43, .352, false); sm.rotation.set(0, 0, Math.PI * 1.1); f.add(sm); const mo = mesh(sph(.1, 14, 10), mat(0x7a1c2e), 0, .32, .31, false); mo.scale.set(1.2, .01, .5); f.add(mo);
+  const sm = mesh(new THREE.TorusGeometry(.15, .018, 6, 20, Math.PI * .8), Dk, 0, .43, .352, false); sm.rotation.set(0, 0, Math.PI * 1.1); f.add(sm); for (const s of [-1, 1]) { const rim = mesh(new THREE.TorusGeometry(.133, .008, 8, 34), mat(0x141014), s * .19, .572, .262, false); rim.scale.y = 1.05; f.add(rim); for (const [a, b, c, r] of [[.27, .43, .13, .05], [.32, .3, .1, .035], [.2, .5, -.14, .06]]) { const sp = mesh(sph(r, 10, 8), Dks, s * a, b, c, false); sp.scale.set(1, 1, .5); f.add(sp); } } const mo = mesh(sph(.1, 14, 10), mat(0x7a1c2e), 0, .32, .31, false); mo.scale.set(1.2, .01, .5); f.add(mo);
   const w = [-1, 1].map(s => { const p = grp(s * .4, .42, .12); const m = mesh(new THREE.CapsuleGeometry(.055, .22, 4, 8), G, 0, -.13, .04); p.add(m); p.add(mesh(sph(.085, 10, 8), G, 0, -.27, .05)); b.add(p); return p; });
   const scarf = mesh(new THREE.TorusGeometry(.37, .075, 10, 24), glow(0xffc233, .4), 0, .44, .06); scarf.rotation.x = 1.45; b.add(scarf); scarf.visible = false;
   return { root: g, b, h: b, wL: w[0], wR: w[1], scarf, quack(k) { mo.scale.y = .01 + .9 * k; sm.visible = k < .1; }, reset() { g.visible = true; b.position.set(0, 0, 0); b.rotation.set(0, 0, 0); b.scale.set(1, 1, 1); w.forEach(p => p.rotation.set(0, 0, 0)); this.quack(0); scarf.visible = false; } };
@@ -163,7 +164,7 @@ export function buildWorld(scene, addProps) {
   const gnd = mesh(new THREE.CircleGeometry(260, 48), grass, 0, 0, 0, false); gnd.rotation.x = -Math.PI / 2; T.add(gnd);
   const R = rng(11), road = snowMat(0xd9c7a0, 0xdbe6f3, { roughness: .8 }), st = [snowMat(0xcdb98e, 0xd2dfee), snowMat(0xe4d5b2, 0xe6eef8)];
   T.add(mesh(rb(8.4, .12, 66, .05), road, 0, .02, -10, false));
-  for (let i = 0; i < 330; i++) { const s = mesh(rb(.7 + R() * .6, .1, .55 + R() * .4, .05, 1), st[i % 2], (R() - .5) * 7.4, .07, 22 - R() * 62, false); s.rotation.y = R() * .5; T.add(s); }
+  for (let i = 0; i < 330 * 5; i++) R(); const cob = W.cob = cobbleTex(); cob.repeat.set(2.5, 19.6); { const m = mesh(new THREE.PlaneGeometry(8.4, 66), snowMat(0xfff3df, 0xdbe6f3, { map: cob, roughness: .9 }), 0, .1, -10, false); m.rotation.x = -Math.PI / 2; T.add(m); }
   for (const [x, z, r, h] of [[-52, -58, 34, 15], [50, -64, 36, 17], [-30, -96, 38, 20], [34, -104, 44, 22], [-80, -30, 34, 12], [82, -34, 36, 13]]) { const m = mesh(sph(1, 36, 20), leaf[0], x, -1, z, false); m.scale.set(r, h, r); T.add(m); }
   const roofs = [0xe2483d, 0x3b7ddd, 0xf08c1a, 0x8b5cf6, 0x17a589].map(c => snowMat(c, 0xf4f9ff)), glass = W.glass = new THREE.MeshStandardMaterial({ color: 0x9fdcff, emissive: 0xffc94d, emissiveIntensity: 0, roughness: .12 }), white = mat(0xfffaf0), wood = mat(0x8a5a33), brick = mat(0xb5533c);
   const house = (x, z, col, ri, { s = 1, chimney = true, door = 0xb5472f } = {}) => { const g = grp(x, 0, z); g.scale.setScalar(s); T.add(g);

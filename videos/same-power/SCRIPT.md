@@ -86,6 +86,15 @@ npx hyperframes render . -o renders/same-power.mp4 --fps 30
 
 `cast.js` dựng nhân vật (hàm `dressPowers` là những người có phép), `props.js` là đạo cụ và bối cảnh, `film.js` là danh sách cảnh.
 
+## Đồ hoạ bản 2
+
+Phần vẽ nằm trong `toon.js`, `cast.js` chỉ giữ khung và tủ đồ:
+
+- `toonFace`: mắt trắng tròn viền mực, con ngươi nhỏ biết liếc, lông mày, mí mắt, nét căng thẳng.
+- `folds`, `belt`, `sleeveInk`, `legInk`, `kicks`: nếp gấp, thắt lưng, viền tay áo, giày vẽ nét mực.
+- `hairLocks`: tóc ghép từ từng lọn có vân sợi. `flameTex`, `smokeTex`, `boltTex`: lửa, khói, tia năng lượng.
+- `cobbleTex`: đường lát đá. Lời đọc, nhạc, hiệu ứng và mốc thời gian giữ như bản 1.
+
 ## Đăng bài
 
 **Tiêu đề:** In This Town, Same Powers CANCEL OUT ⚡🐸
