@@ -1,0 +1,410 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, everyone gets one super punch!",
+  "gap": 0.14,
+  "hit": {
+   "one": 4.5
+  }
+ },
+ {
+  "id": "just",
+  "act": 1,
+  "t": "Just one, for your whole life.",
+  "gap": 0.08,
+  "hit": {}
+ },
+ {
+  "id": "break",
+  "act": 1,
+  "t": "But it can break anything!",
+  "gap": 0.24,
+  "hit": {
+   "anything": 4.5
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy?",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "used",
+  "act": 1,
+  "t": "He used his on a mosquito.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "missed",
+  "act": 1,
+  "t": "He missed the mosquito.",
+  "gap": 0.3,
+  "hit": {}
+ },
+ {
+  "id": "house",
+  "act": 1,
+  "t": "He did not miss his house!",
+  "gap": 0.34,
+  "hit": {
+   "house": 5
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and I still have mine.",
+  "gap": 0.1,
+  "hit": {
+   "still": 3.5
+  }
+ },
+ {
+  "id": "glows",
+  "act": 2,
+  "t": "You can tell, because my fist glows.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "waffles",
+  "act": 2,
+  "t": "This is my frog, Waffles.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "angry",
+  "act": 2,
+  "t": "Please do not make him angry.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher punched a Monday.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "mondays",
+  "act": 2,
+  "t": "Now we do not have Mondays!",
+  "gap": 0.24,
+  "hit": {
+   "mondays": 4.5
+  }
+ },
+ {
+  "id": "mountain",
+  "act": 2,
+  "t": "Our mayor punched a mountain, for a better view.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "next",
+  "act": 2,
+  "t": "Now he can see the next mountain.",
+  "gap": 0.22,
+  "hit": {}
+ },
+ {
+  "id": "five",
+  "act": 2,
+  "t": "And we never, ever do high fives.",
+  "gap": 0.26,
+  "hit": {}
+ },
+ {
+  "id": "anymore",
+  "act": 2,
+  "t": "Not anymore!",
+  "gap": 0.32,
+  "hit": {
+   "anymore": 5
+  }
+ },
+ {
+  "id": "mitt",
+  "act": 3,
+  "t": "But my Grandma always wears an oven mitt.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "shower",
+  "act": 3,
+  "t": "She wears it in the shower!",
+  "gap": 0.2,
+  "hit": {
+   "shower": 4
+  }
+ },
+ {
+  "id": "asked",
+  "act": 3,
+  "t": "I asked her what she punched.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "rude",
+  "act": 3,
+  "t": "She said, \"Something rude.\"",
+  "gap": 0.34,
+  "hit": {
+   "rude": 4
+  }
+ },
+ {
+  "id": "shake",
+  "act": 3,
+  "t": "Then one night, the ground started to shake.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "boom",
+  "act": 3,
+  "t": "Boom. Boom. Boom.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "thunder",
+  "act": 3,
+  "t": "I thought it was thunder.",
+  "gap": 0.62,
+  "hit": {}
+ },
+ {
+  "id": "footsteps",
+  "act": 3,
+  "t": "It was footsteps!",
+  "gap": 0.2,
+  "hit": {
+   "footsteps": 5.5
+  }
+ },
+ {
+  "id": "giant",
+  "act": 4,
+  "t": "A giant rock monster was standing over our town!",
+  "gap": 0.18,
+  "hit": {
+   "monster": 5
+  }
+ },
+ {
+  "id": "space",
+  "act": 4,
+  "t": "Sixty years ago, Grandma knocked him into space.",
+  "gap": 0.14,
+  "hit": {
+   "space": 4
+  }
+ },
+ {
+  "id": "back",
+  "act": 4,
+  "t": "And now, he was back.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "too",
+  "act": 4,
+  "t": "And rock monsters get one punch too!",
+  "gap": 0.26,
+  "hit": {
+   "too": 5
+  }
+ },
+ {
+  "id": "hero",
+  "act": 4,
+  "t": "We needed a hero, very fast.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "wasted",
+  "act": 4,
+  "t": "But everyone had wasted their punch.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "three",
+  "act": 4,
+  "t": "Mosquito. Monday. Mountain.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "only",
+  "act": 4,
+  "t": "Only one fist was still glowing.",
+  "gap": 0.34,
+  "hit": {}
+ },
+ {
+  "id": "mine",
+  "act": 4,
+  "t": "It was mine!",
+  "gap": 0.34,
+  "hit": {
+   "mine": 4.5
+  }
+ },
+ {
+  "id": "walked",
+  "act": 5,
+  "t": "So I walked out there, all alone.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "knees",
+  "act": 5,
+  "t": "My knees were shaking.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "pulled",
+  "act": 5,
+  "t": "The monster pulled back his fist.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "swung",
+  "act": 5,
+  "t": "I closed my eyes, and I swung!",
+  "gap": 0.7,
+  "hit": {
+   "swung": 4.5
+  }
+ },
+ {
+  "id": "nothing",
+  "act": 5,
+  "t": "And nothing broke.",
+  "gap": 0.62,
+  "hit": {}
+ },
+ {
+  "id": "bump",
+  "act": 5,
+  "t": "It was a fist bump!",
+  "gap": 0.4,
+  "hit": {
+   "bump": 5.5
+  }
+ },
+ {
+  "id": "fight",
+  "act": 5,
+  "t": "He never wanted to fight.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "sixty",
+  "act": 5,
+  "t": "He walked for sixty years, just to say sorry.",
+  "gap": 0.36,
+  "hit": {
+   "sorry": 4
+  }
+ },
+ {
+  "id": "took",
+  "act": 6,
+  "t": "Then Grandma took off her oven mitt.",
+  "gap": 0.42,
+  "hit": {}
+ },
+ {
+  "id": "glowing",
+  "act": 6,
+  "t": "Her fist was still glowing!",
+  "gap": 0.2,
+  "hit": {
+   "glowing": 5.5
+  }
+ },
+ {
+  "id": "never",
+  "act": 6,
+  "t": "She never used her punch!",
+  "gap": 0.26,
+  "hit": {
+   "never": 4
+  }
+ },
+ {
+  "id": "what",
+  "act": 6,
+  "t": "Wait. Then what did you hit him with?!",
+  "gap": 0.38,
+  "hit": {
+   "what": 4.5
+  }
+ },
+ {
+  "id": "pan",
+  "act": 6,
+  "t": "\"A frying pan,\" she said.",
+  "gap": 0.34,
+  "hit": {}
+ },
+ {
+  "id": "first",
+  "act": 6,
+  "t": "That mitt was glowing in the very first shot.",
+  "gap": 0.1,
+  "hit": {
+   "first": 4
+  }
+ },
+ {
+  "id": "check",
+  "act": 6,
+  "t": "So go back and check.",
+  "gap": 0.22,
+  "hit": {}
+ },
+ {
+  "id": "hold",
+  "act": 6,
+  "t": "But hold on. The mosquito is back.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "screen",
+  "act": 6,
+  "t": "And it just landed on your screen.",
+  "gap": 0.4,
+  "hit": {
+   "your": 4
+  }
+ },
+ {
+  "id": "no",
+  "act": 6,
+  "t": "Waffles, no!",
+  "gap": 0.75,
+  "hit": {
+   "no": 5.5
+  }
+ }
+]

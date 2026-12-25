@@ -1,6 +1,6 @@
-# In This Town, Everyone Gets One Punch (kịch bản, chờ duyệt)
+# In This Town, Everyone Gets One Punch (kịch bản đã duyệt)
 
-300 từ, khoảng 69 giây ở 262 từ/phút, 52 câu, 5.8 từ/câu.
+303 từ, 70,3 giây, 259 từ/phút, 52 câu, 5,8 từ/câu.
 
 
 ## 1. Luật của thị trấn
@@ -43,14 +43,14 @@
 | I thought it was thunder. | Tôi tưởng là sấm. | - |
 | It was footsteps! | Đó là tiếng bước chân! | footsteps (twist) |
 
-## 4. Người khổng lồ
+## 4. Quái vật đá
 
 | Lời đọc | Nghĩa tiếng Việt | Nhấn |
 |---|---|---|
-| A giant was standing over our town! | Một người khổng lồ đứng sừng sững trên thị trấn! | giant |
+| A giant rock monster was standing over our town! | Một con quái vật đá khổng lồ đứng sừng sững trên thị trấn! | monster |
 | Sixty years ago, Grandma knocked him into space. | Sáu mươi năm trước, bà đã đánh hắn văng lên vũ trụ. | space |
 | And now, he was back. | Và giờ, hắn đã trở lại. | - |
-| And giants get one punch too! | Mà người khổng lồ cũng có một cú đấm! | too (twist) |
+| And rock monsters get one punch too! | Mà quái vật đá cũng có một cú đấm! | too (twist) |
 | We needed a hero, very fast. | Chúng tôi cần một anh hùng, thật nhanh. | - |
 | But everyone had wasted their punch. | Nhưng ai cũng đã phí mất cú đấm rồi. | - |
 | Mosquito. Monday. Mountain. | Con muỗi. Thứ Hai. Ngọn núi. | - |
@@ -63,7 +63,7 @@
 |---|---|---|
 | So I walked out there, all alone. | Nên tôi bước ra đó, một mình. | - |
 | My knees were shaking. | Đầu gối tôi run bần bật. | - |
-| The giant pulled back his fist. | Người khổng lồ thu nắm đấm về sau. | - |
+| The monster pulled back his fist. | Con quái vật thu nắm đấm về sau. | - |
 | I closed my eyes, and I swung! | Tôi nhắm mắt lại, và vung tay! | swung |
 | And nothing broke. | Và không có gì vỡ cả. | - |
 | It was a fist bump! | Đó là một cú cụng tay! | bump (twist) |
@@ -84,3 +84,16 @@
 | But hold on. The mosquito is back. | Nhưng khoan. Con muỗi quay lại rồi. | - |
 | And it just landed on your screen. | Và nó vừa đậu lên màn hình của bạn. | your |
 | Waffles, no! | Waffles, đừng! | no (twist) |
+
+## Dựng lại
+
+Giọng Speko Aiden (`alibaba`, `qwen3-tts-flash`), từng câu thu lại nằm ở `assets/audio/speko-aiden/line-*.flac`. Nhạc nền là file riêng, không nằm trong repo công khai này.
+
+```
+python tools/voice_speko.py . 1.625
+python tools/bed.py assets/audio/words.json <nhac.m4a> <bed.wav>
+python tools/mix.py . <bed.wav> assets/audio/mix.wav
+npx hyperframes render . -o renders/one-punch.mp4 --fps 30
+```
+
+`rocks.js` dựng quái vật đá, tảng đá và các ngọn núi. `props.js` là đạo cụ và bối cảnh, `film.js` là danh sách 57 cảnh.

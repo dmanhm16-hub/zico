@@ -1,0 +1,1665 @@
+{
+"duration": 70.319,
+"segs": [
+{
+"id": "hook",
+"s": 0.1,
+"e": 2.172,
+"text": "In this town, everyone gets one super punch!"
+},
+{
+"id": "just",
+"s": 2.312,
+"e": 3.319,
+"text": "Just one, for your whole life."
+},
+{
+"id": "break",
+"s": 3.399,
+"e": 4.507,
+"text": "But it can break anything!"
+},
+{
+"id": "guy",
+"s": 4.747,
+"e": 5.248,
+"text": "See that guy?"
+},
+{
+"id": "used",
+"s": 5.368,
+"e": 6.351,
+"text": "He used his on a mosquito."
+},
+{
+"id": "missed",
+"s": 6.451,
+"e": 7.319,
+"text": "He missed the mosquito."
+},
+{
+"id": "house",
+"s": 7.619,
+"e": 8.658,
+"text": "He did not miss his house!"
+},
+{
+"id": "nico",
+"s": 8.998,
+"e": 10.389,
+"text": "My name is Nico, and I still have mine."
+},
+{
+"id": "glows",
+"s": 10.489,
+"e": 11.795,
+"text": "You can tell, because my fist glows."
+},
+{
+"id": "waffles",
+"s": 11.915,
+"e": 13.018,
+"text": "This is my frog, Waffles."
+},
+{
+"id": "angry",
+"s": 13.138,
+"e": 14.108,
+"text": "Please do not make him angry."
+},
+{
+"id": "teacher",
+"s": 14.308,
+"e": 15.369,
+"text": "Our teacher punched a Monday."
+},
+{
+"id": "mondays",
+"s": 15.529,
+"e": 16.693,
+"text": "Now we do not have Mondays!"
+},
+{
+"id": "mountain",
+"s": 16.933,
+"e": 18.554,
+"text": "Our mayor punched a mountain, for a better view."
+},
+{
+"id": "next",
+"s": 18.694,
+"e": 19.798,
+"text": "Now he can see the next mountain."
+},
+{
+"id": "five",
+"s": 20.018,
+"e": 21.431,
+"text": "And we never, ever do high fives."
+},
+{
+"id": "anymore",
+"s": 21.691,
+"e": 22.39,
+"text": "Not anymore!"
+},
+{
+"id": "mitt",
+"s": 22.71,
+"e": 24.144,
+"text": "But my Grandma always wears an oven mitt."
+},
+{
+"id": "shower",
+"s": 24.264,
+"e": 25.318,
+"text": "She wears it in the shower!"
+},
+{
+"id": "asked",
+"s": 25.518,
+"e": 26.477,
+"text": "I asked her what she punched."
+},
+{
+"id": "rude",
+"s": 26.617,
+"e": 27.633,
+"text": "She said, \"Something rude.\""
+},
+{
+"id": "shake",
+"s": 27.973,
+"e": 29.409,
+"text": "Then one night, the ground started to shake."
+},
+{
+"id": "boom",
+"s": 29.569,
+"e": 30.405,
+"text": "Boom. Boom. Boom."
+},
+{
+"id": "thunder",
+"s": 30.545,
+"e": 31.377,
+"text": "I thought it was thunder."
+},
+{
+"id": "footsteps",
+"s": 31.997,
+"e": 32.849,
+"text": "It was footsteps!"
+},
+{
+"id": "giant",
+"s": 33.049,
+"e": 34.853,
+"text": "A giant rock monster was standing over our town!"
+},
+{
+"id": "space",
+"s": 35.033,
+"e": 36.774,
+"text": "Sixty years ago, Grandma knocked him into space."
+},
+{
+"id": "back",
+"s": 36.914,
+"e": 37.637,
+"text": "And now, he was back."
+},
+{
+"id": "too",
+"s": 37.797,
+"e": 39.201,
+"text": "And rock monsters get one punch too!"
+},
+{
+"id": "hero",
+"s": 39.461,
+"e": 40.501,
+"text": "We needed a hero, very fast."
+},
+{
+"id": "wasted",
+"s": 40.601,
+"e": 41.812,
+"text": "But everyone had wasted their punch."
+},
+{
+"id": "three",
+"s": 41.952,
+"e": 42.944,
+"text": "Mosquito. Monday. Mountain."
+},
+{
+"id": "only",
+"s": 43.104,
+"e": 44.305,
+"text": "Only one fist was still glowing."
+},
+{
+"id": "mine",
+"s": 44.645,
+"e": 45.281,
+"text": "It was mine!"
+},
+{
+"id": "walked",
+"s": 45.621,
+"e": 46.735,
+"text": "So I walked out there, all alone."
+},
+{
+"id": "knees",
+"s": 46.855,
+"e": 47.671,
+"text": "My knees were shaking."
+},
+{
+"id": "pulled",
+"s": 47.791,
+"e": 48.977,
+"text": "The monster pulled back his fist."
+},
+{
+"id": "swung",
+"s": 49.117,
+"e": 50.248,
+"text": "I closed my eyes, and I swung!"
+},
+{
+"id": "nothing",
+"s": 50.948,
+"e": 51.575,
+"text": "And nothing broke."
+},
+{
+"id": "bump",
+"s": 52.195,
+"e": 52.986,
+"text": "It was a fist bump!"
+},
+{
+"id": "fight",
+"s": 53.386,
+"e": 54.236,
+"text": "He never wanted to fight."
+},
+{
+"id": "sixty",
+"s": 54.356,
+"e": 56.045,
+"text": "He walked for sixty years, just to say sorry."
+},
+{
+"id": "took",
+"s": 56.405,
+"e": 57.63,
+"text": "Then Grandma took off her oven mitt."
+},
+{
+"id": "glowing",
+"s": 58.05,
+"e": 59.264,
+"text": "Her fist was still glowing!"
+},
+{
+"id": "never",
+"s": 59.464,
+"e": 60.454,
+"text": "She never used her punch!"
+},
+{
+"id": "what",
+"s": 60.714,
+"e": 61.947,
+"text": "Wait. Then what did you hit him with?!"
+},
+{
+"id": "pan",
+"s": 62.327,
+"e": 63.163,
+"text": "\"A frying pan,\" she said."
+},
+{
+"id": "first",
+"s": 63.503,
+"e": 65.089,
+"text": "That mitt was glowing in the very first shot."
+},
+{
+"id": "check",
+"s": 65.189,
+"e": 65.927,
+"text": "So go back and check."
+},
+{
+"id": "hold",
+"s": 66.147,
+"e": 67.29,
+"text": "But hold on. The mosquito is back."
+},
+{
+"id": "screen",
+"s": 67.43,
+"e": 68.576,
+"text": "And it just landed on your screen."
+},
+{
+"id": "no",
+"s": 68.976,
+"e": 69.569,
+"text": "Waffles, no!"
+}
+],
+"words": [
+[
+0.1,
+"In"
+],
+[
+0.193,
+"this"
+],
+[
+0.265,
+"town,"
+],
+[
+0.555,
+"everyone"
+],
+[
+0.99,
+"gets"
+],
+[
+1.116,
+"one"
+],
+[
+1.401,
+"super"
+],
+[
+1.768,
+"punch!"
+],
+[
+2.312,
+"Just"
+],
+[
+2.427,
+"one,"
+],
+[
+2.602,
+"for"
+],
+[
+2.804,
+"your"
+],
+[
+2.898,
+"whole"
+],
+[
+3.032,
+"life."
+],
+[
+3.399,
+"But"
+],
+[
+3.44,
+"it"
+],
+[
+3.492,
+"can"
+],
+[
+3.569,
+"break"
+],
+[
+3.854,
+"anything!"
+],
+[
+4.747,
+"See"
+],
+[
+4.793,
+"that"
+],
+[
+4.96,
+"guy?"
+],
+[
+5.368,
+"He"
+],
+[
+5.401,
+"used"
+],
+[
+5.519,
+"his"
+],
+[
+5.659,
+"on"
+],
+[
+5.809,
+"a"
+],
+[
+5.885,
+"mosquito."
+],
+[
+6.451,
+"He"
+],
+[
+6.491,
+"missed"
+],
+[
+6.663,
+"the"
+],
+[
+6.836,
+"mosquito."
+],
+[
+7.619,
+"He"
+],
+[
+7.655,
+"did"
+],
+[
+7.747,
+"not"
+],
+[
+7.961,
+"miss"
+],
+[
+8.152,
+"his"
+],
+[
+8.249,
+"house!"
+],
+[
+8.998,
+"My"
+],
+[
+9.083,
+"name"
+],
+[
+9.147,
+"is"
+],
+[
+9.253,
+"Nico,"
+],
+[
+9.36,
+"and"
+],
+[
+9.678,
+"I"
+],
+[
+9.733,
+"still"
+],
+[
+9.926,
+"have"
+],
+[
+10.086,
+"mine."
+],
+[
+10.489,
+"You"
+],
+[
+10.534,
+"can"
+],
+[
+10.598,
+"tell,"
+],
+[
+10.737,
+"because"
+],
+[
+11.008,
+"my"
+],
+[
+11.21,
+"fist"
+],
+[
+11.37,
+"glows."
+],
+[
+11.915,
+"This"
+],
+[
+11.988,
+"is"
+],
+[
+12.197,
+"my"
+],
+[
+12.336,
+"frog,"
+],
+[
+12.489,
+"Waffles."
+],
+[
+13.138,
+"Please"
+],
+[
+13.198,
+"do"
+],
+[
+13.345,
+"not"
+],
+[
+13.462,
+"make"
+],
+[
+13.579,
+"him"
+],
+[
+13.681,
+"angry."
+],
+[
+14.308,
+"Our"
+],
+[
+14.357,
+"teacher"
+],
+[
+14.59,
+"punched"
+],
+[
+14.809,
+"a"
+],
+[
+14.977,
+"Monday."
+],
+[
+15.529,
+"Now"
+],
+[
+15.625,
+"we"
+],
+[
+15.785,
+"do"
+],
+[
+15.882,
+"not"
+],
+[
+16.0,
+"have"
+],
+[
+16.141,
+"Mondays!"
+],
+[
+16.933,
+"Our"
+],
+[
+16.999,
+"mayor"
+],
+[
+17.132,
+"punched"
+],
+[
+17.351,
+"a"
+],
+[
+17.509,
+"mountain,"
+],
+[
+17.643,
+"for"
+],
+[
+17.955,
+"a"
+],
+[
+18.016,
+"better"
+],
+[
+18.162,
+"view."
+],
+[
+18.694,
+"Now"
+],
+[
+18.787,
+"he"
+],
+[
+18.849,
+"can"
+],
+[
+18.932,
+"see"
+],
+[
+19.07,
+"the"
+],
+[
+19.153,
+"next"
+],
+[
+19.333,
+"mountain."
+],
+[
+20.018,
+"And"
+],
+[
+20.059,
+"we"
+],
+[
+20.164,
+"never,"
+],
+[
+20.469,
+"ever"
+],
+[
+20.825,
+"do"
+],
+[
+20.983,
+"high"
+],
+[
+21.109,
+"fives."
+],
+[
+21.691,
+"Not"
+],
+[
+21.77,
+"anymore!"
+],
+[
+22.71,
+"But"
+],
+[
+22.794,
+"my"
+],
+[
+22.865,
+"Grandma"
+],
+[
+23.056,
+"always"
+],
+[
+23.354,
+"wears"
+],
+[
+23.593,
+"an"
+],
+[
+23.736,
+"oven"
+],
+[
+23.903,
+"mitt."
+],
+[
+24.264,
+"She"
+],
+[
+24.354,
+"wears"
+],
+[
+24.488,
+"it"
+],
+[
+24.663,
+"in"
+],
+[
+24.784,
+"the"
+],
+[
+24.853,
+"shower!"
+],
+[
+25.518,
+"I"
+],
+[
+25.578,
+"asked"
+],
+[
+25.764,
+"her"
+],
+[
+25.888,
+"what"
+],
+[
+26.012,
+"she"
+],
+[
+26.121,
+"punched."
+],
+[
+26.617,
+"She"
+],
+[
+26.666,
+"said,"
+],
+[
+26.996,
+"Something"
+],
+[
+27.21,
+"rude."
+],
+[
+27.973,
+"Then"
+],
+[
+28.031,
+"one"
+],
+[
+28.183,
+"night,"
+],
+[
+28.558,
+"the"
+],
+[
+28.6,
+"ground"
+],
+[
+28.738,
+"started"
+],
+[
+28.973,
+"to"
+],
+[
+29.138,
+"shake."
+],
+[
+29.569,
+"Boom."
+],
+[
+29.801,
+"Boom."
+],
+[
+29.833,
+"Boom."
+],
+[
+30.545,
+"I"
+],
+[
+30.596,
+"thought"
+],
+[
+30.714,
+"it"
+],
+[
+30.798,
+"was"
+],
+[
+30.881,
+"thunder."
+],
+[
+31.997,
+"It"
+],
+[
+32.04,
+"was"
+],
+[
+32.109,
+"footsteps!"
+],
+[
+33.049,
+"A"
+],
+[
+33.118,
+"giant"
+],
+[
+33.233,
+"rock"
+],
+[
+33.431,
+"monster"
+],
+[
+33.905,
+"was"
+],
+[
+34.055,
+"standing"
+],
+[
+34.263,
+"over"
+],
+[
+34.47,
+"our"
+],
+[
+34.551,
+"town!"
+],
+[
+35.033,
+"Sixty"
+],
+[
+35.13,
+"years"
+],
+[
+35.367,
+"ago,"
+],
+[
+35.772,
+"Grandma"
+],
+[
+35.812,
+"knocked"
+],
+[
+36.062,
+"him"
+],
+[
+36.127,
+"into"
+],
+[
+36.248,
+"space."
+],
+[
+36.914,
+"And"
+],
+[
+36.952,
+"now,"
+],
+[
+37.098,
+"he"
+],
+[
+37.299,
+"was"
+],
+[
+37.389,
+"back."
+],
+[
+37.797,
+"And"
+],
+[
+37.886,
+"rock"
+],
+[
+37.986,
+"monsters"
+],
+[
+38.22,
+"get"
+],
+[
+38.432,
+"one"
+],
+[
+38.565,
+"punch"
+],
+[
+38.922,
+"too!"
+],
+[
+39.461,
+"We"
+],
+[
+39.493,
+"needed"
+],
+[
+39.558,
+"a"
+],
+[
+39.676,
+"hero,"
+],
+[
+39.858,
+"very"
+],
+[
+40.115,
+"fast."
+],
+[
+40.601,
+"But"
+],
+[
+40.646,
+"everyone"
+],
+[
+40.836,
+"had"
+],
+[
+40.989,
+"wasted"
+],
+[
+41.202,
+"their"
+],
+[
+41.461,
+"punch."
+],
+[
+41.952,
+"Mosquito."
+],
+[
+42.668,
+"Monday."
+],
+[
+42.786,
+"Mountain."
+],
+[
+43.104,
+"Only"
+],
+[
+43.51,
+"one"
+],
+[
+43.601,
+"fist"
+],
+[
+43.749,
+"was"
+],
+[
+43.874,
+"still"
+],
+[
+43.987,
+"glowing."
+],
+[
+44.645,
+"It"
+],
+[
+44.685,
+"was"
+],
+[
+44.767,
+"mine!"
+],
+[
+45.621,
+"So"
+],
+[
+45.707,
+"I"
+],
+[
+45.793,
+"walked"
+],
+[
+45.904,
+"out"
+],
+[
+46.04,
+"there,"
+],
+[
+46.324,
+"all"
+],
+[
+46.41,
+"alone."
+],
+[
+46.855,
+"My"
+],
+[
+46.916,
+"knees"
+],
+[
+47.07,
+"were"
+],
+[
+47.238,
+"shaking."
+],
+[
+47.791,
+"The"
+],
+[
+47.892,
+"monster"
+],
+[
+48.094,
+"pulled"
+],
+[
+48.385,
+"back"
+],
+[
+48.587,
+"his"
+],
+[
+48.714,
+"fist."
+],
+[
+49.117,
+"I"
+],
+[
+49.154,
+"closed"
+],
+[
+49.262,
+"my"
+],
+[
+49.442,
+"eyes,"
+],
+[
+49.586,
+"and"
+],
+[
+49.694,
+"I"
+],
+[
+49.756,
+"swung!"
+],
+[
+50.948,
+"And"
+],
+[
+51.001,
+"nothing"
+],
+[
+51.221,
+"broke."
+],
+[
+52.195,
+"It"
+],
+[
+52.236,
+"was"
+],
+[
+52.287,
+"a"
+],
+[
+52.365,
+"fist"
+],
+[
+52.531,
+"bump!"
+],
+[
+53.386,
+"He"
+],
+[
+53.433,
+"never"
+],
+[
+53.534,
+"wanted"
+],
+[
+53.801,
+"to"
+],
+[
+53.942,
+"fight."
+],
+[
+54.356,
+"He"
+],
+[
+54.39,
+"walked"
+],
+[
+54.487,
+"for"
+],
+[
+54.634,
+"sixty"
+],
+[
+54.827,
+"years,"
+],
+[
+55.077,
+"just"
+],
+[
+55.282,
+"to"
+],
+[
+55.395,
+"say"
+],
+[
+55.522,
+"sorry."
+],
+[
+56.405,
+"Then"
+],
+[
+56.57,
+"Grandma"
+],
+[
+56.721,
+"took"
+],
+[
+57.023,
+"off"
+],
+[
+57.133,
+"her"
+],
+[
+57.257,
+"oven"
+],
+[
+57.394,
+"mitt."
+],
+[
+58.05,
+"Her"
+],
+[
+58.136,
+"fist"
+],
+[
+58.255,
+"was"
+],
+[
+58.416,
+"still"
+],
+[
+58.621,
+"glowing!"
+],
+[
+59.464,
+"She"
+],
+[
+59.512,
+"never"
+],
+[
+59.706,
+"used"
+],
+[
+59.959,
+"her"
+],
+[
+60.121,
+"punch!"
+],
+[
+60.714,
+"Wait."
+],
+[
+60.94,
+"Then"
+],
+[
+61.235,
+"what"
+],
+[
+61.391,
+"did"
+],
+[
+61.459,
+"you"
+],
+[
+61.566,
+"hit"
+],
+[
+61.686,
+"him"
+],
+[
+61.766,
+"with?!"
+],
+[
+62.327,
+"A"
+],
+[
+62.361,
+"frying"
+],
+[
+62.476,
+"pan,"
+],
+[
+62.718,
+"she"
+],
+[
+62.891,
+"said."
+],
+[
+63.503,
+"That"
+],
+[
+63.573,
+"mitt"
+],
+[
+63.749,
+"was"
+],
+[
+63.85,
+"glowing"
+],
+[
+64.039,
+"in"
+],
+[
+64.241,
+"the"
+],
+[
+64.279,
+"very"
+],
+[
+64.457,
+"first"
+],
+[
+64.72,
+"shot."
+],
+[
+65.189,
+"So"
+],
+[
+65.241,
+"go"
+],
+[
+65.369,
+"back"
+],
+[
+65.524,
+"and"
+],
+[
+65.651,
+"check."
+],
+[
+66.147,
+"But"
+],
+[
+66.185,
+"hold"
+],
+[
+66.269,
+"on."
+],
+[
+66.658,
+"The"
+],
+[
+66.696,
+"mosquito"
+],
+[
+66.81,
+"is"
+],
+[
+67.038,
+"back."
+],
+[
+67.43,
+"And"
+],
+[
+67.472,
+"it"
+],
+[
+67.527,
+"just"
+],
+[
+67.612,
+"landed"
+],
+[
+67.852,
+"on"
+],
+[
+68.052,
+"your"
+],
+[
+68.155,
+"screen."
+],
+[
+68.976,
+"Waffles,"
+],
+[
+69.224,
+"no!"
+]
+],
+"punch": [
+[
+1.116,
+4.5,
+"hook",
+"one"
+],
+[
+3.854,
+4.5,
+"break",
+"anything"
+],
+[
+8.249,
+5,
+"house",
+"house"
+],
+[
+9.733,
+3.5,
+"nico",
+"still"
+],
+[
+16.141,
+4.5,
+"mondays",
+"mondays"
+],
+[
+21.77,
+5,
+"anymore",
+"anymore"
+],
+[
+24.853,
+4,
+"shower",
+"shower"
+],
+[
+27.21,
+4,
+"rude",
+"rude"
+],
+[
+32.109,
+5.5,
+"footsteps",
+"footsteps"
+],
+[
+33.431,
+5,
+"giant",
+"monster"
+],
+[
+36.248,
+4,
+"space",
+"space"
+],
+[
+38.922,
+5,
+"too",
+"too"
+],
+[
+44.767,
+4.5,
+"mine",
+"mine"
+],
+[
+49.756,
+4.5,
+"swung",
+"swung"
+],
+[
+52.531,
+5.5,
+"bump",
+"bump"
+],
+[
+55.522,
+4,
+"sixty",
+"sorry"
+],
+[
+58.621,
+5.5,
+"glowing",
+"glowing"
+],
+[
+59.512,
+4,
+"never",
+"never"
+],
+[
+61.235,
+4.5,
+"what",
+"what"
+],
+[
+64.457,
+4,
+"first",
+"first"
+],
+[
+68.052,
+4,
+"screen",
+"your"
+],
+[
+69.224,
+5.5,
+"no",
+"no"
+]
+]
+}
