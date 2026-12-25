@@ -99,7 +99,7 @@ Phần vẽ nằm trong `toon.js`, `cast.js` chỉ giữ khung và tủ đồ:
 
 - `solid.js`: bản đồ lồi lõm cho mặt, vải, đá, gỗ, ngói; quần áo, giày, bàn tay, huy hiệu và chi tiết nhà dựng bằng khối thật; ánh sáng môi trường; ánh viền cho da và vải.
 - `post.js`: vẽ cảnh ở dải sáng rộng rồi thêm bóng tiếp xúc, hậu cảnh mờ, loé sáng, tia nắng và chỉnh màu.
-- Dựng chậm hơn bản 2: khoảng 1,5 đến 2,5 giây mỗi khung hình khi đo riêng một trình duyệt.
+- Dựng cả phim mất khoảng 30 phút với 4 trình duyệt. HyperFrames xoá biến môi trường khi mở Chrome, nên trên máy đám mây phải trỏ `PUPPETEER_EXECUTABLE_PATH` tới một script đặt lại `CHROMIUM_WEBGL_RENDERER=swiftshader-llvm-fast` rồi gọi `/usr/bin/google-chrome "$@"`. Thiếu bước này, tốc độ đo được chậm hơn gần 5 lần.
 
 ## Đăng bài
 
