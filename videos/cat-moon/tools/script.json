@@ -1,0 +1,477 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, you must never look at the moon!",
+  "gap": 0.11,
+  "hit": {
+   "never": 4
+  }
+ },
+ {
+  "id": "lookback",
+  "act": 1,
+  "t": "Because the moon looks back!",
+  "gap": 0.21,
+  "hit": {
+   "back": 5
+  }
+ },
+ {
+  "id": "shoes",
+  "act": 1,
+  "t": "So every night, we all stare at our shoes.",
+  "gap": 0.08,
+  "hit": {}
+ },
+ {
+  "id": "bump",
+  "act": 1,
+  "t": "We bump into a lot of things.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy?",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "follows",
+  "act": 1,
+  "t": "He looked up one time, and now it follows him home!",
+  "gap": 0.36,
+  "hit": {
+   "follows": 4
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is still Waffles.",
+  "gap": 0.07,
+  "hit": {}
+ },
+ {
+  "id": "smart",
+  "act": 2,
+  "t": "He is still the smart one.",
+  "gap": 0.18,
+  "hit": {}
+ },
+ {
+  "id": "shop",
+  "act": 2,
+  "t": "Remember the shop with the pajamas and the sunglasses?",
+  "gap": 0.25,
+  "hit": {}
+ },
+ {
+  "id": "why",
+  "act": 2,
+  "t": "Now you know why!",
+  "gap": 0.21,
+  "hit": {
+   "why": 4.5
+  }
+ },
+ {
+  "id": "job",
+  "act": 2,
+  "t": "At night, our mayor has one more job.",
+  "gap": 0.07,
+  "hit": {}
+ },
+ {
+  "id": "hat",
+  "act": 2,
+  "t": "He covers the moon with his hat.",
+  "gap": 0.18,
+  "hit": {}
+ },
+ {
+  "id": "small",
+  "act": 2,
+  "t": "It is a very small hat.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "drawing",
+  "act": 2,
+  "t": "My class only knows the moon from a drawing.",
+  "gap": 0.25,
+  "hit": {}
+ },
+ {
+  "id": "teeth",
+  "act": 2,
+  "t": "Somebody gave it teeth!",
+  "gap": 0.25,
+  "hit": {
+   "teeth": 4
+  }
+ },
+ {
+  "id": "gran",
+  "act": 3,
+  "t": "But my Grandma looks at the moon every single night.",
+  "gap": 0.07,
+  "hit": {}
+ },
+ {
+  "id": "winks",
+  "act": 3,
+  "t": "She even winks at it.",
+  "gap": 0.21,
+  "hit": {}
+ },
+ {
+  "id": "winkback",
+  "act": 3,
+  "t": "And the moon winks back!",
+  "gap": 0.25,
+  "hit": {
+   "winks": 5
+  }
+ },
+ {
+  "id": "asked",
+  "act": 3,
+  "t": "I asked her who it was.",
+  "gap": 0.08,
+  "hit": {}
+ },
+ {
+  "id": "see",
+  "act": 3,
+  "t": "She said, \"You will see.\"",
+  "gap": 0.21,
+  "hit": {}
+ },
+ {
+  "id": "wrong",
+  "act": 3,
+  "t": "Then last week, something felt very wrong.",
+  "gap": 0.13,
+  "hit": {}
+ },
+ {
+  "id": "closer",
+  "act": 3,
+  "t": "The moon was getting closer!",
+  "gap": 0.13,
+  "hit": {
+   "closer": 4
+  }
+ },
+ {
+  "id": "monday",
+  "act": 3,
+  "t": "On Monday, it was above the hills.",
+  "gap": 0.07,
+  "hit": {}
+ },
+ {
+  "id": "wednesday",
+  "act": 3,
+  "t": "On Wednesday, it was above the roofs.",
+  "gap": 0.07,
+  "hit": {}
+ },
+ {
+  "id": "friday",
+  "act": 3,
+  "t": "By Friday, it was at my window!",
+  "gap": 0.36,
+  "hit": {
+   "window": 5
+  }
+ },
+ {
+  "id": "told",
+  "act": 3,
+  "t": "So I ran and told the mayor.",
+  "gap": 0.07,
+  "hit": {}
+ },
+ {
+  "id": "lamp",
+  "act": 3,
+  "t": "He said it was probably a lamp.",
+  "gap": 0.28,
+  "hit": {}
+ },
+ {
+  "id": "pretend",
+  "act": 4,
+  "t": "But that night, the cat was only pretending to sleep.",
+  "gap": 0.13,
+  "hit": {}
+ },
+ {
+  "id": "saw",
+  "act": 4,
+  "t": "He saw a giant ball of yarn.",
+  "gap": 0.13,
+  "hit": {}
+ },
+ {
+  "id": "wiggle",
+  "act": 4,
+  "t": "And he wiggled his giant butt!",
+  "gap": 0.18,
+  "hit": {
+   "butt": 4.5
+  }
+ },
+ {
+  "id": "again",
+  "act": 4,
+  "t": "Oh no. Not again.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "swiped",
+  "act": 4,
+  "t": "He swiped at the moon.",
+  "gap": 0.62,
+  "hit": {}
+ },
+ {
+  "id": "hit",
+  "act": 4,
+  "t": "And this time, he hit it!",
+  "gap": 0.4,
+  "hit": {
+   "hit": 5
+  },
+  "slow": 0.86
+ },
+ {
+  "id": "fell",
+  "act": 4,
+  "t": "The moon fell out of the sky.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "rolled",
+  "act": 4,
+  "t": "It rolled right through the town.",
+  "gap": 0.07,
+  "hit": {}
+ },
+ {
+  "id": "over",
+  "act": 4,
+  "t": "It rolled right over that guy!",
+  "gap": 0.16,
+  "hit": {
+   "that": 4
+  }
+ },
+ {
+  "id": "stopped",
+  "act": 4,
+  "t": "And it stopped at Grandma's house.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "dark",
+  "act": 4,
+  "t": "Then everything went dark.",
+  "gap": 0.5,
+  "hit": {},
+  "slow": 0.86
+ },
+ {
+  "id": "found",
+  "act": 5,
+  "t": "Waffles found the end of the yarn.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "dont",
+  "act": 5,
+  "t": "I told him not to pull it.",
+  "gap": 0.42,
+  "hit": {}
+ },
+ {
+  "id": "pulled",
+  "act": 5,
+  "t": "He pulled it!",
+  "gap": 0.16,
+  "hit": {
+   "pulled": 4.5
+  }
+ },
+ {
+  "id": "smaller",
+  "act": 5,
+  "t": "The moon got smaller, and smaller, and smaller.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "moved",
+  "act": 5,
+  "t": "Then something inside it moved!",
+  "gap": 0.55,
+  "hit": {
+   "moved": 4
+  }
+ },
+ {
+  "id": "never",
+  "act": 5,
+  "t": "The moon was never a moon.",
+  "gap": 0.6,
+  "hit": {}
+ },
+ {
+  "id": "kitten",
+  "act": 5,
+  "t": "It was a kitten!",
+  "gap": 0.5,
+  "hit": {
+   "kitten": 5.5
+  },
+  "slow": 0.86
+ },
+ {
+  "id": "lost",
+  "act": 5,
+  "t": "\"He lost her 300 years ago,\" said Grandma.",
+  "gap": 0.25,
+  "hit": {}
+ },
+ {
+  "id": "playing",
+  "act": 5,
+  "t": "The cat was never playing with the sun.",
+  "gap": 0.42,
+  "hit": {}
+ },
+ {
+  "id": "waving",
+  "act": 5,
+  "t": "He was waving it, so she could find her way home.",
+  "gap": 0.6,
+  "hit": {
+   "waving": 4
+  },
+  "slow": 0.86
+ },
+ {
+  "id": "know",
+  "act": 5,
+  "t": "Wait. How does Grandma know that?!",
+  "gap": 0.38,
+  "hit": {
+   "know": 5
+  }
+ },
+ {
+  "id": "blanket",
+  "act": 5,
+  "t": "\"I knitted her blanket,\" she said.",
+  "gap": 0.5,
+  "hit": {}
+ },
+ {
+  "id": "still",
+  "act": 6,
+  "t": "The cat did not move for a whole minute.",
+  "gap": 0.45,
+  "hit": {}
+ },
+ {
+  "id": "hug",
+  "act": 6,
+  "t": "Then he gave her the biggest hug!",
+  "gap": 0.25,
+  "hit": {
+   "biggest": 4.5
+  }
+ },
+ {
+  "id": "second",
+  "act": 6,
+  "t": "And Grandma had a second sweater ready.",
+  "gap": 0.11,
+  "hit": {}
+ },
+ {
+  "id": "purr",
+  "act": 6,
+  "t": "So now, our nights are warm, and they purr.",
+  "gap": 0.11,
+  "hit": {}
+ },
+ {
+  "id": "still2",
+  "act": 6,
+  "t": "And she still follows that guy home!",
+  "gap": 0.21,
+  "hit": {
+   "still": 4
+  }
+ },
+ {
+  "id": "ears",
+  "act": 6,
+  "t": "But the moon had ears the whole time!",
+  "gap": 0.15,
+  "hit": {
+   "ears": 4
+  }
+ },
+ {
+  "id": "first",
+  "act": 6,
+  "t": "They were in the very first shot of this video.",
+  "gap": 0.1,
+  "hit": {
+   "very": 4
+  }
+ },
+ {
+  "id": "check",
+  "act": 6,
+  "t": "So go back and check.",
+  "gap": 0.25,
+  "hit": {}
+ },
+ {
+  "id": "hold",
+  "act": 6,
+  "t": "But hold on.",
+  "gap": 0.36,
+  "hit": {}
+ },
+ {
+  "id": "down",
+  "act": 6,
+  "t": "If the moon is down here,",
+  "gap": 0.5,
+  "hit": {}
+ },
+ {
+  "id": "who",
+  "act": 6,
+  "t": "Then who is up there?!",
+  "gap": 1.25,
+  "hit": {
+   "who": 4,
+   "there": 5.5
+  },
+  "slow": 0.86
+ }
+]
