@@ -17,3 +17,10 @@ Bài học khi dựng hình:
 - Vật liệu phát sáng vàng cần `toneMapped: false`, nếu không sẽ ngả hồng.
 - Manh mối phải có mặt ở khung hình 0 nhưng bị vật khác lấn át (quầng sáng che vân len).
 - Câu quá ngắn dễ bị TTS nuốt chữ: nghe lại bằng whisper, câu nào sai thì viết lại.
+
+## Speko (preferred over Kokoro when its connector is available)
+
+- Voice: `Alex`, provider `inworld:inworld-tts-2` (young, expressive, centroid about 2,170 Hz). Keep it for every episode.
+- Call `audio.synthesize` once per act with a blank line between sentences and a mood in `instructions`, then cut and time the lines with `videos/cat-sun-v2/tools/voice_speko.py`.
+- Write numbers as words ("three hundred"). A two-minute script costs about $0.05.
+- ElevenLabs voices on Speko unlock only after the account's first top-up.

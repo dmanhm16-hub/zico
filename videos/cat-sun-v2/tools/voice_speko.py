@@ -1,0 +1,61 @@
+"""Speko takes (assets/audio/speko/act1..6.flac) -> vo.wav + words.json + words.js.
+Voice: Speko, provider inworld, model inworld-tts-2, voice "Alex", one take per act.
+usage: voice_speko.py <project dir> [gap scale]"""
+import subprocess, sys, json, re, difflib
+import numpy as np, soundfile as sf
+from faster_whisper import WhisperModel
+from scipy.signal import resample_poly
+P = sys.argv[1]; GS = float(sys.argv[2]) if len(sys.argv) > 2 else 1.; SR = 24000
+TEMPO = [1.05, 1.08, 1.09, 1.1, 1.08, 1.08]                       # pitch kept (rubberband)
+ACTS = ['hook', 'nico', 'gran', 'ready', 'pointed', 'town']
+L = json.load(open(f'{P}/tools/script.json')); ids = [l['id'] for l in L]
+cut = [ids.index(a) for a in ACTS] + [len(L)]
+wm = WhisperModel('base.en', device='cpu', compute_type='int8', cpu_threads=4)
+norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
+out, t, words, segs = [np.zeros(int(.12 * SR))], .12, [], []
+for a in range(6):
+    x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{P}/assets/audio/speko/act{a + 1}.flac', '-af', f'rubberband=tempo={TEMPO[a]}:pitchq=quality:formant=preserved', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).astype(float)
+    x = x * (.085 / np.sqrt((x[np.abs(x) > .01] ** 2).mean()))
+    env = np.convolve(np.abs(x), np.ones(480) / 480, 'same')
+    hw = []
+    for s in wm.transcribe(resample_poly(x, 2, 3).astype(np.float32), word_timestamps=True, beam_size=5)[0]:
+        for w in s.words:
+            if norm(w.word) == 'hundred' and hw and hw[-1][0] == 'three': hw[-1] = ['300', hw[-1][1], w.end]
+            elif norm(w.word): hw.append([norm(w.word), w.start, w.end])
+    lines = L[cut[a]:cut[a + 1]]; sw = [(i, norm(w)) for i, l in enumerate(lines) for w in l['t'].split()]
+    st = [None] * len(sw); en = [None] * len(sw)
+    for i, j, n in difflib.SequenceMatcher(a=[w for _, w in sw], b=[h[0] for h in hw], autojunk=False).get_matching_blocks():
+        for q in range(n): st[i + q], en[i + q] = hw[j + q][1:]
+    miss = [sw[i][1] for i in range(len(sw)) if st[i] is None]; print(f'act{a + 1}', f'{len(x) / SR:.1f}s', 'heard differently:', miss, '|', [h[0] for h in hw if h[0] not in {w for _, w in sw}])
+    # sentence breaks = the longest quiet stretches, one per line change, checked against the word times
+    q = env < .006; e = np.flatnonzero(np.diff(np.r_[0, q.astype(int), 0])); runs = [(s / SR, z / SR) for s, z in zip(e[::2], e[1::2]) if (z - s) > .1 * SR]
+    b = [0.]
+    for i in range(1, len(lines)):
+        k = next(n for n, w in enumerate(sw) if w[0] == i); lo = next((en[n] for n in range(k - 1, -1, -1) if en[n]), 0) - .45; hi = next(st[n] for n in range(k, len(sw)) if st[n] is not None) + .45
+        c = [(z - s, (s + z) / 2) for s, z in runs if z > lo and s < hi and (s + z) / 2 > b[-1]]; assert c, (lines[i]['t'], lo, hi); b.append(max(c)[1])
+    b.append(len(x) / SR)
+    for i, l in enumerate(lines):
+        y = x[int(b[i] * SR):int(b[i + 1] * SR)]; on = np.flatnonzero(env[int(b[i] * SR):int(b[i + 1] * SR)] > .008); o0 = max(0, on[0] - 300); y = y[o0:min(len(y), on[-1] + 1400)].copy()
+        y[:120] *= np.linspace(0, 1, 120); y[-480:] *= np.linspace(1, 0, 480); d = len(y) / SR; off = b[i] + o0 / SR
+        idx = [n for n, w in enumerate(sw) if w[0] == i]; tx = l['t'].split(); s = [None if st[n] is None else min(max(st[n] - off, 0), d - .05) for n in idx]; s[0] = 0.
+        ev = np.convolve(np.abs(y), np.ones(480) / 480, 'same') < .006; ed = np.flatnonzero(np.diff(np.r_[0, ev.astype(int), 0]))   # trim long comma pauses to .2 s
+        for z0, z1 in list(zip(ed[::2], ed[1::2]))[::-1]:
+            ex = (z1 - z0) - int(.2 * SR)
+            if ex > 0 and z0 > .1 * SR and z1 < len(y) - .1 * SR:
+                m = z0 + int(.1 * SR); y = np.r_[y[:m], y[m + ex:]]; s = [None if v is None else (v - ex / SR if v * SR >= m + ex else min(v, m / SR)) for v in s]
+        d = len(y) / SR
+        ln = [max(2, len(norm(w))) for w in tx]; k = 0
+        while k < len(s):
+            if s[k] is None:
+                j = k
+                while j < len(s) and s[j] is None: j += 1
+                t0, t1 = s[k - 1], (s[j] if j < len(s) else d); tot = sum(ln[k - 1:j]); acc = 0
+                for g in range(k, j): acc += ln[g - 1]; s[g] = t0 + (t1 - t0) * acc / tot
+                k = j
+            else: k += 1
+        for g in range(1, len(s)): s[g] = max(s[g], s[g - 1] + .06)
+        words += [[round(t + v, 3), w.strip('"')] for v, w in zip(s, tx)]
+        segs.append(dict(id=l['id'], s=round(t, 3), e=round(t + d, 3), text=l['t'])); gap = l['gap'] * (GS if l['gap'] < .7 else .9); out += [y, np.zeros(int(gap * SR))]; t += d + gap
+v = np.concatenate(out); D = dict(duration=round(len(v) / SR, 3), segs=segs, words=words); sf.write(f'{P}/assets/audio/vo.wav', v, SR)
+json.dump(D, open(f'{P}/assets/audio/words.json', 'w'), indent=0); open(f'{P}/words.js', 'w').write('// generated by tools/voice_speko.py\nexport default ' + json.dumps(D) + ';\n')
+print('dur', D['duration'], 'wpm', round(len(words) / D['duration'] * 60)); print(' '.join(f"{s['id']}:{s['e'] - s['s']:.2f}" for s in segs))
