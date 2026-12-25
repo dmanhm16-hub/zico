@@ -1,6 +1,6 @@
 // Stone for "Everyone Gets One Punch": faceted boulders, the rock monster's body, and the mountains.
 import * as THREE from './assets/vendor/three.module.js';
-import { mat, glow, mesh, rb, cyl, sph, box, grp, rng, clamp01 } from './world.js';
+import { mat, glow, mesh, rb, cyl, sph, box, grp, rng, clamp01, FACES, faceTex } from './world.js';
 
 const PI = Math.PI, C = h => new THREE.Color(h), hash = (x, y, z, s) => { const v = Math.sin(x * 127.1 + y * 311.7 + z * 74.7 + s * 53.3) * 43758.5453; return v - Math.floor(v); };
 export const STONE = [0xa3968c, 0x92867f, 0xb3a698, 0x857a78], MOSS = [0x6cc644, 0x55ad38, 0x84d65a];
@@ -62,7 +62,7 @@ export function petrify(P, W) {
   H.add(put(rock(1.36, .46, 1.3, 95, { c: MOSS, n: 4, j: .2 }), 0, .56, -.06)); for (const [x, y, z, s, r] of [[-.42, .84, .1, .4, .3], [-.08, .92, -.1, .5, 0], [.3, .84, .08, .36, -.3]]) H.add(put(rock(s * .8, s * 1.5, s * .8, 97 + Math.round(x * 10), { n: 2, moss: .4 }), x, y, z, 0, 0, r));
   for (const [x, z, l] of [[-.52, .5, .24], [-.3, .58, .34], [.12, .62, .2], [.44, .52, .3]]) H.add(put(rock(.16, l, .1, 101 + Math.round(x * 20), { c: MOSS, n: 2 }), x, .42 - l * .2, z));
   const nest = grp(-.42, 1.14, .1); nest.add(mesh(new THREE.TorusGeometry(.17, .07, 8, 16), mat(0x9b6b3d), 0, 0, 0)); nest.children[0].rotation.x = PI / 2; nest.add(mesh(sph(.13, 12, 10), mat(0xffd43b), 0, .1, 0)); nest.add(mesh(sph(.09, 12, 10), mat(0xffd43b), 0, .25, .04)); const bk = mesh(new THREE.ConeGeometry(.035, .1, 6), mat(0xff922b), 0, .24, .15); bk.rotation.x = PI / 2; nest.add(bk); for (const s of [-1, 1]) nest.add(mesh(sph(.016, 6, 6), mat(0x111111), s * .04, .28, .115, false)); H.add(nest); P.nest = nest;
-  P.tint(0x8f8279); P.brows = []; for (const s of [-1, 1]) { const e = put(rock(.46, .17, .24, 110 + s, { n: 2, c: [0x6f6563, 0x7b706c] }), s * .27, .3, .6, 0, s * .35, 0); H.add(e); P.brows.push([e, s]); }
+  P.neck.scale.setScalar(1); P.set = FACES; P.lids = { deadpan: faceTex('deadpan', '#8f8279'), smug: faceTex('smug', '#8f8279') }; P.brows = []; for (const s of [-1, 1]) { const e = put(rock(.46, .17, .24, 110 + s, { n: 2, c: [0x6f6563, 0x7b706c] }), s * .27, .3, .6, 0, s * .35, 0); H.add(e); P.brows.push([e, s]); }
 }
 
 // ---------- mountains ----------

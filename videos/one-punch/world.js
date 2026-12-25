@@ -2,6 +2,8 @@
 import * as THREE from './assets/vendor/three.module.js';
 import { createStarShirtTexture, createFrogMascot } from './world-3d.js'; // skill template kit
 import { RoundedBoxGeometry } from './assets/vendor/RoundedBoxGeometry.js';
+import { dressCast, person } from './cast.js';
+export { person };
 
 export const clamp01 = v => Math.max(0, Math.min(1, v));
 export const lerp = (a, b, t) => a + (b - a) * t;
@@ -89,44 +91,6 @@ export function sign(lines, { w = 4, h = 2.4, bg = '#9a6235', fg = '#fff6dc', ed
 }
 
 // ---------- cast ----------
-const headGeo = (() => { const p = [[0, -.55], [.44, -.55], [.55, -.52], [.61, -.44], [.63, -.3], [.63, .3], [.61, .44], [.55, .52], [.44, .55], [0, .55]].map(a => new THREE.Vector2(...a)); return new THREE.LatheGeometry(p, 32); })();
-const decalGeo = new THREE.CylinderGeometry(.642, .642, 1.12, 24, 1, true, -.92, 1.84);
-export function person({ skin = 0xf5cfa8, shirt = 0x4dabf7, sleeve, pants = 0x2b3a67, shoe = 0xf4f4f4, hair = 'swoop', hairColor = 0x23263a, dress = false, glasses = false, emblem = null, beard = null, hat = null, sash = false, pj = null, scale = .55 } = {}) {
-  const root = grp(), body = grp(); root.add(body); root.scale.setScalar(scale);
-  const sk = mat(skin, { roughness: .42 }), pt = pj && canvasTex(128, 128, g => { g.fillStyle = pj; g.fillRect(0, 0, 128, 128); g.fillStyle = '#fff'; for (let i = 0; i < 4; i++) g.fillRect(i * 32, 0, 12, 128); }), sh = pj ? mat(0xffffff, { map: pt }) : mat(shirt), sl = pj ? sh : mat(sleeve ?? shirt), pa = pj ? sh : mat(pants), so = mat(shoe), hm = mat(hairColor, { roughness: .45 });
-  const torso = mesh(rb(1.5, 1.5, .8, .1), sh, 0, 2.25, 0); body.add(torso);
-  if (emblem) { const cg = new THREE.CircleGeometry(.44, 40), uv = cg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, .5 + (uv.getX(i) - .5) * .56, .492 + (uv.getY(i) - .5) * .56); body.add(mesh(cg, mat(0xffffff, { map: emblem }), 0, 2.3, .408, false)); }
-  if (dress) { const d = mesh(cyl(.82, 1.12, 1.5, 24), sh, 0, 1.15, 0); d.scale.z = .72; body.add(d); body._dress = d; }
-  const neck = grp(0, 3.0, 0), head = mesh(headGeo, sk, 0, .56, 0); neck.add(head); body.add(neck);
-  const fm = new THREE.MeshBasicMaterial({ map: FACES.smile, transparent: true, depthWrite: false, toneMapped: false });
-  const face = new THREE.Mesh(decalGeo, fm); face.position.y = .54; neck.add(face);
-  const H = grp(0, .56, 0); neck.add(H);
-  const cap = (r = .7, a = .5, y = .12) => H.add(mesh(new THREE.SphereGeometry(r, 24, 12, 0, 6.3, 0, Math.PI * a), hm, 0, y, -.03));
-  if (hair === 'swoop') { cap(.76, .5, .17); const tuft = (x, y, z, sx, sy, sz, rx, ry, rz) => { const m = mesh(sph(1, 16, 12), hm, x, y, z); m.scale.set(sx, sy, sz); m.rotation.set(rx, ry, rz); H.add(m); };
-    for (const [x, y, rz, k] of [[-.5, .55, .6, .9], [-.22, .61, .45, 1], [.1, .63, .3, 1], [.4, .6, -.1, .95], [.6, .5, -.35, .8]]) tuft(x, y, .5 - Math.abs(x) * .32, .17 * k, .3 * k, .16, -.25, x * .8, rz);
-for (const [x, y, z, rx, rz, l, r] of [[-.46, .74, .16, .35, .85, .62, .25], [-.2, .92, .2, .45, .35, .7, .27], [.12, .95, .18, .4, -.15, .72, .27], [.42, .8, .14, .3, -.75, .62, .25], [-.62, .5, -.08, -.1, 1.25, .5, .22], [.62, .52, -.08, -.1, -1.25, .5, .22], [-.2, .84, -.3, -.8, .3, .6, .27], [.24, .82, -.3, -.8, -.3, .6, .27]]) { const c = mesh(new THREE.ConeGeometry(r, l, 12), hm, x, y, z); c.rotation.set(rx, 0, rz); H.add(c); } }
-  if (hair === 'bun') { cap(.76, .5, .1); H.add(mesh(sph(.36), hm, 0, .92, -.12)); for (const s of [-1, 1]) H.add(mesh(sph(.22), hm, s * .58, .18, .14)); }
-  if (hair === 'bowl') { cap(.77, .53, .08); H.add(mesh(rb(1.12, .24, .2, .08), hm, 0, .34, .54)); }
-  if (hair === 'pigtails') { cap(.76, .5, .1); for (const s of [-1, 1]) { H.add(mesh(sph(.29), hm, s * .82, .22, -.08)); H.add(mesh(sph(.12), mat(0xff5fa2), s * .66, .3, -.04)); } }
-  if (hair === 'bald') for (const s of [-1, 1]) H.add(mesh(rb(.16, .34, .5, .07), hm, s * .62, -.02, -.12));
-  if (hair === 'long') { cap(.76, .52, .1); H.add(mesh(rb(1.3, 1.2, .4, .16), hm, 0, -.3, -.46)); }
-  if (hat === 'top') { H.add(mesh(cyl(.92, .92, .1, 28), mat(0x23232b), 0, .52, 0)); H.add(mesh(cyl(.6, .62, .85, 28), mat(0x23232b), 0, .98, 0)); H.add(mesh(cyl(.635, .635, .18, 28), mat(0xd92f3a), 0, .66, 0)); }
-  if (hat === 'beanie') { H.add(mesh(new THREE.SphereGeometry(.73, 24, 12, 0, 6.3, 0, 1.6), mat(0x3b82f6), 0, .16, 0)); H.add(mesh(sph(.2), mat(0xffffff), 0, .95, 0)); }
-  if (glasses) { const gm = mat(0x3a2b55); for (const s of [-1, 1]) { const r = mesh(new THREE.TorusGeometry(.215, .032, 8, 24), gm, s * .235, .06, .645); r.rotation.y = s * .32; H.add(r); } H.add(mesh(box(.14, .035, .035), gm, 0, .07, .7)); }
-  if (beard) { const bm = mat(beard, { roughness: .7 }), B = grp(0, -.34, .52); B.name = 'beard'; H.add(B); const c = mesh(new THREE.ConeGeometry(.5, 2.0, 12), bm, 0, -.92, .1); c.rotation.x = Math.PI; c.scale.z = .5; B.add(c); for (const s of [-1, 1]) { const m = mesh(sph(.2), bm, s * .2, .13, .1); m.scale.set(1.3, .6, .6); m.rotation.z = -s * .3; B.add(m); } }
-  if (hair === 'bald' && !beard) for (const s of [-1, 1]) { const m = mesh(sph(.16), hm, s * .15, -.1, .66); m.scale.set(1.3, .55, .5); m.rotation.z = -s * .35; H.add(m); }
-  const shades = grp(0, .08, 0); shades.visible = false; H.add(shades); { const k = mat(0x111118, { roughness: .1 }); for (const s of [-1, 1]) { const l = mesh(rb(.42, .28, .1, .06), k, s * .25, 0, .66, false); l.rotation.y = s * .3; shades.add(l); } shades.add(mesh(box(.2, .06, .06), k, 0, .06, .7, false)); }
-  const ncap = grp(0, .35, 0); ncap.visible = false; H.add(ncap); { const m = mat(0x5b8def), w = mat(0xffffff); ncap.add(mesh(cyl(.72, .74, .22, 24), w, 0, 0, 0)); const c = mesh(new THREE.ConeGeometry(.68, 1.15, 20), m, .12, .6, 0); c.rotation.z = -.22; ncap.add(c); ncap.add(mesh(sph(.17), w, .38, 1.15, 0)); }
-  if (sash) { const m = mesh(rb(.3, 1.95, .05, .02), mat(0xe03131), 0, 2.25, .41); m.rotation.z = .72; body.add(m); body.add(mesh(sph(.12), mat(0xffd43b, { metalness: .6 }), .42, 1.78, .45)); }
-  const arm = s => { const p = grp(s * 1.1, 2.86, 0); p.add(mesh(rb(.66, 1.0, .7, .1), sl, 0, -.34, 0)); p.add(mesh(rb(.6, .66, .64, .12), sk, 0, -1.04, 0)); body.add(p); return p; };
-  const leg = s => { const p = grp(s * .38, 1.5, 0); p.add(mesh(rb(.7, 1.3, .74, .08), pa, 0, -.64, 0)); p.add(mesh(rb(.74, .3, .96, .1), so, 0, -1.35, .09)); body.add(p); return p; };
-  const P = { root, body, neck, H, shades, ncap, armL: arm(-1), armR: arm(1), legL: leg(-1), legR: leg(1), lids: null, tint(c) { const h = '#' + c.toString(16).padStart(6, '0'); P.lids = { deadpan: faceTex('deadpan', h), smug: faceTex('smug', h) }; }, face(n) { fm.map = P.lids[n] || FACES[n]; } }; P.tint(skin);   // eyelids take the skin colour
-  P.reset = () => { root.visible = true; shades.visible = ncap.visible = false; body.position.set(0, 0, 0); body.rotation.set(0, 0, 0); body.scale.set(1, 1, 1); neck.rotation.set(0, 0, 0); neck.position.set(0, 3, 0); for (const k of ['armL', 'armR', 'legL', 'legR']) P[k].rotation.set(0, 0, 0); P.armL.rotation.z = -.06; P.armR.rotation.z = .06; root.rotation.set(0, 0, 0); };
-  P.at = (x, y, z, ry = 0) => { root.position.set(x, y, z); root.rotation.set(0, ry, 0); return P; };
-  P.run = (ph, k = 1) => { const s = Math.sin(ph); P.legL.rotation.x = s * .95 * k; P.legR.rotation.x = -s * .95 * k; P.armL.rotation.x = -s * 1.1 * k; P.armR.rotation.x = s * 1.1 * k; body.position.y = Math.abs(Math.cos(ph)) * .22 * k; body.rotation.x = .16 * k; };
-  P.sit = () => { P.legL.rotation.x = P.legR.rotation.x = -1.5; };
-  return P;
-}
 
 export function frog() {
   const g = grp(), b = grp(); g.add(b); const f = createFrogMascot(THREE, { crown: true }); f.scale.setScalar(1.25); b.add(f); const G = mat(0x39c94a, { roughness: .28 }), Dk = mat(0x14532d);
@@ -288,14 +252,7 @@ export function buildWorld(scene, addProps) {
   // cast
   const starDecal = (() => { const t = createStarShirtTexture(THREE, { bg: '#1e90ff' }); return t; })();
   const emblem = canvasTex(256, 256, g => { g.fillStyle = '#fff'; g.beginPath(); for (const [x, y, r] of [[84, 150, 40], [128, 118, 54], [176, 146, 42]]) { g.moveTo(x + r, y); g.arc(x, y, r, 0, 7); } g.fill(); g.fillRect(84, 140, 92, 50); });
-  W.nico = person({ shirt: 0x1e90ff, pants: 0x243b6b, shoe: 0xd92626, hairColor: 0x7a4524, emblem: starDecal });
-  W.guy = person({ skin: 0xf0bd8e, shirt: 0x38b2ac, pants: 0x8a6d4b, hair: 'bald', hairColor: 0x6b3f22 });
-  W.gran = person({ skin: 0xf7d3b5, shirt: 0x9b5de5, sleeve: 0xc39bff, dress: true, hair: 'bun', hairColor: 0xe9ebf2, glasses: true, pants: 0xf7d3b5, shoe: 0xd6336c });
-  W.teacher = person({ shirt: 0x2f9e44, pants: 0x444a5a, hair: 'long', hairColor: 0x7b3f1d, glasses: true, skin: 0xc98d5f });
-  W.kids = [person({ shirt: 0xffd43b, hair: 'bowl', hairColor: 0x3b2417, beard: 0xf4f4f4, scale: .42 }), person({ shirt: 0xff6fb1, hair: 'pigtails', hairColor: 0xd9862b, beard: 0xf4f4f4, skin: 0xffdcc0, scale: .42 }), person({ shirt: 0x4dabf7, hair: 'swoop', hairColor: 0x111111, beard: 0xf4f4f4, skin: 0x9b643c, scale: .42 })];
-  W.mayor = person({ shirt: 0x30343f, pants: 0x30343f, hair: 'bald', hairColor: 0xffffff, hat: 'top', sash: true });
-  W.pj = [person({ pj: '#4dabf7', hair: 'bowl', hairColor: 0x3b2417, skin: 0xe0ac7e }), person({ pj: '#ff6b9d', hair: 'long', hairColor: 0xb5651d })];
-  W.lady = person({ shirt: 0xff922b, pants: 0x1c7ed6, hair: 'long', hairColor: 0x2b1a12, skin: 0x8d5a3b });
+  dressCast(W, starDecal);
   W.duck = frog(); W.duck.root.scale.setScalar(.8); W.cat = giantCat();
   for (const [x, y, z, w, h, d, r] of [[-1.9, .3, 1.6, 2.2, .5, 1.6, .2], [-2.3, .72, 1.2, 1.8, .45, 1.4, -.2], [-2.0, 1.1, 1.3, 1.4, .4, 1.1, .15], [-1.0, .22, 2.0, 1.3, .3, 1, .5]]) { const m = mesh(rb(w, h, d, .2, 4), W.lapM, x, y, z); m.rotation.y = r; W.pile.add(m); }
   W.tear = mesh(sph(.55, 16, 12), new THREE.MeshStandardMaterial({ color: 0x8fd3ff, emissive: 0x4aa8ff, emissiveIntensity: .5, roughness: .05 }), 0, 0, 0); scene.add(W.tear);

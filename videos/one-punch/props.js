@@ -18,12 +18,12 @@ export function addProps(W, scene) {
   const add = o => { scene.add(o); return o; }, extra = W.extra = [];
   const own = o => { extra.push(o); return add(o); };
   // ---------- glowing fists, bandages, mitt, pan ----------
-  const fistOn = (P, side, s = 1.02) => {
+  const fistOn = (P, side, s = .96) => {
     const m = new THREE.MeshStandardMaterial({ color: 0xffb300, emissive: 0xff8c00, emissiveIntensity: .5, roughness: .4 }), g = fistMesh(m, mat(0xc96a00), s), h = grp(0, -1.04, 0); h.add(g);
     const halo = W.sprite(0xffb52e, 3.2, .8); h.add(halo); const st = grp(); h.add(st); for (let i = 0; i < 7; i++) st.add(new THREE.Mesh(new THREE.OctahedronGeometry(.075), flat(0xfff3b0)));
     (side > 0 ? P.armR : P.armL).add(h);
     const F = { root: h, m, halo, on(t, k = 1) { h.visible = true; m.emissiveIntensity = (.42 + Math.sin(t * 6) * .08) * Math.min(1.3, k); halo.scale.setScalar(3.1 + Math.sin(t * 6) * .35); halo.material.opacity = .75 * Math.min(1, k); st.children.forEach((o, i) => { const u = (t * .7 + i / 7) % 1, a = i * 2.4 + t; o.position.set(Math.cos(a) * (.55 + u * .35), .2 - u * 1.1 + .3, Math.sin(a) * (.55 + u * .35)); o.scale.setScalar(Math.sin(u * PI) * 1.2); o.rotation.set(t * 3 + i, t * 2, 0); }); } }; h.visible = false; return F; };
-  const bandage = (P, side) => { const g = grp(0, -1.04, 0), w = mat(0xfff7ea, { roughness: .9 }), d = mat(0xd9cdb8, { roughness: .9 }); g.add(mesh(rb(.7, .72, .74, .16, 4), w)); for (let i = 0; i < 4; i++) { const r = mesh(rb(.73, .05, .77, .02, 1), d, 0, .24 - i * .16, 0, false); r.rotation.z = (i % 2 ? .13 : -.1); g.add(r); } const x = mat(0xe03131); g.add(mesh(rb(.3, .09, .03, .01, 1), x, 0, 0, .385, false)); g.add(mesh(rb(.09, .3, .03, .01, 1), x, 0, 0, .385, false)); (side > 0 ? P.armR : P.armL).add(g); g.visible = false; return g; };
+  const bandage = (P, side) => { const g = grp(0, -1.08, 0), w = mat(0xfff7ea, { roughness: .9 }), d = mat(0xd9cdb8, { roughness: .9 }); g.scale.setScalar(1.13); g.add(mesh(rb(.7, .72, .74, .16, 4), w)); for (let i = 0; i < 4; i++) { const r = mesh(rb(.73, .05, .77, .02, 1), d, 0, .24 - i * .16, 0, false); r.rotation.z = (i % 2 ? .13 : -.1); g.add(r); } const x = mat(0xe03131); g.add(mesh(rb(.3, .09, .03, .01, 1), x, 0, 0, .385, false)); g.add(mesh(rb(.09, .3, .03, .01, 1), x, 0, 0, .385, false)); (side > 0 ? P.armR : P.armL).add(g); g.visible = false; return g; };
   for (const k of ['nico', 'guy', 'teacher', 'mayor', 'lady', 'gran']) W[k].fist = fistOn(W[k], 1);
   W.pj.forEach(p => { p.fist = fistOn(p, 1); }); for (const p of [W.guy, W.teacher, W.mayor, W.lady, ...W.pj, ...W.kids]) p.band = bandage(p, 1);
   { // Waffles' own little fist and his angry eyebrows

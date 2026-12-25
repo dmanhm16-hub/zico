@@ -96,4 +96,31 @@ python tools/mix.py . <bed.wav> assets/audio/mix.wav
 npx hyperframes render . -o renders/one-punch.mp4 --fps 30
 ```
 
-`rocks.js` dựng quái vật đá, tảng đá và các ngọn núi. `props.js` là đạo cụ và bối cảnh, `film.js` là danh sách 57 cảnh.
+`cast.js` dựng dàn nhân vật, `rocks.js` dựng quái vật đá, tảng đá và các ngọn núi. `props.js` là đạo cụ và bối cảnh, `film.js` là danh sách 57 cảnh.
+
+## Nhân vật (`cast.js`)
+
+Tỉ lệ là trung bình đo từ ảnh tĩnh của kênh mẫu (23 nhân vật, tính theo bề ngang thân):
+
+| Phần | Mẫu | Trong phim |
+|---|---|---|
+| Đầu rộng | 0,58 | 0,58 |
+| Thân cao | 1,00 | 1,00 |
+| Tay dày | 0,50 | 0,49 |
+| Chân dày | 0,50 | 0,49 |
+
+- Tay chân là khối liền, không có khuỷu và gối; thân không có nét viền.
+- Mắt là hai hình bầu dục đen đặc. Nét miệng dày khoảng 4,5% bề ngang đầu.
+- Chớp mắt 0,1 giây sau mỗi 2,6 đến 3,6 giây; miệng chỉ cử động khi có lời. Hai số này là tự chọn, chưa đo được từ video mẫu.
+- Nico: hoodie xanh hình sao, jean, khăn đỏ, balo cam. Guy: sơ mi hoa, quần short, dây chuyền, đồng hồ. Grandma: váy hoa, khăn len, ngọc trai, kính. Teacher: áo len, cà vạt, thẻ, bút chì. Mayor: vest sọc, nơ, huy chương, kính một mắt, mũ cao. Lady: sơ mi ca rô, băng đô, khuyên tai, túi chéo. Ba học sinh và hai người mặc đồ ngủ có mũ, tai nghe, băng che mắt.
+
+## Đăng bài
+
+**Tiêu đề:** In This Town, Everyone Gets ONE Punch 👊
+
+**Mô tả:**
+In this town, everyone gets one super punch. Just one, for your whole life. One guy used his on a mosquito. The teacher punched Monday. And Grandma? She's hiding something under that oven mitt...
+Then a giant rock monster showed up, and only one fist was still glowing. 👀
+What would YOU use your one punch on? Tell me in the comments!
+
+**Hashtag:** #shorts #inthistown #roblox #animation #storytime #3danimation #funny #plottwist
