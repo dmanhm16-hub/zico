@@ -14,6 +14,7 @@ HIGH = lambda h: 210 + 38 * h                             # Hz: 3 -> 324, 4 -> 3
 PUNCH = dict(hook={'sun': 3}, swipe2={'night': 2}, never={'never': 4}, blink={'tuesday': 4.5}, weekend={'nobody': 4}, fiftytwo={'fiftytwo': 5}, nowinter={'never': 4},
     smaller={'smaller': 4}, friday={'orange': 4}, wiggle={'butt': 4.5}, missed={'missed': 5}, froze={'everyone': 3}, pointed={'something': 3}, thread={'warm': 3}, house={'grandmas': 4},
     yarn={'yarn': 5}, howold={'old': 4, 'grandma': 5}, town={'whole': 3}, wears={'sun': 5}, tuesday={'finally': 4}, first={'very': 4}, back={'back': 6})
+SLOW = dict(missed=.74, back=.85, told=.9)                # lines that need a beat more to land
 L = json.load(open(f'{P}/tools/script.json')); ids = [l['id'] for l in L]; cut = [ids.index(a) for a in ACTS] + [len(L)]
 wm = WhisperModel('base.en', device='cpu', compute_type='int8', cpu_threads=4)
 norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
@@ -81,7 +82,7 @@ for a in range(6):
             if ex > 0 and z0 > .1 * SR and z1 < len(y) - .06 * SR:
                 m = z0 + int(.065 * SR); y = np.r_[y[:m], y[m + ex:]]; s = [v - ex / SR if v * SR >= m + ex else min(v, m / SR) for v in s]
         for g in range(1, len(s)): s[g] = max(s[g], s[g - 1] + .06)
-        n = len(y); tt = np.arange(n) / SR; rate = np.full(n, TEMPO * float(np.clip((n / SR) / (.062 * len(norm(l['t'])) + .1), .72, 1.35)) ** .7); semi = np.zeros(n); gain = np.ones(n); hit = PUNCH.get(l['id'], {}); ps = []
+        n = len(y); tt = np.arange(n) / SR; rate = np.full(n, TEMPO * float(np.clip((n / SR) / (.062 * len(norm(l['t'])) + .1), .72, 1.35)) ** .7 * SLOW.get(l['id'], 1)); semi = np.zeros(n); gain = np.ones(n); hit = PUNCH.get(l['id'], {}); ps = []
         for g, w in enumerate(tx):
             if norm(w) in hit and not any(q[0] == norm(w) for q in ps):
                 p0, p1 = s[g], s[g + 1] if g + 1 < len(s) else n / SR; h = hit[norm(w)]; e = np.clip((tt - p0 + .04) / .07, 0, 1) * np.clip((p1 + .02 - tt) / .1, 0, 1)
