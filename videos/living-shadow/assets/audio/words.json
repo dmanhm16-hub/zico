@@ -1,0 +1,1849 @@
+{
+"duration": 80.591,
+"segs": [
+{
+"id": "hook",
+"s": 0.1,
+"e": 1.547,
+"text": "In this town, your shadow is alive!"
+},
+{
+"id": "copies",
+"s": 1.687,
+"e": 2.728,
+"text": "It copies you all day long."
+},
+{
+"id": "leaves",
+"s": 2.848,
+"e": 4.236,
+"text": "But if you are mean to it, it leaves!"
+},
+{
+"id": "guy",
+"s": 4.536,
+"e": 5.982,
+"text": "See that guy? He stepped on his shadow."
+},
+{
+"id": "moved",
+"s": 6.102,
+"e": 7.522,
+"text": "So his shadow moved in with the neighbor."
+},
+{
+"id": "two",
+"s": 7.822,
+"e": 8.932,
+"text": "Now the neighbor has two!"
+},
+{
+"id": "nico",
+"s": 9.292,
+"e": 10.969,
+"text": "My name is Nico, and this is my frog, Waffles."
+},
+{
+"id": "dragon",
+"s": 11.089,
+"e": 13.785,
+"text": "Waffles is very small. But his shadow is a dragon!"
+},
+{
+"id": "teacher",
+"s": 14.145,
+"e": 15.231,
+"text": "Our teacher is very sweet."
+},
+{
+"id": "cookies",
+"s": 15.331,
+"e": 16.702,
+"text": "But her shadow steals cookies!"
+},
+{
+"id": "lazy",
+"s": 16.942,
+"e": 17.93,
+"text": "Our mayor hates working."
+},
+{
+"id": "mayor",
+"s": 18.03,
+"e": 19.352,
+"text": "So now his shadow is the mayor!"
+},
+{
+"id": "chess",
+"s": 19.592,
+"e": 20.957,
+"text": "Grandma plays chess with her shadow."
+},
+{
+"id": "tied",
+"s": 21.077,
+"e": 22.464,
+"text": "They have been tied for forty years."
+},
+{
+"id": "lights",
+"s": 22.664,
+"e": 24.082,
+"text": "And we never, ever turn off the lights."
+},
+{
+"id": "dark",
+"s": 24.222,
+"e": 26.02,
+"text": "Because in the dark, shadows can do anything!"
+},
+{
+"id": "night",
+"s": 26.36,
+"e": 27.655,
+"text": "Then one night, every light went out."
+},
+{
+"id": "click",
+"s": 27.855,
+"e": 28.611,
+"text": "Click. Click. Click."
+},
+{
+"id": "letgo",
+"s": 28.791,
+"e": 29.885,
+"text": "And all the shadows let go."
+},
+{
+"id": "climbed",
+"s": 30.005,
+"e": 31.243,
+"text": "They climbed on top of each other."
+},
+{
+"id": "bigger",
+"s": 31.363,
+"e": 32.781,
+"text": "Bigger. And bigger. And bigger!"
+},
+{
+"id": "monster",
+"s": 32.941,
+"e": 34.705,
+"text": "Until they were one giant shadow monster!"
+},
+{
+"id": "moon",
+"s": 35.005,
+"e": 35.904,
+"text": "And it ate the moon!"
+},
+{
+"id": "really",
+"s": 36.264,
+"e": 37.576,
+"text": "Now it was really, really dark."
+},
+{
+"id": "onelight",
+"s": 37.736,
+"e": 38.715,
+"text": "Only one light was left."
+},
+{
+"id": "lighthouse",
+"s": 38.815,
+"e": 40.165,
+"text": "The old lighthouse, on top of the hill."
+},
+{
+"id": "past",
+"s": 40.305,
+"e": 41.544,
+"text": "But who could get past that thing?"
+},
+{
+"id": "still",
+"s": 41.744,
+"e": 43.09,
+"text": "Only Waffles still had his shadow."
+},
+{
+"id": "rode",
+"s": 43.35,
+"e": 44.332,
+"text": "So we rode the dragon!"
+},
+{
+"id": "grabbed",
+"s": 44.692,
+"e": 45.828,
+"text": "The monster grabbed the mayor."
+},
+{
+"id": "thatguy",
+"s": 45.928,
+"e": 47.841,
+"text": "It grabbed my teacher. It even grabbed that guy!"
+},
+{
+"id": "hand",
+"s": 48.061,
+"e": 49.358,
+"text": "Then its giant hand came down on me."
+},
+{
+"id": "stopped",
+"s": 49.518,
+"e": 50.234,
+"text": "And it stopped."
+},
+{
+"id": "waved",
+"s": 50.654,
+"e": 51.974,
+"text": "It did not grab me. It waved!"
+},
+{
+"id": "knew",
+"s": 52.194,
+"e": 53.208,
+"text": "Like it knew me."
+},
+{
+"id": "switch",
+"s": 53.408,
+"e": 55.085,
+"text": "I ran up the stairs, and I hit the switch!"
+},
+{
+"id": "flew",
+"s": 55.325,
+"e": 56.474,
+"text": "Every shadow flew back home."
+},
+{
+"id": "gothers",
+"s": 56.574,
+"e": 58.159,
+"text": "The teacher got hers. Grandma got hers."
+},
+{
+"id": "feet",
+"s": 58.319,
+"e": 59.546,
+"text": "Then I looked down at my feet."
+},
+{
+"id": "noshadow",
+"s": 59.946,
+"e": 60.882,
+"text": "I had no shadow!"
+},
+{
+"id": "door",
+"s": 61.302,
+"e": 62.5,
+"text": "And then somebody opened the door."
+},
+{
+"id": "boy",
+"s": 62.7,
+"e": 64.586,
+"text": "It was a boy. He had my hair. My hoodie. My face!"
+},
+{
+"id": "either",
+"s": 64.806,
+"e": 65.884,
+"text": "And he had no shadow either."
+},
+{
+"id": "notboy",
+"s": 66.084,
+"e": 67.157,
+"text": "Because I was not a boy."
+},
+{
+"id": "his",
+"s": 67.557,
+"e": 68.357,
+"text": "I was his shadow!"
+},
+{
+"id": "yearago",
+"s": 68.757,
+"e": 70.403,
+"text": "One year ago, he told me to stop following him."
+},
+{
+"id": "left",
+"s": 70.543,
+"e": 71.238,
+"text": "So I left."
+},
+{
+"id": "sorry",
+"s": 71.478,
+"e": 72.984,
+"text": "He said, \"I am sorry. Please come home.\""
+},
+{
+"id": "frog",
+"s": 73.144,
+"e": 74.826,
+"text": "I said, \"Only if the frog comes too!\""
+},
+{
+"id": "believe",
+"s": 75.086,
+"e": 75.983,
+"text": "You do not believe me?"
+},
+{
+"id": "goback",
+"s": 76.083,
+"e": 77.617,
+"text": "Go back and look. I never had a shadow!"
+},
+{
+"id": "behind",
+"s": 77.917,
+"e": 79.038,
+"text": "And now, look behind you."
+},
+{
+"id": "loop",
+"s": 79.238,
+"e": 80.541,
+"text": "Be nice to it. Because in this town..."
+}
+],
+"words": [
+[
+0.1,
+"In"
+],
+[
+0.195,
+"this"
+],
+[
+0.255,
+"town,"
+],
+[
+0.422,
+"your"
+],
+[
+0.684,
+"shadow"
+],
+[
+0.911,
+"is"
+],
+[
+1.079,
+"alive!"
+],
+[
+1.687,
+"It"
+],
+[
+1.726,
+"copies"
+],
+[
+1.869,
+"you"
+],
+[
+2.12,
+"all"
+],
+[
+2.252,
+"day"
+],
+[
+2.371,
+"long."
+],
+[
+2.848,
+"But"
+],
+[
+2.891,
+"if"
+],
+[
+2.933,
+"you"
+],
+[
+2.977,
+"are"
+],
+[
+3.04,
+"mean"
+],
+[
+3.168,
+"to"
+],
+[
+3.352,
+"it,"
+],
+[
+3.571,
+"it"
+],
+[
+3.644,
+"leaves!"
+],
+[
+4.536,
+"See"
+],
+[
+4.67,
+"that"
+],
+[
+4.831,
+"guy?"
+],
+[
+5.162,
+"He"
+],
+[
+5.211,
+"stepped"
+],
+[
+5.334,
+"on"
+],
+[
+5.507,
+"his"
+],
+[
+5.618,
+"shadow."
+],
+[
+6.102,
+"So"
+],
+[
+6.17,
+"his"
+],
+[
+6.25,
+"shadow"
+],
+[
+6.426,
+"moved"
+],
+[
+6.665,
+"in"
+],
+[
+6.905,
+"with"
+],
+[
+7.032,
+"the"
+],
+[
+7.144,
+"neighbor."
+],
+[
+7.822,
+"Now"
+],
+[
+7.899,
+"the"
+],
+[
+8.023,
+"neighbor"
+],
+[
+8.201,
+"has"
+],
+[
+8.41,
+"two!"
+],
+[
+9.292,
+"My"
+],
+[
+9.393,
+"name"
+],
+[
+9.471,
+"is"
+],
+[
+9.595,
+"Nico,"
+],
+[
+9.842,
+"and"
+],
+[
+10.102,
+"this"
+],
+[
+10.271,
+"is"
+],
+[
+10.349,
+"my"
+],
+[
+10.495,
+"frog,"
+],
+[
+10.941,
+"Waffles."
+],
+[
+11.089,
+"Waffles"
+],
+[
+11.631,
+"is"
+],
+[
+11.742,
+"very"
+],
+[
+11.908,
+"small."
+],
+[
+12.413,
+"But"
+],
+[
+12.471,
+"his"
+],
+[
+12.538,
+"shadow"
+],
+[
+12.693,
+"is"
+],
+[
+12.893,
+"a"
+],
+[
+13.119,
+"dragon!"
+],
+[
+14.145,
+"Our"
+],
+[
+14.18,
+"teacher"
+],
+[
+14.306,
+"is"
+],
+[
+14.549,
+"very"
+],
+[
+14.764,
+"sweet."
+],
+[
+15.331,
+"But"
+],
+[
+15.387,
+"her"
+],
+[
+15.453,
+"shadow"
+],
+[
+15.638,
+"steals"
+],
+[
+16.022,
+"cookies!"
+],
+[
+16.942,
+"Our"
+],
+[
+17.006,
+"mayor"
+],
+[
+17.154,
+"hates"
+],
+[
+17.422,
+"working."
+],
+[
+18.03,
+"So"
+],
+[
+18.068,
+"now"
+],
+[
+18.155,
+"his"
+],
+[
+18.28,
+"shadow"
+],
+[
+18.455,
+"is"
+],
+[
+18.643,
+"the"
+],
+[
+18.77,
+"mayor!"
+],
+[
+19.592,
+"Grandma"
+],
+[
+19.77,
+"plays"
+],
+[
+19.979,
+"chess"
+],
+[
+20.217,
+"with"
+],
+[
+20.426,
+"her"
+],
+[
+20.51,
+"shadow."
+],
+[
+21.077,
+"They"
+],
+[
+21.121,
+"have"
+],
+[
+21.207,
+"been"
+],
+[
+21.325,
+"tied"
+],
+[
+21.518,
+"for"
+],
+[
+21.692,
+"forty"
+],
+[
+22.068,
+"years."
+],
+[
+22.664,
+"And"
+],
+[
+22.71,
+"we"
+],
+[
+22.797,
+"never,"
+],
+[
+22.971,
+"ever"
+],
+[
+23.401,
+"turn"
+],
+[
+23.619,
+"off"
+],
+[
+23.713,
+"the"
+],
+[
+23.822,
+"lights."
+],
+[
+24.222,
+"Because"
+],
+[
+24.33,
+"in"
+],
+[
+24.453,
+"the"
+],
+[
+24.535,
+"dark,"
+],
+[
+24.882,
+"shadows"
+],
+[
+25.001,
+"can"
+],
+[
+25.276,
+"do"
+],
+[
+25.388,
+"anything!"
+],
+[
+26.36,
+"Then"
+],
+[
+26.494,
+"one"
+],
+[
+26.598,
+"night,"
+],
+[
+26.908,
+"every"
+],
+[
+27.052,
+"light"
+],
+[
+27.29,
+"went"
+],
+[
+27.409,
+"out."
+],
+[
+27.855,
+"Click."
+],
+[
+28.083,
+"Click."
+],
+[
+28.525,
+"Click."
+],
+[
+28.791,
+"And"
+],
+[
+28.836,
+"all"
+],
+[
+29.044,
+"the"
+],
+[
+29.148,
+"shadows"
+],
+[
+29.333,
+"let"
+],
+[
+29.542,
+"go."
+],
+[
+30.005,
+"They"
+],
+[
+30.048,
+"climbed"
+],
+[
+30.207,
+"on"
+],
+[
+30.436,
+"top"
+],
+[
+30.666,
+"of"
+],
+[
+30.795,
+"each"
+],
+[
+30.91,
+"other."
+],
+[
+31.363,
+"Bigger."
+],
+[
+31.669,
+"And"
+],
+[
+31.872,
+"bigger."
+],
+[
+32.143,
+"And"
+],
+[
+32.379,
+"bigger!"
+],
+[
+32.941,
+"Until"
+],
+[
+33.026,
+"they"
+],
+[
+33.332,
+"were"
+],
+[
+33.43,
+"one"
+],
+[
+33.639,
+"giant"
+],
+[
+33.896,
+"shadow"
+],
+[
+34.143,
+"monster!"
+],
+[
+35.005,
+"And"
+],
+[
+35.056,
+"it"
+],
+[
+35.124,
+"ate"
+],
+[
+35.261,
+"the"
+],
+[
+35.399,
+"moon!"
+],
+[
+36.264,
+"Now"
+],
+[
+36.399,
+"it"
+],
+[
+36.513,
+"was"
+],
+[
+36.604,
+"really,"
+],
+[
+36.866,
+"really"
+],
+[
+37.208,
+"dark."
+],
+[
+37.736,
+"Only"
+],
+[
+37.862,
+"one"
+],
+[
+38.031,
+"light"
+],
+[
+38.237,
+"was"
+],
+[
+38.394,
+"left."
+],
+[
+38.815,
+"The"
+],
+[
+38.866,
+"old"
+],
+[
+38.966,
+"lighthouse,"
+],
+[
+39.182,
+"on"
+],
+[
+39.47,
+"top"
+],
+[
+39.671,
+"of"
+],
+[
+39.771,
+"the"
+],
+[
+39.829,
+"hill."
+],
+[
+40.305,
+"But"
+],
+[
+40.36,
+"who"
+],
+[
+40.518,
+"could"
+],
+[
+40.675,
+"get"
+],
+[
+40.804,
+"past"
+],
+[
+41.032,
+"that"
+],
+[
+41.233,
+"thing?"
+],
+[
+41.744,
+"Only"
+],
+[
+41.882,
+"Waffles"
+],
+[
+42.175,
+"still"
+],
+[
+42.417,
+"had"
+],
+[
+42.582,
+"his"
+],
+[
+42.671,
+"shadow."
+],
+[
+43.35,
+"So"
+],
+[
+43.393,
+"we"
+],
+[
+43.472,
+"rode"
+],
+[
+43.602,
+"the"
+],
+[
+43.735,
+"dragon!"
+],
+[
+44.692,
+"The"
+],
+[
+44.783,
+"monster"
+],
+[
+44.979,
+"grabbed"
+],
+[
+45.221,
+"the"
+],
+[
+45.477,
+"mayor."
+],
+[
+45.928,
+"It"
+],
+[
+45.976,
+"grabbed"
+],
+[
+46.134,
+"my"
+],
+[
+46.378,
+"teacher."
+],
+[
+46.774,
+"It"
+],
+[
+46.81,
+"even"
+],
+[
+46.945,
+"grabbed"
+],
+[
+47.164,
+"that"
+],
+[
+47.349,
+"guy!"
+],
+[
+48.061,
+"Then"
+],
+[
+48.117,
+"its"
+],
+[
+48.225,
+"giant"
+],
+[
+48.443,
+"hand"
+],
+[
+48.702,
+"came"
+],
+[
+48.838,
+"down"
+],
+[
+49.042,
+"on"
+],
+[
+49.137,
+"me."
+],
+[
+49.518,
+"And"
+],
+[
+49.571,
+"it"
+],
+[
+49.676,
+"stopped."
+],
+[
+50.654,
+"It"
+],
+[
+50.746,
+"did"
+],
+[
+50.791,
+"not"
+],
+[
+50.883,
+"grab"
+],
+[
+51.056,
+"me."
+],
+[
+51.35,
+"It"
+],
+[
+51.433,
+"waved!"
+],
+[
+52.194,
+"Like"
+],
+[
+52.721,
+"it"
+],
+[
+52.802,
+"knew"
+],
+[
+52.942,
+"me."
+],
+[
+53.408,
+"I"
+],
+[
+53.447,
+"ran"
+],
+[
+53.583,
+"up"
+],
+[
+53.708,
+"the"
+],
+[
+53.787,
+"stairs,"
+],
+[
+53.979,
+"and"
+],
+[
+54.237,
+"I"
+],
+[
+54.327,
+"hit"
+],
+[
+54.452,
+"the"
+],
+[
+54.556,
+"switch!"
+],
+[
+55.325,
+"Every"
+],
+[
+55.428,
+"shadow"
+],
+[
+55.65,
+"flew"
+],
+[
+55.896,
+"back"
+],
+[
+56.081,
+"home."
+],
+[
+56.574,
+"The"
+],
+[
+56.608,
+"teacher"
+],
+[
+56.791,
+"got"
+],
+[
+56.959,
+"hers."
+],
+[
+57.491,
+"Grandma"
+],
+[
+57.614,
+"got"
+],
+[
+57.772,
+"hers."
+],
+[
+58.319,
+"Then"
+],
+[
+58.421,
+"I"
+],
+[
+58.615,
+"looked"
+],
+[
+58.786,
+"down"
+],
+[
+58.965,
+"at"
+],
+[
+59.159,
+"my"
+],
+[
+59.284,
+"feet."
+],
+[
+59.946,
+"I"
+],
+[
+60.039,
+"had"
+],
+[
+60.111,
+"no"
+],
+[
+60.308,
+"shadow!"
+],
+[
+61.302,
+"And"
+],
+[
+61.418,
+"then"
+],
+[
+61.502,
+"somebody"
+],
+[
+61.718,
+"opened"
+],
+[
+61.968,
+"the"
+],
+[
+62.152,
+"door."
+],
+[
+62.7,
+"It"
+],
+[
+62.734,
+"was"
+],
+[
+62.767,
+"a"
+],
+[
+62.818,
+"boy."
+],
+[
+63.081,
+"He"
+],
+[
+63.126,
+"had"
+],
+[
+63.183,
+"my"
+],
+[
+63.272,
+"hair."
+],
+[
+63.632,
+"My"
+],
+[
+63.699,
+"hoodie."
+],
+[
+64.074,
+"My"
+],
+[
+64.162,
+"face!"
+],
+[
+64.806,
+"And"
+],
+[
+64.884,
+"he"
+],
+[
+65.003,
+"had"
+],
+[
+65.082,
+"no"
+],
+[
+65.227,
+"shadow"
+],
+[
+65.438,
+"either."
+],
+[
+66.084,
+"Because"
+],
+[
+66.227,
+"I"
+],
+[
+66.546,
+"was"
+],
+[
+66.644,
+"not"
+],
+[
+66.785,
+"a"
+],
+[
+66.856,
+"boy."
+],
+[
+67.557,
+"I"
+],
+[
+67.642,
+"was"
+],
+[
+67.702,
+"his"
+],
+[
+68.034,
+"shadow!"
+],
+[
+68.757,
+"One"
+],
+[
+68.815,
+"year"
+],
+[
+68.96,
+"ago,"
+],
+[
+69.335,
+"he"
+],
+[
+69.401,
+"told"
+],
+[
+69.48,
+"me"
+],
+[
+69.613,
+"to"
+],
+[
+69.679,
+"stop"
+],
+[
+69.85,
+"following"
+],
+[
+70.075,
+"him."
+],
+[
+70.543,
+"So"
+],
+[
+70.67,
+"I"
+],
+[
+70.972,
+"left."
+],
+[
+71.478,
+"He"
+],
+[
+71.512,
+"said,"
+],
+[
+71.788,
+"I"
+],
+[
+71.822,
+"am"
+],
+[
+71.891,
+"sorry."
+],
+[
+72.282,
+"Please"
+],
+[
+72.394,
+"come"
+],
+[
+72.665,
+"home."
+],
+[
+73.144,
+"I"
+],
+[
+73.18,
+"said,"
+],
+[
+73.438,
+"Only"
+],
+[
+73.544,
+"if"
+],
+[
+73.735,
+"the"
+],
+[
+73.827,
+"frog"
+],
+[
+74.001,
+"comes"
+],
+[
+74.405,
+"too!"
+],
+[
+75.086,
+"You"
+],
+[
+75.142,
+"do"
+],
+[
+75.284,
+"not"
+],
+[
+75.437,
+"believe"
+],
+[
+75.637,
+"me?"
+],
+[
+76.083,
+"Go"
+],
+[
+76.174,
+"back"
+],
+[
+76.309,
+"and"
+],
+[
+76.422,
+"look."
+],
+[
+76.615,
+"I"
+],
+[
+76.72,
+"never"
+],
+[
+76.956,
+"had"
+],
+[
+77.171,
+"a"
+],
+[
+77.238,
+"shadow!"
+],
+[
+77.917,
+"And"
+],
+[
+77.959,
+"now,"
+],
+[
+78.084,
+"look"
+],
+[
+78.433,
+"behind"
+],
+[
+78.698,
+"you."
+],
+[
+79.238,
+"Be"
+],
+[
+79.278,
+"nice"
+],
+[
+79.393,
+"to"
+],
+[
+79.573,
+"it."
+],
+[
+79.719,
+"Because"
+],
+[
+79.86,
+"in"
+],
+[
+79.976,
+"this"
+],
+[
+80.091,
+"town..."
+]
+],
+"punch": [
+[
+1.079,
+4.5,
+"hook",
+"alive"
+],
+[
+3.644,
+4.5,
+"leaves",
+"leaves"
+],
+[
+8.41,
+5.0,
+"two",
+"two"
+],
+[
+13.119,
+5.5,
+"dragon",
+"dragon"
+],
+[
+16.022,
+4.0,
+"cookies",
+"cookies"
+],
+[
+18.77,
+4.0,
+"mayor",
+"mayor"
+],
+[
+21.692,
+3.5,
+"tied",
+"forty"
+],
+[
+22.971,
+3.5,
+"lights",
+"ever"
+],
+[
+25.388,
+4.5,
+"dark",
+"anything"
+],
+[
+31.363,
+3.5,
+"bigger",
+"bigger"
+],
+[
+34.143,
+5.5,
+"monster",
+"monster"
+],
+[
+35.399,
+5.0,
+"moon",
+"moon"
+],
+[
+43.735,
+5.5,
+"rode",
+"dragon"
+],
+[
+47.349,
+4.0,
+"thatguy",
+"guy"
+],
+[
+51.433,
+5.5,
+"waved",
+"waved"
+],
+[
+54.556,
+4.5,
+"switch",
+"switch"
+],
+[
+60.111,
+6.0,
+"noshadow",
+"no"
+],
+[
+64.162,
+4.5,
+"boy",
+"face"
+],
+[
+68.034,
+6.0,
+"his",
+"shadow"
+],
+[
+73.827,
+4.5,
+"frog",
+"frog"
+],
+[
+76.72,
+5.0,
+"goback",
+"never"
+]
+]
+}

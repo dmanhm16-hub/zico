@@ -1,0 +1,419 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, your shadow is alive!",
+  "gap": 0.14,
+  "hit": {
+   "alive": 4.5
+  }
+ },
+ {
+  "id": "copies",
+  "act": 1,
+  "t": "It copies you all day long.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "leaves",
+  "act": 1,
+  "t": "But if you are mean to it, it leaves!",
+  "gap": 0.3,
+  "hit": {
+   "leaves": 4.5
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He stepped on his shadow.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "moved",
+  "act": 1,
+  "t": "So his shadow moved in with the neighbor.",
+  "gap": 0.3,
+  "hit": {}
+ },
+ {
+  "id": "two",
+  "act": 1,
+  "t": "Now the neighbor has two!",
+  "gap": 0.36,
+  "hit": {
+   "two": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is my frog, Waffles.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "dragon",
+  "act": 2,
+  "t": "Waffles is very small. But his shadow is a dragon!",
+  "gap": 0.36,
+  "hit": {
+   "dragon": 5.5
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher is very sweet.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "cookies",
+  "act": 2,
+  "t": "But her shadow steals cookies!",
+  "gap": 0.24,
+  "hit": {
+   "cookies": 4.0
+  }
+ },
+ {
+  "id": "lazy",
+  "act": 2,
+  "t": "Our mayor hates working.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "So now his shadow is the mayor!",
+  "gap": 0.24,
+  "hit": {
+   "mayor": 4.0
+  }
+ },
+ {
+  "id": "chess",
+  "act": 2,
+  "t": "Grandma plays chess with her shadow.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "tied",
+  "act": 2,
+  "t": "They have been tied for forty years.",
+  "gap": 0.2,
+  "hit": {
+   "forty": 3.5
+  }
+ },
+ {
+  "id": "lights",
+  "act": 2,
+  "t": "And we never, ever turn off the lights.",
+  "gap": 0.14,
+  "hit": {
+   "ever": 3.5
+  }
+ },
+ {
+  "id": "dark",
+  "act": 2,
+  "t": "Because in the dark, shadows can do anything!",
+  "gap": 0.34,
+  "hit": {
+   "anything": 4.5
+  }
+ },
+ {
+  "id": "night",
+  "act": 3,
+  "t": "Then one night, every light went out.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "click",
+  "act": 3,
+  "t": "Click. Click. Click.",
+  "gap": 0.18,
+  "hit": {}
+ },
+ {
+  "id": "letgo",
+  "act": 3,
+  "t": "And all the shadows let go.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "climbed",
+  "act": 3,
+  "t": "They climbed on top of each other.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "bigger",
+  "act": 3,
+  "t": "Bigger. And bigger. And bigger!",
+  "gap": 0.16,
+  "hit": {
+   "bigger": 3.5
+  }
+ },
+ {
+  "id": "monster",
+  "act": 3,
+  "t": "Until they were one giant shadow monster!",
+  "gap": 0.3,
+  "hit": {
+   "monster": 5.5
+  }
+ },
+ {
+  "id": "moon",
+  "act": 3,
+  "t": "And it ate the moon!",
+  "gap": 0.36,
+  "hit": {
+   "moon": 5.0
+  }
+ },
+ {
+  "id": "really",
+  "act": 3,
+  "t": "Now it was really, really dark.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "onelight",
+  "act": 3,
+  "t": "Only one light was left.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "lighthouse",
+  "act": 3,
+  "t": "The old lighthouse, on top of the hill.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "past",
+  "act": 3,
+  "t": "But who could get past that thing?",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "still",
+  "act": 3,
+  "t": "Only Waffles still had his shadow.",
+  "gap": 0.26,
+  "hit": {}
+ },
+ {
+  "id": "rode",
+  "act": 3,
+  "t": "So we rode the dragon!",
+  "gap": 0.36,
+  "hit": {
+   "dragon": 5.5
+  }
+ },
+ {
+  "id": "grabbed",
+  "act": 4,
+  "t": "The monster grabbed the mayor.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "thatguy",
+  "act": 4,
+  "t": "It grabbed my teacher. It even grabbed that guy!",
+  "gap": 0.22,
+  "hit": {
+   "guy": 4.0
+  }
+ },
+ {
+  "id": "hand",
+  "act": 4,
+  "t": "Then its giant hand came down on me.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "stopped",
+  "act": 4,
+  "t": "And it stopped.",
+  "gap": 0.42,
+  "hit": {},
+  "slow": 0.86
+ },
+ {
+  "id": "waved",
+  "act": 4,
+  "t": "It did not grab me. It waved!",
+  "gap": 0.22,
+  "hit": {
+   "waved": 5.5
+  }
+ },
+ {
+  "id": "knew",
+  "act": 4,
+  "t": "Like it knew me.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "switch",
+  "act": 4,
+  "t": "I ran up the stairs, and I hit the switch!",
+  "gap": 0.24,
+  "hit": {
+   "switch": 4.5
+  }
+ },
+ {
+  "id": "flew",
+  "act": 4,
+  "t": "Every shadow flew back home.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "gothers",
+  "act": 4,
+  "t": "The teacher got hers. Grandma got hers.",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "feet",
+  "act": 4,
+  "t": "Then I looked down at my feet.",
+  "gap": 0.4,
+  "hit": {}
+ },
+ {
+  "id": "noshadow",
+  "act": 4,
+  "t": "I had no shadow!",
+  "gap": 0.42,
+  "hit": {
+   "no": 6.0
+  }
+ },
+ {
+  "id": "door",
+  "act": 5,
+  "t": "And then somebody opened the door.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "boy",
+  "act": 5,
+  "t": "It was a boy. He had my hair. My hoodie. My face!",
+  "gap": 0.22,
+  "hit": {
+   "face": 4.5
+  }
+ },
+ {
+  "id": "either",
+  "act": 5,
+  "t": "And he had no shadow either.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "notboy",
+  "act": 5,
+  "t": "Because I was not a boy.",
+  "gap": 0.4,
+  "hit": {},
+  "slow": 0.86
+ },
+ {
+  "id": "his",
+  "act": 5,
+  "t": "I was his shadow!",
+  "gap": 0.4,
+  "hit": {
+   "shadow": 6.0
+  }
+ },
+ {
+  "id": "yearago",
+  "act": 5,
+  "t": "One year ago, he told me to stop following him.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "left",
+  "act": 5,
+  "t": "So I left.",
+  "gap": 0.24,
+  "hit": {},
+  "slow": 0.86
+ },
+ {
+  "id": "sorry",
+  "act": 5,
+  "t": "He said, \"I am sorry. Please come home.\"",
+  "gap": 0.16,
+  "hit": {}
+ },
+ {
+  "id": "frog",
+  "act": 5,
+  "t": "I said, \"Only if the frog comes too!\"",
+  "gap": 0.26,
+  "hit": {
+   "frog": 4.5
+  }
+ },
+ {
+  "id": "believe",
+  "act": 5,
+  "t": "You do not believe me?",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "goback",
+  "act": 5,
+  "t": "Go back and look. I never had a shadow!",
+  "gap": 0.3,
+  "hit": {
+   "never": 5.0
+  }
+ },
+ {
+  "id": "behind",
+  "act": 5,
+  "t": "And now, look behind you.",
+  "gap": 0.2,
+  "hit": {},
+  "slow": 0.86
+ },
+ {
+  "id": "loop",
+  "act": 5,
+  "t": "Be nice to it. Because in this town...",
+  "gap": 0.05,
+  "hit": {}
+ }
+]

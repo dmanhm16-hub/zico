@@ -1,4 +1,4 @@
-# In This Town, Your Shadow Is Alive (bản nháp, chờ duyệt)
+# In This Town, Your Shadow Is Alive (đã duyệt)
 
 Giọng Aiden, 262 từ/phút, nhạc nền của bạn, cùng Nico và Waffles.
 
@@ -82,6 +82,29 @@ Giọng Aiden, 262 từ/phút, nhạc nền của bạn, cùng Nico và Waffles.
 | And now, look behind you. | Và giờ, nhìn ra sau lưng bạn đi. | - | Đèn tối dần. |
 | Be nice to it. Because in this town... | Tử tế với nó nhé. Vì ở thị trấn này... | - | Nối liền về câu đầu tiên. |
 
+## Tiêu đề và mô tả
+
+**Tiêu đề:** In This Town, Your Shadow Is ALIVE 👤🐉
+
+**Mô tả:** In this town, your shadow is alive. Be mean to it, and it leaves. Then one night, every light went out. 🌑
+There is a clue in the very first second. Did you catch it? 👀
+What would YOUR shadow do in the dark? Tell me in the comments!
+
+#inthistown #animation #storytime #3danimation #shadow #plottwist #shorts
+
 ## Đồ hoạ
 
-Bối cảnh, ánh sáng và bóng đổ tính bằng Blender Cycles, diễn hoạt và dựng khung bằng Three.js. Dựng thẳng cả phim bằng Cycles trên máy này mất khoảng 95 đến 106 giây mỗi khung 1080×1920.
+Blender Cycles tính sẵn ánh sáng cho phần thị trấn đứng yên (trời, nắng, đèn lồng), Three.js diễn hoạt nhân vật, bóng, quái vật và máy quay.
+
+Đổi hình khối thị trấn trong `world.js` thì phải tính lại ánh sáng:
+
+1. Chạy máy chủ tĩnh ở thư mục này: `python3 -m http.server 8130`
+2. Xuất hình khối: `node tools/bake_export.cjs 8130 <thư mục tạm>`
+3. Tính ánh sáng: `python tools/bake.py <thư mục tạm> assets/bake 2048 48` (cần `bpy` và `pillow`)
+
+## Âm thanh
+
+Nhạc nền là tệp của bạn, không đưa lên kho mã vì kho này công khai. Dựng lại bản trộn:
+
+1. `python tools/bed.py assets/audio/words.json <nhạc> <bed.wav>`
+2. `python tools/mix.py . <bed.wav> assets/audio/mix.wav`
