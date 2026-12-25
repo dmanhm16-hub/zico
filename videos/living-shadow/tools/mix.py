@@ -104,7 +104,7 @@ def rain(d): t = T(d); return nrm((flt(nz(d), 1400, 9000) * .6 + flt(nz(d), 300,
 def crunch(): return nrm(np.pad(rubble(.32), (0, int(.4 * SR) - int(.32 * SR))) + .8 * boom(.4, 88))
 def splice(a, b, k=.5): n = max(len(a), len(b)); return nrm(np.pad(a, (0, n - len(a))) + k * np.pad(b, (0, n - len(b))))
 # act 1: the rule
-h = W_('hook', 'alive'); put('ALIVE boom', splice(boom(1.2, 66), shimmer(.7), .35), h - .04, .85); put('shadows sit up', slither(.6), h, .3); put('ghost ooh', ghost(.7), h + .05, .26, .3)
+h = W_('hook', 'alive'); put('ALIVE boom', splice(boom(1.2, 66), shimmer(.7), .2), h - .04, .55); put('shadows sit up', slither(.6), h + .1, .14); put('ghost ooh', ghost(.7), h + .42, .2, .3)
 for i in range(4): put(f'dance clap {i + 1}', nrm(flt(nz(.08), 900, 6000) * env(.08, .001, 7)), s('copies') + .14 + i * .27, .2, .3 * (-1) ** i)
 h = W_('leaves', 'leaves'); put('door creak', creak(), s('leaves') - .05, .22, .2); steps('stomps', 0, s('leaves') + .1, h - .1, .15, .3); put('DOOR SLAM boom', slam(), h - .04, .95)
 h = W_('guy', 'stepped') + .06; put('stamp boom', boom(.5, 98), h, .55); put('squeak', squeak(.24), h + .03, .32); loop('hop', lambda k: pop(300 + 40 * (k % 2)), h + .5, e_('guy'), .29, .2)
@@ -152,7 +152,7 @@ put('breath out', whoosh(.7, 200, 1400, .4), s('feet') + .3, .12); h = W_('nosha
 # act 5: the boy
 put('door creak 2', creak(), s('door') + .25, .4); put('light spills in', shimmer(.9), s('door') + .5, .22); put('footsteps', step(), s('door') + .85, .3); put('footstep', step(), s('door') + 1.08, .3)
 for i, q in enumerate((W_('boy', 'hair'), W_('boy', 'hoodie'))): put(f'snap {i + 1}', splice(click(), boom(.4, 96), .8), q - .12, .5)
-put('FACE boom', splice(boom(1.1, 62), glass(.4), .25), W_('boy', 'face') - .05, .85); put('circle draw 2', unwind(.3), W_('either', 'shadow') - .06, .2); put('low tone', ghost(.9, 150), s('either') + .2, .2)
+put('FACE boom', splice(boom(1.1, 62), glass(.4), .15), W_('boy', 'face') - .03, .65); put('circle draw 2', unwind(.3), W_('either', 'shadow') - .06, .2); put('low tone', ghost(.9, 150), s('either') + .2, .2)
 put('ink rises', splice(slither(e_('notboy') - s('notboy')), swell(e_('notboy') - s('notboy')), .5), s('notboy'), .34); h = W_('his', 'shadow'); put('riser 2', whoosh(.5, 200, 6000, .95), h - .5, .3); put('HIS SHADOW boom', splice(punch_hit(2.0, 40), shimmer(1.0, 0), .45), h - .05, 1.)
 put('flashback chime', shimmer(1.0), s('yearago') - .06, .26); steps('two walk', 0, s('yearago') + .1, W_('yearago', 'stop') - .1, .2, .16); put('stop thud', boom(.5, 96), W_('yearago', 'stop') - .06, .4); put('rain', rain(s('sorry') - s('left') + .05), s('left') - .06, .22); put('lonely chime', ding(659, 1.4), s('left') + .1, .2); put('rain ribbit', ribbit(), s('left') + .38, .24, .4)
 put('warm chime', shimmer(1.1), W_('sorry', 'please'), .22); h = W_('frog', 'frog'); put('FROG boom', splice(boom(.9, 84), growl(.7, 90), .4), h - .04, .7); put('proud ribbit', ribbit(), h + .3, .4, -.3)
