@@ -1,0 +1,360 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, everyone has a superpower!",
+  "gap": 0.12,
+  "hit": {
+   "superpower": 4.5
+  }
+ },
+ {
+  "id": "rule",
+  "act": 1,
+  "t": "But there is one strange rule.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "off",
+  "act": 1,
+  "t": "If two people with the same power stand too close, both powers turn off!",
+  "gap": 0.3,
+  "hit": {
+   "off": 5
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He can fly.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "wife",
+  "act": 1,
+  "t": "His wife can fly, too.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "kissed",
+  "act": 1,
+  "t": "They kissed at their wedding.",
+  "gap": 0.38,
+  "hit": {}
+ },
+ {
+  "id": "sky",
+  "act": 1,
+  "t": "In the sky!",
+  "gap": 0.4,
+  "hit": {
+   "sky": 5
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and I have no power.",
+  "gap": 0.12,
+  "hit": {
+   "no": 3.5
+  }
+ },
+ {
+  "id": "jar",
+  "act": 2,
+  "t": "I can not even open a pickle jar.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "waffles",
+  "act": 2,
+  "t": "This is my best friend, Waffles.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "shoulder",
+  "act": 2,
+  "t": "He never leaves my shoulder.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "twins",
+  "act": 2,
+  "t": "The twins can turn invisible.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "hide",
+  "act": 2,
+  "t": "But they always hide together!",
+  "gap": 0.26,
+  "hit": {
+   "together": 4.5
+  }
+ },
+ {
+  "id": "icecream",
+  "act": 2,
+  "t": "The ice man opened an ice cream shop.",
+  "gap": 0.1,
+  "hit": {}
+ },
+ {
+  "id": "another",
+  "act": 2,
+  "t": "Then another ice man got hungry!",
+  "gap": 0.3,
+  "hit": {
+   "another": 4.5
+  }
+ },
+ {
+  "id": "fast",
+  "act": 2,
+  "t": "My Grandma is super fast. So is her sister.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "nine",
+  "act": 2,
+  "t": "So Sunday lunch takes nine hours!",
+  "gap": 0.42,
+  "hit": {
+   "nine": 4.5
+  }
+ },
+ {
+  "id": "red",
+  "act": 3,
+  "t": "Then one night, the sky turned red.",
+  "gap": 0.3,
+  "hit": {}
+ },
+ {
+  "id": "meteor",
+  "act": 3,
+  "t": "It was a meteor!",
+  "gap": 0.26,
+  "hit": {
+   "meteor": 5
+  }
+ },
+ {
+  "id": "bigger",
+  "act": 3,
+  "t": "It was bigger than our whole town.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "heroes",
+  "act": 3,
+  "t": "Every hero ran to the square.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "ten",
+  "act": 3,
+  "t": "Ten flyers. Ten ice men. Ten fast grandmas.",
+  "gap": 0.18,
+  "hit": {}
+ },
+ {
+  "id": "standing",
+  "act": 3,
+  "t": "All standing together.",
+  "gap": 0.45,
+  "hit": {}
+ },
+ {
+  "id": "ohno",
+  "act": 3,
+  "t": "Oh no!",
+  "gap": 0.26,
+  "hit": {
+   "no": 5
+  }
+ },
+ {
+  "id": "full",
+  "act": 3,
+  "t": "The square was so full, nobody could move.",
+  "gap": 0.34,
+  "hit": {}
+ },
+ {
+  "id": "scared",
+  "act": 4,
+  "t": "Waffles got scared, and he jumped off my shoulder.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "far",
+  "act": 4,
+  "t": "He hopped far, far away.",
+  "gap": 0.22,
+  "hit": {}
+ },
+ {
+  "id": "alone",
+  "act": 4,
+  "t": "For the first time in my life, I was alone.",
+  "gap": 0.42,
+  "hit": {}
+ },
+ {
+  "id": "exploded",
+  "act": 4,
+  "t": "And my pickle jar exploded!",
+  "gap": 0.3,
+  "hit": {
+   "exploded": 5
+  }
+ },
+ {
+  "id": "bus",
+  "act": 4,
+  "t": "I picked up a bus, with one finger!",
+  "gap": 0.2,
+  "hit": {
+   "finger": 4.5
+  }
+ },
+ {
+  "id": "strength",
+  "act": 4,
+  "t": "I had super strength!",
+  "gap": 0.22,
+  "hit": {
+   "strength": 4
+  }
+ },
+ {
+  "id": "why",
+  "act": 4,
+  "t": "So why did I never feel it?",
+  "gap": 0.26,
+  "hit": {}
+ },
+ {
+  "id": "looked",
+  "act": 4,
+  "t": "I looked across the town.",
+  "gap": 0.3,
+  "hit": {}
+ },
+ {
+  "id": "house",
+  "act": 4,
+  "t": "Waffles was holding up a house!",
+  "gap": 0.3,
+  "hit": {
+   "house": 5
+  }
+ },
+ {
+  "id": "same",
+  "act": 4,
+  "t": "We had the same power, the whole time!",
+  "gap": 0.36,
+  "hit": {
+   "same": 4.5
+  }
+ },
+ {
+  "id": "sides",
+  "act": 5,
+  "t": "So he took one side, and I took the other.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "apart",
+  "act": 5,
+  "t": "Far apart, but together.",
+  "gap": 0.2,
+  "hit": {}
+ },
+ {
+  "id": "threw",
+  "act": 5,
+  "t": "And we threw it back!",
+  "gap": 0.36,
+  "hit": {
+   "threw": 4.5
+  }
+ },
+ {
+  "id": "strongest",
+  "act": 5,
+  "t": "Now I could be the strongest boy in the world.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "away",
+  "act": 5,
+  "t": "I just had to stay away from my best friend.",
+  "gap": 0.3,
+  "hit": {}
+ },
+ {
+  "id": "back",
+  "act": 5,
+  "t": "So I put him back on my shoulder.",
+  "gap": 0.24,
+  "hit": {}
+ },
+ {
+  "id": "still",
+  "act": 5,
+  "t": "And I still can not open a pickle jar!",
+  "gap": 0.3,
+  "hit": {
+   "still": 4.5
+  }
+ },
+ {
+  "id": "check",
+  "act": 5,
+  "t": "Go back, and watch the jar when Waffles jumps.",
+  "gap": 0.26,
+  "hit": {}
+ },
+ {
+  "id": "you",
+  "act": 5,
+  "t": "And you? Do you think you have no power?",
+  "gap": 0.18,
+  "hit": {
+   "you": 4
+  }
+ },
+ {
+  "id": "who",
+  "act": 5,
+  "t": "Look who is always next to you.",
+  "gap": 0.26,
+  "hit": {
+   "who": 3.5
+  }
+ },
+ {
+  "id": "loop",
+  "act": 5,
+  "t": "Because in this town...",
+  "gap": 0.05,
+  "hit": {}
+ }
+]

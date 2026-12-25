@@ -1,6 +1,6 @@
-# In This Town, Same Powers Cancel Out (bản nháp, chờ duyệt)
+# In This Town, Same Powers Cancel Out (đã duyệt)
 
-310 từ, 51 câu, khoảng 72 giây nếu đọc cùng nhịp tập One Punch.
+310 từ, 71,1 giây, 262 từ/phút, 46 cảnh.
 
 ## 1. Luật của thị trấn
 
@@ -72,3 +72,28 @@
 | And you? Do you think you have no power? | Còn bạn? Bạn nghĩ mình không có phép à? | you | Nico chỉ thẳng vào màn hình. |
 | Look who is always next to you. | Nhìn xem ai luôn ở cạnh bạn. | who | Nico và Waffles cùng nhìn sang bên cạnh người xem. |
 | Because in this town... | Bởi vì ở thị trấn này... | - | Câu dang dở, nối thẳng về câu đầu tiên. |
+
+## Dựng lại
+
+Giọng Speko Aiden (`alibaba`, `qwen3-tts-flash`), từng câu thu lại nằm ở `assets/audio/speko-aiden/line-*.flac`. Nhạc nền là file riêng, không nằm trong repo công khai này.
+
+```
+python tools/voice_speko.py . 1.5
+python tools/bed.py assets/audio/words.json <nhac.m4a> <bed.wav>
+python tools/mix.py . <bed.wav> assets/audio/mix.wav
+npx hyperframes render . -o renders/same-power.mp4 --fps 30
+```
+
+`cast.js` dựng nhân vật (hàm `dressPowers` là những người có phép), `props.js` là đạo cụ và bối cảnh, `film.js` là danh sách cảnh.
+
+## Đăng bài
+
+**Tiêu đề:** In This Town, Same Powers CANCEL OUT ⚡🐸
+
+**Mô tả:**
+In this town, everyone has a superpower. But if two people with the same power stand too close, both powers turn off! Two flyers kissed at their wedding... in the sky. 😬
+Nico has no power at all. He can't even open a pickle jar. Or so he thinks. 👀
+Go back and watch the jar when Waffles jumps. Did you catch it the first time?
+What power would YOU have? Tell me in the comments!
+
+**Hashtag:** #shorts #inthistown #roblox #animation #storytime #3danimation #superpowers #plottwist
