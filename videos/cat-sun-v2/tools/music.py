@@ -23,7 +23,7 @@ def groove(t0, t1, chords, bpb=4, spb=None, mel=None, full=False, v=1.0):
         if tt < t1 - .1: n('cel', tt, p, d * beat, 88 * v); n('flute' if full else 'glock', tt, p, d * beat * .8, (70 if full else 40) * v)
 theme = [(0, 79, 1), (1, 76, .5), (1.5, 79, .5), (2, 84, 1), (3, 83, .5), (3.5, 79, .5), (4, 81, 1), (5, 77, .5), (5.5, 81, .5), (6, 84, 1.5), (8, 83, 1), (9, 79, .5), (9.5, 83, .5), (10, 86, 1), (11, 84, .5), (11.5, 83, .5), (12, 84, 1), (13, 79, 1), (14, 76, 2)]
 theme2 = [(0, 76, .5), (.5, 77, .5), (1, 79, 1), (2, 81, .5), (2.5, 79, .5), (3, 76, 1), (4, 74, .5), (4.5, 76, .5), (5, 77, 1), (6, 81, 1), (7, 79, 1), (8, 76, .5), (8.5, 77, .5), (9, 79, 1), (10, 84, 1), (11, 81, 1), (12, 79, .5), (12.5, 77, .5), (13, 74, 1), (14, 72, 2)]
-st = lambda k: S[k]['s']; en = lambda k: S[k]['e']; b = .47
+st = lambda k: S[k]['s']; en = lambda k: S[k]['e']; b = .43
 sh = lambda mel, bars: [(x + bars * 4, p, d) for x, p, d in mel]
 groove(.04, st('years') - .05, ['C', 'F', 'G', 'C'], 4, b, theme)
 y = st('years')
@@ -89,12 +89,13 @@ for p in (36, 48, 55, 60, 64, 67, 72): n('horn', v0, p, 1.2, 76); n('str', v0, p
 n('timp', v0, 36, 1, 116); drum(v0, 49, 74)
 groove(v0, en('check') + .15, ['C', 'F', 'G', 'C', 'Am', 'F', 'G', 'C'], 4, .42, theme + sh(theme2, 4) + sh(theme, 8), True, .92)
 z = st('hurry') - .05; i = 0
-while z + i * 1.35 < st('moon') + 2.7:
+while z + i * 1.35 < st('back') - .3:
     c = CHD[['Ab', 'Fm', 'Ab', 'Fm', 'G'][min(4, i)]]; t = z + i * 1.35
     for p in c[:3]: n('str', t, p, 1.4, 56)
     for q in range(5): n('box', t + q * .27, c[1 + q % 3] + 12, .8, 72 - q * 4)
     i += 1
-n('bsn', st('moon') + 1.7, 43, 1.2, 70)
+n('bsn', st('back') + 1.0, 43, 1.0, 74)
+for p in (44, 51, 57, 63): n('trem', st('back') + .75, p, 1.1, 92)   # the moon looks back
 ev.sort(key=lambda x: (x[0], x[1])); mf = mido.MidiFile(ticks_per_beat=480); tr = mido.MidiTrack(); mf.tracks.append(tr)
 for k, (c, p) in CH.items(): tr.append(mido.Message('program_change', channel=c, program=p)); tr.append(mido.Message('control_change', channel=c, control=7, value=VOL[k])); tr.append(mido.Message('control_change', channel=c, control=91, value=58)); tr.append(mido.Message('control_change', channel=c, control=10, value={'cel': 84, 'mar': 38, 'harp': 88, 'box': 46, 'glock': 90, 'spic': 44, 'bsn': 78}.get(k, 64)))
 last = 0

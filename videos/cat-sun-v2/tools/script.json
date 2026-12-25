@@ -1,450 +1,337 @@
 [
  {
   "id": "hook",
-  "t": "In this town, a giant cat plays with the sun.",
-  "sp": 1.023,
-  "gap": 0.32,
-  "g2": 1
+  "t": "In this town, a giant cat plays with the sun!",
+  "gap": 0.08
  },
  {
   "id": "swipe1",
   "t": "One swipe, and it's morning.",
-  "sp": 1.023,
-  "gap": 0.28,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "swipe2",
   "t": "One swipe, and it's night.",
-  "sp": 1.004,
-  "gap": 0.41,
-  "g2": 1
+  "gap": 0.2
  },
  {
   "id": "years",
   "t": "300 years ago, he found it in the sky.",
-  "sp": 1.004,
-  "gap": 0.32,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "never",
-  "t": "And in 300 years, he has never missed.",
-  "sp": 1.004,
-  "gap": 0.48,
-  "g2": 1
+  "t": "And in 300 years, he has never missed!",
+  "gap": 0.22
  },
  {
   "id": "guy",
   "t": "See that guy?",
-  "sp": 0.977,
-  "gap": 0.28,
-  "g2": 1
+  "gap": 0.2
  },
  {
   "id": "blink",
-  "t": "He blinked once, and missed all of Tuesday.",
-  "sp": 0.977,
-  "gap": 0.5,
-  "g2": 1
+  "t": "He blinked one time, and missed all of Tuesday!",
+  "gap": 0.34
  },
  {
   "id": "nico",
   "t": "My name is Nico, and this is my frog, Waffles.",
-  "sp": 1.023,
-  "gap": 0.28,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "smart",
   "t": "He is the smart one.",
-  "sp": 0.986,
-  "gap": 0.5,
-  "g2": 1
+  "gap": 0.24
  },
  {
   "id": "mayor",
   "t": "Our mayor has only one job.",
-  "sp": 1.023,
-  "gap": 0.26,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "scratch",
   "t": "He scratches the cat behind the ear.",
-  "sp": 1.023,
-  "gap": 0.28,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "weekend",
-  "t": "If he stops, nobody gets a weekend.",
-  "sp": 1.023,
-  "gap": 0.46,
-  "g2": 1
+  "t": "If he stops, nobody gets a weekend!",
+  "gap": 0.24
  },
  {
   "id": "school",
   "t": "Our school opens when the cat wakes up.",
-  "sp": 1.023,
-  "gap": 0.3,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "class",
   "t": "My class has been waiting for 40 years.",
-  "sp": 1.004,
-  "gap": 0.48,
-  "g2": 1
+  "gap": 0.42
+ },
+ {
+  "id": "fiftytwo",
+  "t": "I am fifty-two!",
+  "gap": 0.36
  },
  {
   "id": "shop",
   "t": "The shop only sells pajamas and sunglasses.",
-  "sp": 1.023,
-  "gap": 0.28,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "both",
   "t": "Most people just wear both.",
-  "sp": 1.004,
-  "gap": 0.48,
-  "g2": 1
+  "gap": 0.24
  },
  {
   "id": "gran",
   "t": "And then there is my Grandma.",
-  "sp": 0.986,
-  "gap": 0.28,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "knits",
   "t": "All day, she sits at home and knits.",
-  "sp": 1.023,
-  "gap": 0.32,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "asked",
   "t": "I asked her what she was making.",
-  "sp": 1.023,
-  "gap": 0.3,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "surprise",
   "t": "She said, \"It is a surprise.\"",
-  "sp": 0.949,
-  "gap": 0.37,
-  "g2": 1
+  "gap": 0.2
  },
  {
   "id": "winter",
   "t": "Grandma says that winter is coming.",
-  "sp": 1.004,
-  "gap": 0.32,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "nowinter",
-  "t": "But this town has never had a winter.",
-  "sp": 1.004,
-  "gap": 0.57,
-  "g2": 1
+  "t": "But this town has never had a winter!",
+  "gap": 0.3
  },
  {
   "id": "notice",
   "t": "Then last week, I noticed something strange.",
-  "sp": 0.986,
-  "gap": 0.32,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "smaller",
   "t": "The sun was getting smaller.",
-  "sp": 0.97,
-  "gap": 0.41,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "monday",
   "t": "On Monday, it was as big as a house.",
-  "sp": 1.023,
-  "gap": 0.23,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "wednesday",
   "t": "On Wednesday, it was as big as a car.",
-  "sp": 1.023,
-  "gap": 0.23,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "friday",
   "t": "By Friday, it was as big as an orange.",
-  "sp": 0.986,
-  "gap": 0.44,
-  "g2": 1
+  "gap": 0.26
  },
  {
   "id": "told",
   "t": "So I ran and told the mayor.",
-  "sp": 1.042,
-  "gap": 0.26,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "far",
   "t": "He said the sun was just far away.",
-  "sp": 1.004,
-  "gap": 0.57,
-  "g2": 1
+  "gap": 0.32
  },
  {
   "id": "ready",
   "t": "But that night, the cat got ready.",
-  "sp": 0.97,
-  "gap": 0.35,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "wiggle",
-  "t": "He wiggled his giant butt.",
-  "sp": 0.949,
-  "gap": 0.39,
-  "g2": 1
+  "t": "He wiggled his giant butt!",
+  "gap": 0.2
  },
  {
   "id": "swiped",
   "t": "He swiped at the tiny sun.",
-  "sp": 0.931,
-  "gap": 0.91,
-  "g2": 1
+  "gap": 0.62
  },
  {
   "id": "missed",
-  "t": "But he missed.",
-  "sp": 0.892,
-  "gap": 1.0,
-  "g2": 1
+  "t": "But he missed!",
+  "gap": 0.55
  },
  {
   "id": "nomorning",
   "t": "The morning never came.",
-  "sp": 0.921,
-  "gap": 0.39,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "snowed",
-  "t": "On day one, it started to snow.",
-  "sp": 0.967,
-  "gap": 0.28,
-  "g2": 1
+  "t": "Day one, it started to snow.",
+  "gap": 0.08
  },
  {
   "id": "froze",
-  "t": "On day nine, everyone was frozen.",
-  "sp": 0.949,
-  "gap": 0.3,
-  "g2": 1
+  "t": "By day nine, everyone was frozen!",
+  "gap": 0.08
  },
  {
   "id": "even",
   "t": "Even that guy.",
-  "sp": 0.97,
-  "gap": 0.55,
-  "g2": 1
+  "gap": 0.26
  },
  {
   "id": "paw",
   "t": "The cat just sat there, staring at his paw.",
-  "sp": 0.97,
-  "gap": 0.32,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "sad",
   "t": "Nobody had ever seen him sad.",
-  "sp": 0.951,
-  "gap": 0.57,
-  "g2": 1
+  "gap": 0.34
  },
  {
   "id": "pointed",
   "t": "That's when Waffles pointed at something.",
-  "sp": 0.986,
-  "gap": 0.37,
-  "g2": 1
+  "gap": 0.16
  },
  {
   "id": "thread",
   "t": "It was a thread, thin and golden and still warm.",
-  "sp": 0.97,
-  "gap": 0.41,
-  "g2": 1
+  "gap": 0.18
  },
  {
   "id": "follow",
   "t": "So I followed it all the way.",
-  "sp": 1.042,
-  "gap": 0.23,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "roofs",
   "t": "Over the roofs and past the school.",
-  "sp": 1.042,
-  "gap": 0.23,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "snow",
   "t": "Then through the snow, in the dark.",
-  "sp": 1.004,
-  "gap": 0.3,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "house",
   "t": "It went straight to Grandma's house.",
-  "sp": 0.97,
-  "gap": 1.16,
-  "g2": 1
+  "gap": 0.85
  },
  {
   "id": "fire",
   "t": "The sun was never a ball of fire.",
-  "sp": 0.949,
-  "gap": 0.39,
-  "g2": 1
+  "gap": 0.42
  },
  {
   "id": "yarn",
-  "t": "It was a ball of yarn.",
-  "sp": 0.921,
-  "gap": 0.5,
-  "g2": 1
+  "t": "It was a ball of yarn!",
+  "gap": 0.38
  },
  {
   "id": "all",
   "t": "And Grandma had been knitting it for 300 years.",
-  "sp": 0.986,
-  "gap": 0.44,
-  "g2": 1
+  "gap": 0.36
+ },
+ {
+  "id": "howold",
+  "t": "Wait. How old is Grandma?!",
+  "gap": 0.4
  },
  {
   "id": "who",
   "t": "I asked her who it was for.",
-  "sp": 0.986,
-  "gap": 0.35,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "window",
   "t": "She just looked out the window.",
-  "sp": 0.97,
-  "gap": 0.48,
-  "g2": 1
+  "gap": 0.2
  },
  {
   "id": "cold",
   "t": "\"He always looked so cold,\" she said.",
-  "sp": 0.951,
-  "gap": 0.72,
-  "g2": 1
+  "gap": 0.45
  },
  {
   "id": "town",
   "t": "It took the whole town to put it on him.",
-  "sp": 1.023,
-  "gap": 0.44,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "glow",
   "t": "And then, the cat began to glow.",
-  "sp": 0.97,
-  "gap": 0.55,
-  "g2": 1
+  "gap": 0.42
  },
  {
   "id": "wears",
-  "t": "So now, the cat wears the sun.",
-  "sp": 0.977,
-  "gap": 0.37,
-  "g2": 1
+  "t": "So now, the cat wears the sun!",
+  "gap": 0.34
  },
  {
   "id": "wakes",
   "t": "When he wakes up, it's morning.",
-  "sp": 1.004,
-  "gap": 0.23,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "naps",
   "t": "When he takes a nap, it's night.",
-  "sp": 0.977,
-  "gap": 0.37,
-  "g2": 1
+  "gap": 0.18
  },
  {
   "id": "fluffy",
   "t": "Our mornings are very fluffy now.",
-  "sp": 1.004,
-  "gap": 0.32,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "tuesday",
   "t": "And that guy finally got his Tuesday.",
-  "sp": 1.004,
-  "gap": 0.53,
-  "g2": 1
+  "gap": 0.28
  },
  {
   "id": "clue",
   "t": "But that golden thread was there the whole time.",
-  "sp": 1.004,
-  "gap": 0.28,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "first",
   "t": "It was in the very first shot of this video.",
-  "sp": 1.004,
-  "gap": 0.28,
-  "g2": 1
+  "gap": 0.26
  },
  {
   "id": "check",
   "t": "So go back and check.",
-  "sp": 0.986,
-  "gap": 0.48,
-  "g2": 1
+  "gap": 0.08
  },
  {
   "id": "hurry",
   "t": "But you should probably hurry.",
-  "sp": 0.967,
-  "gap": 0.32,
-  "g2": 1
+  "gap": 0.24
  },
  {
   "id": "finished",
   "t": "Grandma just finished her sweater.",
-  "sp": 0.951,
-  "gap": 0.41,
-  "g2": 1
+  "gap": 0.2
  },
  {
   "id": "moon",
   "t": "And now she keeps looking at the moon.",
-  "sp": 0.892,
-  "gap": 1.22,
-  "g2": 1
+  "gap": 0.55
+ },
+ {
+  "id": "back",
+  "t": "And last night, the moon looked back!",
+  "gap": 1.05
  }
 ]

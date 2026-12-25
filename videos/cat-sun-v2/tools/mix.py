@@ -1,5 +1,5 @@
 """Synthesised SFX + ducked mix. usage: mix.py <project> <bed.wav> <out.wav>   (writes sfx.wav stem + cues.json too)"""
-import sys, json, numpy as np, soundfile as sf
+import sys, re, json, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, resample_poly, fftconvolve, lfilter
 P, BED, OUT = sys.argv[1:4]; D = json.load(open(f'{P}/assets/audio/words.json')); S = {s['id']: s for s in D['segs']}; W = D['words']; SR = 48000; N = int(D['duration'] * SR); R = np.random.default_rng(7)
 wd = lambda w, k=0: [t for t, x in W if x.strip('.,?').lower() == w][k]
@@ -54,13 +54,13 @@ def cheer(d=1.5):
     return nrm((o + .25 * flt(nz(d), 900, 4500)) * np.minimum(1, T(d) / .12) * np.minimum(1, (d - T(d)) / .6))
 def trom(): return np.concatenate([voice(np.full(int(dd * SR), f) * (1 + .02 * np.sin(2 * np.pi * 6 * T(dd)[:int(dd * SR)])), [(520, 120, 1), (1150, 200, .5)], dd) * np.minimum(1, T(dd) / .02) * np.minimum(1, (dd - T(dd)) / .05) for f, dd in ((233, .2), (220, .2), (196, .42))])
 sfx = np.zeros((N + SR * 3, 2)); cues = []
-DROP = {'swish', 'ding', 'crown glint', 'cold breeze', 'door pop', 'awkward squeak', 'question chime', 'lonely chime', 'soft wind', 'heave', 'rope creak', 'needles down', 'teeth chatter', 'far sad meow', 'thread glint', 'yarn bounce', 'pole thunk', 'heart chime', 'shrink'}  # keeps density near 7 hits / 10 s
+DROP = {'swish', 'low hit', 'gasp hit', 'blink thud', 'paw hit', 'sign pop', 'soft boom', 'run hit', 'deadpan thud', '300 hit', 'steps to door', 'found shimmer', 'camera flash', 'thread pluck', 'size house', 'size car', 'glow shimmer', 'purr', 'heave boom', 'moon chime', 'boing', 'lean-in hit', 'swish', 'ding', 'crown glint', 'cold breeze', 'door pop', 'awkward squeak', 'question chime', 'lonely chime', 'soft wind', 'heave', 'rope creak', 'needles down', 'teeth chatter', 'far sad meow', 'thread glint', 'yarn bounce', 'pole thunk', 'heart chime', 'shrink'}  # keeps density near 7 hits / 10 s
 def put(name, x, t, g=.5, pan=0.):
     if name in DROP: return
     i = max(0, int(t * SR)); x = x[:len(sfx) - i]; a = (pan + 1) * np.pi / 4; sfx[i:i + len(x), 0] += x * g * np.cos(a) * 1.2; sfx[i:i + len(x), 1] += x * g * np.sin(a) * 1.2; cues.append((round(t, 2), name))
 s = lambda k: S[k]['s']
 e_ = lambda k: S[k]['e']
-def W_(k, word, q=0): return [t for t, y in W if S[k]['s'] - .002 <= t <= S[k]['e'] and y.strip('.,?"').lower() == word][q]
+def W_(k, word, q=0): return [t for t, y in W if S[k]['s'] - .002 <= t <= S[k]['e'] and re.sub(r'[^a-z0-9]', '', y.lower()) == word][q]
 ribbit = lambda: nrm(np.concatenate([voice(190 + 150 * T(.1) / .1, [(700, 120, 1), (1500, 200, .7)], .1, .3) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 42 * T(.1)))) * np.hanning(int(.1 * SR)), np.zeros(int(.05 * SR)), voice(230 + 190 * T(.15) / .15, [(820, 120, 1), (1700, 200, .7)], .15, .3) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 42 * T(.15)))) * np.hanning(int(.15 * SR))]))
 def loop(name, fn, t0, t1, dt, g):                      # one cue, repeated foley underneath
     k = 0; t = t0
@@ -84,20 +84,25 @@ put('ominous boom', boom(1.4, 55), s('notice') - .05, .55); put('question chime'
 for i, k in enumerate(('monday', 'wednesday', 'friday')): put('strip slam', boom(.5, 95 - 12 * i), s(k) - .06, .55); put('size ' + ('house', 'car', 'orange')[i], pop(330 + 170 * i), W_(k, ('house', 'car', 'orange')[i]), .32)
 loop('running steps', lambda k: step(), s('told'), s('told') + .75, .17, .3); put('swish', whoosh(.3), s('far') - .18, .3); put('deadpan thud', boom(.5, 80), W_('far', 'just') - .04, .42); put('ribbit', ribbit(), e_('far') + .08, .36, -.3)
 # act 5
-put('dusk boom', boom(1.4, 50), s('ready') - .05, .6); loop('butt wiggle', lambda k: pop(260 + 60 * (k % 2)), W_('wiggle', 'wiggled'), e_('wiggle') + .1, .12, .2); put('eye zoom', whoosh(.4, 500, 5000, .7), s('swiped') - .2, .45); put('slow-mo riser', nrm(whoosh(1.7, 120, 2600, .93)), W_('swiped', 'at'), .42)
-h = s('missed') - .02; put('huge whiff', whoosh(.5, 250, 5200, .45), h - .2, .8); put('sun falling', nrm(sweep(1500, 240, .75) * env(.75, .02, 1.6)), h + .1, .11, .3); put('impact boom', boom(1.8, 50), h + .62, .85); put('sad meow', meow(.62, .75, 1), h + .8, .28)
+put('dusk boom', boom(1.4, 50), s('ready') - .05, .6); loop('butt wiggle', lambda k: pop(260 + 60 * (k % 2)), W_('wiggle', 'wiggled'), e_('wiggle') + .1, .12, .2); put('eye zoom', whoosh(.4, 500, 5000, .7), s('swiped') - .2, .45); put('slow-mo riser', nrm(whoosh(max(.5, s('missed') - W_('swiped', 'at') - .05), 120, 2600, .93)), W_('swiped', 'at'), .42)
+h = s('missed') - .02; put('huge whiff', whoosh(.5, 250, 5200, .45), h - .2, .42); put('sun falling', nrm(sweep(1500, 240, .75) * env(.75, .02, 1.6)), h + .1, .11, .3); put('impact boom', boom(1.8, 50), h + .62, .85); put('sad meow', meow(.62, .75, 1), h + .8, .28)
 put('blizzard', wind(e_('house') - s('nomorning') + .3), s('nomorning') - .35, .11); put('sign boom', boom(1.2, 55), s('snowed') - .05, .5); put('teeth chatter', nrm(np.concatenate([click(1500) * (.5 + .5 * R.random()) for _ in range(12)])), W_('froze', 'everyone'), .16); put('day 9 hit', boom(.7, 70), s('froze') - .04, .45); put('ice crack', ice(), s('even') - .02, .5)
 put('lonely chime', ding(784, 1.6), W_('paw', 'paw'), .16); put('small sad meow', meow(.8, .6, 1), e_('paw') + .02, .16); put('tear drop', nrm(sweep(700, 1700, .1) * env(.1, .002, 4)), e_('sad') + .12, .22, .3)
 put('ribbit', ribbit(), W_('pointed', 'waffles') + .1, .4, -.3); put('discovery shimmer', shimmer(1.0), s('thread'), .24); put('soft boom', boom(1.0, 58), s('thread'), .42); put('thread glint', ding(3136, 1.0), W_('thread', 'golden'), .2, .3)
 loop('snow steps', lambda k: step(), s('follow'), W_('follow', 'way') + .1, .185, .28); put('jump whoosh', whoosh(.5), s('roofs') - .12, .5); put('boing', boing(), s('roofs') + .05, .2); put('run hit', boom(.5, 80), W_('roofs', 'past'), .42); put('gust', whoosh(.9, 200, 2200, .5), s('snow') - .15, .5); loop('steps to door', lambda k: step(), s('house'), s('house') + .95, .26, .3)
-op = e_('house') + .22; put('heartbeat', boom(.35, 60), e_('house') + .02, .3); put('door creak', creak(), op - .05, .32, .2); put('light riser', whoosh(.75, 300, 7000, .95), op, .5)
+op = e_('house') + .22; put('heartbeat', boom(.35, 60), e_('house') + .02, .3); put('door creak', creak(), op - .05, .32, .2); put('light riser', whoosh(max(.3, s('fire') - .1 - op), 300, 7000, .95), op, .5)
 h = s('fire') - .1; put('REVEAL boom', boom(2.0, 52), h, .95); put('reveal shimmer', shimmer(1.3), h + .02, .28); put('shock hit', boom(.5, 90), W_('fire', 'ball') - .04, .45); put('yarn bounce', pop(300), s('yarn') + .05, .32); put('ding', ding(1568, 1.0), W_('yarn', 'yarn') + .05, .26); put('zoom-out whoosh', whoosh(.9, 250, 2600, .5), s('all') - .1, .4); put('300 hit', boom(.9, 62), W_('all', '300') - .03, .5); put('ding', ding(1760, .8), W_('all', 'years'), .2)
 put('soft wind', whoosh(1.2, 200, 1100, .5), s('window') - .1, .22); put('far sad meow', flt(meow(.9, .6, 1), 300, 2200), W_('window', 'window') + .05, .13); put('heart chime', ding(1047, 1.8), W_('cold', 'cold'), .2)
 # act 6
-put('heave boom', boom(.8, 70), s('town') - .04, .55); put('heave', boom(.5, 85), W_('town', 'put'), .5); put('rope creak', creak(), W_('town', 'whole'), .18); put('glow riser', nrm(whoosh(1.9, 200, 6500, .95)), s('glow') + .2, .4); put('glow shimmer', shimmer(1.4), W_('glow', 'glow') - .1, .22)
+put('heave boom', boom(.8, 70), s('town') - .04, .55); put('heave', boom(.5, 85), W_('town', 'put'), .5); put('rope creak', creak(), W_('town', 'whole'), .18); put('glow riser', nrm(whoosh(max(.5, s('wears') - .06 - s('glow') - .2), 200, 6500, .95)), s('glow') + .2, .4); put('glow shimmer', shimmer(1.4), W_('glow', 'glow') - .1, .22)
 h = s('wears') - .06; put('TRIUMPH boom', boom(1.8, 55), h, .95); put('happy meow', meow(.75, .8), h + 1.45, .24, .1); put('morning pop', boom(.6, 90), W_('wakes', 'morning') - .1, .45); put('lights-out thunk', boom(.7, 62), W_('naps', 'night') - .2, .45); put('snore', snore(), W_('naps', 'night') + .1, .3)
 put('crowd cheer', cheer(1.6), s('fluffy') - .05, .24); put('low hit', boom(.6, 80), s('fluffy') - .05, .45); put('+1 day ding', ding(2093, 1.0), W_('tuesday', 'tuesday') + .02, .3); put('swish', whoosh(.3), s('tuesday') - .18, .3); put('thread glint', ding(2637, .9), W_('clue', 'thread'), .22); put('soft boom', boom(.8, 68), W_('clue', 'whole'), .42); put('rewind', nrm(sweep(300, 2400, .4) * env(.4, .05, 1.5) * (1 + .5 * np.sign(np.sin(2 * np.pi * 30 * T(.4))))), s('first') - .3, .13); put('camera flash', flt(nz(.25), 1200, 9000) * env(.25, .001, 7) * .3, s('first') - .06, .45)
 put('lean-in hit', boom(.6, 85), s('check'), .45); put('ribbit', ribbit(), e_('check') + .06, .4, -.3); h = s('hurry') - .06; put('night slam', boom(1.5, 50), h, .75); put('whoosh', whoosh(.5), h - .2, .5); put('needles down', click(1800), W_('finished', 'finished') + .2, .3); put('deep boom', boom(1.8, 45), s('moon') - .07, .7); put('moon chime', ding(1245, 1.8), W_('moon', 'moon') + .1, .24); put('thread pluck', nrm(sweep(330, 300, .5) * env(.5, .002, 5)), e_('moon') + .15, .25); put('loop riser', whoosh(.8, 250, 6500, .97), D['duration'] - .8, .45)
+def sting(): return nrm(boom(.9, 80) + .5 * np.pad(flt(nz(.3), 1500, 7000) * env(.3, .001, 9), (0, int(.9 * SR) - int(.3 * SR))) + .25 * nrm(sum(sweep(f, f * .97, .9) * env(.9, .003, 6) for f in (311, 440, 622))))
+for t0, h, k, w0 in D['punch']:                       # the voice bursts
+    if h >= 5: put('twist sting', sting(), t0 - .03, .5 if k == 'missed' else .7)
+    elif h >= 4 and k in ('blink', 'weekend', 'nowinter', 'wiggle', 'tuesday'): put('punch pop', nrm(np.pad(pop(300), (0, int(.4 * SR) - int(.09 * SR))) + .8 * boom(.4, 100)), t0 - .02, .42)
+put('eyes pop', pop(240), W_('back', 'back') - .02, .4); put('eyes blink', click(1500), W_('back', 'back') + .72, .3)
 sfx = sfx[:N]
 # --- room reverb on sfx
 ir = np.stack([R.standard_normal(int(.7 * SR)) * np.exp(-T(.7) * 9) for _ in range(2)], 1); ir /= np.sqrt((ir ** 2).sum(0)); wet = np.stack([fftconvolve(flt(sfx[:, c], 250), ir[:, c])[:N] for c in range(2)], 1); sfx = sfx + .16 * wet
@@ -111,7 +116,7 @@ e = follow(vo, .004, .09); gdb = np.minimum(0, -(20 * np.log10(e + 1e-6) + 24) *
 # --- bed + ducking + dramatic dips
 bed, r = sf.read(BED); bed = bed[:N]; bed = np.pad(bed, ((0, N - len(bed)), (0, 0))); bed = bed / np.sqrt((bed ** 2).mean()) * .062
 act = follow(vo, .03, .22); act = np.clip(act / .09, 0, 1); g = 1 - .52 * act; tt = np.arange(N) / SR
-for a, b in ((S['swiped']['e'] + .02, s('missed') - .04), (S['missed']['e'] + .12, s('nomorning') - .1), (S['house']['e'] + .02, s('fire') - .12), (S['cold']['e'] + .05, s('town') - .1)): g *= 1 - .97 * np.clip((tt - a) / .1, 0, 1) * np.clip((b - tt) / .03, 0, 1)
+for a, b in ((W_('blink', 'and') - .05, W_('blink', 'missed') - .03), (e_('class') + .02, W_('fiftytwo', 'fiftytwo') - .03), (e_('swiped') + .02, s('missed') - .04), (e_('missed') + .12, s('nomorning') - .1), (e_('house') + .02, s('fire') - .12), (e_('fire') + .02, W_('yarn', 'yarn') - .04), (e_('all') + .02, s('who') - .1), (e_('cold') + .05, s('town') - .1), (e_('glow') + .02, s('wears') - .06), (e_('moon') + .02, W_('back', 'back') - .04)): g *= 1 - .97 * np.clip((tt - a) / .1, 0, 1) * np.clip((b - tt) / .03, 0, 1)
 bed = bed * g[:, None]; dyn = np.interp(tt, [0, s('nomorning') - .3, s('nomorning'), s('follow') - .1, s('follow') + .3, s('window') - .2, s('window') + .2, s('town') - .1, s('town'), s('wears') - .1, s('wears'), s('hurry') - .1, s('hurry') + .1], [1, 1, .72, .72, 1, 1, .74, .74, .95, .95, 1.12, 1.12, .8]); vo = vo * np.interp(dyn, [.7, 1.12], [.82, 1.05]); bed = bed * dyn[:, None]
 mix = bed + sfx * (1 - .25 * act)[:, None] * .58 + vo[:, None]
 f = int(.02 * SR); mix[-f:] *= np.linspace(1, 0, f)[:, None]

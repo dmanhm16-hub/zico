@@ -8,375 +8,307 @@
 "paw hit + bonk"
 ],
 [
-1.62,
-"paw hit"
-],
-[
-3.8,
+2.49,
 "whoosh"
 ],
 [
-4.07,
+2.76,
 "sunrise boom"
 ],
 [
-5.65,
+3.56,
 "whoosh"
 ],
 [
-5.92,
+3.83,
 "night boom"
 ],
 [
-6.76,
-"camera flash"
-],
-[
-8.29,
-"found shimmer"
-],
-[
-9.74,
-"sign pop"
-],
-[
-12.44,
+7.35,
 "zoom whoosh"
 ],
 [
-13.68,
-"blink thud"
-],
-[
-14.66,
+9.0,
 "calendar flip"
 ],
 [
-15.64,
+9.58,
+"punch pop"
+],
+[
+9.9,
 "-1 day trombone"
 ],
 [
-18.93,
+12.23,
 "ribbit"
 ],
 [
-22.32,
+14.64,
 "zoom-out whoosh"
 ],
 [
-23.17,
+15.36,
 "scratch scratch"
 ],
 [
-23.22,
-"purr"
+16.74,
+"punch pop"
 ],
 [
-24.26,
-"sign pop"
-],
-[
-25.19,
-"gasp hit"
-],
-[
-26.45,
+17.69,
 "school bell"
 ],
 [
-27.11,
+18.35,
 "snore"
 ],
 [
-28.48,
-"low hit"
-],
-[
-30.78,
+20.74,
 "cricket"
 ],
 [
-31.03,
+21.23,
+"twist sting"
+],
+[
+22.38,
 "shop bell"
 ],
 [
-33.59,
-"low hit"
-],
-[
-34.42,
+24.79,
 "sunglasses ding"
 ],
 [
-34.97,
+25.27,
 "whoosh in"
 ],
 [
-36.81,
+26.58,
 "needle clicks"
 ],
 [
-41.7,
+29.76,
 "hush chime"
 ],
 [
-44.05,
-"soft boom"
-],
-[
-44.62,
+31.74,
 "snap back pop"
 ],
 [
-46.56,
+32.31,
+"punch pop"
+],
+[
+33.52,
 "ominous boom"
 ],
 [
-50.8,
+36.46,
 "strip slam"
 ],
 [
-52.6,
-"size house"
-],
-[
-53.29,
+37.8,
 "strip slam"
 ],
 [
-55.0,
-"size car"
-],
-[
-55.6,
+39.29,
 "strip slam"
 ],
 [
-57.33,
+40.25,
 "size orange"
 ],
 [
-58.34,
+41.13,
 "running steps"
 ],
 [
-60.76,
-"deadpan thud"
-],
-[
-62.03,
+43.67,
 "ribbit"
 ],
 [
-62.26,
+43.86,
 "dusk boom"
 ],
 [
-64.37,
+45.3,
 "butt wiggle"
 ],
 [
-65.75,
+45.9,
+"punch pop"
+],
+[
+46.39,
 "eye zoom"
 ],
 [
-66.46,
+46.93,
 "slow-mo riser"
 ],
 [
-68.2,
+48.03,
 "huge whiff"
 ],
 [
-68.5,
+48.33,
 "sun falling"
 ],
 [
-69.02,
+48.36,
+"twist sting"
+],
+[
+48.85,
 "impact boom"
 ],
 [
-69.2,
+49.03,
 "sad meow"
 ],
 [
-69.61,
+49.13,
 "blizzard"
 ],
 [
-71.34,
+50.4,
 "sign boom"
 ],
 [
-73.6,
+51.67,
 "day 9 hit"
 ],
 [
-76.01,
+53.88,
 "ice crack"
 ],
 [
-79.59,
+56.44,
 "small sad meow"
 ],
 [
-81.49,
+57.72,
 "tear drop"
 ],
 [
-82.17,
+58.32,
 "ribbit"
 ],
 [
-83.6,
+59.69,
 "discovery shimmer"
 ],
 [
-83.6,
-"soft boom"
-],
-[
-86.53,
-"snow steps"
-],
-[
-87.82,
-"jump whoosh"
-],
-[
-87.99,
-"boing"
-],
-[
-88.67,
-"run hit"
-],
-[
-89.65,
-"gust"
-],
-[
-91.69,
-"steps to door"
-],
-[
-93.31,
+67.03,
 "heartbeat"
 ],
 [
-93.46,
+67.18,
 "door creak"
 ],
 [
-93.51,
+67.23,
 "light riser"
 ],
 [
-94.23,
+67.76,
 "REVEAL boom"
 ],
 [
-94.25,
+67.78,
 "reveal shimmer"
 ],
 [
-95.22,
+68.45,
 "shock hit"
 ],
 [
-97.61,
+69.92,
+"twist sting"
+],
+[
+70.75,
 "zoom-out whoosh"
 ],
 [
-99.02,
-"300 hit"
+73.57,
+"twist sting"
 ],
 [
-105.85,
-"heave boom"
-],
-[
-108.18,
+80.44,
 "glow riser"
 ],
 [
-109.19,
-"glow shimmer"
-],
-[
-109.98,
+81.78,
 "TRIUMPH boom"
 ],
 [
-111.43,
+82.64,
+"twist sting"
+],
+[
+83.23,
 "happy meow"
 ],
 [
-112.95,
+84.05,
 "morning pop"
 ],
 [
-114.62,
+85.24,
 "lights-out thunk"
 ],
 [
-114.92,
+85.54,
 "snore"
 ],
 [
-115.47,
+85.85,
 "crowd cheer"
 ],
 [
-115.47,
-"low hit"
+87.59,
+"punch pop"
 ],
 [
-118.55,
+88.32,
 "+1 day ding"
 ],
 [
-120.89,
-"soft boom"
-],
-[
-121.52,
+90.63,
 "rewind"
 ],
 [
-121.76,
-"camera flash"
-],
-[
-123.89,
-"lean-in hit"
-],
-[
-124.91,
+93.41,
 "whoosh"
 ],
 [
-124.93,
-"ribbit"
-],
-[
-125.11,
+93.61,
 "night slam"
 ],
 [
-128.17,
+93.65,
+"ribbit"
+],
+[
+96.52,
 "deep boom"
 ],
 [
-129.44,
-"moon chime"
+99.57,
+"twist sting"
 ],
 [
-129.92,
-"thread pluck"
+99.58,
+"eyes pop"
 ],
 [
-130.06,
+100.26,
 "loop riser"
+],
+[
+100.32,
+"eyes blink"
 ]
 ]

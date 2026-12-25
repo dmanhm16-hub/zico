@@ -20,7 +20,9 @@ Bài học khi dựng hình:
 
 ## Speko (preferred over Kokoro when its connector is available)
 
-- Voice: `Alex`, provider `inworld:inworld-tts-2` (young, expressive, centroid about 2,170 Hz). Keep it for every episode.
-- Call `audio.synthesize` once per act with a blank line between sentences and a mood in `instructions`, then cut and time the lines with `videos/cat-sun-v2/tools/voice_speko.py`.
-- Write numbers as words ("three hundred"). A two-minute script costs about $0.05.
+- Voice: `Aiden`, `allowedProviders: {tts: ["alibaba"]}` (qwen3-tts-flash), then pitched up 4.3 semitones into a bright 12-year-old boy by `videos/cat-sun-v2/tools/voice_speko.py`. The user picked this voice and rejected `Alex` and the other adult male narrators. Keep it for every episode.
+- Pace: 270 words per minute, as the user asked (this replaces the 195-210 target above).
+- Bursts: the user wants sudden high-pitched emphasis and twists. List the loud words in `PUNCH` (3-4 = burst, 5-6 = twist), about one line in three, and leave 0.35-0.85 s of silence before a twist. The film, captions and mix read them from `words.json`.
+- Call `audio.synthesize` once per act with a blank line between sentences and the loud words in CAPITALS. If one word is misheard, retake just that line as `line-<id>.flac`.
+- Write numbers as words ("three hundred"). A script costs about $0.03.
 - ElevenLabs voices on Speko unlock only after the account's first top-up.

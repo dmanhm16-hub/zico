@@ -48,6 +48,7 @@
 }
 
 /* Dynamic Importance-Scale Tiers */
+#caption-word.tier-hit  { font-size: 124px; -webkit-text-stroke: 16px var(--cap-stroke); }
 #caption-word.tier-hero { font-size: 74px; }
 #caption-word.tier-mid  { font-size: 56px; }
 #caption-word.tier-tiny { font-size: 30px; -webkit-text-stroke: 6px var(--cap-stroke); }
