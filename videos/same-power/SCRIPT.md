@@ -95,6 +95,12 @@ Phần vẽ nằm trong `toon.js`, `cast.js` chỉ giữ khung và tủ đồ:
 - `hairLocks`: tóc ghép từ từng lọn có vân sợi. `flameTex`, `smokeTex`, `boltTex`: lửa, khói, tia năng lượng.
 - `cobbleTex`: đường lát đá. Lời đọc, nhạc, hiệu ứng và mốc thời gian giữ như bản 1.
 
+## Đồ hoạ bản 3 (3D nổi khối)
+
+- `solid.js`: bản đồ lồi lõm cho mặt, vải, đá, gỗ, ngói; quần áo, giày, bàn tay, huy hiệu và chi tiết nhà dựng bằng khối thật; ánh sáng môi trường; ánh viền cho da và vải.
+- `post.js`: vẽ cảnh ở dải sáng rộng rồi thêm bóng tiếp xúc, hậu cảnh mờ, loé sáng, tia nắng và chỉnh màu.
+- Dựng chậm hơn bản 2: khoảng 1,5 đến 2,5 giây mỗi khung hình khi đo riêng một trình duyệt.
+
 ## Đăng bài
 
 **Tiêu đề:** In This Town, Same Powers CANCEL OUT ⚡🐸

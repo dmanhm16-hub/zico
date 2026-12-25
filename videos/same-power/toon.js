@@ -1,6 +1,7 @@
 // The drawn look: round white eyes with ink rims, brush strokes on the clothes, sculpted hair, soft painted fire, cobblestones.
 import * as THREE from './assets/vendor/three.module.js';
 import { canvasTex, rng } from './world.js';
+import { relief, dome, normalOf } from './solid.js';
 const INK = '#141014', PI = Math.PI;
 export const hex = c => typeof c === 'string' ? c : '#' + c.toString(16).padStart(6, '0');
 
@@ -12,22 +13,24 @@ export function brush(g, pts, w = 6, c = INK) {
 }
 
 // ---------- faces: 512 x 512 units. gx = where the pupils look (-1, 0, 1) ----------
-export function toonFace(name, closed = false, gx = 0) {
-  return canvasTex(768, 768, g => {
+export function toonFace(name, closed = false, gx = 0, skin = '#ffe9d6') {
+  const up = [], stroke = (pts, w, v) => up.push(q => { q.globalCompositeOperation = 'lighten'; q.filter = 'blur(1.5px)'; brush(q, pts, w * 1.5, `rgb(${v},${v},${v})`); });
+  const lidC = '#' + new THREE.Color(skin).multiplyScalar(.74).getHexString(), T = canvasTex(768, 768, g => {
     g.scale(1.5, 1.5); g.lineCap = g.lineJoin = 'round'; const A = 184, B = 328, Y = 214;
     // lid: 0 open .. 1 shut from above; tilt slants the lid; low: the cheek pushes up from below
     const eye = (x, { rx = 58, ry = 66, y = Y, pr = 11, ph = 23, lid = 0, tilt = 0, low = 0, px = 0, py = 0 } = {}) => {
-      if (closed) { brush(g, [x - 50, y + 6, x, y + 44, x + 50, y + 6], 13); return; }
+      up.push(dome(x, y, rx * 1.03, ry * 1.03, closed ? .8 : 1)); const cap = () => { g.fillStyle = lidC; g.beginPath(); g.ellipse(x, y, rx, ry, 0, 0, 7); g.fill(); g.strokeStyle = 'rgba(70,24,24,.55)'; g.lineWidth = 5; g.stroke(); }; if (closed) { cap(); brush(g, [x - 52, y + 18, x, y + 58, x + 52, y + 18], 13); return; } if (lid || low) cap();
       const s = x < 256 ? 1 : -1, ly = y - ry + 2 * ry * lid, lh = y + ry - 2 * ry * low; g.save(); g.beginPath(); g.ellipse(x, y, rx, ry, 0, 0, 7); g.clip(); if (lid || low) { g.beginPath(); g.moveTo(x - rx - 9, lid ? ly - s * tilt : 0); g.lineTo(x + rx + 9, lid ? ly + s * tilt : 0); g.lineTo(x + rx + 9, lh); g.lineTo(x - rx - 9, lh); g.clip(); }
       g.fillStyle = '#fff'; g.fillRect(x - 90, y - 90, 180, 180); g.fillStyle = 'rgba(90,110,170,.22)'; g.beginPath(); g.rect(x - 90, y - 90, 180, 180); g.ellipse(x, y + 12, rx * 1.02, ry * 1.02, 0, 0, 7, true); g.fill('evenodd');
-      const X = x + px + gx * 21, Q = y + 4 + py; g.fillStyle = INK; g.beginPath(); g.ellipse(X, Q, pr, ph, 0, 0, 7); g.fill(); if (pr > 6) { g.fillStyle = '#fff'; g.beginPath(); g.arc(X - pr * .25, Q - ph * .45, pr * .32, 0, 7); g.fill(); }
+      const X = x + px + gx * 21, Q = y + 4 + py; { const R = pr > 6 ? 1.22 : 1, P = pr * R, K = ph * (R * .5 + .5), q = g.createLinearGradient(0, Q - K, 0, Q + K); q.addColorStop(0, '#0c0610'); q.addColorStop(.55, '#1a0d14'); q.addColorStop(1, pr > 6 ? '#7a4424' : '#1a0d14'); g.fillStyle = q; g.beginPath(); g.ellipse(X, Q, P, K, 0, 0, 7); g.fill(); g.strokeStyle = '#0c0610'; g.lineWidth = 3; g.stroke(); if (pr > 6) { g.fillStyle = '#fff'; g.beginPath(); g.ellipse(X - P * .28, Q - K * .45, P * .4, K * .26, -.3, 0, 7); g.fill(); g.globalAlpha = .75; g.beginPath(); g.arc(X + P * .38, Q + K * .48, P * .2, 0, 7); g.fill(); g.globalAlpha = 1; } }
       g.strokeStyle = INK; g.lineWidth = 17; g.beginPath(); g.ellipse(x, y, rx, ry, 0, 0, 7); g.stroke(); g.restore();
       if (lid) brush(g, [x - rx - 7, ly - s * tilt, x, ly - 4, x + rx + 7, ly + s * tilt], 13); if (low) brush(g, [x - rx, lh + 3, x, lh - 5, x + rx, lh + 3], 9);
     };
+    const shut = x => { up.push(dome(x, Y + 4, 54, 50, .75)); g.fillStyle = lidC; g.beginPath(); g.ellipse(x, Y + 4, 54, 50, 0, 0, 7); g.fill(); brush(g, [x - 52, Y + 24, x, Y - 22, x + 52, Y + 24], 14); };
     const eyes = o => { eye(A, o); eye(B, o); };
-    const brow = (k = 0, y = 122, w = 12, len = 42) => { for (const [x, s] of [[A, 1], [B, -1]]) brush(g, [x - s * len, y + k, x, y - 12, x + s * len, y - k], w); };           // k > 0: worried, k < 0: angry
+    const brow = (k = 0, y = 122, w = 12, len = 42) => { for (const [x, s] of [[A, 1], [B, -1]]) stroke([x - s * len, y + k, x, y - 12, x + s * len, y - k], w, 88), brush(g, [x - s * len, y + k, x, y - 12, x + s * len, y - k], w); };           // k > 0: worried, k < 0: angry
     const line = (w, ...p) => brush(g, p, w), stress = () => { for (const [x, s] of [[A, -1], [B, 1]]) { line(6, x + s * 40, 292, x + s * 58, 300, x + s * 74, 292); line(5, x + s * 48, 306, x + s * 60, 312, x + s * 70, 307); } };
-    const mouth = (f, fill = '#3a0d16', w = 9) => { g.fillStyle = fill; g.strokeStyle = INK; g.lineWidth = w; g.beginPath(); f(); g.closePath(); g.fill(); g.stroke(); }, inside = (f, h) => { g.save(); g.beginPath(); f(); g.closePath(); g.clip(); h(); g.restore(); };
+    const rim = f => up.push(q => { q.globalCompositeOperation = 'lighten'; q.filter = 'blur(2px)'; q.strokeStyle = '#3c3c3c'; q.lineWidth = 20; const s = g; g = q; q.beginPath(); f(); q.closePath(); q.stroke(); g = s; }), mouth = (f, fill = '#3a0d16', w = 9) => { rim(f); g.fillStyle = fill; g.strokeStyle = INK; g.lineWidth = w; g.beginPath(); f(); g.closePath(); g.fill(); g.stroke(); }, inside = (f, h) => { g.save(); g.beginPath(); f(); g.closePath(); g.clip(); h(); g.restore(); };
     const tongue = (x, y, r) => { g.fillStyle = '#ee6f86'; g.beginPath(); g.ellipse(x, y, r, r * .62, 0, 0, 7); g.fill(); }, teeth = (x, y, w, h) => { g.fillStyle = '#fff'; g.fillRect(x, y, w, h); };
     const grin = () => { g.moveTo(182, 334); g.quadraticCurveTo(256, 356, 330, 334); g.quadraticCurveTo(322, 424, 256, 426); g.quadraticCurveTo(190, 424, 182, 334); }, sm = (w = 10) => { line(w, 204, 350, 256, 398, 308, 350); line(8, 196, 344, 202, 354, 213, 355); line(8, 316, 344, 310, 354, 299, 355); };
     const F = {
@@ -42,11 +45,11 @@ export function toonFace(name, closed = false, gx = 0) {
       worried() { brow(20, 108, 12); eyes({ pr: 8, ph: 15 }); line(10, 206, 392, 226, 352, 256, 374); line(10, 250, 372, 284, 398, 308, 358); stress(); },
       deadpan() { eyes({ lid: .4, pr: 12, ph: 22, py: 10 }); line(11, 210, 374, 256, 370, 304, 374); line(6, 244, 392, 256, 395, 270, 392); },
       smug() { brush(g, [A - 44, 108, A, 82, A + 44, 104], 12); brush(g, [B - 44, 140, B, 130, B + 46, 112], 12); eye(A, { lid: .24, tilt: 5, py: 6, px: 10 }); eye(B, { lid: .38, tilt: 9, py: 8, px: 10 }); const f = () => { g.moveTo(216, 372); g.quadraticCurveTo(276, 378, 326, 334); g.quadraticCurveTo(326, 398, 270, 404); g.quadraticCurveTo(232, 402, 216, 372); }; mouth(f, '#fff'); line(6, 252, 376, 254, 388, 256, 400); line(6, 288, 366, 292, 380, 292, 396); line(8, 318, 326, 330, 330, 336, 342); },
-      blink() { brow(-2, 126, 11); for (const x of [A, B]) brush(g, [x - 50, Y + 20, x, Y - 26, x + 50, Y + 20], 14); sm(); },
-      wink() { brow(-2, 112, 11); eye(A); brush(g, [B - 50, Y + 20, B, Y - 26, B + 50, Y + 20], 14); sm(); },
+      blink() { brow(-2, 126, 11); for (const x of [A, B]) shut(x); sm(); },
+      wink() { brow(-2, 112, 11); eye(A); shut(B); sm(); },
       frozen() { brow(18, 104, 11); eyes({ pr: 5, ph: 9 }); mouth(() => g.roundRect(196, 346, 120, 50, 12), '#fff', 9); line(6, 196, 371, 256, 371, 316, 371); for (const x of [226, 256, 286]) line(6, x, 348, x, 371, x, 394); },
-    }; F[name]();
-  });
+    }; for (const x of [A - 62, B + 62]) { const q = g.createRadialGradient(x, 306, 2, x, 306, 44); q.addColorStop(0, 'rgba(255,96,96,.3)'); q.addColorStop(1, 'rgba(255,96,96,0)'); g.fillStyle = q; g.fillRect(x - 46, 260, 92, 92); } F[name]();
+  }); T.userData = relief(up); return T;
 }
 
 // ---------- brush work shared by all clothes. 256 x 256 units for a torso, 128 x 256 for a limb ----------
@@ -54,25 +57,25 @@ export const air = (g, W, H, k = .3) => { // airbrushed shade: dark sides and he
   let q = g.createLinearGradient(0, 0, W, 0); q.addColorStop(0, `rgba(12,8,40,${k})`); q.addColorStop(.16, 'rgba(12,8,40,0)'); q.addColorStop(.84, 'rgba(12,8,40,0)'); q.addColorStop(1, `rgba(12,8,40,${k})`); g.fillStyle = q; g.fillRect(0, 0, W, H);
   q = g.createLinearGradient(0, 0, 0, H); q.addColorStop(0, 'rgba(255,255,255,.17)'); q.addColorStop(.3, 'rgba(255,255,255,0)'); q.addColorStop(.7, 'rgba(12,8,40,0)'); q.addColorStop(1, `rgba(12,8,40,${k * .9})`); g.fillStyle = q; g.fillRect(0, 0, W, H);
 };
-export const folds = (g, W, H, seed = 1) => { const c = 'rgba(14,8,26,.78)', s = 'rgba(14,8,40,.2)', R = rng(seed + 3), j = () => (R() - .5) * 10;
-  for (const [a, d] of [[0, 1], [W, -1]]) { brush(g, [a + d * 2, 52 + j(), a + d * 26, 66, a + d * 44, 92 + j()], 15, s); brush(g, [a, 50 + j(), a + d * 22, 60, a + d * 40, 84 + j()], 5, c); brush(g, [a, 78, a + d * 12, 84, a + d * 20, 98 + j()], 4, c); brush(g, [a, 206 + j(), a + d * 22, 200, a + d * 46, 212], 13, s); brush(g, [a, 202 + j(), a + d * 18, 196, a + d * 38, 206], 4.5, c); } };
+export const folds = (g, W, H, seed = 1) => { g.filter = 'blur(2.5px)'; const c = 'rgba(14,8,40,.3)', s = 'rgba(14,8,40,.2)', R = rng(seed + 3), j = () => (R() - .5) * 10;
+  for (const [a, d] of [[0, 1], [W, -1]]) { brush(g, [a + d * 2, 52 + j(), a + d * 26, 66, a + d * 44, 92 + j()], 15, s); brush(g, [a, 50 + j(), a + d * 22, 60, a + d * 40, 84 + j()], 5, c); brush(g, [a, 78, a + d * 12, 84, a + d * 20, 98 + j()], 4, c); brush(g, [a, 206 + j(), a + d * 22, 200, a + d * 46, 212], 13, s); brush(g, [a, 202 + j(), a + d * 18, 196, a + d * 38, 206], 4.5, c); brush(g, [a, 64 + j(), a + d * 24, 74, a + d * 40, 100 + j()], 8, 'rgba(255,255,255,.2)'); brush(g, [a, 216 + j(), a + d * 22, 211, a + d * 44, 221], 8, 'rgba(255,255,255,.18)'); brush(g, [a + d * 8, 130 + j(), a + d * 34, 142, a + d * 62, 134], 13, s); brush(g, [a + d * 8, 140 + j(), a + d * 34, 152, a + d * 62, 144], 8, 'rgba(255,255,255,.14)'); } g.filter = 'none'; };
 export const belt = (c = '#6b3a1c') => (g, W, H) => { g.fillStyle = c; g.fillRect(0, H * .885, W, H * .115); g.fillStyle = 'rgba(255,255,255,.14)'; g.fillRect(0, H * .89, W, 5); g.fillStyle = INK; g.fillRect(0, H * .878, W, 4); };
 export const buckle = (g, W, H) => { g.strokeStyle = INK; g.lineWidth = 13; g.strokeRect(W * .5 - 14, H * .9, 28, 20); g.strokeStyle = '#e8edf5'; g.lineWidth = 7; g.strokeRect(W * .5 - 14, H * .9, 28, 20); };
 export const inkHem = (g, W, H) => { g.fillStyle = 'rgba(14,8,26,.75)'; g.fillRect(0, H * .892, W, 3); };
-export const sleeveInk = cuff => (g, W, h) => { const y = h * cuff, c = 'rgba(14,8,26,.85)'; g.fillStyle = 'rgba(14,8,40,.24)'; g.fillRect(0, y, W, 15); brush(g, [-6, y - 1, W * .5, y + 3, W + 6, y - 2], 7, INK); if (cuff > .3) { brush(g, [-4, y - 12, W * .3, y - 9, W * .62, y - 13], 3.6, c); brush(g, [W * .12, y * .52, W * .4, y * .6, W * .5, y * .78], 5, c); brush(g, [W, y * .3, W * .74, y * .36, W * .62, y * .56], 4.6, c); brush(g, [W, y * .3, W * .7, y * .42, W * .6, y * .62], 14, 'rgba(14,8,40,.17)'); } };
-export const legInk = (g, W, h) => { const c = 'rgba(8,5,20,.62)'; brush(g, [0, 96, W * .3, 104, W * .52, 98], 4.5, c); brush(g, [W, 112, W * .66, 122, W * .5, 114], 4.5, c); brush(g, [0, 176, W * .24, 184, W * .42, 178], 4, c); brush(g, [W * .5, 10, W * .53, 90, W * .48, 190], 9, 'rgba(255,255,255,.08)'); };
+export const sleeveInk = cuff => (g, W, h) => { const y = h * cuff, c = 'rgba(14,8,40,.3)'; g.filter = 'blur(2.5px)'; g.fillStyle = 'rgba(14,8,40,.24)'; g.fillRect(0, y, W, 15);  if (cuff > .3) { brush(g, [-4, y - 12, W * .3, y - 9, W * .62, y - 13], 3.6, c); brush(g, [W * .12, y * .52, W * .4, y * .6, W * .5, y * .78], 5, c); brush(g, [W, y * .3, W * .74, y * .36, W * .62, y * .56], 4.6, c); brush(g, [W, y * .3, W * .7, y * .42, W * .6, y * .62], 14, 'rgba(14,8,40,.17)'); } };
+export const legInk = (g, W, h) => { const c = 'rgba(8,5,30,.34)'; g.filter = 'blur(2.5px)'; brush(g, [0, 106, W * .3, 115, W * .52, 108], 8, 'rgba(255,255,255,.16)'); brush(g, [W, 123, W * .66, 133, W * .5, 125], 8, 'rgba(255,255,255,.16)'); brush(g, [0, 96, W * .3, 104, W * .52, 98], 4.5, c); brush(g, [W, 112, W * .66, 122, W * .5, 114], 4.5, c); brush(g, [0, 176, W * .24, 184, W * .42, 178], 4, c); brush(g, [W * .5, 10, W * .53, 90, W * .48, 190], 9, 'rgba(255,255,255,.08)'); };
 export const kicks = (c, side) => (g, W, h) => { const y = h * .845; g.fillStyle = hex(c); g.fillRect(0, y, W, h); g.fillStyle = '#fbfbfb'; g.fillRect(0, y, W, 7); g.fillRect(0, h * .952, W, h); g.fillStyle = INK; g.fillRect(0, y - 4, W, 4); g.fillRect(0, h * .945, W, 3); if (side === 'f') { g.fillStyle = '#fbfbfb'; g.fillRect(W * .28, y + 12, W * .44, 5); g.fillRect(W * .33, y + 20, W * .34, 4); } else brush(g, [W * .2, h * .93, W * .5, h * .87, W * .84, h * .885], 7, '#fbfbfb'); };
 
 // ---------- hair ----------
-const streaks = canvas => { }; let hairTex = null;
+const streaks = canvas => { }; let hairTex = null, hairN = null;
 export function hairMat(color) {
-  hairTex ??= canvasTex(256, 256, g => { g.fillStyle = '#e4e4e4'; g.fillRect(0, 0, 256, 256); const R = rng(77); for (let i = 0; i < 120; i++) { const x = R() * 256, k = R(), w = 2 + R() * 7; brush(g, [x, -10 + R() * 60, x + (R() - .5) * 26, 130, x + (R() - .5) * 34, 150 + R() * 120], w, k < .5 ? `rgba(40,20,20,${.12 + R() * .3})` : `rgba(255,255,255,${.2 + R() * .5})`); } });
-  hairTex.wrapS = hairTex.wrapT = THREE.RepeatWrapping; const c = new THREE.Color(color), h = {}; c.getHSL(h); c.setHSL(h.h, Math.min(1, h.s * 1.08), Math.min(.93, h.l * 1.12 + .025)); return new THREE.MeshStandardMaterial({ color: c, map: hairTex, roughness: .62, side: THREE.DoubleSide });
+  hairTex ??= canvasTex(256, 256, g => { g.fillStyle = '#e4e4e4'; g.fillRect(0, 0, 256, 256); const R = rng(77); for (let i = 0; i < 260; i++) { const x = R() * 256, k = R(), w = 1.2 + R() * 3.6; brush(g, [x, -10 + R() * 60, x + (R() - .5) * 26, 130, x + (R() - .5) * 34, 150 + R() * 120], w, k < .5 ? `rgba(40,20,20,${.12 + R() * .3})` : `rgba(255,255,255,${.2 + R() * .5})`); } });
+  hairTex.wrapS = hairTex.wrapT = THREE.RepeatWrapping; const c = new THREE.Color(color), h = {}; c.getHSL(h); c.setHSL(h.h, Math.min(1, h.s * 1.08), Math.min(.93, h.l * 1.12 + .025)); return new THREE.MeshStandardMaterial({ color: c, map: hairTex, normalMap: hairN ??= normalOf(hairTex, 1.6, 256), roughness: .46, side: THREE.DoubleSide });
 }
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 // locks: [x,y,z, dx,dy,dz, length, width, bendx,bendy,bendz]
 export function locks(list, thick = .5) {
-  const pos = [], uv = [], idx = [], N = 7, M = 8; list.forEach(([x, y, z, dx, dy, dz, len, wd, bx = 0, by = 0, bz = 0], li) => { const b = V(x, y, z), d = V(dx, dy, dz).normalize(), be = V(bx, by, bz), out = V(x, y * .5 + .15, z).normalize(), at = pos.length / 3, u0 = (li * .37) % 1;
+  const pos = [], uv = [], idx = [], N = 12, M = 12; list.forEach(([x, y, z, dx, dy, dz, len, wd, bx = 0, by = 0, bz = 0], li) => { const b = V(x, y, z), d = V(dx, dy, dz).normalize(), be = V(bx, by, bz), out = V(x, y * .5 + .15, z).normalize(), at = pos.length / 3, u0 = (li * .37) % 1;
     for (let i = 0; i <= M; i++) { const t = i / M, p = b.clone().addScaledVector(d, len * t).addScaledVector(be, len * t * t), T = d.clone().multiplyScalar(len).addScaledVector(be, 2 * len * t).normalize(), S = V().crossVectors(T, out); if (S.lengthSq() < 1e-4) S.set(1, 0, 0); S.normalize(); const Nn = V().crossVectors(S, T).normalize(), w = wd * Math.pow(Math.max(0, 1 - Math.pow(t, 2.1)), .8) * (.82 + .3 * Math.sin(PI * Math.min(1, t * 1.5))) + .004;
       for (let k = 0; k <= N; k++) { const a = k / N * 2 * PI, c = Math.cos(a), s = Math.sin(a), r = s > 0 ? 1.15 - .3 * Math.abs(c) : .6; const q = p.clone().addScaledVector(S, c * w).addScaledVector(Nn, s * w * thick * r); pos.push(q.x, q.y, q.z); uv.push(u0 + c * .13, t * .9); } }
     for (let i = 0; i < M; i++) for (let k = 0; k < N; k++) { const a = at + i * (N + 1) + k, c = a + N + 1; idx.push(a, a + 1, c, c, a + 1, c + 1); } });
