@@ -1,0 +1,264 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, it rains whatever you think!",
+  "gap": 0.134,
+  "hit": {
+   "think": 4.5
+  }
+ },
+ {
+  "id": "piano",
+  "act": 1,
+  "t": "So please, do not think about pianos!",
+  "gap": 0.252,
+  "hit": {
+   "pianos": 5.0
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He thought about pianos.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "hat",
+  "act": 1,
+  "t": "Now he wears one!",
+  "gap": 0.286,
+  "hit": {
+   "wears": 4.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is my frog, Waffles.",
+  "gap": 0.118,
+  "hit": {}
+ },
+ {
+  "id": "dry",
+  "act": 2,
+  "t": "Nothing ever rains on Waffles. Everybody says frogs do not think.",
+  "gap": 0.218,
+  "hit": {}
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma thinks about pancakes. So breakfast is at seven, everywhere!",
+  "gap": 0.202,
+  "hit": {
+   "everywhere": 4.5
+  }
+ },
+ {
+  "id": "test",
+  "act": 2,
+  "t": "Our teacher gave us a surprise test. It rained the answers!",
+  "gap": 0.202,
+  "hit": {
+   "answers": 4.0
+  }
+ },
+ {
+  "id": "mirror",
+  "act": 2,
+  "t": "And the mayor only thinks about himself.",
+  "gap": 0.084,
+  "hit": {}
+ },
+ {
+  "id": "mayors",
+  "act": 2,
+  "t": "So on Mondays, it rains mayors!",
+  "gap": 0.168,
+  "hit": {
+   "mayors": 5.5
+  }
+ },
+ {
+  "id": "umbrella",
+  "act": 2,
+  "t": "We have very strong umbrellas.",
+  "gap": 0.286,
+  "hit": {}
+ },
+ {
+  "id": "morning",
+  "act": 3,
+  "t": "Then one morning, I looked outside.",
+  "gap": 0.353,
+  "hit": {}
+ },
+ {
+  "id": "me",
+  "act": 3,
+  "t": "It was raining me!",
+  "gap": 0.286,
+  "hit": {
+   "me": 6.0
+  }
+ },
+ {
+  "id": "million",
+  "act": 3,
+  "t": "One thousand of me. Two thousand. A million!",
+  "gap": 0.202,
+  "hit": {
+   "million": 5.0
+  }
+ },
+ {
+  "id": "soup",
+  "act": 3,
+  "t": "The streets were full. The school was full. I was in the soup!",
+  "gap": 0.202,
+  "hit": {
+   "soup": 3.0
+  },
+  "slow": 0.85
+ },
+ {
+  "id": "yelled",
+  "act": 3,
+  "t": "Everybody yelled, \"Nico! Stop thinking about yourself!\"",
+  "gap": 0.118,
+  "hit": {}
+ },
+ {
+  "id": "lunch",
+  "act": 3,
+  "t": "But I was thinking about lunch!",
+  "gap": 0.168,
+  "hit": {
+   "lunch": 4.5
+  }
+ },
+ {
+  "id": "sandwich",
+  "act": 3,
+  "t": "See? One sandwich.",
+  "gap": 0.302,
+  "hit": {}
+ },
+ {
+  "id": "who",
+  "act": 4,
+  "t": "So who was thinking about me?",
+  "gap": 0.252,
+  "hit": {}
+ },
+ {
+  "id": "goodbye",
+  "act": 4,
+  "t": "And then I saw it. Every little me was waving goodbye.",
+  "gap": 0.202,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "cloud",
+  "act": 4,
+  "t": "I followed the rain to the biggest cloud in the sky.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "frog",
+  "act": 4,
+  "t": "And under it, there was one tiny frog!",
+  "gap": 0.302,
+  "hit": {
+   "frog": 5.0
+  }
+ },
+ {
+  "id": "suitcase",
+  "act": 4,
+  "t": "Waffles was sitting on my suitcase.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "camp",
+  "act": 5,
+  "t": "I was leaving for camp that day.",
+  "gap": 0.151,
+  "hit": {}
+ },
+ {
+  "id": "two",
+  "act": 5,
+  "t": "It was only two days. But I never told him that.",
+  "gap": 0.218,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "forever",
+  "act": 5,
+  "t": "He thought I was leaving forever.",
+  "gap": 0.302,
+  "hit": {
+   "forever": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "hug",
+  "act": 5,
+  "t": "So I hugged him, and I thought really, really hard.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "frogs",
+  "act": 5,
+  "t": "And it rained frogs!",
+  "gap": 0.286,
+  "hit": {
+   "frogs": 6.0
+  }
+ },
+ {
+  "id": "together",
+  "act": 5,
+  "t": "Now we go to camp together.",
+  "gap": 0.286,
+  "hit": {}
+ },
+ {
+  "id": "andyou",
+  "act": 6,
+  "t": "And you? Whatever you do, do not think about an elephant!",
+  "gap": 0.202,
+  "hit": {
+   "elephant": 4.0
+  },
+  "slow": 0.85
+ },
+ {
+  "id": "late",
+  "act": 6,
+  "t": "Too late. Look up!",
+  "gap": 0.286,
+  "hit": {
+   "up": 4.5
+  },
+  "slow": 0.72
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]

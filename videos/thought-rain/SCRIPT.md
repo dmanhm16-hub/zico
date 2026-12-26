@@ -1,4 +1,4 @@
-# In This Town, It Rains What You Think (bản nháp, chờ duyệt)
+# In This Town, It Rains What You Think (đã duyệt)
 
 Giọng Aiden, 262 từ/phút, nhạc nền của bạn, cùng Nico và Waffles. Dài khoảng 55 giây. Dựng bằng engine ISPC + C++, nhân vật không có ngón tay.
 

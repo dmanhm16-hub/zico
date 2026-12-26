@@ -1,6 +1,6 @@
 # 15 tập mới
 
-Tập 1: kịch bản đã duyệt, đang dựng (`videos/noon-gravity/`). Tập 2: kịch bản đang chờ duyệt (`videos/thought-rain/`). Các tập 3 đến 15: từng kịch bản sẽ gửi duyệt trước khi thu giọng.
+Tập 1: kịch bản đã duyệt, đang dựng (`videos/noon-gravity/`). Tập 2: kịch bản đã duyệt, đang thu giọng (`videos/thought-rain/`). Các tập 3 đến 15: từng kịch bản sẽ gửi duyệt trước khi thu giọng.
 
 Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của bạn, Nico và Waffles, góc máy mỗi cảnh một kiểu.
 

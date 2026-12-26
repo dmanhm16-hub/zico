@@ -1,0 +1,1243 @@
+{
+"duration": 54.597,
+"segs": [
+{
+"id": "hook",
+"s": 0.1,
+"e": 1.614,
+"text": "In this town, it rains whatever you think!"
+},
+{
+"id": "piano",
+"s": 1.748,
+"e": 3.163,
+"text": "So please, do not think about pianos!"
+},
+{
+"id": "guy",
+"s": 3.415,
+"e": 4.709,
+"text": "See that guy? He thought about pianos."
+},
+{
+"id": "hat",
+"s": 4.877,
+"e": 5.577,
+"text": "Now he wears one!"
+},
+{
+"id": "nico",
+"s": 5.863,
+"e": 7.394,
+"text": "My name is Nico, and this is my frog, Waffles."
+},
+{
+"id": "dry",
+"s": 7.512,
+"e": 9.643,
+"text": "Nothing ever rains on Waffles. Everybody says frogs do not think."
+},
+{
+"id": "gran",
+"s": 9.861,
+"e": 12.506,
+"text": "Grandma thinks about pancakes. So breakfast is at seven, everywhere!"
+},
+{
+"id": "test",
+"s": 12.708,
+"e": 14.73,
+"text": "Our teacher gave us a surprise test. It rained the answers!"
+},
+{
+"id": "mirror",
+"s": 14.932,
+"e": 16.267,
+"text": "And the mayor only thinks about himself."
+},
+{
+"id": "mayors",
+"s": 16.351,
+"e": 17.523,
+"text": "So on Mondays, it rains mayors!"
+},
+{
+"id": "umbrella",
+"s": 17.691,
+"e": 18.784,
+"text": "We have very strong umbrellas."
+},
+{
+"id": "morning",
+"s": 19.07,
+"e": 20.351,
+"text": "Then one morning, I looked outside."
+},
+{
+"id": "me",
+"s": 20.704,
+"e": 21.509,
+"text": "It was raining me!"
+},
+{
+"id": "million",
+"s": 21.794,
+"e": 23.63,
+"text": "One thousand of me. Two thousand. A million!"
+},
+{
+"id": "soup",
+"s": 23.832,
+"e": 26.117,
+"text": "The streets were full. The school was full. I was in the soup!"
+},
+{
+"id": "yelled",
+"s": 26.319,
+"e": 28.236,
+"text": "Everybody yelled, \"Nico! Stop thinking about yourself!\""
+},
+{
+"id": "lunch",
+"s": 28.354,
+"e": 29.553,
+"text": "But I was thinking about lunch!"
+},
+{
+"id": "sandwich",
+"s": 29.721,
+"e": 30.471,
+"text": "See? One sandwich."
+},
+{
+"id": "who",
+"s": 30.773,
+"e": 32.003,
+"text": "So who was thinking about me?"
+},
+{
+"id": "goodbye",
+"s": 32.255,
+"e": 34.439,
+"text": "And then I saw it. Every little me was waving goodbye."
+},
+{
+"id": "cloud",
+"s": 34.641,
+"e": 36.341,
+"text": "I followed the rain to the biggest cloud in the sky."
+},
+{
+"id": "frog",
+"s": 36.509,
+"e": 37.957,
+"text": "And under it, there was one tiny frog!"
+},
+{
+"id": "suitcase",
+"s": 38.259,
+"e": 39.642,
+"text": "Waffles was sitting on my suitcase."
+},
+{
+"id": "camp",
+"s": 39.944,
+"e": 41.048,
+"text": "I was leaving for camp that day."
+},
+{
+"id": "two",
+"s": 41.199,
+"e": 43.02,
+"text": "It was only two days. But I never told him that."
+},
+{
+"id": "forever",
+"s": 43.238,
+"e": 44.726,
+"text": "He thought I was leaving forever."
+},
+{
+"id": "hug",
+"s": 45.028,
+"e": 46.978,
+"text": "So I hugged him, and I thought really, really hard."
+},
+{
+"id": "frogs",
+"s": 47.28,
+"e": 48.194,
+"text": "And it rained frogs!"
+},
+{
+"id": "together",
+"s": 48.48,
+"e": 49.404,
+"text": "Now we go to camp together."
+},
+{
+"id": "andyou",
+"s": 49.69,
+"e": 52.424,
+"text": "And you? Whatever you do, do not think about an elephant!"
+},
+{
+"id": "late",
+"s": 52.626,
+"e": 53.514,
+"text": "Too late. Look up!"
+},
+{
+"id": "loop",
+"s": 53.8,
+"e": 54.555,
+"text": "Because in this town..."
+}
+],
+"words": [
+[
+0.1,
+"In"
+],
+[
+0.203,
+"this"
+],
+[
+0.272,
+"town,"
+],
+[
+0.642,
+"it"
+],
+[
+0.745,
+"rains"
+],
+[
+0.939,
+"whatever"
+],
+[
+1.146,
+"you"
+],
+[
+1.367,
+"think!"
+],
+[
+1.748,
+"So"
+],
+[
+1.806,
+"please,"
+],
+[
+2.17,
+"do"
+],
+[
+2.243,
+"not"
+],
+[
+2.357,
+"think"
+],
+[
+2.506,
+"about"
+],
+[
+2.68,
+"pianos!"
+],
+[
+3.415,
+"See"
+],
+[
+3.452,
+"that"
+],
+[
+3.595,
+"guy?"
+],
+[
+3.928,
+"He"
+],
+[
+3.99,
+"thought"
+],
+[
+4.088,
+"about"
+],
+[
+4.261,
+"pianos."
+],
+[
+4.877,
+"Now"
+],
+[
+4.956,
+"he"
+],
+[
+5.096,
+"wears"
+],
+[
+5.259,
+"one!"
+],
+[
+5.863,
+"My"
+],
+[
+5.948,
+"name"
+],
+[
+6.023,
+"is"
+],
+[
+6.122,
+"Nico,"
+],
+[
+6.32,
+"and"
+],
+[
+6.488,
+"this"
+],
+[
+6.605,
+"is"
+],
+[
+6.679,
+"my"
+],
+[
+6.785,
+"frog,"
+],
+[
+7.177,
+"Waffles."
+],
+[
+7.512,
+"Nothing"
+],
+[
+7.581,
+"ever"
+],
+[
+7.77,
+"rains"
+],
+[
+8.006,
+"on"
+],
+[
+8.058,
+"Waffles."
+],
+[
+8.603,
+"Everybody"
+],
+[
+8.642,
+"says"
+],
+[
+8.848,
+"frogs"
+],
+[
+9.016,
+"do"
+],
+[
+9.235,
+"not"
+],
+[
+9.351,
+"think."
+],
+[
+9.861,
+"Grandma"
+],
+[
+10.038,
+"thinks"
+],
+[
+10.187,
+"about"
+],
+[
+10.336,
+"pancakes."
+],
+[
+10.804,
+"So"
+],
+[
+10.9,
+"breakfast"
+],
+[
+11.049,
+"is"
+],
+[
+11.283,
+"at"
+],
+[
+11.369,
+"seven,"
+],
+[
+11.605,
+"everywhere!"
+],
+[
+12.708,
+"Our"
+],
+[
+12.747,
+"teacher"
+],
+[
+12.858,
+"gave"
+],
+[
+13.053,
+"us"
+],
+[
+13.17,
+"a"
+],
+[
+13.248,
+"surprise"
+],
+[
+13.429,
+"test."
+],
+[
+13.899,
+"It"
+],
+[
+13.938,
+"rained"
+],
+[
+14.107,
+"the"
+],
+[
+14.213,
+"answers!"
+],
+[
+14.932,
+"And"
+],
+[
+14.974,
+"the"
+],
+[
+15.046,
+"mayor"
+],
+[
+15.131,
+"only"
+],
+[
+15.355,
+"thinks"
+],
+[
+15.594,
+"about"
+],
+[
+15.819,
+"himself."
+],
+[
+16.351,
+"So"
+],
+[
+16.392,
+"on"
+],
+[
+16.474,
+"Mondays,"
+],
+[
+16.884,
+"it"
+],
+[
+16.964,
+"rains"
+],
+[
+17.167,
+"mayors!"
+],
+[
+17.691,
+"We"
+],
+[
+17.729,
+"have"
+],
+[
+17.789,
+"very"
+],
+[
+17.993,
+"strong"
+],
+[
+18.248,
+"umbrellas."
+],
+[
+19.07,
+"Then"
+],
+[
+19.201,
+"one"
+],
+[
+19.331,
+"morning,"
+],
+[
+19.559,
+"I"
+],
+[
+19.794,
+"looked"
+],
+[
+19.891,
+"outside."
+],
+[
+20.704,
+"It"
+],
+[
+20.756,
+"was"
+],
+[
+20.841,
+"raining"
+],
+[
+21.064,
+"me!"
+],
+[
+21.794,
+"One"
+],
+[
+21.898,
+"thousand"
+],
+[
+22.152,
+"of"
+],
+[
+22.266,
+"me."
+],
+[
+22.425,
+"Two"
+],
+[
+22.549,
+"thousand."
+],
+[
+23.03,
+"A"
+],
+[
+23.085,
+"million!"
+],
+[
+23.832,
+"The"
+],
+[
+23.925,
+"streets"
+],
+[
+24.096,
+"were"
+],
+[
+24.282,
+"full."
+],
+[
+24.602,
+"The"
+],
+[
+24.68,
+"school"
+],
+[
+24.851,
+"was"
+],
+[
+25.037,
+"full."
+],
+[
+25.459,
+"I"
+],
+[
+25.545,
+"was"
+],
+[
+25.638,
+"in"
+],
+[
+25.716,
+"the"
+],
+[
+25.796,
+"soup!"
+],
+[
+26.319,
+"Everybody"
+],
+[
+26.468,
+"yelled,"
+],
+[
+27.047,
+"Nico!"
+],
+[
+27.361,
+"Stop"
+],
+[
+27.471,
+"thinking"
+],
+[
+27.653,
+"about"
+],
+[
+27.917,
+"yourself!"
+],
+[
+28.354,
+"But"
+],
+[
+28.395,
+"I"
+],
+[
+28.473,
+"was"
+],
+[
+28.57,
+"thinking"
+],
+[
+28.736,
+"about"
+],
+[
+28.987,
+"lunch!"
+],
+[
+29.721,
+"See?"
+],
+[
+30.075,
+"One"
+],
+[
+30.108,
+"sandwich."
+],
+[
+30.773,
+"So"
+],
+[
+31.247,
+"who"
+],
+[
+31.342,
+"was"
+],
+[
+31.416,
+"thinking"
+],
+[
+31.532,
+"about"
+],
+[
+31.743,
+"me?"
+],
+[
+32.255,
+"And"
+],
+[
+32.297,
+"then"
+],
+[
+32.356,
+"I"
+],
+[
+32.437,
+"saw"
+],
+[
+32.577,
+"it."
+],
+[
+32.812,
+"Every"
+],
+[
+32.94,
+"little"
+],
+[
+33.289,
+"me"
+],
+[
+33.452,
+"was"
+],
+[
+33.685,
+"waving"
+],
+[
+33.976,
+"goodbye."
+],
+[
+34.641,
+"I"
+],
+[
+34.678,
+"followed"
+],
+[
+34.836,
+"the"
+],
+[
+34.948,
+"rain"
+],
+[
+35.061,
+"to"
+],
+[
+35.186,
+"the"
+],
+[
+35.262,
+"biggest"
+],
+[
+35.487,
+"cloud"
+],
+[
+35.725,
+"in"
+],
+[
+35.938,
+"the"
+],
+[
+36.0,
+"sky."
+],
+[
+36.509,
+"And"
+],
+[
+36.549,
+"under"
+],
+[
+36.663,
+"it,"
+],
+[
+36.803,
+"there"
+],
+[
+36.874,
+"was"
+],
+[
+36.954,
+"one"
+],
+[
+37.113,
+"tiny"
+],
+[
+37.366,
+"frog!"
+],
+[
+38.259,
+"Waffles"
+],
+[
+38.463,
+"was"
+],
+[
+38.669,
+"sitting"
+],
+[
+38.875,
+"on"
+],
+[
+39.038,
+"my"
+],
+[
+39.155,
+"suitcase."
+],
+[
+39.944,
+"I"
+],
+[
+40.017,
+"was"
+],
+[
+40.077,
+"leaving"
+],
+[
+40.211,
+"for"
+],
+[
+40.394,
+"camp"
+],
+[
+40.552,
+"that"
+],
+[
+40.722,
+"day."
+],
+[
+41.199,
+"It"
+],
+[
+41.236,
+"was"
+],
+[
+41.308,
+"only"
+],
+[
+41.476,
+"two"
+],
+[
+41.619,
+"days."
+],
+[
+42.02,
+"But"
+],
+[
+42.167,
+"I"
+],
+[
+42.36,
+"never"
+],
+[
+42.468,
+"told"
+],
+[
+42.683,
+"him"
+],
+[
+42.802,
+"that."
+],
+[
+43.238,
+"He"
+],
+[
+43.292,
+"thought"
+],
+[
+43.447,
+"I"
+],
+[
+43.556,
+"was"
+],
+[
+43.649,
+"leaving"
+],
+[
+43.884,
+"forever."
+],
+[
+45.028,
+"So"
+],
+[
+45.077,
+"I"
+],
+[
+45.199,
+"hugged"
+],
+[
+45.321,
+"him,"
+],
+[
+45.552,
+"and"
+],
+[
+45.699,
+"I"
+],
+[
+45.796,
+"thought"
+],
+[
+45.979,
+"really,"
+],
+[
+46.293,
+"really"
+],
+[
+46.622,
+"hard."
+],
+[
+47.28,
+"And"
+],
+[
+47.323,
+"it"
+],
+[
+47.384,
+"rained"
+],
+[
+47.557,
+"frogs!"
+],
+[
+48.48,
+"Now"
+],
+[
+48.534,
+"we"
+],
+[
+48.642,
+"go"
+],
+[
+48.736,
+"to"
+],
+[
+48.831,
+"camp"
+],
+[
+48.952,
+"together."
+],
+[
+49.69,
+"And"
+],
+[
+49.929,
+"you?"
+],
+[
+50.369,
+"Whatever"
+],
+[
+50.454,
+"you"
+],
+[
+50.634,
+"do,"
+],
+[
+50.916,
+"do"
+],
+[
+51.109,
+"not"
+],
+[
+51.277,
+"think"
+],
+[
+51.458,
+"about"
+],
+[
+51.674,
+"an"
+],
+[
+51.855,
+"elephant!"
+],
+[
+52.626,
+"Too"
+],
+[
+52.695,
+"late."
+],
+[
+53.063,
+"Look"
+],
+[
+53.236,
+"up!"
+],
+[
+53.8,
+"Because"
+],
+[
+53.902,
+"in"
+],
+[
+54.004,
+"this"
+],
+[
+54.12,
+"town..."
+]
+],
+"punch": [
+[
+1.367,
+4.5,
+"hook",
+"think"
+],
+[
+2.68,
+5.0,
+"piano",
+"pianos"
+],
+[
+5.096,
+4.0,
+"hat",
+"wears"
+],
+[
+11.605,
+4.5,
+"gran",
+"everywhere"
+],
+[
+14.213,
+4.0,
+"test",
+"answers"
+],
+[
+17.167,
+5.5,
+"mayors",
+"mayors"
+],
+[
+21.064,
+6.0,
+"me",
+"me"
+],
+[
+23.085,
+5.0,
+"million",
+"million"
+],
+[
+25.796,
+3.0,
+"soup",
+"soup"
+],
+[
+28.987,
+4.5,
+"lunch",
+"lunch"
+],
+[
+37.366,
+5.0,
+"frog",
+"frog"
+],
+[
+43.884,
+4.0,
+"forever",
+"forever"
+],
+[
+47.557,
+6.0,
+"frogs",
+"frogs"
+],
+[
+51.855,
+4.0,
+"andyou",
+"elephant"
+],
+[
+53.236,
+4.5,
+"late",
+"up"
+]
+]
+}
