@@ -64,3 +64,14 @@ Tập 3. Giọng Aiden, 262 từ/phút, nhạc nền của bạn, Nico và Waffl
 | And you? Look at your favorite color. | Còn bạn? Nhìn màu bạn thích nhất đi. | - | Nico chỉ vào ống kính. |
 | Now look again. It is gone! | Giờ nhìn lại xem. Nó mất rồi! | gone (twist) | Đúng lúc đó cả khung hình hoá xám. |
 | Because in this town... | Vì ở thị trấn này... | - | Bóng đen kéo tấm màu cuối, nối về giây đầu tiên. |
+
+## Tiêu đề và mô tả
+
+**Tiêu đề:** Somebody Is Stealing The Colors In This Town 😱
+
+**Mô tả:**
+Red on Monday. Green on Tuesday. Then the whole sky. 🎨
+Look at Grandma's sleeve in the kitchen. She had red paint on it the whole time. 👀
+Which color would you miss the most? 👇
+
+**Hashtag:** #inthistown #storytime #colors #plottwist #3danimation #frog #shorts #wholesome #fyp
