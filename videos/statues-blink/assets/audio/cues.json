@@ -1,0 +1,726 @@
+[
+[
+0.0,
+"low wind"
+],
+[
+0.0,
+"stone hum"
+],
+[
+0.82,
+"twist sting"
+],
+[
+1.14,
+"riser"
+],
+[
+1.46,
+"blink 1"
+],
+[
+1.54,
+"stone 1"
+],
+[
+1.58,
+"BLINK boom"
+],
+[
+1.76,
+"gasp"
+],
+[
+2.15,
+"blink 2"
+],
+[
+2.23,
+"stone 2"
+],
+[
+2.4,
+"step boom"
+],
+[
+3.07,
+"CLOSER hit"
+],
+[
+3.94,
+"peg 1"
+],
+[
+4.09,
+"peg 2"
+],
+[
+4.2,
+"buzz eyes"
+],
+[
+4.51,
+"teeth"
+],
+[
+4.8,
+"stretch"
+],
+[
+5.15,
+"twist sting"
+],
+[
+5.16,
+"TUESDAY boing"
+],
+[
+5.48,
+"tear"
+],
+[
+6.18,
+"hello pop"
+],
+[
+6.77,
+"punch pop"
+],
+[
+6.89,
+"ribbit"
+],
+[
+7.21,
+"zoom frog"
+],
+[
+7.49,
+"NEVER ding"
+],
+[
+7.89,
+"ribbit b"
+],
+[
+8.22,
+"spoon 1"
+],
+[
+8.43,
+"blink 4"
+],
+[
+8.51,
+"stone 4"
+],
+[
+8.63,
+"sit"
+],
+[
+9.44,
+"slurp"
+],
+[
+10.05,
+"twist sting"
+],
+[
+10.06,
+"SOUP hit"
+],
+[
+10.28,
+"spoon 2"
+],
+[
+10.64,
+"sniff"
+],
+[
+11.0,
+"blink 5"
+],
+[
+11.02,
+"ACHOO"
+],
+[
+11.08,
+"stone 5"
+],
+[
+11.37,
+"twist sting"
+],
+[
+11.44,
+"THIRTY boom"
+],
+[
+11.56,
+"chairs"
+],
+[
+12.75,
+"hm"
+],
+[
+13.38,
+"shutter"
+],
+[
+13.4,
+"flash"
+],
+[
+13.48,
+"stone 5b"
+],
+[
+13.49,
+"riser b"
+],
+[
+13.9,
+"twist sting"
+],
+[
+13.91,
+"BEHIND boom"
+],
+[
+14.23,
+"party"
+],
+[
+14.68,
+"sign"
+],
+[
+15.65,
+"NEVER hit"
+],
+[
+16.09,
+"riser c"
+],
+[
+16.41,
+"EYES hit"
+],
+[
+17.0,
+"night wind"
+],
+[
+17.06,
+"crickets"
+],
+[
+17.21,
+"sad stone"
+],
+[
+18.03,
+"curtain"
+],
+[
+18.66,
+"WINDOW hit"
+],
+[
+19.45,
+"heart"
+],
+[
+19.62,
+"blink 6"
+],
+[
+19.7,
+"stone 6"
+],
+[
+19.92,
+"blink 7"
+],
+[
+20.0,
+"stone 7"
+],
+[
+20.08,
+"CLOSER 2"
+],
+[
+20.72,
+"teeth 2"
+],
+[
+20.95,
+"scream"
+],
+[
+21.55,
+"brush"
+],
+[
+21.55,
+"giggle"
+],
+[
+21.83,
+"twist sting"
+],
+[
+21.88,
+"MUSTACHE hit"
+],
+[
+22.06,
+"splat"
+],
+[
+22.96,
+"morning"
+],
+[
+23.04,
+"yawn"
+],
+[
+23.43,
+"blink 8"
+],
+[
+23.51,
+"stone 8"
+],
+[
+23.71,
+"riser d"
+],
+[
+24.07,
+"twist sting"
+],
+[
+24.09,
+"BED boom"
+],
+[
+24.37,
+"quack"
+],
+[
+24.65,
+"hush"
+],
+[
+24.75,
+"secret"
+],
+[
+25.73,
+"hand wave"
+],
+[
+25.99,
+"hand wave 2"
+],
+[
+26.59,
+"ME low"
+],
+[
+27.2,
+"rise up"
+],
+[
+27.85,
+"gulls"
+],
+[
+27.97,
+"riser e"
+],
+[
+28.38,
+"twist sting"
+],
+[
+28.39,
+"SEA boom"
+],
+[
+29.0,
+"empty wind"
+],
+[
+29.32,
+"leaf"
+],
+[
+30.18,
+"twist sting"
+],
+[
+30.19,
+"GONE boom"
+],
+[
+30.55,
+"ribbit 2"
+],
+[
+31.03,
+"run"
+],
+[
+31.13,
+"riser f"
+],
+[
+31.13,
+"shore"
+],
+[
+31.54,
+"twist sting"
+],
+[
+31.55,
+"THOUSAND boom"
+],
+[
+32.87,
+"chord"
+],
+[
+33.45,
+"sea grows"
+],
+[
+33.49,
+"rumble"
+],
+[
+33.58,
+"riser g"
+],
+[
+33.99,
+"twist sting"
+],
+[
+34.0,
+"WAVE boom"
+],
+[
+34.73,
+"twist sting"
+],
+[
+34.74,
+"SKY boom"
+],
+[
+35.51,
+"warm stone"
+],
+[
+36.47,
+"riser h"
+],
+[
+36.48,
+"stone lock 1"
+],
+[
+36.74,
+"stone lock 2"
+],
+[
+36.92,
+"twist sting"
+],
+[
+36.93,
+"WALL boom"
+],
+[
+37.81,
+"sea far"
+],
+[
+38.34,
+"HOLE boom"
+],
+[
+39.07,
+"eyes pop"
+],
+[
+39.21,
+"eyes pop 2"
+],
+[
+39.89,
+"jump rock"
+],
+[
+40.09,
+"riser i"
+],
+[
+40.46,
+"twist sting"
+],
+[
+40.47,
+"CLOSE hit"
+],
+[
+41.6,
+"sea near"
+],
+[
+41.64,
+"rumble 2"
+],
+[
+43.05,
+"eyelid 0"
+],
+[
+43.14,
+"eyelid 1"
+],
+[
+43.23,
+"eyelid 2"
+],
+[
+43.32,
+"eyelid 3"
+],
+[
+43.41,
+"eyelid 4"
+],
+[
+43.69,
+"quiet hit"
+],
+[
+44.3,
+"sea near 2"
+],
+[
+45.24,
+"creak stone"
+],
+[
+45.52,
+"heart 2"
+],
+[
+45.74,
+"riser j"
+],
+[
+46.25,
+"twist sting"
+],
+[
+46.26,
+"LOOKING hit"
+],
+[
+47.12,
+"twist sting"
+],
+[
+47.13,
+"sea top"
+],
+[
+47.14,
+"WAFFLES hit"
+],
+[
+48.01,
+"ribbit c"
+],
+[
+48.31,
+"hands"
+],
+[
+48.71,
+"clap"
+],
+[
+49.25,
+"CRASH"
+],
+[
+49.27,
+"crash low"
+],
+[
+49.27,
+"twist sting"
+],
+[
+49.36,
+"stones hold"
+],
+[
+49.48,
+"spray"
+],
+[
+50.04,
+"drip 0"
+],
+[
+50.35,
+"drip 1"
+],
+[
+50.66,
+"drip 2"
+],
+[
+50.71,
+"birds"
+],
+[
+50.97,
+"drip 3"
+],
+[
+51.24,
+"twist sting"
+],
+[
+51.25,
+"WET chime"
+],
+[
+51.28,
+"drip 4"
+],
+[
+51.37,
+"hooray"
+],
+[
+52.0,
+"calm sea"
+],
+[
+52.12,
+"tender"
+],
+[
+53.12,
+"blink 9"
+],
+[
+53.22,
+"head turns"
+],
+[
+53.5,
+"twist sting"
+],
+[
+53.51,
+"MUSTACHE 2"
+],
+[
+53.63,
+"hearts"
+],
+[
+54.53,
+"party 2"
+],
+[
+55.13,
+"wink 0"
+],
+[
+55.25,
+"wink 1"
+],
+[
+55.38,
+"wink 2"
+],
+[
+56.28,
+"THANK chime"
+],
+[
+56.35,
+"confetti"
+],
+[
+57.22,
+"YOU hit"
+],
+[
+57.47,
+"riser k"
+],
+[
+57.81,
+"NINE lids"
+],
+[
+57.84,
+"twist sting"
+],
+[
+57.93,
+"NINE boom"
+],
+[
+59.26,
+"riser l"
+],
+[
+59.3,
+"hush 3"
+],
+[
+59.38,
+"zoom in"
+],
+[
+59.67,
+"twist sting"
+],
+[
+59.68,
+"BEHIND boom 2"
+],
+[
+60.81,
+"last lids"
+],
+[
+60.89,
+"hum loop"
+],
+[
+60.91,
+"last stones"
+]
+]

@@ -1,0 +1,274 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, the statues move when you blink!",
+  "gap": 0.252,
+  "hit": {
+   "move": 5.5
+  }
+ },
+ {
+  "id": "closer",
+  "act": 1,
+  "t": "One blink, and they are one step closer.",
+  "gap": 0.168,
+  "hit": {
+   "closer": 4.0
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He has not blinked since Tuesday!",
+  "gap": 0.252,
+  "hit": {
+   "tuesday": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, and this is Waffles. He never blinks.",
+  "gap": 0.168,
+  "hit": {
+   "waffles": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma blinked at dinner. Now a statue eats her soup!",
+  "gap": 0.218,
+  "hit": {
+   "soup": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher sneezed. Thirty new students sat down!",
+  "gap": 0.218,
+  "hit": {
+   "thirty": 5.0
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor took a selfie. Do not look behind him!",
+  "gap": 0.218,
+  "hit": {
+   "behind": 5.0
+  }
+ },
+ {
+  "id": "rule",
+  "act": 2,
+  "t": "So there is one rule. Never, ever close your eyes!",
+  "gap": 0.286,
+  "hit": {
+   "never": 4.0,
+   "eyes": 4.5
+  }
+ },
+ {
+  "id": "small",
+  "act": 3,
+  "t": "The smallest statue always stands outside my window.",
+  "gap": 0.286,
+  "hit": {
+   "window": 4.0
+  }
+ },
+ {
+  "id": "scared",
+  "act": 3,
+  "t": "Every night, one step closer. I was so scared!",
+  "gap": 0.218,
+  "hit": {
+   "closer": 4.0
+  }
+ },
+ {
+  "id": "paint",
+  "act": 3,
+  "t": "So I painted a mustache on its face.",
+  "gap": 0.218,
+  "hit": {
+   "mustache": 5.0
+  }
+ },
+ {
+  "id": "bed",
+  "act": 3,
+  "t": "Next morning, it was standing on my bed!",
+  "gap": 0.252,
+  "hit": {
+   "bed": 5.5
+  }
+ },
+ {
+  "id": "weird",
+  "act": 3,
+  "t": "But here is the weird part. The statue never looked at me.",
+  "gap": 0.286,
+  "hit": {
+   "me": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "sea",
+  "act": 3,
+  "t": "None of them did. They all looked at the sea!",
+  "gap": 0.252,
+  "hit": {
+   "sea": 5.5
+  }
+ },
+ {
+  "id": "gone",
+  "act": 4,
+  "t": "Then one night, all the statues were gone!",
+  "gap": 0.336,
+  "hit": {
+   "gone": 5.5
+  }
+ },
+ {
+  "id": "beach",
+  "act": 4,
+  "t": "We ran to the beach. A thousand statues, in one line.",
+  "gap": 0.252,
+  "hit": {
+   "thousand": 5.0
+  }
+ },
+ {
+  "id": "wave",
+  "act": 4,
+  "t": "And behind them, a wave as tall as the sky!",
+  "gap": 0.286,
+  "hit": {
+   "wave": 5.0,
+   "sky": 5.5
+  }
+ },
+ {
+  "id": "wall",
+  "act": 4,
+  "t": "They were never coming for us. They were building a wall!",
+  "gap": 0.302,
+  "hit": {
+   "wall": 6.0
+  }
+ },
+ {
+  "id": "hole",
+  "act": 5,
+  "t": "But the wall had a hole. And we were all looking!",
+  "gap": 0.302,
+  "hit": {
+   "hole": 4.5
+  }
+ },
+ {
+  "id": "yell",
+  "act": 5,
+  "t": "So I yelled, \"Everybody, close your eyes!\"",
+  "gap": 0.218,
+  "hit": {
+   "close": 5.5
+  }
+ },
+ {
+  "id": "town",
+  "act": 5,
+  "t": "A giant wave was coming, and the whole town closed their eyes.",
+  "gap": 0.252,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "still",
+  "act": 5,
+  "t": "But the statues still did not move. Somebody was looking!",
+  "gap": 0.286,
+  "hit": {
+   "looking": 5.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "frog",
+  "act": 5,
+  "t": "Waffles! He never blinks! So I covered his eyes.",
+  "gap": 0.336,
+  "hit": {
+   "waffles": 6.0
+  }
+ },
+ {
+  "id": "boom",
+  "act": 5,
+  "t": "Boom!",
+  "gap": 0.42,
+  "hit": {
+   "boom": 6.5
+  }
+ },
+ {
+  "id": "dry",
+  "act": 5,
+  "t": "I opened my eyes. Nobody was even wet!",
+  "gap": 0.42,
+  "hit": {
+   "wet": 5.0
+  }
+ },
+ {
+  "id": "gap",
+  "act": 5,
+  "t": "And in the hole stood the smallest one. With my mustache!",
+  "gap": 0.252,
+  "hit": {
+   "mustache": 5.5
+  }
+ },
+ {
+  "id": "thank",
+  "act": 6,
+  "t": "Now the whole town blinks at them. It means thank you.",
+  "gap": 0.286,
+  "hit": {
+   "thank": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? You blinked nine times in this video.",
+  "gap": 0.302,
+  "hit": {
+   "nine": 5.0
+  }
+ },
+ {
+  "id": "behind",
+  "act": 6,
+  "t": "So who is standing behind you?",
+  "gap": 0.336,
+  "hit": {
+   "behind": 6.0
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.252,
+  "hit": {}
+ }
+]
