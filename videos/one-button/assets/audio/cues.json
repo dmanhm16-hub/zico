@@ -1,0 +1,594 @@
+[
+[
+0.0,
+"blink 0"
+],
+[
+0.1,
+"hum"
+],
+[
+0.57,
+"riser"
+],
+[
+1.16,
+"twist sting"
+],
+[
+1.17,
+"BUTTON hit"
+],
+[
+2.48,
+"ONCE press"
+],
+[
+3.17,
+"question"
+],
+[
+3.76,
+"shrug"
+],
+[
+4.78,
+"click guy"
+],
+[
+5.71,
+"LAMP hit"
+],
+[
+5.71,
+"twist sting"
+],
+[
+5.84,
+"lamp hum"
+],
+[
+6.43,
+"hello pop"
+],
+[
+7.09,
+"ribbit"
+],
+[
+7.41,
+"chew 0"
+],
+[
+7.7,
+"SAVING guard"
+],
+[
+7.7,
+"punch pop"
+],
+[
+8.0,
+"MINE"
+],
+[
+8.82,
+"click gran"
+],
+[
+9.93,
+"ROCKET go"
+],
+[
+9.93,
+"twist sting"
+],
+[
+9.98,
+"up"
+],
+[
+10.38,
+"roof"
+],
+[
+11.15,
+"drum"
+],
+[
+11.54,
+"PENCILS rain"
+],
+[
+11.54,
+"twist sting"
+],
+[
+11.67,
+"rattle"
+],
+[
+12.29,
+"HEAD bonk"
+],
+[
+12.9,
+"click mayor"
+],
+[
+13.32,
+"tub"
+],
+[
+13.9,
+"squeaks"
+],
+[
+14.07,
+"twist sting"
+],
+[
+14.08,
+"DUCKS hit"
+],
+[
+14.76,
+"zoom city"
+],
+[
+15.35,
+"NEON on"
+],
+[
+15.45,
+"crowd"
+],
+[
+15.84,
+"twist sting"
+],
+[
+15.85,
+"MILLION a"
+],
+[
+16.62,
+"MILLION b"
+],
+[
+16.94,
+"blink 0"
+],
+[
+17.02,
+"blink 1"
+],
+[
+17.1,
+"blink 2"
+],
+[
+17.18,
+"blink 3"
+],
+[
+18.15,
+"SCREEN on"
+],
+[
+18.52,
+"horn"
+],
+[
+18.78,
+"TONIGHT hit"
+],
+[
+20.04,
+"COUNT 3"
+],
+[
+20.23,
+"COUNT 2"
+],
+[
+20.33,
+"twist sting"
+],
+[
+20.34,
+"COUNT 1"
+],
+[
+20.76,
+"riser b"
+],
+[
+21.45,
+"PRESSED boom"
+],
+[
+21.45,
+"twist sting"
+],
+[
+21.58,
+"cheer"
+],
+[
+21.97,
+"ROCKETS fly"
+],
+[
+22.32,
+"twist sting"
+],
+[
+22.37,
+"DRAGON roar"
+],
+[
+22.91,
+"pizza rain"
+],
+[
+23.05,
+"PIZZA splat"
+],
+[
+23.27,
+"slap 0"
+],
+[
+23.37,
+"slap 1"
+],
+[
+23.47,
+"slap 2"
+],
+[
+23.83,
+"MINE click"
+],
+[
+24.59,
+"NOTHING drop"
+],
+[
+25.07,
+"cricket"
+],
+[
+25.63,
+"CLICK 0"
+],
+[
+25.71,
+"CLICK 1"
+],
+[
+25.97,
+"CLICK 2"
+],
+[
+26.19,
+"NOTHING b"
+],
+[
+27.02,
+"laughing"
+],
+[
+27.23,
+"ha 0"
+],
+[
+27.32,
+"ha 1"
+],
+[
+27.41,
+"ha 2"
+],
+[
+27.5,
+"ha 3"
+],
+[
+28.14,
+"MIDNIGHT bell"
+],
+[
+28.69,
+"bell b"
+],
+[
+29.0,
+"party"
+],
+[
+29.29,
+"STOPPED cut"
+],
+[
+29.62,
+"hush"
+],
+[
+30.44,
+"TURN a"
+],
+[
+31.2,
+"TURN b"
+],
+[
+31.7,
+"EYE on"
+],
+[
+32.44,
+"march 0"
+],
+[
+32.69,
+"march 1"
+],
+[
+32.94,
+"march 2"
+],
+[
+33.19,
+"march 3"
+],
+[
+33.44,
+"march 4"
+],
+[
+33.59,
+"twist sting"
+],
+[
+33.6,
+"TOWER mouth"
+],
+[
+33.69,
+"march 5"
+],
+[
+34.3,
+"hum b"
+],
+[
+35.15,
+"WIRE glint"
+],
+[
+35.15,
+"twist sting"
+],
+[
+35.42,
+"sparks"
+],
+[
+35.63,
+"EVERY up"
+],
+[
+36.91,
+"riser c"
+],
+[
+37.07,
+"gift"
+],
+[
+37.5,
+"SWITCH thrown"
+],
+[
+37.5,
+"twist sting"
+],
+[
+38.27,
+"heart"
+],
+[
+38.45,
+"ME"
+],
+[
+38.93,
+"chew stop"
+],
+[
+39.25,
+"LOOK hit"
+],
+[
+40.12,
+"chew"
+],
+[
+40.34,
+"WIRE bite"
+],
+[
+40.34,
+"twist sting"
+],
+[
+41.19,
+"run"
+],
+[
+41.93,
+"HUNDRED drop"
+],
+[
+42.11,
+"floor 0"
+],
+[
+42.23,
+"floor 1"
+],
+[
+42.35,
+"floor 2"
+],
+[
+42.47,
+"floor 3"
+],
+[
+42.59,
+"floor 4"
+],
+[
+42.84,
+"roof wind"
+],
+[
+43.45,
+"GIANT"
+],
+[
+44.27,
+"OFF hit"
+],
+[
+44.27,
+"twist sting"
+],
+[
+45.24,
+"jump up"
+],
+[
+45.77,
+"OFF pressed"
+],
+[
+46.14,
+"snap 0"
+],
+[
+46.24,
+"snap 1"
+],
+[
+46.24,
+"warm"
+],
+[
+46.34,
+"snap 2"
+],
+[
+46.44,
+"snap 3"
+],
+[
+46.54,
+"snap 4"
+],
+[
+46.63,
+"WOKE chord"
+],
+[
+46.75,
+"cheer b"
+],
+[
+47.36,
+"BROKEN tick"
+],
+[
+48.46,
+"ONLY hit"
+],
+[
+48.71,
+"twist sting"
+],
+[
+48.72,
+"FREE chord"
+],
+[
+49.56,
+"rewind"
+],
+[
+49.8,
+"RING 0"
+],
+[
+50.23,
+"RING 1"
+],
+[
+50.6,
+"RING 2"
+],
+[
+50.62,
+"punch pop"
+],
+[
+50.86,
+"chew b"
+],
+[
+51.34,
+"YOU hit"
+],
+[
+52.53,
+"twist sting"
+],
+[
+52.54,
+"THUMB press"
+],
+[
+53.33,
+"hum c"
+],
+[
+53.98,
+"tap 0"
+],
+[
+54.05,
+"tap 1"
+],
+[
+54.12,
+"tap 2"
+],
+[
+54.19,
+"tap 3"
+],
+[
+54.26,
+"TODAY hit"
+],
+[
+54.98,
+"riser d"
+],
+[
+55.0,
+"LAST press"
+]
+]

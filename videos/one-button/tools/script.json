@@ -1,0 +1,282 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, everybody has one button!",
+  "gap": 0.252,
+  "hit": {
+   "button": 5.5
+  }
+ },
+ {
+  "id": "once",
+  "act": 1,
+  "t": "You can press it only once. And nobody knows what it does!",
+  "gap": 0.168,
+  "hit": {
+   "once": 4.5
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He pressed his. Now he is a lamp!",
+  "gap": 0.252,
+  "hit": {
+   "lamp": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, this is Waffles, and I am saving mine.",
+  "gap": 0.168,
+  "hit": {
+   "saving": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma pressed hers at breakfast. Rocket shoes!",
+  "gap": 0.218,
+  "hit": {
+   "rocket": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher got ten thousand pencils. On her head!",
+  "gap": 0.218,
+  "hit": {
+   "pencils": 5.0
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor pressed his in the bath. It rained ducks!",
+  "gap": 0.218,
+  "hit": {
+   "ducks": 5.0
+  }
+ },
+ {
+  "id": "city",
+  "act": 2,
+  "t": "Then we went to the neon city. A million people. A million buttons!",
+  "gap": 0.286,
+  "hit": {
+   "million": 5.0
+  }
+ },
+ {
+  "id": "screen",
+  "act": 3,
+  "t": "And a giant screen said, press it. Everybody. Tonight!",
+  "gap": 0.252,
+  "hit": {
+   "tonight": 4.5
+  }
+ },
+ {
+  "id": "count",
+  "act": 3,
+  "t": "Three! Two! One!",
+  "gap": 0.218,
+  "hit": {
+   "one": 5.0
+  }
+ },
+ {
+  "id": "all",
+  "act": 3,
+  "t": "And the whole city pressed!",
+  "gap": 0.101,
+  "hit": {
+   "pressed": 5.5
+  }
+ },
+ {
+  "id": "wow",
+  "act": 3,
+  "t": "Rockets! Dragons! It was raining pizza!",
+  "gap": 0.168,
+  "hit": {
+   "dragons": 5.0
+  }
+ },
+ {
+  "id": "mine",
+  "act": 3,
+  "t": "Then I pressed mine. And nothing happened.",
+  "gap": 0.286,
+  "hit": {
+   "nothing": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "again",
+  "act": 3,
+  "t": "Click. Click. Click. Nothing!",
+  "gap": 0.218,
+  "hit": {
+   "nothing": 3.5
+  }
+ },
+ {
+  "id": "laugh",
+  "act": 4,
+  "t": "Everybody laughed at me. Then midnight came.",
+  "gap": 0.252,
+  "hit": {
+   "laughed": 3.0
+  }
+ },
+ {
+  "id": "stop",
+  "act": 4,
+  "t": "And everybody stopped.",
+  "gap": 0.252,
+  "hit": {
+   "stopped": 4.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "turn",
+  "act": 4,
+  "t": "They turned around. All at once. All the same way!",
+  "gap": 0.252,
+  "hit": {
+   "same": 4.5
+  }
+ },
+ {
+  "id": "walk",
+  "act": 4,
+  "t": "And a million people walked into the tower!",
+  "gap": 0.218,
+  "hit": {
+   "tower": 5.0
+  }
+ },
+ {
+  "id": "wire",
+  "act": 5,
+  "t": "Then I saw it. A tiny wire on every back!",
+  "gap": 0.286,
+  "hit": {
+   "wire": 5.0
+  }
+ },
+ {
+  "id": "switch",
+  "act": 5,
+  "t": "The button was never a gift. It was a switch!",
+  "gap": 0.252,
+  "hit": {
+   "switch": 5.0
+  }
+ },
+ {
+  "id": "why",
+  "act": 5,
+  "t": "So why not me? I looked at Waffles.",
+  "gap": 0.286,
+  "hit": {
+   "me": 3.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "ate",
+  "act": 5,
+  "t": "He had eaten my wire!",
+  "gap": 0.218,
+  "hit": {
+   "wire": 5.5
+  }
+ },
+ {
+  "id": "climb",
+  "act": 5,
+  "t": "So we ran up the tower. A hundred floors!",
+  "gap": 0.218,
+  "hit": {
+   "hundred": 4.0
+  }
+ },
+ {
+  "id": "top",
+  "act": 6,
+  "t": "And at the top, one giant button. It said, off.",
+  "gap": 0.252,
+  "hit": {
+   "off": 5.0
+  }
+ },
+ {
+  "id": "jump",
+  "act": 6,
+  "t": "So we jumped!",
+  "gap": 0.218,
+  "hit": {
+   "jumped": 4.5
+  }
+ },
+ {
+  "id": "free",
+  "act": 6,
+  "t": "And a million people woke up.",
+  "gap": 0.252,
+  "hit": {
+   "woke": 4.0
+  }
+ },
+ {
+  "id": "only",
+  "act": 6,
+  "t": "My button was not broken. I was the only one free!",
+  "gap": 0.252,
+  "hit": {
+   "free": 5.0
+  }
+ },
+ {
+  "id": "watch",
+  "act": 6,
+  "t": "Now watch again. Look at what is in his mouth!",
+  "gap": 0.252,
+  "hit": {
+   "mouth": 4.0
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? Your button is right under your thumb.",
+  "gap": 0.252,
+  "hit": {
+   "thumb": 5.0
+  }
+ },
+ {
+  "id": "today",
+  "act": 6,
+  "t": "How many times did you press it today?",
+  "gap": 0.218,
+  "hit": {
+   "today": 4.5
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.202,
+  "hit": {}
+ }
+]
