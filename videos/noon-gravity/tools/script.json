@@ -1,0 +1,267 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, gravity turns off at noon!",
+  "gap": 0.16,
+  "hit": {
+   "off": 4.5
+  }
+ },
+ {
+  "id": "minute",
+  "act": 1,
+  "t": "Only for one minute. But one minute is a lot!",
+  "gap": 0.2,
+  "hit": {
+   "lot": 3.5
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He forgot to hold on.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "tuesday",
+  "act": 1,
+  "t": "That was Tuesday!",
+  "gap": 0.32,
+  "hit": {
+   "tuesday": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is my frog, Waffles.",
+  "gap": 0.14,
+  "hit": {}
+ },
+ {
+  "id": "rope",
+  "act": 2,
+  "t": "Waffles always wears a tiny rope. I never asked why.",
+  "gap": 0.26,
+  "hit": {}
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma does not cook lunch. She just opens her mouth!",
+  "gap": 0.28,
+  "hit": {
+   "mouth": 4.5
+  }
+ },
+ {
+  "id": "desk",
+  "act": 2,
+  "t": "Our teacher bolted every desk to the floor.",
+  "gap": 0.12,
+  "hit": {}
+ },
+ {
+  "id": "school",
+  "act": 2,
+  "t": "But she forgot to bolt the school!",
+  "gap": 0.34,
+  "hit": {
+   "school": 5.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor glued himself to a statue.",
+  "gap": 0.1,
+  "hit": {},
+  "slow": 0.92
+ },
+ {
+  "id": "statue",
+  "act": 2,
+  "t": "Now he is the statue!",
+  "gap": 0.3,
+  "hit": {
+   "is": 4.5
+  }
+ },
+ {
+  "id": "snow",
+  "act": 3,
+  "t": "And after every noon, it snows. Even in July!",
+  "gap": 0.3,
+  "hit": {
+   "july": 4.0
+  }
+ },
+ {
+  "id": "clock",
+  "act": 3,
+  "t": "Then one day, the clock said twelve.",
+  "gap": 0.24,
+  "hit": {}
+ },
+ {
+  "id": "wentup",
+  "act": 3,
+  "t": "We went up. One minute. Two minutes. Three!",
+  "gap": 0.36,
+  "hit": {
+   "three": 4.5
+  }
+ },
+ {
+  "id": "notback",
+  "act": 3,
+  "t": "Gravity did not come back!",
+  "gap": 0.4,
+  "hit": {
+   "not": 5.5
+  }
+ },
+ {
+  "id": "flying",
+  "act": 3,
+  "t": "Everybody was flying away!",
+  "gap": 0.24,
+  "hit": {}
+ },
+ {
+  "id": "tied",
+  "act": 4,
+  "t": "But not Waffles. His rope was tied to the clock tower!",
+  "gap": 0.2,
+  "hit": {
+   "rope": 4.0
+  }
+ },
+ {
+  "id": "grab",
+  "act": 4,
+  "t": "So I grabbed the frog. Grandma grabbed me.",
+  "gap": 0.06,
+  "hit": {}
+ },
+ {
+  "id": "whole",
+  "act": 4,
+  "t": "And the whole town grabbed Grandma!",
+  "gap": 0.24,
+  "hit": {
+   "whole": 4.5
+  }
+ },
+ {
+  "id": "snap",
+  "act": 4,
+  "t": "Then the rope went, snap!",
+  "gap": 0.5,
+  "hit": {
+   "snap": 6.0
+  }
+ },
+ {
+  "id": "fell",
+  "act": 5,
+  "t": "I fell up. Past the birds. Past the clouds.",
+  "gap": 0.3,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "bonk",
+  "act": 5,
+  "t": "And then, bonk! I hit the sky!",
+  "gap": 0.34,
+  "hit": {
+   "bonk": 6.0
+  },
+  "slow": 0.92
+ },
+ {
+  "id": "glass",
+  "act": 5,
+  "t": "The sky was glass! And behind it was a giant eye!",
+  "gap": 0.46,
+  "hit": {
+   "eye": 5.5
+  },
+  "slow": 0.92
+ },
+ {
+  "id": "girl",
+  "act": 5,
+  "t": "It was a little girl. She was shaking us!",
+  "gap": 0.24,
+  "hit": {
+   "shaking": 4.0
+  }
+ },
+ {
+  "id": "mean",
+  "act": 5,
+  "t": "She was not mean. She just wanted to see it snow.",
+  "gap": 0.3,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "knock",
+  "act": 6,
+  "t": "So I knocked on the sky. And I waved.",
+  "gap": 0.24,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "waved",
+  "act": 6,
+  "t": "She waved back!",
+  "gap": 0.36,
+  "hit": {
+   "back": 4.5
+  }
+ },
+ {
+  "id": "gently",
+  "act": 6,
+  "t": "Then she put us down, very, very gently.",
+  "gap": 0.32,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "hello",
+  "act": 6,
+  "t": "Now, at noon, she just says hello.",
+  "gap": 0.34,
+  "hit": {}
+ },
+ {
+  "id": "andyou",
+  "act": 6,
+  "t": "And you? Do you have a snow globe at home?",
+  "gap": 0.22,
+  "hit": {}
+ },
+ {
+  "id": "listen",
+  "act": 6,
+  "t": "Listen. Somebody is knocking!",
+  "gap": 0.24,
+  "hit": {
+   "knocking": 5.0
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.05,
+  "hit": {}
+ }
+]

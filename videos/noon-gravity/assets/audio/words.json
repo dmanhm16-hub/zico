@@ -1,0 +1,1267 @@
+{
+"duration": 55.165,
+"segs": [
+{
+"id": "hook",
+"s": 0.1,
+"e": 1.596,
+"text": "In this town, gravity turns off at noon!"
+},
+{
+"id": "minute",
+"s": 1.756,
+"e": 3.402,
+"text": "Only for one minute. But one minute is a lot!"
+},
+{
+"id": "guy",
+"s": 3.602,
+"e": 4.764,
+"text": "See that guy? He forgot to hold on."
+},
+{
+"id": "tuesday",
+"s": 4.904,
+"e": 5.948,
+"text": "That was Tuesday!"
+},
+{
+"id": "nico",
+"s": 6.268,
+"e": 8.016,
+"text": "My name is Nico, and this is my frog, Waffles."
+},
+{
+"id": "rope",
+"s": 8.156,
+"e": 9.951,
+"text": "Waffles always wears a tiny rope. I never asked why."
+},
+{
+"id": "gran",
+"s": 10.211,
+"e": 12.217,
+"text": "Grandma does not cook lunch. She just opens her mouth!"
+},
+{
+"id": "desk",
+"s": 12.497,
+"e": 13.99,
+"text": "Our teacher bolted every desk to the floor."
+},
+{
+"id": "school",
+"s": 14.11,
+"e": 15.415,
+"text": "But she forgot to bolt the school!"
+},
+{
+"id": "mayor",
+"s": 15.755,
+"e": 17.177,
+"text": "The mayor glued himself to a statue."
+},
+{
+"id": "statue",
+"s": 17.277,
+"e": 18.305,
+"text": "Now he is the statue!"
+},
+{
+"id": "snow",
+"s": 18.605,
+"e": 20.442,
+"text": "And after every noon, it snows. Even in July!"
+},
+{
+"id": "clock",
+"s": 20.742,
+"e": 22.0,
+"text": "Then one day, the clock said twelve."
+},
+{
+"id": "wentup",
+"s": 22.24,
+"e": 23.736,
+"text": "We went up. One minute. Two minutes. Three!"
+},
+{
+"id": "notback",
+"s": 24.096,
+"e": 25.111,
+"text": "Gravity did not come back!"
+},
+{
+"id": "flying",
+"s": 25.511,
+"e": 26.512,
+"text": "Everybody was flying away!"
+},
+{
+"id": "tied",
+"s": 26.752,
+"e": 28.708,
+"text": "But not Waffles. His rope was tied to the clock tower!"
+},
+{
+"id": "grab",
+"s": 28.908,
+"e": 30.434,
+"text": "So I grabbed the frog. Grandma grabbed me."
+},
+{
+"id": "whole",
+"s": 30.494,
+"e": 31.89,
+"text": "And the whole town grabbed Grandma!"
+},
+{
+"id": "snap",
+"s": 32.13,
+"e": 33.722,
+"text": "Then the rope went, snap!"
+},
+{
+"id": "fell",
+"s": 34.222,
+"e": 36.188,
+"text": "I fell up. Past the birds. Past the clouds."
+},
+{
+"id": "bonk",
+"s": 36.488,
+"e": 37.657,
+"text": "And then, bonk! I hit the sky!"
+},
+{
+"id": "glass",
+"s": 37.997,
+"e": 40.171,
+"text": "The sky was glass! And behind it was a giant eye!"
+},
+{
+"id": "girl",
+"s": 40.631,
+"e": 42.395,
+"text": "It was a little girl. She was shaking us!"
+},
+{
+"id": "mean",
+"s": 42.635,
+"e": 44.5,
+"text": "She was not mean. She just wanted to see it snow."
+},
+{
+"id": "knock",
+"s": 44.8,
+"e": 46.281,
+"text": "So I knocked on the sky. And I waved."
+},
+{
+"id": "waved",
+"s": 46.521,
+"e": 47.257,
+"text": "She waved back!"
+},
+{
+"id": "gently",
+"s": 47.617,
+"e": 49.224,
+"text": "Then she put us down, very, very gently."
+},
+{
+"id": "hello",
+"s": 49.544,
+"e": 50.805,
+"text": "Now, at noon, she just says hello."
+},
+{
+"id": "andyou",
+"s": 51.145,
+"e": 52.551,
+"text": "And you? Do you have a snow globe at home?"
+},
+{
+"id": "listen",
+"s": 52.771,
+"e": 54.026,
+"text": "Listen. Somebody is knocking!"
+},
+{
+"id": "loop",
+"s": 54.266,
+"e": 55.115,
+"text": "Because in this town..."
+}
+],
+"words": [
+[
+0.1,
+"In"
+],
+[
+0.187,
+"this"
+],
+[
+0.251,
+"town,"
+],
+[
+0.642,
+"gravity"
+],
+[
+0.729,
+"turns"
+],
+[
+0.99,
+"off"
+],
+[
+1.186,
+"at"
+],
+[
+1.262,
+"noon!"
+],
+[
+1.756,
+"Only"
+],
+[
+1.838,
+"for"
+],
+[
+1.937,
+"one"
+],
+[
+2.101,
+"minute."
+],
+[
+2.397,
+"But"
+],
+[
+2.53,
+"one"
+],
+[
+2.707,
+"minute"
+],
+[
+2.915,
+"is"
+],
+[
+3.035,
+"a"
+],
+[
+3.114,
+"lot!"
+],
+[
+3.602,
+"See"
+],
+[
+3.64,
+"that"
+],
+[
+3.763,
+"guy?"
+],
+[
+4.127,
+"He"
+],
+[
+4.166,
+"forgot"
+],
+[
+4.255,
+"to"
+],
+[
+4.408,
+"hold"
+],
+[
+4.523,
+"on."
+],
+[
+4.904,
+"That"
+],
+[
+5.005,
+"was"
+],
+[
+5.194,
+"Tuesday!"
+],
+[
+6.268,
+"My"
+],
+[
+6.353,
+"name"
+],
+[
+6.437,
+"is"
+],
+[
+6.533,
+"Nico,"
+],
+[
+6.628,
+"and"
+],
+[
+6.902,
+"this"
+],
+[
+7.008,
+"is"
+],
+[
+7.071,
+"my"
+],
+[
+7.177,
+"frog,"
+],
+[
+7.665,
+"Waffles."
+],
+[
+8.156,
+"Waffles"
+],
+[
+8.329,
+"always"
+],
+[
+8.505,
+"wears"
+],
+[
+8.739,
+"a"
+],
+[
+8.868,
+"tiny"
+],
+[
+8.997,
+"rope."
+],
+[
+9.329,
+"I"
+],
+[
+9.364,
+"never"
+],
+[
+9.411,
+"asked"
+],
+[
+9.622,
+"why."
+],
+[
+10.211,
+"Grandma"
+],
+[
+10.373,
+"does"
+],
+[
+10.466,
+"not"
+],
+[
+10.595,
+"cook"
+],
+[
+10.781,
+"lunch."
+],
+[
+11.155,
+"She"
+],
+[
+11.19,
+"just"
+],
+[
+11.307,
+"opens"
+],
+[
+11.587,
+"her"
+],
+[
+11.741,
+"mouth!"
+],
+[
+12.497,
+"Our"
+],
+[
+12.537,
+"teacher"
+],
+[
+12.69,
+"bolted"
+],
+[
+12.968,
+"every"
+],
+[
+13.232,
+"desk"
+],
+[
+13.443,
+"to"
+],
+[
+13.615,
+"the"
+],
+[
+13.681,
+"floor."
+],
+[
+14.11,
+"But"
+],
+[
+14.181,
+"she"
+],
+[
+14.349,
+"forgot"
+],
+[
+14.47,
+"to"
+],
+[
+14.631,
+"bolt"
+],
+[
+14.765,
+"the"
+],
+[
+14.916,
+"school!"
+],
+[
+15.755,
+"The"
+],
+[
+15.804,
+"mayor"
+],
+[
+15.961,
+"glued"
+],
+[
+16.169,
+"himself"
+],
+[
+16.443,
+"to"
+],
+[
+16.677,
+"a"
+],
+[
+16.781,
+"statue."
+],
+[
+17.277,
+"Now"
+],
+[
+17.35,
+"he"
+],
+[
+17.538,
+"is"
+],
+[
+17.751,
+"the"
+],
+[
+17.904,
+"statue!"
+],
+[
+18.605,
+"And"
+],
+[
+18.701,
+"after"
+],
+[
+18.764,
+"every"
+],
+[
+18.966,
+"noon,"
+],
+[
+19.384,
+"it"
+],
+[
+19.427,
+"snows."
+],
+[
+19.903,
+"Even"
+],
+[
+19.934,
+"in"
+],
+[
+20.052,
+"July!"
+],
+[
+20.742,
+"Then"
+],
+[
+20.825,
+"one"
+],
+[
+20.95,
+"day,"
+],
+[
+21.099,
+"the"
+],
+[
+21.223,
+"clock"
+],
+[
+21.335,
+"said"
+],
+[
+21.609,
+"twelve."
+],
+[
+22.24,
+"We"
+],
+[
+22.304,
+"went"
+],
+[
+22.405,
+"up."
+],
+[
+22.626,
+"One"
+],
+[
+22.689,
+"minute."
+],
+[
+22.969,
+"Two"
+],
+[
+23.032,
+"minutes."
+],
+[
+23.382,
+"Three!"
+],
+[
+24.096,
+"Gravity"
+],
+[
+24.241,
+"did"
+],
+[
+24.477,
+"not"
+],
+[
+24.678,
+"come"
+],
+[
+24.861,
+"back!"
+],
+[
+25.511,
+"Everybody"
+],
+[
+25.707,
+"was"
+],
+[
+25.918,
+"flying"
+],
+[
+26.089,
+"away!"
+],
+[
+26.752,
+"But"
+],
+[
+26.89,
+"not"
+],
+[
+27.079,
+"Waffles."
+],
+[
+27.587,
+"His"
+],
+[
+27.621,
+"rope"
+],
+[
+27.798,
+"was"
+],
+[
+27.915,
+"tied"
+],
+[
+28.095,
+"to"
+],
+[
+28.222,
+"the"
+],
+[
+28.286,
+"clock"
+],
+[
+28.392,
+"tower!"
+],
+[
+28.908,
+"So"
+],
+[
+28.94,
+"I"
+],
+[
+28.992,
+"grabbed"
+],
+[
+29.122,
+"the"
+],
+[
+29.262,
+"frog."
+],
+[
+29.788,
+"Grandma"
+],
+[
+29.917,
+"grabbed"
+],
+[
+30.036,
+"me."
+],
+[
+30.494,
+"And"
+],
+[
+30.54,
+"the"
+],
+[
+30.628,
+"whole"
+],
+[
+30.765,
+"town"
+],
+[
+30.97,
+"grabbed"
+],
+[
+31.293,
+"Grandma!"
+],
+[
+32.13,
+"Then"
+],
+[
+32.233,
+"the"
+],
+[
+32.414,
+"rope"
+],
+[
+32.606,
+"went,"
+],
+[
+32.886,
+"snap!"
+],
+[
+34.222,
+"I"
+],
+[
+34.318,
+"fell"
+],
+[
+34.438,
+"up."
+],
+[
+34.642,
+"Past"
+],
+[
+34.929,
+"the"
+],
+[
+35.073,
+"birds."
+],
+[
+35.426,
+"Past"
+],
+[
+35.589,
+"the"
+],
+[
+35.757,
+"clouds."
+],
+[
+36.488,
+"And"
+],
+[
+36.525,
+"then,"
+],
+[
+36.781,
+"bonk!"
+],
+[
+37.116,
+"I"
+],
+[
+37.187,
+"hit"
+],
+[
+37.261,
+"the"
+],
+[
+37.335,
+"sky!"
+],
+[
+37.997,
+"The"
+],
+[
+38.077,
+"sky"
+],
+[
+38.214,
+"was"
+],
+[
+38.397,
+"glass!"
+],
+[
+38.843,
+"And"
+],
+[
+38.912,
+"behind"
+],
+[
+39.072,
+"it"
+],
+[
+39.243,
+"was"
+],
+[
+39.383,
+"a"
+],
+[
+39.452,
+"giant"
+],
+[
+39.671,
+"eye!"
+],
+[
+40.631,
+"It"
+],
+[
+40.666,
+"was"
+],
+[
+40.751,
+"a"
+],
+[
+40.856,
+"little"
+],
+[
+41.025,
+"girl."
+],
+[
+41.445,
+"She"
+],
+[
+41.54,
+"was"
+],
+[
+41.647,
+"shaking"
+],
+[
+42.063,
+"us!"
+],
+[
+42.635,
+"She"
+],
+[
+42.674,
+"was"
+],
+[
+42.714,
+"not"
+],
+[
+42.882,
+"mean."
+],
+[
+43.281,
+"She"
+],
+[
+43.341,
+"just"
+],
+[
+43.617,
+"wanted"
+],
+[
+43.867,
+"to"
+],
+[
+43.986,
+"see"
+],
+[
+44.104,
+"it"
+],
+[
+44.183,
+"snow."
+],
+[
+44.8,
+"So"
+],
+[
+44.958,
+"I"
+],
+[
+45.211,
+"knocked"
+],
+[
+45.32,
+"on"
+],
+[
+45.454,
+"the"
+],
+[
+45.503,
+"sky."
+],
+[
+45.636,
+"And"
+],
+[
+45.895,
+"I"
+],
+[
+45.98,
+"waved."
+],
+[
+46.521,
+"She"
+],
+[
+46.599,
+"waved"
+],
+[
+46.779,
+"back!"
+],
+[
+47.617,
+"Then"
+],
+[
+47.679,
+"she"
+],
+[
+47.848,
+"put"
+],
+[
+47.945,
+"us"
+],
+[
+48.078,
+"down,"
+],
+[
+48.247,
+"very,"
+],
+[
+48.707,
+"very"
+],
+[
+48.863,
+"gently."
+],
+[
+49.544,
+"Now,"
+],
+[
+49.775,
+"at"
+],
+[
+49.848,
+"noon,"
+],
+[
+49.946,
+"she"
+],
+[
+50.182,
+"just"
+],
+[
+50.29,
+"says"
+],
+[
+50.419,
+"hello."
+],
+[
+51.145,
+"And"
+],
+[
+51.212,
+"you?"
+],
+[
+51.493,
+"Do"
+],
+[
+51.539,
+"you"
+],
+[
+51.597,
+"have"
+],
+[
+51.736,
+"a"
+],
+[
+51.782,
+"snow"
+],
+[
+51.967,
+"globe"
+],
+[
+52.094,
+"at"
+],
+[
+52.291,
+"home?"
+],
+[
+52.771,
+"Listen."
+],
+[
+53.312,
+"Somebody"
+],
+[
+53.348,
+"is"
+],
+[
+53.469,
+"knocking!"
+],
+[
+54.266,
+"Because"
+],
+[
+54.373,
+"in"
+],
+[
+54.628,
+"this"
+],
+[
+54.731,
+"town..."
+]
+],
+"punch": [
+[
+0.99,
+4.5,
+"hook",
+"off"
+],
+[
+3.114,
+3.5,
+"minute",
+"lot"
+],
+[
+5.194,
+5.0,
+"tuesday",
+"tuesday"
+],
+[
+11.741,
+4.5,
+"gran",
+"mouth"
+],
+[
+14.916,
+5.5,
+"school",
+"school"
+],
+[
+17.538,
+4.5,
+"statue",
+"is"
+],
+[
+20.052,
+4.0,
+"snow",
+"july"
+],
+[
+23.382,
+4.5,
+"wentup",
+"three"
+],
+[
+24.477,
+5.5,
+"notback",
+"not"
+],
+[
+27.621,
+4.0,
+"tied",
+"rope"
+],
+[
+30.628,
+4.5,
+"whole",
+"whole"
+],
+[
+32.886,
+6.0,
+"snap",
+"snap"
+],
+[
+36.781,
+6.0,
+"bonk",
+"bonk"
+],
+[
+39.671,
+5.5,
+"glass",
+"eye"
+],
+[
+41.647,
+4.0,
+"girl",
+"shaking"
+],
+[
+46.779,
+4.5,
+"waved",
+"back"
+],
+[
+53.469,
+5.0,
+"listen",
+"knocking"
+]
+]
+}
