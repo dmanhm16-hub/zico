@@ -62,3 +62,14 @@ Tập 5. Giọng Aiden, 262 từ/phút, nhạc nền của bạn, Nico và Waffl
 | And you? This video cost you one minute! | Còn bạn? Video này lấy của bạn một phút rồi đó! | you | Cát chảy ra từ mép màn hình. |
 | Thank you. I gave it to Waffles! | Cảm ơn nhé. Tôi đưa cho Waffles rồi! | waffles | Waffles nháy mắt, nhảy cao gấp đôi. |
 | Because in this town... | Vì ở thị trấn này... | - | Hạt cát cuối rơi xuống thành đồng hồ khổng lồ của giây đầu tiên. |
+
+## Tiêu đề và mô tả
+
+**Tiêu đề:** In This Town, You Pay With Time ⏳😱
+
+**Mô tả:**
+One candy is one minute. One bike is one year. And my clock never went down. ⏳
+Now watch it again and look behind me every time I buy something. 🐸
+What would you pay a whole year for? 👇
+
+**Hashtag:** #inthistown #storytime #time #plottwist #frog #friendship #3danimation #shorts #fyp
