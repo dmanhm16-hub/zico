@@ -1,0 +1,302 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, winter is a person!",
+  "gap": 0.252,
+  "hit": {
+   "winter": 4.5,
+   "person": 5.0
+  }
+ },
+ {
+  "id": "invite",
+  "act": 1,
+  "t": "He only comes if you invite him.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He forgot to mail the letter.",
+  "gap": 0.252,
+  "hit": {}
+ },
+ {
+  "id": "summer",
+  "act": 1,
+  "t": "It was summer for three years!",
+  "gap": 0.302,
+  "hit": {
+   "three": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, and this is Waffles.",
+  "gap": 0.168,
+  "hit": {
+   "waffles": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma writes it every year. \"Dear Winter, please be gentle.\"",
+  "gap": 0.218,
+  "hit": {}
+ },
+ {
+  "id": "train",
+  "act": 2,
+  "t": "He comes by train. He needs the whole train!",
+  "gap": 0.252,
+  "hit": {
+   "whole": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher asked for one snow day. He gave us forty!",
+  "gap": 0.218,
+  "hit": {
+   "forty": 5.0
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor gave him a chair. It was for kids!",
+  "gap": 0.252,
+  "hit": {
+   "kids": 5.0
+  }
+ },
+ {
+  "id": "rule",
+  "act": 2,
+  "t": "But there is one rule. Never touch him!",
+  "gap": 0.286,
+  "hit": {
+   "never": 5.0
+  }
+ },
+ {
+  "id": "baker",
+  "act": 2,
+  "t": "The baker shook his hand. Now he sells ice cream.",
+  "gap": 0.218,
+  "hit": {
+   "cream": 4.5
+  }
+ },
+ {
+  "id": "nobody",
+  "act": 3,
+  "t": "This year, nobody sent the letter.",
+  "gap": 0.302,
+  "hit": {
+   "nobody": 4.0
+  }
+ },
+ {
+  "id": "said",
+  "act": 3,
+  "t": "They said, \"He is too cold.\"",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "bears",
+  "act": 3,
+  "t": "The leaves waited. The bears could not sleep.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "bell",
+  "act": 3,
+  "t": "Then one night, the station bell rang.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "came",
+  "act": 3,
+  "t": "He came anyway!",
+  "gap": 0.252,
+  "hit": {
+   "anyway": 5.5
+  }
+ },
+ {
+  "id": "roofs",
+  "act": 3,
+  "t": "Snow covered the doors. Then the roofs. Then the clock tower!",
+  "gap": 0.168,
+  "hit": {
+   "tower": 5.0
+  }
+ },
+ {
+  "id": "yell",
+  "act": 3,
+  "t": "The mayor yelled, \"Go home!\" It snowed harder.",
+  "gap": 0.252,
+  "hit": {
+   "harder": 4.5
+  }
+ },
+ {
+  "id": "climb",
+  "act": 4,
+  "t": "So I climbed the mountain to stop him.",
+  "gap": 0.252,
+  "hit": {
+   "stop": 4.5
+  }
+ },
+ {
+  "id": "house",
+  "act": 4,
+  "t": "His house was huge. And there was a table for the whole town.",
+  "gap": 0.218,
+  "hit": {
+   "whole": 4.0
+  }
+ },
+ {
+  "id": "cups",
+  "act": 4,
+  "t": "Three hundred cups. Three hundred chairs. Nobody ever came.",
+  "gap": 0.252,
+  "hit": {
+   "nobody": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "behind",
+  "act": 4,
+  "t": "And he was standing right behind me!",
+  "gap": 0.302,
+  "hit": {
+   "behind": 5.0
+  }
+ },
+ {
+  "id": "tears",
+  "act": 4,
+  "t": "That was not snow. Those were his tears!",
+  "gap": 0.302,
+  "hit": {
+   "tears": 5.0
+  }
+ },
+ {
+  "id": "cold",
+  "act": 5,
+  "t": "He said, \"I am not angry. I am just cold.\"",
+  "gap": 0.252,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "ever",
+  "act": 5,
+  "t": "Nobody ever hugged him. Not once.",
+  "gap": 0.252,
+  "hit": {
+   "ever": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "broke",
+  "act": 5,
+  "t": "So I broke the rule. I hugged him!",
+  "gap": 0.336,
+  "hit": {
+   "hugged": 5.5
+  }
+ },
+ {
+  "id": "blue",
+  "act": 5,
+  "t": "I turned blue. Waffles turned blue.",
+  "gap": 0.202,
+  "hit": {}
+ },
+ {
+  "id": "all",
+  "act": 5,
+  "t": "Then Grandma hugged him. Then everybody!",
+  "gap": 0.252,
+  "hit": {
+   "everybody": 5.0
+  }
+ },
+ {
+  "id": "melt",
+  "act": 5,
+  "t": "And winter started to melt.",
+  "gap": 0.252,
+  "hit": {}
+ },
+ {
+  "id": "boy",
+  "act": 5,
+  "t": "Under all that snow, there was a boy. My size!",
+  "gap": 0.353,
+  "hit": {
+   "boy": 5.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "chair",
+  "act": 5,
+  "t": "And the little chair? It fits him perfectly!",
+  "gap": 0.302,
+  "hit": {
+   "perfectly": 5.0
+  }
+ },
+ {
+  "id": "school",
+  "act": 5,
+  "t": "Now he sits next to me. He only sneezes in July!",
+  "gap": 0.252,
+  "hit": {
+   "july": 5.0
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? Is your window cold right now?",
+  "gap": 0.202,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "let",
+  "act": 6,
+  "t": "That is him. Let him in!",
+  "gap": 0.286,
+  "hit": {
+   "in": 5.0
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]

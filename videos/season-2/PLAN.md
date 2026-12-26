@@ -26,7 +26,7 @@ Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của
 | 4 📝 có kịch bản + giọng | You Can Sell Your Memories | Bán ký ức lấy tiền, đựng trong lọ | Nico tìm thấy lọ mang tên mình: cậu đã bán ký ức về anh trai | Hầm chứa triệu lọ phát sáng | Phố chợ đêm |
 | 5 📝 có kịch bản + giọng | You Pay With Time | Mua gì cũng trả bằng phút của đời mình | Waffles đã lặng lẽ trả tiền cho Nico suốt nhiều năm | Đồng hồ khổng lồ đổ cát xuống phố | Phố chợ đêm |
 | 6 | Lost Toys Come Home | Đồ chơi bị bỏ quên tự đi bộ về nhà | Waffles từng là đồ chơi của Nico | Đoàn quân đồ chơi diễu hành trong mưa | Phố chợ đêm |
-| 7 | Winter Is a Person | Mùa đông là một người, phải mời mới tới | Ông ấy lạnh vì chưa từng được ai ôm | Người khổng lồ tuyết ngồi vừa cái ghế trẻ con | Núi tuyết và nhà ga |
+| 7 🎬 | Winter Is a Person | Mùa đông là một người, phải mời mới tới | Ông ấy lạnh vì chưa từng được ai ôm | Người khổng lồ tuyết ngồi vừa cái ghế trẻ con | Núi tuyết và nhà ga |
 | 8 | The Midnight Train Brings Your Future Self | Nửa đêm, bạn của tương lai xuống tàu | Tàu của Nico luôn trống, vì cậu tương lai đang lái tàu | Tàu lửa chạy trên biển mây | Núi tuyết và nhà ga |
 | 9 | Never Waste Your Food | Đồ ăn bỏ thừa sẽ lớn lên và quay lại | Bông cải khổng lồ chỉ muốn được ai đó thích | Trận chiến với vua Bông Cải | Núi tuyết và nhà ga |
 | 10 | Your Dreams Escape at Night | Quên đóng cửa sổ là giấc mơ bay ra ngoài | Nico chính là giấc mơ của một cậu bé khác | Cá voi giấc mơ bơi trên mái nhà | Cảng biển và hải đăng |
