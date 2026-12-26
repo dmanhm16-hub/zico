@@ -1,0 +1,231 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, you do not pay with money. You pay with time!",
+  "gap": 0.168,
+  "hit": {
+   "time": 5.0
+  }
+ },
+ {
+  "id": "candy",
+  "act": 1,
+  "t": "One candy is one minute. One bike is one year!",
+  "gap": 0.218,
+  "hit": {
+   "year": 4.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He is nine years old.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "car",
+  "act": 1,
+  "t": "He bought a car!",
+  "gap": 0.302,
+  "hit": {
+   "car": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is my frog, Waffles.",
+  "gap": 0.118,
+  "hit": {}
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma sells cookies. She got so much time, now she is seven!",
+  "gap": 0.218,
+  "hit": {
+   "seven": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher gives three hour tests. We call that stealing!",
+  "gap": 0.202,
+  "hit": {
+   "stealing": 4.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor was one hour late, so he bought one hour.",
+  "gap": 0.118,
+  "hit": {}
+ },
+ {
+  "id": "cost",
+  "act": 2,
+  "t": "It cost one hour!",
+  "gap": 0.302,
+  "hit": {
+   "cost": 4.5
+  }
+ },
+ {
+  "id": "mine",
+  "act": 3,
+  "t": "But my clock never goes down.",
+  "gap": 0.202,
+  "hit": {
+   "never": 4.0
+  }
+ },
+ {
+  "id": "bought",
+  "act": 3,
+  "t": "I bought ice cream. I bought a bike. I bought a boat!",
+  "gap": 0.218,
+  "hit": {
+   "boat": 5.0
+  }
+ },
+ {
+  "id": "lucky",
+  "act": 3,
+  "t": "Not one minute gone. I thought I was just lucky!",
+  "gap": 0.286,
+  "hit": {
+   "lucky": 4.0
+  }
+ },
+ {
+  "id": "slow",
+  "act": 3,
+  "t": "But Waffles was getting slow.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "follow",
+  "act": 3,
+  "t": "One night, I followed him. One hop. One rest. One hop.",
+  "gap": 0.252,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "bank",
+  "act": 4,
+  "t": "He went into the Bank of Time.",
+  "gap": 0.202,
+  "hit": {}
+ },
+ {
+  "id": "book",
+  "act": 4,
+  "t": "And in the big book, every line said, \"Paid by Waffles!\"",
+  "gap": 0.319,
+  "hit": {
+   "waffles": 6.0
+  }
+ },
+ {
+  "id": "all",
+  "act": 4,
+  "t": "The ice cream. The bike. The boat. He paid for it all!",
+  "gap": 0.286,
+  "hit": {
+   "all": 4.5
+  }
+ },
+ {
+  "id": "left",
+  "act": 4,
+  "t": "And he had one minute left!",
+  "gap": 0.336,
+  "hit": {
+   "minute": 5.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "take",
+  "act": 5,
+  "t": "I yelled, \"Take my time! Take it all!\"",
+  "gap": 0.218,
+  "hit": {
+   "all": 4.5
+  }
+ },
+ {
+  "id": "cannot",
+  "act": 5,
+  "t": "The clock man said, \"You cannot give time back.\"",
+  "gap": 0.286,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "broke",
+  "act": 5,
+  "t": "So I broke the clock!",
+  "gap": 0.302,
+  "hit": {
+   "broke": 6.0
+  }
+ },
+ {
+  "id": "sand",
+  "act": 5,
+  "t": "And all the time in the world came falling down.",
+  "gap": 0.218,
+  "hit": {}
+ },
+ {
+  "id": "jump",
+  "act": 5,
+  "t": "Then something green jumped!",
+  "gap": 0.302,
+  "hit": {
+   "jumped": 5.0
+  }
+ },
+ {
+  "id": "half",
+  "act": 5,
+  "t": "Now we share one clock. Half for me. Half for him.",
+  "gap": 0.286,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? This video cost you one minute!",
+  "gap": 0.202,
+  "hit": {
+   "you": 4.5
+  }
+ },
+ {
+  "id": "thanks",
+  "act": 6,
+  "t": "Thank you. I gave it to Waffles!",
+  "gap": 0.302,
+  "hit": {
+   "waffles": 4.5
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]

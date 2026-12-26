@@ -1,0 +1,225 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, you can sell your memories!",
+  "gap": 0.134,
+  "hit": {
+   "sell": 4.5
+  }
+ },
+ {
+  "id": "jar",
+  "act": 1,
+  "t": "They go in a jar. You get the money.",
+  "gap": 0.202,
+  "hit": {}
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He sold all his birthdays.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "zero",
+  "act": 1,
+  "t": "Now he is zero!",
+  "gap": 0.302,
+  "hit": {
+   "zero": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is my frog, Waffles.",
+  "gap": 0.118,
+  "hit": {}
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma buys other people's vacations. She has been to the moon!",
+  "gap": 0.202,
+  "hit": {
+   "moon": 4.5
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher sold one by mistake. It was the alphabet!",
+  "gap": 0.218,
+  "hit": {
+   "alphabet": 4.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor sells the same memory every day.",
+  "gap": 0.118,
+  "hit": {}
+ },
+ {
+  "id": "forgets",
+  "act": 2,
+  "t": "He forgets that he sold it!",
+  "gap": 0.286,
+  "hit": {
+   "forgets": 5.0
+  }
+ },
+ {
+  "id": "ran",
+  "act": 3,
+  "t": "One night, Waffles ran away. Down the stairs, under the market.",
+  "gap": 0.218,
+  "hit": {}
+ },
+ {
+  "id": "million",
+  "act": 3,
+  "t": "There were one thousand jars. Ten thousand. A million!",
+  "gap": 0.252,
+  "hit": {
+   "million": 5.0
+  }
+ },
+ {
+  "id": "front",
+  "act": 3,
+  "t": "And Waffles was sitting in front of one.",
+  "gap": 0.218,
+  "hit": {}
+ },
+ {
+  "id": "name",
+  "act": 3,
+  "t": "It had my name on it!",
+  "gap": 0.302,
+  "hit": {
+   "my": 6.0
+  }
+ },
+ {
+  "id": "never",
+  "act": 3,
+  "t": "But I never sold anything!",
+  "gap": 0.252,
+  "hit": {
+   "never": 4.5
+  }
+ },
+ {
+  "id": "says",
+  "act": 3,
+  "t": "The jar man said, \"That is what everybody says.\"",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "open",
+  "act": 4,
+  "t": "So I opened it.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "boy",
+  "act": 4,
+  "t": "I saw a boy. He was teaching me to ride a bike.",
+  "gap": 0.202,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "brother",
+  "act": 4,
+  "t": "I had a brother!",
+  "gap": 0.336,
+  "hit": {
+   "brother": 6.0
+  }
+ },
+ {
+  "id": "leo",
+  "act": 4,
+  "t": "His name was Leo. And he gave me his frog.",
+  "gap": 0.202,
+  "hit": {}
+ },
+ {
+  "id": "sold",
+  "act": 5,
+  "t": "Then he moved far away. It hurt so much, I sold him.",
+  "gap": 0.336,
+  "hit": {
+   "sold": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "frog",
+  "act": 5,
+  "t": "But Waffles never forgot. He came here every single night.",
+  "gap": 0.286,
+  "hit": {
+   "waffles": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "home",
+  "act": 5,
+  "t": "I took the jar home. It hurts again. Good!",
+  "gap": 0.252,
+  "hit": {
+   "good": 4.0
+  }
+ },
+ {
+  "id": "letter",
+  "act": 5,
+  "t": "Then I wrote Leo a letter. And somebody knocked.",
+  "gap": 0.218,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "too",
+  "act": 5,
+  "t": "He had a jar, too. It was full of me!",
+  "gap": 0.319,
+  "hit": {
+   "me": 5.5
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? You never sold a memory, right?",
+  "gap": 0.218,
+  "hit": {}
+ },
+ {
+  "id": "shelf",
+  "act": 6,
+  "t": "Then why is your name on this jar?",
+  "gap": 0.286,
+  "hit": {
+   "your": 5.0
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]

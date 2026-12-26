@@ -1,0 +1,242 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, somebody steals one color every night!",
+  "gap": 0.168,
+  "hit": {
+   "steals": 4.5
+  }
+ },
+ {
+  "id": "red",
+  "act": 1,
+  "t": "On Monday, red was gone!",
+  "gap": 0.218,
+  "hit": {
+   "red": 5.0
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He sells tomatoes.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "rocks",
+  "act": 1,
+  "t": "Now he sells rocks!",
+  "gap": 0.302,
+  "hit": {
+   "rocks": 4.5
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is my frog, Waffles.",
+  "gap": 0.118,
+  "hit": {}
+ },
+ {
+  "id": "green",
+  "act": 2,
+  "t": "On Tuesday, green was gone. Waffles did not take it well.",
+  "gap": 0.218,
+  "hit": {
+   "green": 4.0
+  }
+ },
+ {
+  "id": "lights",
+  "act": 2,
+  "t": "The traffic lights had three colors. Now everybody just guesses!",
+  "gap": 0.202,
+  "hit": {
+   "guesses": 4.5
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma said, \"Maybe the thief is nice.\"",
+  "gap": 0.202,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "bank",
+  "act": 2,
+  "t": "So the mayor locked the last rainbow in the bank.",
+  "gap": 0.101,
+  "hit": {}
+ },
+ {
+  "id": "stripe",
+  "act": 2,
+  "t": "In the morning, he had one stripe!",
+  "gap": 0.286,
+  "hit": {
+   "stripe": 5.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "blue",
+  "act": 3,
+  "t": "Then blue was gone. Even the sky was empty!",
+  "gap": 0.252,
+  "hit": {
+   "sky": 4.5
+  }
+ },
+ {
+  "id": "last",
+  "act": 3,
+  "t": "The last color in the whole town was the star on my shirt!",
+  "gap": 0.302,
+  "hit": {
+   "star": 5.0
+  }
+ },
+ {
+  "id": "bait",
+  "act": 3,
+  "t": "So that night, I did not sleep. I was the bait!",
+  "gap": 0.252,
+  "hit": {
+   "bait": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "window",
+  "act": 3,
+  "t": "At two, the window opened. And my star was gone!",
+  "gap": 0.218,
+  "hit": {
+   "my": 5.0
+  }
+ },
+ {
+  "id": "chase",
+  "act": 3,
+  "t": "We ran over the roofs, past the tower, and into the woods.",
+  "gap": 0.252,
+  "hit": {}
+ },
+ {
+  "id": "house",
+  "act": 4,
+  "t": "There was a little house. Light was coming out of every crack.",
+  "gap": 0.252,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "door",
+  "act": 4,
+  "t": "I opened the door. It was every color in the world!",
+  "gap": 0.286,
+  "hit": {
+   "every": 6.0
+  }
+ },
+ {
+  "id": "garden",
+  "act": 4,
+  "t": "All our colors were flowers now. And there stood the thief.",
+  "gap": 0.202,
+  "hit": {}
+ },
+ {
+  "id": "itwas",
+  "act": 4,
+  "t": "It was Grandma!",
+  "gap": 0.336,
+  "hit": {
+   "grandma": 5.5
+  }
+ },
+ {
+  "id": "friend",
+  "act": 5,
+  "t": "She was painting a garden for her best friend, Rose.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "night",
+  "act": 5,
+  "t": "Because tonight was the last night Rose could see.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "sun",
+  "act": 5,
+  "t": "But the garden had no sun. So I gave it my star!",
+  "gap": 0.252,
+  "hit": {
+   "star": 4.5
+  }
+ },
+ {
+  "id": "smiled",
+  "act": 5,
+  "t": "And Rose smiled at every single flower.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "home",
+  "act": 5,
+  "t": "In the morning, all the colors came home.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "tell",
+  "act": 5,
+  "t": "Rose cannot see them now. So every day, we tell her.",
+  "gap": 0.286,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "words",
+  "act": 5,
+  "t": "Red is warm. Blue is quiet. And green is a frog!",
+  "gap": 0.286,
+  "hit": {
+   "frog": 4.5
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? Look at your favorite color.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "again",
+  "act": 6,
+  "t": "Now look again. It is gone!",
+  "gap": 0.286,
+  "hit": {
+   "gone": 5.0
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]
