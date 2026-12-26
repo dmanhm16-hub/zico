@@ -166,10 +166,10 @@ export void render_tile(const uniform Scene &S, uniform Film &F, uniform int x0,
         tr[i] = T.x; tg[i] = T.y; tb[i] = T.z;
         if (go) m += packed_store_active(&nxt[m], i);
       }
-      if (n0 > 0) { trace_any(S.bvh, S.nbvh, Q0, q0, n0, blk); stats.any += n0;
+      if (n0 > 0) { trace_any(S.bvh, S.nbvh - 1, Q0, q0, n0, blk); stats.any += n0;
         #pragma ignore warning(perf)
         foreach (k = 0 ... n0) { const int i = q0[k]; if (blk[i] == 0) { const float g = min(1.0f, (iter == 0 ? 1e6f : E.clampL) / max(lum(f3(ar[i], ag[i], ab[i])), 1e-6f)); lr[i] += ar[i] * g; lg[i] += ag[i] * g; lb[i] += ab[i] * g; } } }
-      if (n1 > 0) { trace_any(S.bvh, S.nbvh, Q1, q1, n1, blk); stats.any += n1;
+      if (n1 > 0) { trace_any(S.bvh, S.nbvh - 1, Q1, q1, n1, blk); stats.any += n1;
         #pragma ignore warning(perf)
         foreach (k = 0 ... n1) { const int i = q1[k]; if (blk[i] == 0) { const float g = min(1.0f, (iter == 0 ? 1e6f : E.clampL) / max(lum(f3(br[i], bg[i], bb[i])), 1e-6f)); lr[i] += br[i] * g; lg[i] += bg[i] * g; lb[i] += bb[i] * g; } } }
       uniform int32 *uniform z = act; act = nxt; nxt = z; n = m;

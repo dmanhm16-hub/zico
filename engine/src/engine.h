@@ -17,7 +17,7 @@ struct Tree { vec<ispc::Node8> nodes; vec<ispc::Tri8> tris; ispc::Bvh view() { r
 // A scene file is a row of blocks: textures, the still part of the set, then one block per picture. The same bytes can come down a pipe.
 struct Block { uint32_t kind, id; uint64_t bytes; };                           // kind: 'TEXT', 'STAT', 'FRAM'
 struct Scene {
-  std::vector<Tri> tri; std::vector<ispc::Mat> mat; std::vector<ispc::Tex> tex; std::vector<uint32_t> texel; vec<ispc::TriS> shade; std::vector<ispc::Light> light; std::vector<int32_t> pick; ispc::Cam cam{}; ispc::Env env{}; ispc::Look look{}; int w = 0, h = 0, still = 0, number = 0; bool fresh = false; Tree tree[2]; float lin[256];
+  std::vector<Tri> tri; std::vector<ispc::Mat> mat; std::vector<ispc::Tex> tex; std::vector<uint32_t> texel; vec<ispc::TriS> shade; std::vector<ispc::Light> light; std::vector<int32_t> pick; ispc::Cam cam{}; ispc::Env env{}; ispc::Look look{}; int w = 0, h = 0, still = 0, number = 0; bool fresh = false; Tree tree[3]; float lin[256];
   Scene(); bool next(FILE *f);                                                 // reads up to the next picture; false at the end
   void prepare(); ispc::Scene view(ispc::Bvh *b);
   void texture(int id, const uint8_t *p, size_t n);
