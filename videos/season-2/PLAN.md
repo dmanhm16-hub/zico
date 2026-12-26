@@ -27,8 +27,8 @@ Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của
 | 5 ✅ đã xong | You Pay With Time | Mua gì cũng trả bằng phút của đời mình | Waffles đã lặng lẽ trả tiền cho Nico suốt nhiều năm | Đồng hồ khổng lồ đổ cát xuống phố | Phố chợ đêm |
 | 6 ✅ đã xong | Lost Toys Come Home | Đồ chơi bị bỏ quên tự đi bộ về nhà | Waffles từng là đồ chơi của Nico | Đoàn quân đồ chơi diễu hành trong mưa | Phố chợ đêm |
 | 7 ✅ đã xong | Winter Is a Person | Mùa đông là một người, phải mời mới tới | Ông ấy lạnh vì chưa từng được ai ôm | Người khổng lồ tuyết ngồi vừa cái ghế trẻ con | Núi tuyết và nhà ga |
-| 8 🎬 đang kết xuất | The Midnight Train Brings Your Future Self | Nửa đêm, bạn của tương lai xuống tàu | Tàu của Nico luôn trống, vì cậu tương lai đang lái tàu | Tàu lửa chạy trên biển mây | Núi tuyết và nhà ga |
-| 9 🎬 chờ kết xuất | Never Waste Your Food | Đồ ăn bỏ thừa sẽ lớn lên và quay lại | Bông cải khổng lồ chỉ muốn được ai đó thích | Trận chiến với vua Bông Cải | Núi tuyết và nhà ga |
+| 8 ✅ đã xong | The Midnight Train Brings Your Future Self | Nửa đêm, bạn của tương lai xuống tàu | Tàu của Nico luôn trống, vì cậu tương lai đang lái tàu | Tàu lửa chạy trên biển mây | Núi tuyết và nhà ga |
+| 9 🎬 đang kết xuất | Never Waste Your Food | Đồ ăn bỏ thừa sẽ lớn lên và quay lại | Bông cải khổng lồ chỉ muốn được ai đó thích | Trận chiến với vua Bông Cải | Núi tuyết và nhà ga |
 | 10 🎬 chờ kết xuất | Your Dreams Escape at Night | Quên đóng cửa sổ là giấc mơ bay ra ngoài | Nico chính là giấc mơ của một cậu bé khác | Cá voi giấc mơ bơi trên mái nhà | Cảng biển và hải đăng |
 | 11 🎬 chờ kết xuất | The Statues Move When You Blink | Chớp mắt là tượng nhích lại gần | Chúng xếp thành tường để chắn thứ ở sau lưng bạn | Nghìn bức tượng trên bờ biển lúc sóng thần tới | Cảng biển và hải đăng |
 | 12 🎬 chờ kết xuất | Every Door Goes Somewhere Else | Không cửa nào dẫn về đúng chỗ | Cánh cửa Nico luôn sợ mở dẫn thẳng về nhà | Hành lang vô tận nghìn cánh cửa | Cảng biển và hải đăng |
