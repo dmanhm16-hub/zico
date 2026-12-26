@@ -67,3 +67,15 @@ Giọng Aiden, 262 từ/phút, nhạc nền của bạn, cùng Nico và Waffles.
 | And you? Whatever you do, do not think about an elephant! | Còn bạn? Dù thế nào cũng đừng nghĩ tới con voi! | elephant (twist) | Nico nói thẳng vào ống kính, hạ giọng. |
 | Too late. Look up! | Muộn rồi. Nhìn lên đi! | up | Một cái bóng trùm kín khung hình. Con voi rơi xuống. |
 | Because in this town... | Vì ở thị trấn này... | - | Con voi rơi vào quảng trường, nối về cơn mưa ở giây đầu tiên. |
+
+## Tiêu đề và mô tả
+
+**Tiêu đề:** In This Town, It Rains Whatever You Think 😱
+
+**Mô tả:**
+
+One boy thought about pianos. Now he wears one. Then one morning, it started raining ME. 🐸
+Look at the very first second again. What is falling out of the sky?
+Whatever you do, do not think about an elephant. 👇
+
+**Hashtag:** #inthistown #storytime #rain #frog #3danimation #shorts #plottwist #fyp
