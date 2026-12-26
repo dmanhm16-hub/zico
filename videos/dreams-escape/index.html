@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Your Dreams Escape at Night</title>
+    <link rel="stylesheet" href="caption-overlay.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/vendor/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="60.526" data-width="1080" data-height="1920" data-fps="30">
+      <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+      <div class="hud">
+        <canvas id="fx-canvas" width="1080" height="1920"></canvas>
+        <div id="iris"></div>
+        <div id="shade"></div>
+        <div id="white-flash"></div>
+        <div id="caption-wrap"><div id="caption-word" class="tier-mid"></div></div>
+      </div>
+      <audio id="mix" class="clip" src="assets/audio/mix.wav" data-start="0" data-duration="60.526" data-volume="1" data-track-index="2"></audio>
+    </div>
+    <script type="module">
+      import { initFilm, DUR } from './film.js';
+      const film = await initFilm();
+      window.film = film;
+      const st = { t: 0 }, tl = gsap.timeline({ paused: true });
+      tl.to(st, { t: DUR, duration: DUR, ease: 'none', onUpdate: () => film.renderAt(st.t) });
+      film.renderAt(0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines.main = tl;
+    </script>
+  </body>
+</html>

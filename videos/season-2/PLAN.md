@@ -29,7 +29,7 @@ Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của
 | 7 🎬 chờ kết xuất | Winter Is a Person | Mùa đông là một người, phải mời mới tới | Ông ấy lạnh vì chưa từng được ai ôm | Người khổng lồ tuyết ngồi vừa cái ghế trẻ con | Núi tuyết và nhà ga |
 | 8 🎬 chờ kết xuất | The Midnight Train Brings Your Future Self | Nửa đêm, bạn của tương lai xuống tàu | Tàu của Nico luôn trống, vì cậu tương lai đang lái tàu | Tàu lửa chạy trên biển mây | Núi tuyết và nhà ga |
 | 9 🎬 chờ kết xuất | Never Waste Your Food | Đồ ăn bỏ thừa sẽ lớn lên và quay lại | Bông cải khổng lồ chỉ muốn được ai đó thích | Trận chiến với vua Bông Cải | Núi tuyết và nhà ga |
-| 10 | Your Dreams Escape at Night | Quên đóng cửa sổ là giấc mơ bay ra ngoài | Nico chính là giấc mơ của một cậu bé khác | Cá voi giấc mơ bơi trên mái nhà | Cảng biển và hải đăng |
+| 10 🎬 chờ kết xuất | Your Dreams Escape at Night | Quên đóng cửa sổ là giấc mơ bay ra ngoài | Nico chính là giấc mơ của một cậu bé khác | Cá voi giấc mơ bơi trên mái nhà | Cảng biển và hải đăng |
 | 11 | The Statues Move When You Blink | Chớp mắt là tượng nhích lại gần | Chúng xếp thành tường để chắn thứ ở sau lưng bạn | Nghìn bức tượng trên bờ biển lúc sóng thần tới | Cảng biển và hải đăng |
 | 12 | Every Door Goes Somewhere Else | Không cửa nào dẫn về đúng chỗ | Cánh cửa Nico luôn sợ mở dẫn thẳng về nhà | Hành lang vô tận nghìn cánh cửa | Cảng biển và hải đăng |
 | 13 | Everyone Has One Button | Ai cũng có một cái nút, chỉ bấm một lần | Nút của Nico không làm gì, nên cậu là người duy nhất tự do | Cả thành phố đồng loạt bấm nút | Thành phố neon |

@@ -1,0 +1,259 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, your dreams escape at night!",
+  "gap": 0.252,
+  "hit": {
+   "escape": 5.5
+  }
+ },
+ {
+  "id": "window",
+  "act": 1,
+  "t": "Forget to close your window, and they fly right out.",
+  "gap": 0.168,
+  "hit": {
+   "out": 4.0
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He dreamed about ducks. Too many ducks!",
+  "gap": 0.252,
+  "hit": {
+   "ducks": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, and this is Waffles.",
+  "gap": 0.168,
+  "hit": {
+   "waffles": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma dreamed she could fly. Now I have two grandmas!",
+  "gap": 0.218,
+  "hit": {
+   "two": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher dreamed about homework. It chased us home!",
+  "gap": 0.218,
+  "hit": {
+   "chased": 4.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor dreamed he was a baby. The baby won the election!",
+  "gap": 0.218,
+  "hit": {
+   "won": 5.0
+  }
+ },
+ {
+  "id": "whale",
+  "act": 2,
+  "t": "And the biggest dream in town is a whale.",
+  "gap": 0.252,
+  "hit": {
+   "whale": 4.5
+  }
+ },
+ {
+  "id": "rule",
+  "act": 2,
+  "t": "But there is one rule. Never wake a dreamer. His dream will disappear!",
+  "gap": 0.286,
+  "hit": {
+   "never": 4.0,
+   "disappear": 5.0
+  }
+ },
+ {
+  "id": "sleep",
+  "act": 3,
+  "t": "Here is my secret. I never dream. I never even sleep!",
+  "gap": 0.302,
+  "hit": {
+   "never": 4.5
+  }
+ },
+ {
+  "id": "name",
+  "act": 3,
+  "t": "Last night, the whale looked at me. It knew my name!",
+  "gap": 0.286,
+  "hit": {
+   "name": 5.0
+  }
+ },
+ {
+  "id": "ride",
+  "act": 3,
+  "t": "So I jumped on its back. We flew over the sea!",
+  "gap": 0.252,
+  "hit": {
+   "sea": 5.5
+  }
+ },
+ {
+  "id": "light",
+  "act": 3,
+  "t": "It stopped at the lighthouse. One window was open.",
+  "gap": 0.252,
+  "hit": {
+   "open": 4.0
+  }
+ },
+ {
+  "id": "inside",
+  "act": 3,
+  "t": "Inside, a boy was sleeping. He was holding a toy frog.",
+  "gap": 0.302,
+  "hit": {
+   "frog": 4.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "wall",
+  "act": 4,
+  "t": "His walls were full of drawings. They were all of me!",
+  "gap": 0.252,
+  "hit": {
+   "me": 5.5
+  }
+ },
+ {
+  "id": "twist",
+  "act": 4,
+  "t": "I looked down. I had no shadow. I was the dream!",
+  "gap": 0.336,
+  "hit": {
+   "shadow": 4.0,
+   "dream": 5.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "mom",
+  "act": 4,
+  "t": "His mom held his hand. \"Please, wake up,\" she said.",
+  "gap": 0.336,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "lose",
+  "act": 4,
+  "t": "But he was scared to wake up. He did not want to lose me.",
+  "gap": 0.302,
+  "hit": {
+   "me": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "hand",
+  "act": 4,
+  "t": "If he wakes up, I disappear. So I took his hand.",
+  "gap": 0.302,
+  "hit": {
+   "disappear": 4.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "wake",
+  "act": 5,
+  "t": "And I said, \"Wake up.\"",
+  "gap": 0.42,
+  "hit": {
+   "up": 5.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "gone",
+  "act": 5,
+  "t": "He opened his eyes. And I was gone!",
+  "gap": 0.42,
+  "hit": {
+   "gone": 5.5
+  }
+ },
+ {
+  "id": "dark",
+  "act": 5,
+  "t": "No town. No whale. No Waffles.",
+  "gap": 0.42,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "heard",
+  "act": 5,
+  "t": "Then, far away, I heard a window open.",
+  "gap": 0.336,
+  "hit": {
+   "open": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "yell",
+  "act": 5,
+  "t": "The boy yelled, \"Nico! Come back tonight!\"",
+  "gap": 0.252,
+  "hit": {
+   "tonight": 5.0
+  }
+ },
+ {
+  "id": "every",
+  "act": 5,
+  "t": "So every night, he falls asleep. And I wake up!",
+  "gap": 0.252,
+  "hit": {
+   "wake": 5.0
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? Who did you dream about last night?",
+  "gap": 0.218,
+  "hit": {
+   "you": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "here",
+  "act": 6,
+  "t": "Is your window open? Then I am already here!",
+  "gap": 0.286,
+  "hit": {
+   "here": 5.5
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]
