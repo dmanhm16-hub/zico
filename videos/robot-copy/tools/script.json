@@ -1,0 +1,247 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, everybody has a robot copy!",
+  "gap": 0.252,
+  "hit": {
+   "copy": 5.5
+  }
+ },
+ {
+  "id": "work",
+  "act": 1,
+  "t": "It goes to work. It does your homework. It even eats your broccoli!",
+  "gap": 0.168,
+  "hit": {
+   "broccoli": 4.5
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He is asleep. His copy is getting married!",
+  "gap": 0.252,
+  "hit": {
+   "married": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, this is Waffles, and my copy cleans my room.",
+  "gap": 0.168,
+  "hit": {
+   "copy": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma sent her copy to fight a bear. It won!",
+  "gap": 0.218,
+  "hit": {
+   "bear": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher sent six copies. So we got six tests!",
+  "gap": 0.202,
+  "hit": {
+   "six": 4.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor's copy was a better mayor. So we kept the copy!",
+  "gap": 0.202,
+  "hit": {
+   "kept": 5.0
+  }
+ },
+ {
+  "id": "ear",
+  "act": 2,
+  "t": "How do you spot a copy? One blue light, behind the ear.",
+  "gap": 0.202,
+  "hit": {
+   "blue": 4.0
+  }
+ },
+ {
+  "id": "rule",
+  "act": 2,
+  "t": "But copies never know they are copies!",
+  "gap": 0.218,
+  "hit": {
+   "never": 5.0
+  }
+ },
+ {
+  "id": "morning",
+  "act": 3,
+  "t": "One morning, my copy was crying. Robots can not cry!",
+  "gap": 0.336,
+  "hit": {
+   "crying": 5.0
+  }
+ },
+ {
+  "id": "ran",
+  "act": 3,
+  "t": "I said, what is wrong? And it ran!",
+  "gap": 0.168,
+  "hit": {
+   "ran": 4.5
+  }
+ },
+ {
+  "id": "chase",
+  "act": 3,
+  "t": "Over the roofs! Into the neon city!",
+  "gap": 0.168,
+  "hit": {
+   "neon": 4.5
+  }
+ },
+ {
+  "id": "door",
+  "act": 3,
+  "t": "And into a factory with no windows.",
+  "gap": 0.218,
+  "hit": {
+   "windows": 4.0
+  }
+ },
+ {
+  "id": "me",
+  "act": 4,
+  "t": "Inside, I saw me. Ten of me. Ten thousand of me!",
+  "gap": 0.336,
+  "hit": {
+   "thousand": 5.5
+  }
+ },
+ {
+  "id": "belt",
+  "act": 4,
+  "t": "My hair on a belt. My shoes in a box. A machine for tiny frogs!",
+  "gap": 0.185,
+  "hit": {
+   "frogs": 5.0
+  }
+ },
+ {
+  "id": "photo",
+  "act": 4,
+  "t": "And on the wall, one old photo. A boy, in a hospital bed. Alone.",
+  "gap": 0.252,
+  "hit": {
+   "alone": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "turn",
+  "act": 5,
+  "t": "My copy turned around. It had no blue light!",
+  "gap": 0.252,
+  "hit": {
+   "no": 5.0
+  }
+ },
+ {
+  "id": "mine",
+  "act": 5,
+  "t": "So I touched my own ear. It was blue.",
+  "gap": 0.336,
+  "hit": {
+   "blue": 5.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "truth",
+  "act": 5,
+  "t": "I was never Nico. I was the copy!",
+  "gap": 0.252,
+  "hit": {
+   "copy": 5.5
+  }
+ },
+ {
+  "id": "sick",
+  "act": 5,
+  "t": "He was sick for a year. So he built me, to go outside and play.",
+  "gap": 0.286,
+  "hit": {
+   "play": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "off",
+  "act": 5,
+  "t": "Now he was better. And he had to turn me off.",
+  "gap": 0.252,
+  "hit": {
+   "off": 5.0
+  }
+ },
+ {
+  "id": "hug",
+  "act": 5,
+  "t": "He looked at me. He broke the switch. He said, I need a friend!",
+  "gap": 0.336,
+  "hit": {
+   "friend": 5.0
+  }
+ },
+ {
+  "id": "two",
+  "act": 6,
+  "t": "So now there are two of us. And I still eat his broccoli!",
+  "gap": 0.218,
+  "hit": {
+   "broccoli": 4.0
+  }
+ },
+ {
+  "id": "watch",
+  "act": 6,
+  "t": "Now watch again. Look behind my ear. It is blue in every single shot!",
+  "gap": 0.218,
+  "hit": {
+   "every": 4.5
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? Touch the back of your ear.",
+  "gap": 0.252,
+  "hit": {
+   "ear": 4.5
+  }
+ },
+ {
+  "id": "warm",
+  "act": 6,
+  "t": "Is it warm?",
+  "gap": 0.336,
+  "hit": {
+   "warm": 5.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.168,
+  "hit": {}
+ }
+]
