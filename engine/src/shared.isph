@@ -1,0 +1,25 @@
+// Data shared between C++ and ISPC. Every array is structure-of-arrays.
+#pragma once
+struct Node8 { float b[6][8]; int32 child[8]; int32 pad[8]; };              // minx miny minz maxx maxy maxz; child >= 0: node, < 0: leaf ~child, EMPTY: none
+struct Tri8 { float v0[3][8], e1[3][8], e2[3][8]; int32 prim[8]; int32 mask[8]; };
+struct Bvh { uniform Node8 *uniform nodes; uniform Tri8 *uniform tris; int32 root; int32 pad; };
+struct Rays { uniform float *uniform ox, *uniform oy, *uniform oz, *uniform dx, *uniform dy, *uniform dz, *uniform t, *uniform u, *uniform v; uniform int32 *uniform prim; };
+struct Tex { int32 off, w, h, levels, flags, pad0, pad1, pad2; };             // flags: 1 sRGB, 2 repeat, 4 first row is v = 0
+struct Mat { float c[3], opacity, e[3], rough, metal; int32 map, nmap; float nscale; int32 emap, flags; float cutoff, sheen; float sc[3], sp; float pad[4]; };   // flags: 1 unlit, 2 no shadow, 4 see-through, 8 no fog, 16 vertex colour, 32 sampled as a lamp, 64 adds light and lets the ray through, 128 / 256 back / front side invisible to the camera, 512 street (gets wet)
+struct TriS { float n[9], uv[6]; unsigned int32 col[3]; int32 mat; float dens; float ng[3], tg[4]; };                                                       // 27 words; tg: tangent and handedness
+struct Light { float p[3], e1[3], e2[3], n[3], L[3], pdf; };                  // glowing triangle; pdf over its surface
+struct Cam { float p[3], x[3], y[3], z[3]; float tx, ty, lens, focus; };
+struct Env {
+  float skyA[3], skyB[3], amb[3], gnd[3]; float skyK; float sunD[3], sunC[3], sunR; float fogC[3], fogN, fogF;
+  float ptP[2][3], ptC[2][3], ptR[2]; int32 maxDepth; float clampL;
+  float fillD[3], fillC[3], fillR, flat[3], cut, wet;
+};
+struct Look { float exposure, glow, glowWide, sat, focus, soft, vignette, into; };                 // into: 0, or 1 + the texture that receives the picture (a screen inside the scene)
+struct Scene {
+  uniform Bvh *uniform bvh; int32 nbvh; int32 nlight; uniform TriS *uniform tri; uniform Mat *uniform mat; uniform Tex *uniform tex; uniform unsigned int32 *uniform texel; uniform float *uniform lin;
+  uniform Light *uniform light; uniform int32 *uniform pick; int32 npick; int32 pad; uniform Env *uniform env; uniform Cam *uniform cam;
+};
+struct Film { int32 w, h; uniform float *uniform rad, *uniform emi, *uniform alb, *uniform nrm, *uniform z, *uniform var; };                                   // rad emi alb nrm: 3 planes
+struct Stats { uniform int64 closest, any; };
+#define EMPTY 0x7fffffff
+#define TMIN 1e-4f

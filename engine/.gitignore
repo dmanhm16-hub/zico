@@ -1,0 +1,7 @@
+build/
+ispc/
+*.rbx
+*.ppm
+*.raw
+*.mp4
+*.png
