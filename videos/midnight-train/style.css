@@ -1,0 +1,12 @@
+/* on top of the skill's caption-overlay.css */
+@font-face { font-family: 'Fredoka'; font-weight: 700; src: url('assets/fonts/Fredoka-700.woff2') format('woff2'); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #200808; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+#gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 1; }
+#caption-word { white-space: nowrap; }
+.triple-split span { display: block; padding: 26px 0 0 40px; font-family: 'Fredoka'; font-weight: 700; font-size: 68px; color: #fff; -webkit-text-stroke: 12px #111; paint-order: stroke fill; }
+
+#shade { position: absolute; inset: 0; background: #030208; opacity: 0; pointer-events: none; }
+/* what an old friend can still see */
+#iris { position: absolute; inset: 0; opacity: 0; pointer-events: none; }

@@ -24,7 +24,7 @@
     list.forEach(({ m, cast, tinted }, i) => {
       const o = i * 24, r = probe(m), basic = !m.isMeshStandardMaterial, src = m.userData.src || m, see = m.transparent, add = m.blending === 2, e = m.emissive, ei = m.emissiveIntensity ?? 0; const flat = basic && opt.unlit(m);
       A.set([m.color.r, m.color.g, m.color.b, see ? m.opacity : 1, e ? e.r * ei : 0, e ? e.g * ei : 0, e ? e.b * ei : 0, m.roughness ?? .55, m.metalness ?? 0], o); I[o + 9] = texture(m.map); I[o + 10] = texture(m.normalMap); A[o + 11] = m.normalScale ? m.normalScale.x : 1; I[o + 12] = texture(m.emissiveMap);
-      I[o + 13] = (flat ? 1 : 0) | (see && !cast ? 2 : 0) | (add || flat ? 2 : 0) | (see && !add ? 4 : 0) | (m.fog === false ? 8 : 0) | (m.vertexColors || tinted || r.fur ? 16 : 0) | (add ? 64 : 0) | (m.side === 0 ? 128 : m.side === 1 ? 256 : 0) | (opt.street && (src === opt.street) ? 512 : 0); A[o + 14] = m.alphaTest || 0;
+      I[o + 13] = (flat ? 1 : 0) | (see && !cast ? 2 : 0) | (add || flat || m.userData.noShadow ? 2 : 0) | (see && !add ? 4 : 0) | (m.fog === false ? 8 : 0) | (m.vertexColors || tinted || r.fur ? 16 : 0) | (add ? 64 : 0) | (m.side === 0 ? 128 : m.side === 1 ? 256 : 0) | (opt.street && (src === opt.street) ? 512 : 0) | (src.userData.keep || m.userData.keep ? 1024 : 0); A[o + 14] = m.alphaTest || 0;
       if (r.sheen) { A[o + 15] = r.sheen[4]; A.set(r.sheen.slice(1, 4), o + 16); A[o + 19] = r.sheen[0]; }
     }); return A;
   }
@@ -65,13 +65,13 @@
   }
   // ---- one picture ----
   const seen = s => { const L = []; (function go(o) { if (!o.visible) return; if ((o.isMesh || o.isSprite || o.isPoints) && !opt.skip(o)) L.push(o); o.children.forEach(go); })(s); return L; };
-  const sig = o => o.uuid + [...o.matrixWorld.elements].map(v => v.toFixed(4)).join() + (o.geometry?.uuid || '') + (o.isInstancedMesh ? o.instanceMatrix.version + ',' + o.count : '') + (Array.isArray(o.material) ? '' : o.material.uuid);
+  const sig = o => o.uuid + [...o.matrixWorld.elements].map(v => v.toFixed(4)).join() + (o.geometry ? o.geometry.uuid + (o.geometry.attributes.position?.version || 0) : '') + (o.isInstancedMesh ? o.instanceMatrix.version + ',' + o.count : '') + (Array.isArray(o.material) ? '' : o.material.uuid);
   const fixed = o => o.isMesh && !o.isSkinnedMesh && !probe(Array.isArray(o.material) ? {} : o.material).fur && !probe(Array.isArray(o.material) ? { userData: {} } : o.material).board;
   function picture(t, id, look, w, h, into) {
     const { scene, cam } = film; scene.updateMatrixWorld(true); cam.updateMatrixWorld(); const L = seen(scene), S = L.filter(o => stillSet.has(o) && sig(o) === stillSet.get(o)), T = new Set(S); for (const o of [...stillSet.keys()]) if (!T.has(o)) stillSet.delete(o);
     const k = S.map(o => stillSet.get(o)).join('|'); if (k !== stillSig) { const p = new Pile(); S.forEach(o => add(p, o, cam, t)); block(enc.still, 0, p.bytes()); stillSig = k; }
     const p = new Pile(); for (const o of L) if (!T.has(o)) add(p, o, cam, t);
-    const l = look(t), e = cam.matrixWorld.elements, P = cam.projectionMatrix.elements, C = new Float32Array([e[12], e[13], e[14], e[0], e[1], e[2], e[4], e[5], e[6], -e[8], -e[9], -e[10], 1 / P[0], 1 / P[5], 0, 1]), A = table(), E = new Float32Array(l.env); if (E.length !== 53) throw new Error('env ' + E.length); l.look[7] = into;
+    const l = look(t), e = cam.matrixWorld.elements, P = cam.projectionMatrix.elements, C = new Float32Array([e[12], e[13], e[14], e[0], e[1], e[2], e[4], e[5], e[6], -e[8], -e[9], -e[10], 1 / P[0], 1 / P[5], 0, 1]), A = table(), E = new Float32Array(l.env); if (E.length !== 83) throw new Error('env ' + E.length); l.look[7] = into;
     block(enc.fram, id, new Int32Array([w, h, list.length, p.n]).buffer, new Float32Array(l.look).buffer, C.buffer, E.buffer, A.buffer, p.bytes());
   }
   window.rtx = {

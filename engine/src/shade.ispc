@@ -4,6 +4,8 @@
 typedef float<3> F3; typedef float<2> F2;
 extern "C" void trace_closest(const uniform Bvh bvh[], uniform int nb, uniform Rays &R, const uniform int32 idx[], uniform int n);
 extern "C" void trace_any(const uniform Bvh bvh[], uniform int nb, uniform Rays &R, const uniform int32 idx[], uniform int n, uniform int32 blocked[]);
+extern "C" void packet_closest(const uniform Bvh bvh[], uniform int nb, uniform Rays &R, const uniform int32 idx[], uniform int n);
+extern "C" void packet_any(const uniform Bvh bvh[], uniform int nb, uniform Rays &R, const uniform int32 idx[], uniform int n, uniform int32 blocked[]);
 static inline F3 f3(float x, float y, float z) { F3 r = {x, y, z}; return r; }
 static inline F3 f3(float x) { F3 r = {x, x, x}; return r; }
 static inline float dot(F3 a, F3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
@@ -59,6 +61,17 @@ static inline F3 brdf(const Surf &s, F3 l) {                                    
   const float D = a2 * INVPI / (d0 * d0); const float G = 1 / (1 + smithL(nl, a2) + smithL(nv, a2)); const F3 F = schlick(s.f0, sat(dot(s.v, h)));
   return (f3(1) - F) * s.base * ((1 - s.metal) * INVPI * nl) + F * (D * G / (4 * nv));
 }
+// Takes single hues out of a colour. What is left is as bright as before, a little lighter for the dark ones (red, blue).
+static inline F3 drained(const uniform Env &E, F3 c, F3 pos) {
+  const float hi = max(c.x, max(c.y, c.z)); const float lo = min(c.x, min(c.y, c.z)); const float d = hi - lo; if (d < 1e-5f) return c;
+  float h = hi == c.x ? (c.y - c.z) / d : hi == c.y ? 2 + (c.z - c.x) / d : 4 + (c.x - c.y) / d; h = h * 2; if (h < 0) h += 12; const float f = floor(h); const float k = h - f; const int a = ((int)f) % 12; const int b = (a + 1) % 12;
+  const F3 q = pos - u3(E.drainP); const float o = step3(E.drainR - E.drainS, E.drainR + E.drainS, sqrt(dot(q, q)));
+  #pragma ignore warning(perf)
+  const float kin = E.keepIn[a] * (1 - k) + E.keepIn[b] * k;
+  #pragma ignore warning(perf)
+  const float kout = E.keepOut[a] * (1 - k) + E.keepOut[b] * k;
+  return mix(f3(lum(c) * .72f + hi * .28f), c, kin + (kout - kin) * o);
+}
 static inline F3 sky(const uniform Env &E, F3 d) { return mix(u3(E.skyB), u3(E.skyA), step3(-.02f, .55f, d.y)); }
 static inline F3 skyLight(const uniform Env &E, F3 d) { const F3 up = mix(sky(E, d), u3(E.amb), .65f); return mix(u3(E.gnd), up, step3(-.25f, .1f, d.y)) * E.skyK; }
 
@@ -81,14 +94,14 @@ export void render_tile(const uniform Scene &S, uniform Film &F, uniform int x0,
       const int x = x0 + i % W; const int y = y0 + i / W; const unsigned int px = y * F.w + x; const F2 j = rnd2(px, s, 0);
       const float a = (2 * (x + j.x) / F.w - 1) * C.tx; const float b = (1 - 2 * (y + j.y) / F.h) * C.ty; F3 d = u3(C.x) * a + u3(C.y) * b + u3(C.z); F3 o = u3(C.p);
       if (C.lens > 0) { const F2 l = rnd2(px, s, 1); const float r = C.lens * sqrt(l.x); const float th = 2 * PI * l.y; const F3 q = u3(C.x) * (r * cos(th)) + u3(C.y) * (r * sin(th)); d = d * C.focus - q; o = o + q; }
-      d = norm(d); R.ox[i] = o.x; R.oy[i] = o.y; R.oz[i] = o.z; R.dx[i] = d.x; R.dy[i] = d.y; R.dz[i] = d.z; tr[i] = 1; tg[i] = 1; tb[i] = 1; ft[i] = pixAng; ds[i] = 0; depth[i] = 0; mir[i] = 1; act[i] = i; lr[i] = 0; lg[i] = 0; lb[i] = 0;
+      d = norm(d); R.ox[i] = o.x; R.oy[i] = o.y; R.oz[i] = o.z; R.dx[i] = d.x; R.dy[i] = d.y; R.dz[i] = d.z; tr[i] = 1; tg[i] = 1; tb[i] = 1; ft[i] = pixAng; ds[i] = 0; depth[i] = 0; mir[i] = 1; lr[i] = 0; lg[i] = 0; lb[i] = 0;
     }
-    uniform int n = N;
-    for (uniform int iter = 0; iter < E.maxDepth + 8 && n > 0; iter++) {
+    uniform int n = 0; for (uniform int by = 0; by < y1 - y0; by += 4) for (uniform int bx = 0; bx < W; bx += 4) for (uniform int y = by; y < min(by + 4, y1 - y0); y++) for (uniform int x = bx; x < min(bx + 4, W); x++) act[n++] = y * W + x;   // neighbours stay together
+    for (uniform int iter = 0; iter < E.maxDepth + 32 && n > 0; iter++) {
       foreach (k = 0 ... n) { const int i = act[k];
         #pragma ignore warning(perf)
         R.t[i] = 1e30f; }
-      trace_closest(S.bvh, S.nbvh, R, act, n); stats.closest += n; uniform int m = 0; uniform int n0 = 0; uniform int n1 = 0; const uniform unsigned int dim = 2 + iter * 40;
+      if (iter == 0) packet_closest(S.bvh, S.nbvh, R, act, n); else trace_closest(S.bvh, S.nbvh, R, act, n); stats.closest += n; uniform int m = 0; uniform int n0 = 0; uniform int n1 = 0; const uniform unsigned int dim = 2 + iter * 40;
       #pragma ignore warning(perf)
       foreach (k = 0 ... n) {
         const int i = act[k]; const F3 o = f3(R.ox[i], R.oy[i], R.oz[i]); const F3 d = f3(R.dx[i], R.dy[i], R.dz[i]); F3 T = f3(tr[i], tg[i], tb[i]); const int dep = depth[i]; const int prim = R.prim[i]; const float t = R.t[i];
@@ -103,8 +116,10 @@ export void render_tile(const uniform Scene &S, uniform Film &F, uniform int x0,
           if (fl & 16) { const unsigned int a = P->col[0]; const unsigned int b = P->col[1]; const unsigned int c = P->col[2]; base = base * (texel3(S, a, true) * w + texel3(S, b, true) * u + texel3(S, c, true) * v); }
           if (M->map >= 0) { base = base * sample(S, M->map, uv, foot, al); if ((fl & 68) || M->cutoff > 0) op *= al; }
           if (M->emap >= 0) { float q; em = em * sample(S, M->emap, uv, foot, q); }
+          if (E.drain > 0 && !(fl & 1024)) { base = drained(E, base, pos); if (em.x + em.y + em.z > 0) em = drained(E, em, pos); }
           const F2 r0 = rnd2(px, s, dim); bool pass = (fl & 4) && r0.x >= op;
-          if (dep == 0 && (fl & 5) == 5 && op < .98f) { float fog = 0; if (!(fl & 8)) fog = step3(E.fogN, E.fogF, dist); const F3 q = T * mix(base, u3(E.fogC), fog) * op; ADD3(F.emi, q); T = T * (1 - op); pass = true; }   // mist and smoke, without chance if (M->cutoff > 0) pass = op < M->cutoff;
+          if (dep == 0 && (fl & 5) == 5 && op < .98f) { float fog = 0; if (!(fl & 8)) fog = step3(E.fogN, E.fogF, dist); const F3 q = T * mix(base, u3(E.fogC), fog) * op; ADD3(F.emi, q); T = T * (1 - op); pass = true; }   // mist and smoke, without chance
+          if (M->cutoff > 0) pass = op < M->cutoff;
           if (dep == 0 && (fl & 384)) { const bool front = dot(f3(P->ng[0], P->ng[1], P->ng[2]), d) < 0; if (front ? (fl & 256) != 0 : (fl & 128) != 0) pass = true; }
           if (fl & 64) { const F3 q = T * base * op; if (dep == 0) { ADD3(F.emi, q); } else if (mir[i]) add = base * op; pass = true; }
           if (E.cut > -90) em = em * step3(E.cut - 2, E.cut + 2, pos.z);
@@ -147,7 +162,7 @@ export void render_tile(const uniform Scene &S, uniform Film &F, uniform int x0,
                 const F3 c = brdf(sf, l) * f3(G->L[0], G->L[1], G->L[2]) * (cl / (d2 * G->pdf * J)); const float wt = dot(l, ng) > 0 ? lum(c) : 0.0f;
                 if (wt > 0) { ws += wt; const float pr = wt / ws; if (r1 < pr) { pk = c * (1 / wt); pl = l; pd = dd; r1 = r1 / pr; } else r1 = (r1 - pr) / (1 - pr); }
               } }
-              if (ws > 0) { const F3 c = pk * T * ws; Q1.dx[i] = pl.x; Q1.dy[i] = pl.y; Q1.dz[i] = pl.z; Q1.t[i] = pd * .998f - .01f; br[i] = c.x; bg[i] = c.y; bb[i] = c.z; n1 += packed_store_active(&q1[n1], i); }
+              if (ws > 0) { F3 c = pk * T * ws; if (dep > 0) c = c * min(1.0f, E.clampL / max(lum(c), 1e-6f)); Q1.dx[i] = pl.x; Q1.dy[i] = pl.y; Q1.dz[i] = pl.z; Q1.t[i] = pd * .998f - .01f; br[i] = c.x; bg[i] = c.y; bb[i] = c.z; n1 += packed_store_active(&q1[n1], i); }
               if (dep + 1 < E.maxDepth) {                                      // where the light came from before
                 const F3 Fr = schlick(sf.f0, nv); const float ps = clamp(lum(Fr) / (lum(Fr) + lum(base) * (1 - sf.metal) + 1e-4f), .08f, .96f); const F2 r = rnd2(px, s, dim + 24); const float c0 = rnd2(px, s, dim + 25).x; F3 tx; F3 ty; basis(sf.n, tx, ty); F3 l;
                 if (c0 < ps) {
@@ -166,12 +181,12 @@ export void render_tile(const uniform Scene &S, uniform Film &F, uniform int x0,
         tr[i] = T.x; tg[i] = T.y; tb[i] = T.z;
         if (go) m += packed_store_active(&nxt[m], i);
       }
-      if (n0 > 0) { trace_any(S.bvh, S.nbvh - 1, Q0, q0, n0, blk); stats.any += n0;
+      if (n0 > 0) { packet_any(S.bvh, S.nbvh - 1, Q0, q0, n0, blk); stats.any += n0;
         #pragma ignore warning(perf)
-        foreach (k = 0 ... n0) { const int i = q0[k]; if (blk[i] == 0) { const float g = min(1.0f, (iter == 0 ? 1e6f : E.clampL) / max(lum(f3(ar[i], ag[i], ab[i])), 1e-6f)); lr[i] += ar[i] * g; lg[i] += ag[i] * g; lb[i] += ab[i] * g; } } }
-      if (n1 > 0) { trace_any(S.bvh, S.nbvh - 1, Q1, q1, n1, blk); stats.any += n1;
+        foreach (k = 0 ... n0) { const int i = q0[k]; if (blk[i] == 0) { lr[i] += ar[i]; lg[i] += ag[i]; lb[i] += ab[i]; } } }
+      if (n1 > 0) { if (iter == 0) packet_any(S.bvh, S.nbvh - 1, Q1, q1, n1, blk); else trace_any(S.bvh, S.nbvh - 1, Q1, q1, n1, blk); stats.any += n1;
         #pragma ignore warning(perf)
-        foreach (k = 0 ... n1) { const int i = q1[k]; if (blk[i] == 0) { const float g = min(1.0f, (iter == 0 ? 1e6f : E.clampL) / max(lum(f3(br[i], bg[i], bb[i])), 1e-6f)); lr[i] += br[i] * g; lg[i] += bg[i] * g; lb[i] += bb[i] * g; } } }
+        foreach (k = 0 ... n1) { const int i = q1[k]; if (blk[i] == 0) { lr[i] += br[i]; lg[i] += bg[i]; lb[i] += bb[i]; } } }
       uniform int32 *uniform z = act; act = nxt; nxt = z; n = m;
     }
     #pragma ignore warning(perf)

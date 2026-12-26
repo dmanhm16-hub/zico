@@ -21,13 +21,13 @@ Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của
 | # | Tên tập | Luật của thị trấn | Twist | Cảnh lớn | Bối cảnh |
 |---|---|---|---|---|---|
 | 1 ✅ đã xong | Gravity Turns Off at Noon | Đúng trưa, trọng lực tắt một phút | Cả thị trấn nằm trong quả cầu tuyết, có người đang lắc | Hồ nước bay lên trời, bầu trời là kính | Quảng trường |
-| 2 🎬 đang kết xuất | It Rains What You Think | Bạn nghĩ gì, trời mưa thứ đó | Cơn mưa Nico sợ nhất là điều Waffles đang nghĩ: sợ mất Nico | Mưa bánh kếp, mưa đàn piano | Quảng trường |
-| 3 📝 có kịch bản + giọng | Somebody Is Stealing the Colors | Mỗi sáng mất một màu | Kẻ trộm là bà: bà vẽ lại khu vườn cho người bạn sắp mù | Cả thị trấn trắng đen, chỉ còn áo Nico có màu | Quảng trường |
-| 4 📝 có kịch bản + giọng | You Can Sell Your Memories | Bán ký ức lấy tiền, đựng trong lọ | Nico tìm thấy lọ mang tên mình: cậu đã bán ký ức về anh trai | Hầm chứa triệu lọ phát sáng | Phố chợ đêm |
-| 5 📝 có kịch bản + giọng | You Pay With Time | Mua gì cũng trả bằng phút của đời mình | Waffles đã lặng lẽ trả tiền cho Nico suốt nhiều năm | Đồng hồ khổng lồ đổ cát xuống phố | Phố chợ đêm |
-| 6 | Lost Toys Come Home | Đồ chơi bị bỏ quên tự đi bộ về nhà | Waffles từng là đồ chơi của Nico | Đoàn quân đồ chơi diễu hành trong mưa | Phố chợ đêm |
-| 7 🎬 | Winter Is a Person | Mùa đông là một người, phải mời mới tới | Ông ấy lạnh vì chưa từng được ai ôm | Người khổng lồ tuyết ngồi vừa cái ghế trẻ con | Núi tuyết và nhà ga |
-| 8 | The Midnight Train Brings Your Future Self | Nửa đêm, bạn của tương lai xuống tàu | Tàu của Nico luôn trống, vì cậu tương lai đang lái tàu | Tàu lửa chạy trên biển mây | Núi tuyết và nhà ga |
+| 2 ✅ đã xong | It Rains What You Think | Bạn nghĩ gì, trời mưa thứ đó | Cơn mưa Nico sợ nhất là điều Waffles đang nghĩ: sợ mất Nico | Mưa bánh kếp, mưa đàn piano | Quảng trường |
+| 3 🎬 đang kết xuất | Somebody Is Stealing the Colors | Mỗi sáng mất một màu | Kẻ trộm là bà: bà vẽ lại khu vườn cho người bạn sắp mù | Cả thị trấn trắng đen, chỉ còn áo Nico có màu | Quảng trường |
+| 4 🎬 chờ kết xuất | You Can Sell Your Memories | Bán ký ức lấy tiền, đựng trong lọ | Nico tìm thấy lọ mang tên mình: cậu đã bán ký ức về anh trai | Hầm chứa triệu lọ phát sáng | Phố chợ đêm |
+| 5 🎬 chờ kết xuất | You Pay With Time | Mua gì cũng trả bằng phút của đời mình | Waffles đã lặng lẽ trả tiền cho Nico suốt nhiều năm | Đồng hồ khổng lồ đổ cát xuống phố | Phố chợ đêm |
+| 6 🎬 chờ kết xuất | Lost Toys Come Home | Đồ chơi bị bỏ quên tự đi bộ về nhà | Waffles từng là đồ chơi của Nico | Đoàn quân đồ chơi diễu hành trong mưa | Phố chợ đêm |
+| 7 🎬 chờ kết xuất | Winter Is a Person | Mùa đông là một người, phải mời mới tới | Ông ấy lạnh vì chưa từng được ai ôm | Người khổng lồ tuyết ngồi vừa cái ghế trẻ con | Núi tuyết và nhà ga |
+| 8 🎬 chờ kết xuất | The Midnight Train Brings Your Future Self | Nửa đêm, bạn của tương lai xuống tàu | Tàu của Nico luôn trống, vì cậu tương lai đang lái tàu | Tàu lửa chạy trên biển mây | Núi tuyết và nhà ga |
 | 9 | Never Waste Your Food | Đồ ăn bỏ thừa sẽ lớn lên và quay lại | Bông cải khổng lồ chỉ muốn được ai đó thích | Trận chiến với vua Bông Cải | Núi tuyết và nhà ga |
 | 10 | Your Dreams Escape at Night | Quên đóng cửa sổ là giấc mơ bay ra ngoài | Nico chính là giấc mơ của một cậu bé khác | Cá voi giấc mơ bơi trên mái nhà | Cảng biển và hải đăng |
 | 11 | The Statues Move When You Blink | Chớp mắt là tượng nhích lại gần | Chúng xếp thành tường để chắn thứ ở sau lưng bạn | Nghìn bức tượng trên bờ biển lúc sóng thần tới | Cảng biển và hải đăng |

@@ -74,3 +74,33 @@ export void trace_any(const uniform Bvh bvh[], uniform int nb, uniform Rays &R, 
     blocked[i] = hit ? 1 : 0;
   }
 }
+
+// one ray through one branch: a packet hands its last few rays over to these
+export void one_closest(const uniform Bvh *uniform B, uniform int32 cur, const uniform Rays &R, uniform int i, uniform float hit[3], uniform int32 &best) {
+  uniform int32 stack[256]; uniform float st[256], tn[8]; uniform Ray1 q; setup(q, R, i); uniform float tmax = hit[0]; uniform int sp = 0;
+  while (true) {
+    if (cur >= 0) {
+      const uniform Node8 *uniform N = &B->nodes[cur]; uniform unsigned int m = boxes(N, q, tmax, tn);
+      if (m != 0) {
+        uniform int a = count_trailing_zeros((uniform int32)m); m &= m - 1; if (m == 0) { cur = N->child[a]; continue; }
+        const uniform int base = sp; stack[sp] = N->child[a]; st[sp++] = tn[a];
+        while (m != 0) { a = count_trailing_zeros((uniform int32)m); m &= m - 1; const uniform float d = tn[a]; const uniform int32 c = N->child[a]; uniform int p = sp++; while (p > base && st[p - 1] < d) { st[p] = st[p - 1]; stack[p] = stack[p - 1]; p--; } st[p] = d; stack[p] = c; }
+        cur = stack[--sp]; continue;
+      }
+    } else {
+      const uniform Tri8 *uniform T = &B->tris[~cur]; float t, u, v; const bool h = tris(T, q, tmax, t, u, v);
+      if (any(h)) { const float c = h ? t : 1e30f; const uniform float m = reduce_min(c); const uniform int l = count_trailing_zeros((uniform int32)packmask(c == m)); tmax = m; best = T->prim[l]; hit[1] = extract(u, l); hit[2] = extract(v, l); }
+    }
+    uniform bool more = false; while (sp > 0) { sp--; if (st[sp] <= tmax) { cur = stack[sp]; more = true; break; } }
+    if (!more) break;
+  }
+  hit[0] = tmax;
+}
+export uniform bool one_any(const uniform Bvh *uniform B, uniform int32 cur, const uniform Rays &R, uniform int i) {
+  uniform int32 stack[256]; uniform float tn[8]; uniform Ray1 q; setup(q, R, i); const uniform float tmax = R.t[i]; uniform int sp = 0;
+  while (true) {
+    if (cur >= 0) { const uniform Node8 *uniform N = &B->nodes[cur]; uniform unsigned int m = boxes(N, q, tmax, tn); while (m != 0) { const uniform int a = count_trailing_zeros((uniform int32)m); m &= m - 1; stack[sp++] = N->child[a]; } }
+    else { const uniform Tri8 *uniform T = &B->tris[~cur]; float t, u, v; if (any(tris(T, q, tmax, t, u, v) && T->mask[programIndex] != 0)) return true; }
+    if (sp == 0) return false; cur = stack[--sp];
+  }
+}

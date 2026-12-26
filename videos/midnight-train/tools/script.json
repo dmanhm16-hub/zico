@@ -1,0 +1,263 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, the midnight train brings your future self!",
+  "gap": 0.252,
+  "hit": {
+   "train": 4.0,
+   "future": 5.5
+  }
+ },
+ {
+  "id": "minute",
+  "act": 1,
+  "t": "You get one minute together. Then he goes home.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? His future self was still asleep!",
+  "gap": 0.252,
+  "hit": {
+   "asleep": 4.5
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, and this is Waffles.",
+  "gap": 0.168,
+  "hit": {
+   "waffles": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma met herself. They argued about soup!",
+  "gap": 0.218,
+  "hit": {
+   "soup": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher met herself. She yelled, \"Cancel the test!\"",
+  "gap": 0.218,
+  "hit": {
+   "test": 5.0
+  }
+ },
+ {
+  "id": "baker",
+  "act": 2,
+  "t": "The baker met himself. He had muscles!",
+  "gap": 0.168,
+  "hit": {
+   "muscles": 4.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor brought flowers. His future self was a statue!",
+  "gap": 0.252,
+  "hit": {
+   "statue": 5.0
+  }
+ },
+ {
+  "id": "rule",
+  "act": 2,
+  "t": "But there is one rule. Never look at the driver!",
+  "gap": 0.286,
+  "hit": {
+   "driver": 5.0
+  }
+ },
+ {
+  "id": "wait",
+  "act": 3,
+  "t": "Every night, I waited for mine.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "empty",
+  "act": 3,
+  "t": "The door opened. Nobody came out!",
+  "gap": 0.252,
+  "hit": {
+   "nobody": 5.0
+  }
+ },
+ {
+  "id": "nights",
+  "act": 3,
+  "t": "Ten nights. A hundred nights. Nobody!",
+  "gap": 0.218,
+  "hit": {
+   "nobody": 4.5
+  }
+ },
+ {
+  "id": "said",
+  "act": 3,
+  "t": "People whispered. \"Maybe he has no future.\"",
+  "gap": 0.252,
+  "hit": {
+   "no": 4.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "waved",
+  "act": 3,
+  "t": "But Waffles always waved at the front of the train.",
+  "gap": 0.252,
+  "hit": {}
+ },
+ {
+  "id": "last",
+  "act": 4,
+  "t": "Then came the last train of the year.",
+  "gap": 0.302,
+  "hit": {}
+ },
+ {
+  "id": "ran",
+  "act": 4,
+  "t": "So I broke the rule. I jumped on!",
+  "gap": 0.252,
+  "hit": {
+   "broke": 4.5
+  }
+ },
+ {
+  "id": "flew",
+  "act": 4,
+  "t": "It did not stay on the tracks. It flew over the clouds!",
+  "gap": 0.252,
+  "hit": {
+   "clouds": 5.5
+  }
+ },
+ {
+  "id": "wagon",
+  "act": 4,
+  "t": "In every wagon, somebody's tomorrow was sleeping.",
+  "gap": 0.218,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "door",
+  "act": 4,
+  "t": "And the last door had my name on it!",
+  "gap": 0.302,
+  "hit": {
+   "name": 5.0
+  }
+ },
+ {
+  "id": "driver",
+  "act": 4,
+  "t": "The driver turned around. It was me!",
+  "gap": 0.336,
+  "hit": {
+   "me": 5.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "stay",
+  "act": 5,
+  "t": "He said, \"I can never get off. Somebody has to drive.\"",
+  "gap": 0.252,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "bring",
+  "act": 5,
+  "t": "He brings everybody their tomorrow. Every single night.",
+  "gap": 0.218,
+  "hit": {
+   "everybody": 4.0
+  }
+ },
+ {
+  "id": "looked",
+  "act": 5,
+  "t": "He waved at me every time. I never looked!",
+  "gap": 0.302,
+  "hit": {
+   "never": 5.0
+  }
+ },
+ {
+  "id": "frog",
+  "act": 5,
+  "t": "And on his shoulder sat an old frog. With a beard!",
+  "gap": 0.252,
+  "hit": {
+   "beard": 5.0
+  }
+ },
+ {
+  "id": "hat",
+  "act": 5,
+  "t": "I put on his hat. It was too big. He said, \"Not yet.\"",
+  "gap": 0.252,
+  "hit": {
+   "yet": 4.0
+  }
+ },
+ {
+  "id": "pull",
+  "act": 5,
+  "t": "Then he let me pull the whistle!",
+  "gap": 0.302,
+  "hit": {
+   "whistle": 5.0
+  }
+ },
+ {
+  "id": "now",
+  "act": 5,
+  "t": "Now I wave at the train every night. He always waves back!",
+  "gap": 0.252,
+  "hit": {
+   "back": 4.0
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? Listen. Do you hear that train?",
+  "gap": 0.202,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "off",
+  "act": 6,
+  "t": "Somebody just got off. He looks like you!",
+  "gap": 0.286,
+  "hit": {
+   "you": 5.5
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]

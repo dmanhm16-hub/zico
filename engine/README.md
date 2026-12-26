@@ -21,6 +21,7 @@ node tools/frames.cjs ../videos/first-lie thu-muc build/robox-rt 4 1.8,46,60    
 |---|---|
 | `src/bvh.cpp` | Cây tìm kiếm 8 nhánh, dựng song song. Phần đứng yên chỉ dựng một lần mỗi cảnh, phần chuyển động dựng lại từng khung |
 | `src/trace.ispc` | Một tia so với 8 hộp hoặc 8 tam giác cùng lúc |
+| `src/packet.ispc` | Tia đầu tiên của các điểm ảnh cạnh nhau đi chung một gói qua cây tìm kiếm, hình ra y hệt mà nhanh hơn |
 | `src/shade.ispc` | Vật liệu, nắng, đèn, sương, đường ướt, tính 16 tia cùng lúc |
 | `src/image.ispc` | Khử nhiễu, xoá phông, quầng sáng, chỉnh màu |
 | `src/scene.cpp`, `src/main.cpp` | Đọc cảnh, chia việc cho các nhân, ghi ảnh |
@@ -29,6 +30,13 @@ node tools/frames.cjs ../videos/first-lie thu-muc build/robox-rt 4 1.8,46,60    
 | `tools/render.cjs` | Dựng phim: xuất cảnh, dựng hình, chồng phụ đề, ghép âm thanh |
 
 Trang phim phải có `window.film = { scene, cam, renderer, W, lens, renderAt, dur, starts }` và `light.js` xuất ra `LM`, `WET`, như trong `videos/first-lie`.
+
+## Lưu ý khi làm phim
+
+- Cảnh đứng yên được giữ lại giữa các khung (`keep` trong `web/export.js`), phần đã gửi được xoá dần để không đầy bộ nhớ.
+- Vật liệu có `userData.noShadow = true` cho nắng đi qua: dùng cho tường, trần của cảnh trong nhà.
+- Vật có hình dạng đổi theo thời gian (nước, tuyết tan) được gửi lại từng khung.
+- Tia được đi xuyên thêm tối đa 32 lớp trong suốt (khói, kính) ngoài số lần dội.
 
 ## Chưa có
 
