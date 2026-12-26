@@ -1,0 +1,254 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, the food you waste comes back bigger!",
+  "gap": 0.252,
+  "hit": {
+   "back": 4.0,
+   "bigger": 5.5
+  }
+ },
+ {
+  "id": "pea",
+  "act": 1,
+  "t": "Leave one pea. Tomorrow, it knocks on your door.",
+  "gap": 0.168,
+  "hit": {
+   "door": 4.0
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He wasted one hot dog. Now it walks him!",
+  "gap": 0.252,
+  "hit": {
+   "him": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, and this is Waffles.",
+  "gap": 0.168,
+  "hit": {
+   "waffles": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma forgot one meatball. It took the roof!",
+  "gap": 0.218,
+  "hit": {
+   "roof": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher wasted one noodle. It tied up the whole school!",
+  "gap": 0.218,
+  "hit": {
+   "school": 4.0
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor spilled his soup. Now we have a lake!",
+  "gap": 0.218,
+  "hit": {
+   "lake": 5.0
+  }
+ },
+ {
+  "id": "baker",
+  "act": 2,
+  "t": "The baker dropped one donut. We use it as a tunnel!",
+  "gap": 0.168,
+  "hit": {
+   "tunnel": 4.5
+  }
+ },
+ {
+  "id": "rule",
+  "act": 2,
+  "t": "But there is one rule. Never, ever waste broccoli!",
+  "gap": 0.286,
+  "hit": {
+   "never": 4.0,
+   "broccoli": 5.5
+  }
+ },
+ {
+  "id": "hid",
+  "act": 3,
+  "t": "I hate broccoli. So every night, I hid it under my bed.",
+  "gap": 0.302,
+  "hit": {}
+ },
+ {
+  "id": "year",
+  "act": 3,
+  "t": "One piece. Every night. For a whole year!",
+  "gap": 0.218,
+  "hit": {
+   "year": 5.0
+  }
+ },
+ {
+  "id": "closer",
+  "act": 3,
+  "t": "And every morning, the forest looked a little closer.",
+  "gap": 0.252,
+  "hit": {
+   "closer": 4.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "shook",
+  "act": 3,
+  "t": "Then one night, the ground shook.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "forest",
+  "act": 3,
+  "t": "The forest stood up. It was never a forest!",
+  "gap": 0.302,
+  "hit": {
+   "up": 4.5,
+   "never": 5.0
+  }
+ },
+ {
+  "id": "king",
+  "act": 4,
+  "t": "It was my broccoli. And the biggest one wore a crown!",
+  "gap": 0.286,
+  "hit": {
+   "broccoli": 4.0,
+   "crown": 5.5
+  }
+ },
+ {
+  "id": "fight",
+  "act": 4,
+  "t": "We threw cheese. We threw ketchup. He just got tastier!",
+  "gap": 0.252,
+  "hit": {
+   "tastier": 5.0
+  }
+ },
+ {
+  "id": "eat",
+  "act": 4,
+  "t": "The mayor yelled, \"Somebody eat him!\" Nobody moved.",
+  "gap": 0.252,
+  "hit": {
+   "nobody": 4.5
+  }
+ },
+ {
+  "id": "name",
+  "act": 4,
+  "t": "Then the king said one word. \"Nico.\"",
+  "gap": 0.302,
+  "hit": {
+   "nico": 5.5
+  }
+ },
+ {
+  "id": "crying",
+  "act": 4,
+  "t": "I waited for the end. But he was crying!",
+  "gap": 0.336,
+  "hit": {
+   "crying": 5.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "said",
+  "act": 5,
+  "t": "He said, \"You hid me every night. You never even tried me.\"",
+  "gap": 0.252,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "bite",
+  "act": 5,
+  "t": "So I took one tiny bite.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "good",
+  "act": 5,
+  "t": "And it was... delicious!",
+  "gap": 0.504,
+  "hit": {
+   "delicious": 5.5
+  }
+ },
+ {
+  "id": "small",
+  "act": 5,
+  "t": "He smiled so big, he got small. He fit on my fork!",
+  "gap": 0.252,
+  "hit": {
+   "fork": 5.0
+  }
+ },
+ {
+  "id": "knew",
+  "act": 5,
+  "t": "And Waffles already knew. Look at his mouth!",
+  "gap": 0.252,
+  "hit": {
+   "mouth": 5.0
+  }
+ },
+ {
+  "id": "table",
+  "act": 5,
+  "t": "Now the king eats dinner with us. He hates peas!",
+  "gap": 0.252,
+  "hit": {
+   "peas": 5.5
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? What did you leave on your plate last night?",
+  "gap": 0.202,
+  "hit": {
+   "you": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "knock",
+  "act": 6,
+  "t": "Do you hear that? It is at your door!",
+  "gap": 0.286,
+  "hit": {
+   "door": 5.5
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]
