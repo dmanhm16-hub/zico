@@ -1,0 +1,238 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, lost toys walk home!",
+  "gap": 0.168,
+  "hit": {
+   "home": 4.5
+  }
+ },
+ {
+  "id": "years",
+  "act": 1,
+  "t": "Some take a week. Some take thirty years!",
+  "gap": 0.218,
+  "hit": {
+   "thirty": 4.5
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He lost one toy train.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "friends",
+  "act": 1,
+  "t": "It came home with friends!",
+  "gap": 0.302,
+  "hit": {
+   "friends": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 2,
+  "t": "My name is Nico, and this is my frog, Waffles.",
+  "gap": 0.118,
+  "hit": {}
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma's doll came back after sixty years. She was still mad!",
+  "gap": 0.218,
+  "hit": {
+   "mad": 4.5
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher takes toys away. So they all came to school!",
+  "gap": 0.218,
+  "hit": {
+   "school": 4.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor said, \"I never had a toy.\"",
+  "gap": 0.134,
+  "hit": {}
+ },
+ {
+  "id": "unicorn",
+  "act": 2,
+  "t": "Then his unicorn knocked!",
+  "gap": 0.302,
+  "hit": {
+   "unicorn": 5.0
+  }
+ },
+ {
+  "id": "drums",
+  "act": 3,
+  "t": "One night, it rained so hard. And I heard drums!",
+  "gap": 0.218,
+  "hit": {
+   "drums": 4.5
+  }
+ },
+ {
+  "id": "army",
+  "act": 3,
+  "t": "Ten thousand toys were marching in the rain!",
+  "gap": 0.235,
+  "hit": {
+   "ten": 4.5
+  }
+ },
+ {
+  "id": "past",
+  "act": 3,
+  "t": "They walked past every single house.",
+  "gap": 0.168,
+  "hit": {}
+ },
+ {
+  "id": "mine",
+  "act": 3,
+  "t": "And they stopped at mine!",
+  "gap": 0.302,
+  "hit": {
+   "mine": 5.0
+  }
+ },
+ {
+  "id": "never",
+  "act": 3,
+  "t": "But I never lost a toy!",
+  "gap": 0.218,
+  "hit": {
+   "never": 4.0
+  }
+ },
+ {
+  "id": "soldier",
+  "act": 3,
+  "t": "The tin soldier saluted. But not to me.",
+  "gap": 0.302,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "to",
+  "act": 3,
+  "t": "To Waffles!",
+  "gap": 0.336,
+  "hit": {
+   "waffles": 6.0
+  }
+ },
+ {
+  "id": "tag",
+  "act": 4,
+  "t": "Under his foot, there was a tiny tag. \"Made for Nico!\"",
+  "gap": 0.252,
+  "hit": {
+   "nico": 5.0
+  }
+ },
+ {
+  "id": "beach",
+  "act": 4,
+  "t": "He was my toy. I lost him at the beach when I was three.",
+  "gap": 0.218,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "walked",
+  "act": 4,
+  "t": "He swam. He hopped. He never stopped.",
+  "gap": 0.252,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "real",
+  "act": 4,
+  "t": "And when he found my door, he was real.",
+  "gap": 0.37,
+  "hit": {
+   "real": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "how",
+  "act": 5,
+  "t": "The toys did not want him back. They wanted to know how!",
+  "gap": 0.218,
+  "hit": {
+   "how": 4.5
+  }
+ },
+ {
+  "id": "hug",
+  "act": 5,
+  "t": "So Waffles showed them. He hugged me!",
+  "gap": 0.302,
+  "hit": {
+   "hugged": 5.0
+  }
+ },
+ {
+  "id": "doors",
+  "act": 5,
+  "t": "And one by one, every door in town opened.",
+  "gap": 0.252,
+  "hit": {}
+ },
+ {
+  "id": "bear",
+  "act": 5,
+  "t": "But one bear had no door left. His kid lives far away now.",
+  "gap": 0.252,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "sandwich",
+  "act": 5,
+  "t": "So we are walking him there. We packed sandwiches!",
+  "gap": 0.302,
+  "hit": {
+   "sandwiches": 4.5
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? Which toy did you lose?",
+  "gap": 0.202,
+  "hit": {},
+  "slow": 0.88
+ },
+ {
+  "id": "door",
+  "act": 6,
+  "t": "Listen. It is at your door!",
+  "gap": 0.286,
+  "hit": {
+   "door": 5.0
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.042,
+  "hit": {}
+ }
+]

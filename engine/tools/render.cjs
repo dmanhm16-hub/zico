@@ -5,7 +5,7 @@ const [dir, out, exe, ...rest] = process.argv.slice(2), opt = (k, d) => { const 
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2' };
 (async () => {
   const tmp = fs.mkdtempSync(path.join(fs.existsSync('/dev/shm') ? '/dev/shm' : os.tmpdir(), 'rt-')); let eng, ff, br, dead = false;
-  const stop = e => { if (dead) return; dead = true; if (e) { console.error('stopped:', e.stack || e); process.exitCode = 1; } eng?.kill(); if (e) ff?.kill(); br?.close().catch(() => {}); srv.close(); srv.closeAllConnections?.(); fs.rmSync(tmp, { recursive: true, force: true }); };
+  const stop = e => { if (dead) return; dead = true; if (e) { setTimeout(() => process.exit(1), 4000); console.error('stopped:', e.stack || e); process.exitCode = 1; } eng?.kill(); if (e) ff?.kill(); br?.close().catch(() => {}); srv.close(); srv.closeAllConnections?.(); fs.rmSync(tmp, { recursive: true, force: true }); };
   const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]); if (q.method === 'POST') { q.on('data', d => { if (!eng.stdin.write(d)) { q.pause(); eng.stdin.once('drain', () => q.resume()); } }); q.on('end', () => r.end()); return; }
     const p = u.startsWith('/__rt/') ? path.join(web, path.basename(u)) : u.startsWith('/__px/') ? path.join(tmp, path.basename(u)) : path.join(dir, path.normalize(u)); fs.readFile(p, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': T[path.extname(p)] || 'application/octet-stream' }); r.end(d); }); }).listen(0, '127.0.0.1'); await new Promise(r => srv.once('listening', r));
   try {

@@ -128,8 +128,8 @@ h = W_('zero', 'zero'); put('drum up', swell(.3), h - .3, .2); put('ZERO boom', 
 # act 2: everybody sells
 put('market crowd 2', crowd(1.7), s('nico') - .02, .1); put('hello pop', pop(420), W_('nico', 'nico') - .03, .2); steps('steps', 0, s('nico') + .05, s('nico') + 1.6, .36, .1); put('ribbit', ribbit(), W_('nico', 'waffles') + .1, .4, -.3)
 put('glass hum', nrm(float_(1.0, 520, 660)), s('gran') + .02, .13); put('coin', ding(2093, .5), W_('gran', 'vacations') - .02, .16); put('off she goes', whoosh(.45, 300, 5200), W_('gran', 'she') - .22, .26); h = W_('gran', 'moon'); put('MOON boom', splice(boom(1.4, 52), shimmer(1.3), .6), h - .02, .54); put('sip', squeak(.2), h + .3, .1, .3)
-put('jar slides', slither(.6), s('teacher') + .12, .2); put('oops', notes([392, 330], .13), W_('teacher', 'mistake') - .02, .17); put('chalk', nrm(np.concatenate([flt(nz(.05), 1500, 7000) * env(.05, .002, 4), np.zeros(int(.05 * SR))] * 3)), W_('teacher', 'it') - .04, .2); h = W_('teacher', 'alphabet'); put('ALPHABET boom', boom(.8, 76), h - .02, .34); put('the cat', meow(1.3, .4), h + .42, .13, .3)
-for q, w_ in enumerate(('mayor', 'same', 'every')): put(f'jar down {q + 1}', splice(knock(), glassy(1500), .6), W_('mayor', w_) + .04, .18); put(f'till {q + 1}', ding(2093, .4), W_('mayor', w_) + .2, .12)
+put('jar slides', slither(.6), s('teacher') + .12, .2); put('oops', notes([392, 330], .13), W_('teacher', 'mistake') - .02, .17); put('chalk', nrm(np.concatenate([flt(nz(.05), 1500, 7000) * env(.05, .002, 4), np.zeros(int(.05 * SR))] * 3)), W_('teacher', 'it') - .04, .1); h = W_('teacher', 'alphabet'); put('ALPHABET boom', boom(.8, 76), h - .02, .24); put('the cat', meow(1.3, .4), h + .3, .05, .6)
+for q, w_ in enumerate(('mayor', 'same', 'every')): put(f'jar down {q + 1}', splice(knock(), glassy(1500), .6), W_('mayor', w_) + .12, .08); put(f'till {q + 1}', ding(2093, .4), W_('mayor', w_) + .2, .12)
 h = W_('forgets', 'forgets'); put('FORGETS boom', splice(boom(1.0, 68), glass(.7), .35), h - .02, .52); put('sad trombone', trom(), h + .2, .18)
 # act 3: under the market
 loop('hops', lambda k: splice(drop(), step(), .8), s('ran') + .04, W_('ran', 'away') + .2, .217, .26); put('panic', whoosh(.5, 300, 4200), s('ran') + .1, .2); steps('down the steps', 0, W_('ran', 'away') + .3, S['ran']['e'] + .1, .15, .3); put('torches', fire(1.3), W_('ran', 'away') + .28, .14); put('damp air', wind(1.4), W_('ran', 'stairs') - .1, .13)
@@ -154,7 +154,7 @@ put('vault hum 2', nrm(float_(1.6, 120, 132)), s('you') - .02, .16); put('questi
 def sting(): return nrm(boom(.9, 80) + .5 * np.pad(flt(nz(.3), 1500, 7000) * env(.3, .001, 9), (0, int(.9 * SR) - int(.3 * SR))) + .25 * nrm(sum(sweep(f, f * .97, .9) * env(.9, .003, 6) for f in (311, 440, 622))))
 for t0, h, k, w0 in D['punch']:                       # the voice bursts
     if h >= 5: put('twist sting', sting(), t0 - .03, .5)
-    elif h >= 4 and k in ('hook', 'gran', 'teacher', 'never', 'sold', 'frog', 'home'): put('punch pop', nrm(np.pad(pop(300), (0, int(.4 * SR) - int(.09 * SR))) + .8 * boom(.4, 100)), t0 - .02, .36)
+    elif h >= 4 and k in ('hook', 'gran', 'never', 'sold', 'frog', 'home'): put('punch pop', nrm(np.pad(pop(300), (0, int(.4 * SR) - int(.09 * SR))) + .8 * boom(.4, 100)), t0 - .02, .36)
 sfx = sfx[:N]
 # --- room reverb on sfx
 ir = np.stack([R.standard_normal(int(.7 * SR)) * np.exp(-T(.7) * 9) for _ in range(2)], 1); ir /= np.sqrt((ir ** 2).sum(0)); wet = np.stack([fftconvolve(flt(sfx[:, c], 250), ir[:, c])[:N] for c in range(2)], 1); sfx = sfx + .16 * wet
