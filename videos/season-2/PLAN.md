@@ -34,7 +34,7 @@ Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của
 | 12 🎬 chờ kết xuất | Every Door Goes Somewhere Else | Không cửa nào dẫn về đúng chỗ | Cánh cửa Nico luôn sợ mở dẫn thẳng về nhà | Hành lang vô tận nghìn cánh cửa | Cảng biển và hải đăng |
 | 13 🎬 chờ kết xuất | Everyone Has One Button | Ai cũng có một cái nút, chỉ bấm một lần | Nút của Nico không làm gì, nên cậu là người duy nhất tự do | Cả thành phố đồng loạt bấm nút | Thành phố neon |
 | 14 🎬 chờ kết xuất | Everyone Has a Robot Copy | Ai cũng có một người máy y hệt để đi làm thay | Nico mới là bản sao | Nhà máy với hàng nghìn Nico | Thành phố neon |
-| 15 | Nobody Asks Why | Đừng bao giờ hỏi vì sao | Mọi luật cùng xảy ra một lúc: 14 tập trước là một câu chuyện mà bạn đang kể | Mọi quái vật và nhân vật gặp nhau | Tất cả |
+| 15 🎬 chờ kết xuất | Nobody Asks Why | Đừng bao giờ hỏi vì sao | Mọi luật cùng xảy ra một lúc: 14 tập trước là một câu chuyện mà bạn đang kể | Mọi quái vật và nhân vật gặp nhau | Tất cả |
 
 ---
 

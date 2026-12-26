@@ -1,0 +1,258 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, nobody asks why!",
+  "gap": 0.252,
+  "hit": {
+   "why": 5.5
+  }
+ },
+ {
+  "id": "rain",
+  "act": 1,
+  "t": "Gravity turns off at noon? Nobody asks. It rains thoughts? Nobody asks. Giant broccoli? Nobody asks!",
+  "gap": 0.168,
+  "hit": {
+   "broccoli": 4.5
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He asked why. Now he is a lamp!",
+  "gap": 0.252,
+  "hit": {
+   "lamp": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, this is Waffles, and I have one question.",
+  "gap": 0.168,
+  "hit": {
+   "one": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma said, do not ask! The mayor said, please do not ask!",
+  "gap": 0.218,
+  "hit": {
+   "please": 4.5
+  }
+ },
+ {
+  "id": "statue",
+  "act": 2,
+  "t": "Even the statues said, shh!",
+  "gap": 0.185,
+  "hit": {
+   "shh": 5.0
+  }
+ },
+ {
+  "id": "sign",
+  "act": 2,
+  "t": "There is one rule above all the rules. Never ask why.",
+  "gap": 0.218,
+  "hit": {
+   "never": 4.5
+  }
+ },
+ {
+  "id": "ask",
+  "act": 2,
+  "t": "So I asked. Why?",
+  "gap": 0.286,
+  "hit": {
+   "why": 6.0
+  }
+ },
+ {
+  "id": "stop",
+  "act": 3,
+  "t": "Everything stopped. The clock. The birds. Grandma's soup.",
+  "gap": 0.42,
+  "hit": {
+   "stopped": 4.0
+  }
+ },
+ {
+  "id": "crack",
+  "act": 3,
+  "t": "Then the sky cracked!",
+  "gap": 0.336,
+  "hit": {
+   "cracked": 6.0
+  }
+ },
+ {
+  "id": "march",
+  "act": 3,
+  "t": "The statues walked! The lost toys marched! A whale swam over the bank!",
+  "gap": 0.168,
+  "hit": {
+   "whale": 5.0
+  }
+ },
+ {
+  "id": "all",
+  "act": 3,
+  "t": "Winter came! The midnight train came! The broccoli brought his whole family!",
+  "gap": 0.168,
+  "hit": {
+   "family": 5.0
+  }
+ },
+ {
+  "id": "press",
+  "act": 3,
+  "t": "Ten thousand Nicos pressed ten thousand buttons!",
+  "gap": 0.168,
+  "hit": {
+   "buttons": 5.0
+  }
+ },
+ {
+  "id": "grav",
+  "act": 3,
+  "t": "And gravity just let go!",
+  "gap": 0.168,
+  "hit": {
+   "go": 5.0
+  }
+ },
+ {
+  "id": "rules",
+  "act": 3,
+  "t": "All the rules. All at once!",
+  "gap": 0.168,
+  "hit": {
+   "once": 5.5
+  }
+ },
+ {
+  "id": "door",
+  "act": 4,
+  "t": "One thing did not move. The red door. So I ran!",
+  "gap": 0.252,
+  "hit": {
+   "ran": 4.5
+  }
+ },
+ {
+  "id": "white",
+  "act": 4,
+  "t": "And behind it? Nothing. Just white. Like paper.",
+  "gap": 0.336,
+  "hit": {
+   "nothing": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "line",
+  "act": 4,
+  "t": "And on the paper, one line. In this town.",
+  "gap": 0.218,
+  "hit": {
+   "one": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "words",
+  "act": 4,
+  "t": "Under it, every word I ever said! The jar. The train. The boy in the bed.",
+  "gap": 0.168,
+  "hit": {
+   "word": 5.0
+  }
+ },
+ {
+  "id": "truth",
+  "act": 5,
+  "t": "We are not a town. We are a story!",
+  "gap": 0.302,
+  "hit": {
+   "story": 6.0
+  }
+ },
+ {
+  "id": "told",
+  "act": 5,
+  "t": "And somebody is telling it. Right now.",
+  "gap": 0.252,
+  "hit": {
+   "now": 4.0
+  }
+ },
+ {
+  "id": "frog",
+  "act": 5,
+  "t": "Then Waffles looked up. Not at me. At you!",
+  "gap": 0.286,
+  "hit": {
+   "you": 5.5
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "you",
+  "act": 5,
+  "t": "You watch, and we move. You leave, and we freeze.",
+  "gap": 0.218,
+  "hit": {
+   "freeze": 5.0
+  }
+ },
+ {
+  "id": "why",
+  "act": 5,
+  "t": "That is why nobody asks why. The answer is you!",
+  "gap": 0.252,
+  "hit": {
+   "you": 6.0
+  }
+ },
+ {
+  "id": "watch",
+  "act": 6,
+  "t": "Now watch again. The frog looks at you in every single shot. He always knew!",
+  "gap": 0.252,
+  "hit": {
+   "knew": 5.0
+  }
+ },
+ {
+  "id": "pencil",
+  "act": 6,
+  "t": "So here. Take the pencil.",
+  "gap": 0.252,
+  "hit": {
+   "pencil": 4.5
+  }
+ },
+ {
+  "id": "next",
+  "act": 6,
+  "t": "What happens next?",
+  "gap": 0.218,
+  "hit": {
+   "next": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "You start. In this town...",
+  "gap": 0.37,
+  "hit": {
+   "start": 4.0
+  }
+ }
+]
