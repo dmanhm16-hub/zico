@@ -1,0 +1,267 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, every door goes somewhere else!",
+  "gap": 0.252,
+  "hit": {
+   "else": 5.5
+  }
+ },
+ {
+  "id": "boat",
+  "act": 1,
+  "t": "Open the bathroom, and you are on a boat.",
+  "gap": 0.168,
+  "hit": {
+   "boat": 4.0
+  }
+ },
+ {
+  "id": "guy",
+  "act": 1,
+  "t": "See that guy? He has been looking for a toilet since Monday!",
+  "gap": 0.252,
+  "hit": {
+   "monday": 5.0
+  }
+ },
+ {
+  "id": "nico",
+  "act": 1,
+  "t": "My name is Nico, this is Waffles, and that is the red door.",
+  "gap": 0.168,
+  "hit": {
+   "red": 4.5
+  }
+ },
+ {
+  "id": "gran",
+  "act": 2,
+  "t": "Grandma opened her oven. A penguin walked out!",
+  "gap": 0.218,
+  "hit": {
+   "penguin": 5.0
+  }
+ },
+ {
+  "id": "teacher",
+  "act": 2,
+  "t": "Our teacher opened the classroom door and fell into the sea!",
+  "gap": 0.218,
+  "hit": {
+   "sea": 5.0
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 2,
+  "t": "The mayor locked his door. Now he lives in a fridge!",
+  "gap": 0.218,
+  "hit": {
+   "fridge": 5.0
+  }
+ },
+ {
+  "id": "rule",
+  "act": 2,
+  "t": "So there is one rule. Never open the red door!",
+  "gap": 0.286,
+  "hit": {
+   "never": 4.0,
+   "red": 4.5
+  }
+ },
+ {
+  "id": "three",
+  "act": 3,
+  "t": "Every night, it knocks. Three times.",
+  "gap": 0.286,
+  "hit": {
+   "three": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "follow",
+  "act": 3,
+  "t": "And it follows me. School! The beach! Even my bathtub!",
+  "gap": 0.218,
+  "hit": {
+   "bathtub": 5.0
+  }
+ },
+ {
+  "id": "nobody",
+  "act": 3,
+  "t": "I asked everybody. And nobody else can see it!",
+  "gap": 0.218,
+  "hit": {
+   "nobody": 5.0
+  }
+ },
+ {
+  "id": "wrong",
+  "act": 3,
+  "t": "Then one day, I opened the wrong door.",
+  "gap": 0.252,
+  "hit": {
+   "wrong": 4.0
+  }
+ },
+ {
+  "id": "hall",
+  "act": 4,
+  "t": "A hallway with a thousand doors, and no way back!",
+  "gap": 0.252,
+  "hit": {
+   "thousand": 5.0
+  }
+ },
+ {
+  "id": "dino",
+  "act": 4,
+  "t": "A dinosaur! A volcano! The mayor, still in his fridge!",
+  "gap": 0.218,
+  "hit": {
+   "volcano": 4.0,
+   "fridge": 5.0
+  }
+ },
+ {
+  "id": "years",
+  "act": 4,
+  "t": "I opened doors for hours. Or maybe years.",
+  "gap": 0.252,
+  "hit": {
+   "years": 4.0
+  }
+ },
+ {
+  "id": "lights",
+  "act": 4,
+  "t": "Then the lights went out. One by one.",
+  "gap": 0.252,
+  "hit": {
+   "out": 4.0
+  }
+ },
+ {
+  "id": "knock",
+  "act": 4,
+  "t": "And behind me, three knocks.",
+  "gap": 0.286,
+  "hit": {
+   "three": 5.0
+  }
+ },
+ {
+  "id": "here",
+  "act": 5,
+  "t": "The red door. It had found me, even here!",
+  "gap": 0.252,
+  "hit": {
+   "here": 4.5
+  }
+ },
+ {
+  "id": "back",
+  "act": 5,
+  "t": "But Waffles was not scared. He knocked back!",
+  "gap": 0.218,
+  "hit": {
+   "back": 5.0
+  }
+ },
+ {
+  "id": "voice",
+  "act": 5,
+  "t": "And a voice said, Nico? Dinner is ready!",
+  "gap": 0.252,
+  "hit": {
+   "dinner": 5.0
+  }
+ },
+ {
+  "id": "home",
+  "act": 5,
+  "t": "So I opened it. It was my home.",
+  "gap": 0.286,
+  "hit": {
+   "home": 5.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "chair",
+  "act": 5,
+  "t": "Mom. Dad. And one empty chair, with my name on it.",
+  "gap": 0.252,
+  "hit": {
+   "empty": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "truth",
+  "act": 5,
+  "t": "That door was never hunting me. It was looking for me!",
+  "gap": 0.252,
+  "hit": {
+   "looking": 5.5
+  }
+ },
+ {
+  "id": "nights",
+  "act": 5,
+  "t": "Mom knocked every single night, for three years.",
+  "gap": 0.252,
+  "hit": {
+   "night": 4.0
+  }
+ },
+ {
+  "id": "soup",
+  "act": 6,
+  "t": "And the soup was still warm.",
+  "gap": 0.286,
+  "hit": {
+   "warm": 4.0
+  },
+  "slow": 0.88
+ },
+ {
+  "id": "watch",
+  "act": 6,
+  "t": "Now watch again. The red door is in every single shot!",
+  "gap": 0.252,
+  "hit": {
+   "every": 4.5
+  }
+ },
+ {
+  "id": "you",
+  "act": 6,
+  "t": "And you? Which door scares you the most?",
+  "gap": 0.252,
+  "hit": {
+   "scares": 4.0
+  }
+ },
+ {
+  "id": "open",
+  "act": 6,
+  "t": "Maybe somebody who loves you is knocking.",
+  "gap": 0.286,
+  "hit": {
+   "knocking": 5.5
+  }
+ },
+ {
+  "id": "loop",
+  "act": 6,
+  "t": "Because in this town...",
+  "gap": 0.252,
+  "hit": {}
+ }
+]
