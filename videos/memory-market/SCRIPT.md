@@ -62,3 +62,14 @@ Tập 4. Giọng Aiden, 262 từ/phút, nhạc nền của bạn, Nico và Waffl
 | And you? You never sold a memory, right? | Còn bạn? Bạn chưa từng bán ký ức nào, đúng không? | - | Ông bán lọ nhìn thẳng ống kính. |
 | Then why is your name on this jar? | Vậy sao cái lọ này lại ghi tên bạn? | your (twist) | Lọ xoay lại: YOU. |
 | Because in this town... | Vì ở thị trấn này... | - | Chui vào trong lọ, ra đúng chợ đêm của giây đầu tiên. |
+
+## Tiêu đề và mô tả
+
+**Tiêu đề:** In This Town, You Can Sell Your Memories 😱
+
+**Mô tả:**
+I never sold a memory. So why is my name on this jar? 🫙
+Watch the frog. He looks at the stairs in every single shot. 🐸
+Would you open it? 👇
+
+**Hashtag:** #inthistown #storytime #memories #plottwist #brothers #3danimation #frog #shorts #fyp
