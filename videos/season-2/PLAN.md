@@ -5,13 +5,14 @@ Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của
 ## Nâng cấp đồ hoạ
 
 1. **Bối cảnh mới:** 5 bối cảnh, mỗi bối cảnh dùng cho khoảng 3 tập. Gạch, ngói, đá có hình khối thật thay vì chỉ vẽ lên bề mặt.
-2. **Ánh sáng Blender nét hơn:** 4096 điểm ảnh (hiện là 3072), tính riêng cho sáng, chiều và đêm.
+2. **Ánh sáng thật từng khung hình:** dựng bằng engine ISPC + C++ của mình (`engine/`), có bóng đổ, ánh sáng dội và phản chiếu cả trên nhân vật đang chuyển động.
 3. **Vật liệu:** da ửng sáng ở rìa khi ngược nắng, tóc bóng theo sợi, vải có nếp, kim loại và kính phản chiếu bối cảnh.
 4. **Hiệu ứng lớn:** nước, khói, mây, tia nắng xuyên bụi, tuyết và vụn vỡ có khối.
-5. **Diễn xuất:** thêm chớp mắt, liếc mắt, lông mày, và quần áo đung đưa theo chuyển động.
-6. **Máy quay:** nhoè chuyển động ở cảnh nhanh, xoá phông theo nhân vật.
+5. **Bàn tay:** khối tròn trơn, không có ngón tay (mọi nhân vật, kể cả tay cầm điện thoại).
+6. **Diễn xuất:** thêm chớp mắt, liếc mắt, lông mày, và quần áo đung đưa theo chuyển động.
+7. **Máy quay:** nhoè chuyển động ở cảnh nhanh, xoá phông theo nhân vật.
 
-Đã đo cách dò tia từng khung hình bằng Blender: 22 đến 72 giây một khung, mới chỉ có thị trấn trống. Một tập cần khoảng 2.050 khung, tức ít nhất 12 giờ dựng hình. Vì vậy vẫn dùng cách kết hợp: Blender tính ánh sáng, Three.js làm chuyển động.
+Đã đo: Blender Cycles mất 22 đến 72 giây một khung khi thị trấn còn trống. Engine mới mất khoảng 1 đến 8 giây một khung với cảnh có đủ nhân vật, nên mỗi tập cần khoảng 2,5 đến 3 giờ dựng hình. Các tập đã xong giữ nguyên, chỉ áp dụng từ tập 1 của danh sách này.
 
 ## Danh sách 15 tập
 
