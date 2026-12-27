@@ -76,7 +76,7 @@ const baDung=(sc,y,x,z,s=.95,ry=0)=>khanRan(dung(sc,y,BATU,x,z,s,ry));
 const banh=(k,t0,t1)=>ease((k-t0)/(t1-t0));
 const nen=(c,k,t,A,B,o)=>may(c,k,t,A,B,{tay:.012,mo:.6,...o});
 
-export { CHIEU, BATU, BI, bi, chen, ban, ghe, nha, bua, tayMa, ngoai, nhaTu, buiChuoi, baDung, khanRan, chuoi };
+export { CHIEU, BATU, BI, bi, chen, ban, ghe, nha, bua, tayMa, ngoai, nhaTu, buiChuoi, baDung, khanRan, chuoi, gay as gayChong, lu, loc, dat, ganh, ngoi as ngoiGhe, DO, KE, NHO, dia, rau, noi as noiCom, LA_, CON, BABI };
 export const film={ vignette:.22, shots:[
  // ==== I. CHÉN CƠM CHO CÁI GHẾ TRỐNG
  { dur:3, fov:32, net:1, bloom:.15, cap:['Chiều nào cũng vậy,','bà Tư dọn hai chén cơm.'], build(sc,c){ nha(sc,{mo:0}); const T=bua(sc,{ba:false}); const h=khanRan(put(sc,BATU,.02,0,-.36,.95)); return (t,k,m)=>{ const q=ease((t-.35)/1.0); const p=[.16+.18*q,MB+.30*(1-q)+.02*Math.sin(q*3.1),.10+.23*q]; T.b.position.set(...p); P(h,t,{...NHAM(t),hands:[t<2.2?V(-.30,MB+.12,.26):null,q<1||t<1.9?V(p[0]+.03,p[1]+.11,p[2]-.09):null],lean:.16,mood:'happy',mouth:'smile',look:[.2*q,-.5]}); nen(c,k,t,[[.10,1.30,3.0],[.10,.62,.3]],[[-.05,1.55,5.6],[.02,1.06,0]],{e:q=>ease(q*1.15),net:[.05,.9,.2]}); }; } },

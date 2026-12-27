@@ -87,3 +87,10 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Ảnh bìa: `scenes/<phim>-bia.js` + `node bia.mjs nen.jpg ra.png phim "dòng 1|dòng 2"`.
 - **Chân nhân vật**: trước khi render chạy `node soat-chan.mjs <phim>`: đo bàn chân lún, hở hay bị gò đất che ở 4 thời điểm mỗi cảnh. Chỉ bỏ qua cảnh nằm giường, rơi xuống nước, bóng trên vách.
 - Ngồi: đặt gốc nhân vật thấp hơn sàn `D*scale*U` và gán `h.userData.ngoi=D` (gối tự gập, bàn chân đúng mặt sàn), kèm ghế; xem `ngoi()` trong `scenes/nha-hoang.js`. Không dìm nhân vật đứng xuống sàn.
+
+## Chủ đề và không khí (yêu cầu của chủ kênh)
+- Đừng mặc định mở đầu u ám. Tập 5 trở đi: mở bằng việc vui, lạ hoặc buồn cười, đêm vẫn phải sáng và nhiều màu.
+- Từ tập 6: tự chọn chủ đề, KHÔNG theo khuôn "tưởng ma, hoá ra người tốt". Đổi cả thể loại, bối cảnh và cách kể, nhưng chất lượng phải bằng hoặc hơn tập trước.
+- Có sẵn cho cảnh vui trong `scenes/khoanh-do.js`: `hoi` (sân đêm hội có đèn lồng), `denDay`, `phao` (pháo hoa), `giayMau`, `dayCo`, `banhKem`, `mayNghi` (bóng nghĩ có hình vẽ), `no` (chữ nổ kiểu truyện tranh), `lich` (lịch bloc lật tờ, tự khoanh đỏ), `kinhLup`, `phong` (buồng gỗ ngày/đêm, cửa và cửa sổ), `nhaCua` (nhà có cửa mở được), `ong`/`tui` (ông Năm đưa thư).
+- `nen.json` có thêm: `nhun` (đệm nhún nhảy: [từ, tới, hợp âm "F2,A3,C4,F4 ...", nhịp, mức]), `phao`, `go` (gõ cửa), `po` (bóng nghĩ bật ra), `chuong` (lấp lánh).
+- Cảnh trong nhà có đèn cách mặt dưới 1,5 đơn vị rất dễ cháy sáng: giữ cường độ dưới 3 và `bloom` dưới .08.

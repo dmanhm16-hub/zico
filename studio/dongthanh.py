@@ -30,3 +30,21 @@ for f in M2:
     for i in range(3):
         for s in (-1.6,.2,1.7): o.append((R.uniform(0,.07),doi(T[f,i],s+R.uniform(-.3,.3)),R.uniform(.6,1)))
 ghi('DA',.9,o)
+# "Chúc mừng sinh nhật ông Năm!" cả xóm (tập 5), từ 2 giọng rời ZA, ZB
+M3={'ZA':[(.17,1.36),(2.59,3.73)],'ZB':[(.15,1.35),(2.62,3.73)]}
+for f,ms in M3.items():
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'out/giong/{f}.wav','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,'<f4')
+    for i,(a,b) in enumerate(ms): y=x[int((a-.03)*SR):int((b+.12)*SR)].copy(); n=int(.02*SR); y[:n]*=np.linspace(0,1,n); y[-3*n:]*=np.linspace(1,0,3*n); T[f,i]=y/np.sqrt((y**2).mean())*.1
+o=[]
+for f in M3:
+    for i in range(2):
+        for s in (-1.5,.1,1.4): o.append((.02+R.uniform(0,.05),doi(T[f,i],s+R.uniform(-.2,.2)),R.uniform(.6,1)))
+ghi('CM',1.7,o)
+# "Ba! Hai! Một!" và "Chúc mừng năm mới!" cả xóm (tập 5), từ 2 giọng rời WA, WB
+M4={'WA':[(.15,1.10),(2.41,3.37),(4.65,5.16),(6.33,6.83),(7.96,8.22)],'WB':[(.15,1.00),(2.19,3.12),(4.43,4.87),(6.02,6.45),(7.47,7.75)]}
+for f,ms in M4.items():
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'out/giong/{f}.wav','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,'<f4')
+    for i,(a,b) in enumerate(ms): y=x[int((a-.03)*SR):int((b+.12)*SR)].copy(); n=int(.02*SR); y[:n]*=np.linspace(0,1,n); y[-3*n:]*=np.linspace(1,0,3*n); T[f,i]=y/np.sqrt((y**2).mean())*.1
+dam=lambda t,i:[(t+R.uniform(0,.05),doi(T[f,i],s+R.uniform(-.2,.2)),R.uniform(.6,1)) for f in M4 for s in (-1.6,-.4,.6,1.6)]
+ghi('DN',2.7,dam(.02,2)+dam(.86,3)+dam(1.70,4))
+ghi('CN',1.5,dam(.02,0)+dam(.02,1))

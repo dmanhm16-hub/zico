@@ -42,6 +42,15 @@ for s,x,d,g in K['sao']: add(M,at(s),sao(note(x),d),G['sao']*g,.15)
 for s,e,step,g0,g1 in K['trong']:
     a,b=at(s),at(e); q=a
     while q<b-.05: g=g0+(g1-g0)*(q-a)/(b-a); add(M,q,trong(),G['trong']*g); add(M,q+.19,trong(47),G['trong']*g*.6); q+=step
+for s,e,ds,nhip,g in K.get('nhun',[]):   # đệm nhún nhảy: trầm - chùm - trầm - chùm, kèm lắc maracas. ds = hợp âm mỗi 4 phách "F2,A3,C4,F4"
+    a,b=at(s),at(e); D=[[note(x) for x in c.split(',')] for c in ds.split()]; q,i=a,0
+    while q<b-.05:
+        c=D[(i//4)%len(D)]
+        if i%2==0: add(M,q,tranh(c[0]+(7 if i%4==2 else 0),1.1),G['tranh']*g*1.15,-.1)
+        else:
+            for j,m in enumerate(c[1:]): add(M,q+j*.012,tranh(m,.55),G['tranh']*g*.62,(-.4,.1,.45)[j%3])
+        for h,w in((0,.5),(.5,1)): z=np.arange(int(.07*SR))/SR; add(M,q+h*nhip,F(R.normal(size=len(z)),'high',5200)*np.exp(-z*60)*np.minimum(1,z/.008),.050*g*w,.3)
+        q+=nhip; i+=1
 for s,d in K['lang']: i=int(at(s)*SR); n=int(d*SR); f=int(.06*SR); m=np.ones(N); m[i:i+n]=.0; m=np.clip(fftconvolve(m,np.ones(f)/f,'same'),0,1); m[N-f:]=1; M*=m   # khoảng lặng trước cú lật
 M=rev(M); M*=np.minimum(1,t/.4)*np.clip((T[-1]-t)/1.3,0,1)
 # ---- nước: sóng vỗ + giọt + cú té nước
@@ -81,6 +90,16 @@ for s,g in K.get('cop',[]):       # chén sành gõ mặt bàn gỗ
     u=np.arange(int(.35*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),np.sin(2*np.pi*210*u)*np.exp(-u*38)+.5*np.sin(2*np.pi*1870*u)*np.exp(-u*30)+.3*np.sin(2*np.pi*3120*u)*np.exp(-u*42)+.5*F(x,'low',2200)*np.exp(-u*90),g*.20,.1)
 for s,d,f0,f1,g in K.get('ket',[]): # cửa kẽo kẹt, chân ghế kéo lê: dính rồi trượt
     u=np.arange(int(d*SR))/SR; k=u/d; f=f0+(f1-f0)*k+9*np.sin(2*np.pi*3.1*u); p=np.cumsum(f)/SR; x=np.diff(np.floor(p),prepend=0)*(1+.5*R.normal(size=len(u))); y=F(F(x,'band',[620,1500]),'low',2600)+.4*F(x,'band',[1900,2600]); y=y/np.abs(y).max()*np.sin(np.pi*k)**.5; add(SF,at(s),y,g*.12,.2)
+# ---- lễ hội: phao = pháo hoa nổ xa rồi lách tách, go = gõ cửa gỗ, po = bong bóng nghĩ bật ra, chuong = tiếng chuông nhỏ lấp lánh
+for s,g in K.get('phao',[]):
+    u=np.arange(int(1.9*SR))/SR; x=R.normal(size=len(u)); y=np.sin(2*np.pi*(54*u+2.6*(1-np.exp(-u*18))))*np.exp(-u*5)+.9*F(x,'low',520)*np.exp(-u*7); pn=R.uniform(-.7,.7); add(SF,at(s)+.10,y,g*.26,pn)
+    for _ in range(46): q=.28+abs(R.normal())*.45; z=np.arange(int(.03*SR))/SR; add(SF,at(s)+q,F(R.normal(size=len(z)),'band',[1800,6500])*np.exp(-z*190),g*R.uniform(.03,.11)*np.exp(-q*.9),R.uniform(-.9,.9))
+for s,g in K.get('go',[]):
+    u=np.arange(int(.30*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),np.sin(2*np.pi*(168*u+.7*(1-np.exp(-u*60))))*np.exp(-u*30)+.45*np.sin(2*np.pi*412*u)*np.exp(-u*48)+.6*F(x,'low',1500)*np.exp(-u*95),g*.34)
+for s,g in K.get('po',[]):
+    u=np.arange(int(.14*SR))/SR; add(SF,at(s),np.sin(2*np.pi*(420*u+3400*u*u))*np.sin(np.pi*np.minimum(1,u/.12))**1.5*np.exp(-u*10),g*.20,R.uniform(-.3,.3))
+for s,g in K.get('chuong',[]):
+    for i,m in enumerate((84,88,91,96)): u=np.arange(int(1.2*SR))/SR; f=hz(m); add(SF,at(s)+i*.07,(np.sin(2*np.pi*f*u)+.35*np.sin(2*np.pi*f*2.76*u)*np.exp(-u*6))*np.exp(-u*4.2)*np.minimum(1,u/.002),g*.055,(-.4,.4)[i%2])
 SF=rev(SF,1.4,.25)
 CH=np.zeros((2,N))
 if 'chim' in K:                   # chim sớm: vài loài, hót từng tràng ngắn
