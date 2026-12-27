@@ -1,0 +1,29 @@
+import * as THREE from 'three';
+import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { film } from '../scenes/demo.js';
+import cvi from '@fontsource/barlow-condensed/files/barlow-condensed-vietnamese-800-italic.woff2';
+import cla from '@fontsource/barlow-condensed/files/barlow-condensed-latin-800-italic.woff2';
+import cle from '@fontsource/barlow-condensed/files/barlow-condensed-latin-ext-800-italic.woff2';
+import tvi from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-800-normal.woff2';
+import tla from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-800-normal.woff2';
+const FPS=30; let W,H,R,out,ctx,cur=-1,S;
+const shots=[]; { let a=0; for(const s of film.shots){ shots.push({...s,t0:a}); a+=s.dur; } film.dur=a; }
+// Phụ đề: hiện trong 3 khung, phóng 1.08 -> 1, tâm ở 66% chiều cao
+function text(s,y,size,font,fill,a,k=1){ ctx.save(); ctx.globalAlpha=a; ctx.translate(W/2,y); ctx.scale(k,k); ctx.font=`800 ${size}px ${font}`; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.lineJoin='round'; ctx.shadowColor='rgba(0,0,0,.85)'; ctx.shadowBlur=5*W/720; ctx.shadowOffsetY=3*W/720; ctx.strokeStyle='#000'; ctx.lineWidth=size*.2; ctx.strokeText(s,0,0); ctx.shadowColor='transparent'; ctx.fillStyle=fill; ctx.fillText(s,0,0); ctx.restore(); }
+function overlay(t){ const u=W/720;
+  for(const [a,b,s] of film.captions) if(t>=a&&t<b){ const k=Math.min(1,(t-a+1/FPS)/.1); text(s.toUpperCase(),H*.662,36*u,'"Cap"','#fff',k,1.08-.08*k); }
+  for(const c of film.cards||[]) if(t>=c.at&&t<c.at+c.dur){ const k=Math.min(1,(t-c.at)/.25,(c.at+c.dur-t)/.2); text(c.title,H*.175,54*u,'"Ttl"','#fff3d9',k,.96+.04*k); text(c.sub,H*.231,27*u,'"Ttl"','#ffc98a',k); } }
+window.init=async(w,h)=>{ W=w;H=h; const f=(n,u,style)=>new FontFace(n,`url(${u})`,{weight:'800',style:'normal'}).load().then(x=>document.fonts.add(x));
+  // mỗi subset cần tên riêng rồi gộp qua unicode-range
+  const rg={vi:'U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB',la:'U+0000-00FF,U+2000-206F',le:'U+0100-0101,U+0104-010F,U+0112-0127'};
+  for(const [n,u,r] of [['Cap',cvi,rg.vi],['Cap',cla,rg.la],['Cap',cle,rg.le],['Ttl',tvi,rg.vi],['Ttl',tla,rg.la]]){ const x=new FontFace(n,`url(${u})`,{weight:'800',unicodeRange:r}); await x.load(); document.fonts.add(x); }
+  R=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true}); R.setSize(W,H,false); R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFShadowMap; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.15;
+  out=document.createElement('canvas'); out.width=W; out.height=H; ctx=out.getContext('2d'); return {dur:film.dur,fps:FPS,cuts:shots.map(s=>s.t0)}; };
+window.frame=(i)=>{ const t=i/FPS; let k=shots.findIndex(s=>t<s.t0+s.dur-1e-6); if(k<0)k=shots.length-1; const sh=shots[k];
+  if(k!==cur){ cur=k; const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(sh.fov||38,W/H,.05,200); S={scene,cam,up:sh.build(scene,cam)}; const rt=new THREE.WebGLRenderTarget(W,H,{samples:4,type:THREE.HalfFloatType}); S.c=new EffectComposer(R,rt); S.c.addPass(new RenderPass(scene,cam)); S.c.addPass(new UnrealBloomPass(new THREE.Vector2(W/2,H/2),sh.bloom??.32,.5,1.0)); S.c.addPass(new OutputPass()); }
+  const lt=t-sh.t0; S.up(lt,lt/sh.dur); S.scene.traverse(o=>{ if(o.userData.tick)o.userData.tick(t); }); S.c.render();
+  ctx.drawImage(R.domElement,0,0); const g=ctx.createRadialGradient(W/2,H*.5,H*.3,W/2,H*.5,H*.66); g.addColorStop(0,'rgba(5,0,15,0)'); g.addColorStop(1,'rgba(5,0,15,.5)'); ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  overlay(t); return out.toDataURL('image/jpeg',.95).slice(23); };

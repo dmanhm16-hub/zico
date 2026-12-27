@@ -1,0 +1,26 @@
+---
+name: phim-hoat-hinh-3d
+description: Làm video dọc hoạt hình 3D kể chuyện kiểu "đầu tròn viền đen, đêm xanh đèn cam" bằng studio/ (Three.js + ffmpeg). Dùng khi người dùng muốn làm video, cảnh phim hoặc nhân vật mới theo phong cách này.
+---
+# Quy trình
+Đọc `docs/phan-tich-video.md` trước: công thức chuyện, nhịp, màu.
+
+1. **Kịch bản**: ~4,1 từ (âm tiết)/giây (90s ≈ 370 từ). Móc câu 3 điều phi lý trong 8s; mỗi chi tiết đáng sợ phải có lời giải; cú lật ở ~60%; chốt đảo nghĩa. Chuyện có thật thì kiểm chứng ngày, tên, con số từ nguồn trước khi lên hình.
+2. **Giọng đọc trước, hình sau**: lấy mốc thời gian từ file giọng rồi mới đặt `dur` và `captions`. Soát chính tả phụ đề, ngắt theo cụm nghĩa.
+3. **Bảng cảnh**: mỗi ý một cảnh, trung bình ~2,2s; đảo cỡ cảnh; mỗi cảnh một chuyển động máy.
+4. **Dựng**: thêm file trong `studio/scenes/`, đổi import trong `src/main.js`.
+   - `character({shirt,style:'spiky|cap|scarf',hat,beard})` rồi `userData.pose(t,{pose,mood,mouth,talk,walk,look,sweat,shake})`
+   - pose: idle lamp panic wave think. mood: calm shock worry angry happy squint. mouth: flat smile sad wavy talk open scream teeth
+   - bối cảnh: `MOODS.night|dawn`, sky water mud hut planks lamp sparks sun lights
+5. **Kiểm tra ảnh tĩnh** từng cảnh, rồi mới render:
+   ```
+   cd studio && npm i && npm run still -- --still 0.8,3.2 --w 540 --h 960
+   npm run render            # lần đầu tạo out/meta.json
+   python3 audio.py giong.wav && npm run render   # cần numpy, scipy
+   ```
+# Bẫy đã gặp
+- PointLight thật chỉ cho nhân vật chính (~1.5); quá mạnh là cháy mặt và bloom nhuộm cả trời. Đám đông chỉ dùng lửa + sprite.
+- Cảnh toàn ban đêm cần thêm đèn phụ dọc đường, nếu không mặt đám đông đen kịt.
+- Màu áo phải khác màu da, vì đèn cam kéo hai màu lại gần nhau.
+- Mọi chuyển động là hàm của `t`, ngẫu nhiên dùng `rng(seed)`, để render song song không lệch khung.
+- Không sao chép nhân vật, logo hay nhạc của kênh khác; học công thức, tự vẽ nhân vật.

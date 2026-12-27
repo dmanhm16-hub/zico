@@ -1,0 +1,4 @@
+{ "name":"zico-studio","private":true,"type":"module",
+  "scripts":{"build":"esbuild src/main.js --bundle --format=iife --outfile=dist/main.js --loader:.woff2=dataurl","still":"npm run -s build && node render.mjs --still","render":"npm run -s build && node render.mjs"},
+  "dependencies":{"three":"0.188.0","@fontsource/barlow-condensed":"*","@fontsource/be-vietnam-pro":"*"},
+  "devDependencies":{"esbuild":"*"} }
