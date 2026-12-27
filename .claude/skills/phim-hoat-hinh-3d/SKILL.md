@@ -81,9 +81,9 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 ## Làm phim mới (bài học từ tập 2, 3)
 - Trình tự: `scenes/<phim>.js` + `.cat.json` → `giong.py` → `.nen.json` → `nen.py` → `SCENE=<phim> npm run -s build` → `node render.mjs --silent --jobs 4 --dir out/frames-x --out out/x-hinh.mp4` (chạy nền, khoảng 13 phút cho 2 phút phim) → ghép tiếng → `python3 soat.py <phim> <video>` (số khung, độ to, khung đen, khung lạc, tấm 3 khung mỗi cảnh).
 - `out/audio.wav` và `out/am-thanh.wav` bị ghi đè mỗi lần chạy: chép ra tên riêng từng phim. Không build trong lúc đang render phim khác.
-- Dùng lại: lớp học, bảng, thư (`scenes/nha-hoang.js`); mood buổi sáng, tre, cầu, trường, nạng, vết bùn (`scenes/di-tre.js`).
+- Dùng lại: lớp học, bảng, thư (`scenes/nha-hoang.js`); mood buổi sáng, tre, cầu, trường, nạng, vết bùn (`scenes/di-tre.js`); mood chiều tà, bữa cơm, ghế, lu, bụi chuối, khăn rằn (`scenes/chen-com.js`).
 - Vật dán lên người bằng raycast (`dinh`): bỏ qua vật đã dán trước đó, nếu không thang đo dẹt của nó phóng to vật sau thành mảng che kín hình.
-- `nen.json` có thêm: `de` (dế), `chim`, `trongto` (trống trường), `soat` (lá tre), `sap` (cửa sập), `lop` (lớp tiếng thu sẵn).
+- `nen.json` có thêm: `de` (dế), `chim`, `trongto` (trống trường), `soat` (lá tre), `sap` (cửa sập), `lop` (lớp tiếng thu sẵn), `cop` (chén gõ bàn), `ket` (cửa kẽo kẹt, ghế kéo lê: [vị trí, dài, tần số đầu, cuối, mức]).
 - Ảnh bìa: `scenes/<phim>-bia.js` + `node bia.mjs nen.jpg ra.png phim "dòng 1|dòng 2"`.
 - **Chân nhân vật**: trước khi render chạy `node soat-chan.mjs <phim>`: đo bàn chân lún, hở hay bị gò đất che ở 4 thời điểm mỗi cảnh. Chỉ bỏ qua cảnh nằm giường, rơi xuống nước, bóng trên vách.
 - Ngồi: đặt gốc nhân vật thấp hơn sàn `D*scale*U` và gán `h.userData.ngoi=D` (gối tự gập, bàn chân đúng mặt sàn), kèm ghế; xem `ngoi()` trong `scenes/nha-hoang.js`. Không dìm nhân vật đứng xuống sàn.

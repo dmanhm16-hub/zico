@@ -20,3 +20,13 @@ def ghi(n,d,L):
 ghi('DM',3.4,[(i,hop(i),1) for i in range(3)])
 ghi('DV',4.4,[(t-12.75,hop(i+3),1) for i,t in enumerate((12.75,13.53,14.0,15.03,15.59))])
 ghi('RR',6,[(R.uniform(0,5.2),doi(T[f,int(R.integers(0,8))],s-1),R.uniform(.3,1)) for f,s in DAN*7])
+# "Dạ!" cả xóm (tập 4), từ 2 giọng rời Y1, Y2
+M2={'Y1':[(.18,.62),(1.80,2.31),(3.57,4.08)],'Y2':[(.22,.72),(1.97,2.64),(4.0,4.52)]}
+for f,ms in M2.items():
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'out/giong/{f}.wav','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,'<f4')
+    for i,(a,b) in enumerate(ms): y=x[int((a-.03)*SR):int((b+.10)*SR)].copy(); n=int(.02*SR); y[:n]*=np.linspace(0,1,n); y[-3*n:]*=np.linspace(1,0,3*n); T[f,i]=y/np.sqrt((y**2).mean())*.1
+o=[]
+for f in M2:
+    for i in range(3):
+        for s in (-1.6,.2,1.7): o.append((R.uniform(0,.07),doi(T[f,i],s+R.uniform(-.3,.3)),R.uniform(.6,1)))
+ghi('DA',.9,o)

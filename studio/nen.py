@@ -77,6 +77,10 @@ for s,g in K.get('trongto',[]):   # trống trường: thân vang + tiếng dùi
     u=np.arange(int(1.1*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),np.sin(2*np.pi*(88*u+1.5*(1-np.exp(-u*24))))*np.exp(-u*5.5)+.45*np.sin(2*np.pi*143*u)*np.exp(-u*9)+.5*F(x,'low',1400)*np.exp(-u*45),g*.24)
 for s,g in K.get('soat',[]):      # lá tre xào xạc
     u=np.arange(int(.55*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),F(x,'band',[2200,7000])*(.4+.6*np.abs(np.sin(2*np.pi*17*u)))*np.minimum(1,u/.03)*np.exp(-u*6),g*.22,.2)
+for s,g in K.get('cop',[]):       # chén sành gõ mặt bàn gỗ
+    u=np.arange(int(.35*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),np.sin(2*np.pi*210*u)*np.exp(-u*38)+.5*np.sin(2*np.pi*1870*u)*np.exp(-u*30)+.3*np.sin(2*np.pi*3120*u)*np.exp(-u*42)+.5*F(x,'low',2200)*np.exp(-u*90),g*.20,.1)
+for s,d,f0,f1,g in K.get('ket',[]): # cửa kẽo kẹt, chân ghế kéo lê: dính rồi trượt
+    u=np.arange(int(d*SR))/SR; k=u/d; f=f0+(f1-f0)*k+9*np.sin(2*np.pi*3.1*u); p=np.cumsum(f)/SR; x=np.diff(np.floor(p),prepend=0)*(1+.5*R.normal(size=len(u))); y=F(F(x,'band',[620,1500]),'low',2600)+.4*F(x,'band',[1900,2600]); y=y/np.abs(y).max()*np.sin(np.pi*k)**.5; add(SF,at(s),y,g*.12,.2)
 SF=rev(SF,1.4,.25)
 CH=np.zeros((2,N))
 if 'chim' in K:                   # chim sớm: vài loài, hót từng tràng ngắn
