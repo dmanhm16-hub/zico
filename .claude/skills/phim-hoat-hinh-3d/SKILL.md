@@ -48,3 +48,9 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Dòng phụ đề đọc dưới ~0,35 giây thì gộp với dòng bên cạnh.
 - So độ giống giọng bằng mô hình nhận dạng người nói sau khi lọc nhạc; so cao độ trên file còn nhạc cho kết quả sai.
 - File giọng không đưa lên git (repo công khai).
+
+## Nhạc nền, nước, gió
+- `python3 nen.py <phim>` tổng hợp cả ba từ `scenes/<phim>.nen.json` (hợp âm, nốt đàn tranh/sáo, trống theo số cảnh; mức nước và gió từng cảnh) → `out/am-thanh.wav`. Không dùng mẫu thu sẵn nên không vướng bản quyền. Cảnh `12.05` = cảnh 12, giây 0,5.
+- Chỉ đổi âm thanh thì không render lại hình: `ffmpeg -i phim.mp4 -i out/am-thanh.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k ...`.
+- Đo LUFS ở dạng 2 kênh (giọng mono trải ra 2 loa to thêm 3 dB). Mốc: cả bản -14, nền tự lùi 4–5 dB khi có lời, giọng hơn nền ≥ 10 dB trong dải 300–3400 Hz.
+- Hồi hộp dồn trống tới cú lật, cắt nhạc khoảng nửa giây ngay trước "Khoan đã", sau đó chuyển sang hợp âm trưởng.
