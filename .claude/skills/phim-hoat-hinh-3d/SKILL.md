@@ -8,7 +8,7 @@ description: Làm video dọc hoạt hình 3D kể chuyện kiểu "đầu tròn
 1. **Kịch bản**: ~4,1 từ (âm tiết)/giây (90s ≈ 370 từ). Móc câu 3 điều phi lý trong 8s; mỗi chi tiết đáng sợ phải có lời giải; cú lật ở ~60%; chốt đảo nghĩa. Chuyện có thật thì kiểm chứng ngày, tên, con số từ nguồn trước khi lên hình.
 2. **Giọng đọc trước, hình sau**: lấy mốc thời gian từ file giọng rồi mới đặt `dur` và `captions`. Soát chính tả phụ đề, ngắt theo cụm nghĩa.
 3. **Bảng cảnh**: mỗi ý một cảnh, trung bình ~2,2s; đảo cỡ cảnh; mỗi cảnh một chuyển động máy.
-4. **Dựng**: thêm file trong `studio/scenes/`, đổi import trong `src/main.js`.
+4. **Dựng**: thêm file trong `studio/scenes/`, rồi chọn bằng biến `SCENE` (vd. `SCENE=con-do npm run -s build`). Mẫu đầy đủ 30 cảnh: `scenes/con-do.js`; mỗi cảnh khai báo `cap:[...]` thì phụ đề tự chia thời gian theo độ dài chữ.
    - `character({shirt,style:'spiky|cap|scarf',hat,beard})` rồi `userData.pose(t,{pose,mood,mouth,talk,walk,look,sweat,shake})`
    - pose: idle lamp panic wave think. mood: calm shock worry angry happy squint. mouth: flat smile sad wavy talk open scream teeth
    - bối cảnh: `MOODS.night|dawn`, sky water mud hut planks lamp sparks sun lights
@@ -18,7 +18,10 @@ description: Làm video dọc hoạt hình 3D kể chuyện kiểu "đầu tròn
    npm run render            # lần đầu tạo out/meta.json
    python3 audio.py giong.wav && npm run render   # cần numpy, scipy
    ```
+   `node shots.mjs .6` in mốc của mọi cảnh để đưa vào `--still`. Không cần tiếng: thêm `--silent`. Phim dài: render chạy nền.
+   Sông nước: `boat rope palm reeds mist bankY`; pose `pull`; style `pigtail long`.
 # Bẫy đã gặp
+- Trăng/mặt trời đặt giữa khung sẽ phản chiếu thành mảng trắng sau chân nhân vật: dời sang bên hoặc tắt.
 - PointLight thật chỉ cho nhân vật chính (~1.5); quá mạnh là cháy mặt và bloom nhuộm cả trời. Đám đông chỉ dùng lửa + sprite.
 - Cảnh toàn ban đêm cần thêm đèn phụ dọc đường, nếu không mặt đám đông đen kịt.
 - Màu áo phải khác màu da, vì đèn cam kéo hai màu lại gần nhau.
