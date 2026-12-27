@@ -94,7 +94,7 @@ export const bankY=(z0,dir)=>(x,z)=>Math.max(-1.2,Math.min(.4,(z-z0)*dir*.32+Mat
 const wood=(c='#8a5830')=>new THREE.MeshStandardMaterial({color:c,roughness:.6,side:THREE.DoubleSide});
 export function boat(withLamp=true){
   const g=new THREE.Group(),L=1.9,NU=28,NV=12,p=[],ix=[],rimL=[],rimR=[];
-  for(let i=0;i<=NU;i++){ const u=i/NU*2-1,a=Math.abs(u),w=.64*(1-a**2.4)+.012,top=.36+.4*a**3,bot=-.14+.42*a**3;
+  for(let i=0;i<=NU;i++){ const u=i/NU*2-1,a=Math.abs(u),w=.64*(1-a**2.4)+.0005,top=.36+.4*a**3,bot=-.14+.42*a**3;
     for(let j=0;j<=NV;j++){ const v=j/NV*Math.PI; const x=-Math.cos(v)*w,y=top-(top-bot)*Math.pow(Math.sin(v),.6); p.push(x,y,u*L); if(!j)rimL.push(new THREE.Vector3(x,y,u*L)); if(j===NV)rimR.push(new THREE.Vector3(x,y,u*L)); } }
   for(let i=0;i<NU;i++)for(let j=0;j<NV;j++){ const a=i*(NV+1)+j,b=a+NV+1; ix.push(a,b,a+1,b,b+1,a+1); }
   const geo=new THREE.BufferGeometry(); geo.setAttribute('position',new THREE.Float32BufferAttribute(p,3)); geo.setIndex(ix); geo.computeVertexNormals();
@@ -120,3 +120,17 @@ export function reeds(n,area,yfn,seed=5){ const r=rng(seed),geo=new THREE.ConeGe
 let mistTex; export function mist(n=10,color='#7fa6cf',op=.16,area=[-7,7,-14,1],seed=6){ if(!mistTex){ const c=document.createElement('canvas'); c.width=c.height=128; const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64); g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.5,'rgba(255,255,255,.35)');g.addColorStop(1,'rgba(255,255,255,0)'); x.fillStyle=g;x.fillRect(0,0,128,128); mistTex=new THREE.CanvasTexture(c); }
   const G=new THREE.Group(),r=rng(seed),a=[...Array(n)].map(()=>{ const s=new THREE.Sprite(new THREE.SpriteMaterial({map:mistTex,color,opacity:op,depthWrite:false,fog:false})); s.scale.set(5+r()*4,1.1+r()*1.1,1); const x=area[0]+r()*(area[1]-area[0]); s.position.set(x,.35+r()*.5,area[2]+r()*(area[3]-area[2])); G.add(s); return [s,x,r()*6]; });
   G.userData.tick=t=>a.forEach(([s,x,q])=>{ s.position.x=x+Math.sin(t*.25+q)*1.2; }); return G; }
+
+/** Nước bắn từ mũi đò: giọt kéo dài theo hướng bay + bụi nước mềm + vòng gợn lan. set(t,z) với z = vị trí mũi đò */
+export function splash(n=260,seed=2){
+  const g=new THREE.Group(),r=rng(seed),up=new THREE.Vector3(0,1,0),v=new THREE.Vector3(),o=new THREE.Object3D();
+  const dm=new THREE.InstancedMesh(new THREE.SphereGeometry(1,10,8),new THREE.ShaderMaterial({transparent:true,depthWrite:false, // giọt trong: tâm gần như trong suốt, viền sáng (fresnel) + đốm phản chiếu
+    vertexShader:'varying vec3 n,e;void main(){mat4 m=modelViewMatrix*instanceMatrix;vec4 p=m*vec4(position,1.);n=normalize(mat3(m)*normal);e=normalize(-p.xyz);gl_Position=projectionMatrix*p;}',
+    fragmentShader:'varying vec3 n,e;void main(){vec3 N=normalize(n);float f=pow(1.-max(dot(N,e),0.),2.);float s=pow(max(dot(N,normalize(vec3(-.45,.75,.6))),0.),40.);vec3 c=mix(vec3(.10,.26,.46),vec3(.50,.72,.95),f)+s*1.2;gl_FragColor=vec4(c,clamp(.16+f*.6+s,0.,1.));}'}),n); dm.frustumCulled=false; g.add(dm);
+  const D=[...Array(n)].map(()=>{ const s=r()<.5?-1:1,p=r(); return {x:s*(.25+r()*.25),vx:s*(.35+r()*1.9),vy:.9+p*p*3.4,vz:.2+r()*1.1,z:-r()*.9,d:r(),s:.006+r()**3*.026}; });
+  mist(0); const S=[...Array(26)].map((_,i)=>{ const s=new THREE.Sprite(new THREE.SpriteMaterial({map:mistTex,color:'#cfe6ff',transparent:true,depthWrite:false})),k=i%2?1:-1; g.add(s); return {s,k,d:r(),vx:.5+r()*1.1,vy:.5+r()*.9,z:-r()*.8}; });
+  const R=[...Array(5)].map((_,i)=>{ const m=new THREE.Mesh(new THREE.RingGeometry(.982,1,96),new THREE.MeshBasicMaterial({color:'#a9cdf0',transparent:true,depthWrite:false,side:THREE.DoubleSide})); m.rotation.x=-Math.PI/2; g.add(m); return {m,d:i/5}; });
+  g.userData.set=(t,z)=>{ D.forEach((q,i)=>{ const L=(q.vy*2)/6.5+.05,a=((t+q.d*L)%L),vy=q.vy-6.5*a; v.set(q.vx,vy,q.vz); const sp=v.length(); o.position.set(q.x+q.vx*a,.04+q.vy*a-3.25*a*a,z+q.z+q.vz*a); o.quaternion.setFromUnitVectors(up,v.normalize()); const s=q.s*(1-.4*a/L); o.scale.set(s,s*(1+sp*.28),s); o.updateMatrix(); dm.setMatrixAt(i,o.matrix); }); dm.instanceMatrix.needsUpdate=true;
+    S.forEach(q=>{ const L=.75,a=(t+q.d*L)%L,k=a/L; q.s.position.set(q.k*(.3+q.vx*a),.08+q.vy*a-1.1*a*a,z+q.z+.3*a); q.s.scale.setScalar(.3+k*.8); q.s.material.opacity=.15*(1-k)*Math.min(1,k*8); });
+    R.forEach(q=>{ const k=(t*.8+q.d)%1; q.m.position.set(0,.03,z-.7); q.m.scale.set(.5+k*2,.7+k*2.2,1); q.m.material.opacity=.3*(1-k)**1.5*Math.min(1,k*6); }); }; g.userData.set(0,0); return g;
+}
