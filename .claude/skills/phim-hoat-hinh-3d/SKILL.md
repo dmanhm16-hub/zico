@@ -71,3 +71,9 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Chèn cảnh thì phải đánh số lại `cat.json` và mọi chỉ số trong `nen.json`, rồi render lại cả phim.
 - Cõng người: `cong(h)` + tư thế `KHOM()`. Tay chân mặc định quá mảnh và ngắn nên không ôm được; `cong()` ẩn chúng đi và dựng tay chân riêng (`ong`, `cuc`, `gau`) gắn theo thân (`bob`) người cõng: đùi kẹp ngang hông, gối đưa ra trước, cẳng chân buông, tay ôm chồng trước ngực, bàn tay người cõng móc dưới khoeo. Soi 8 góc bằng `scenes/soi-cong.js`, nhớ xem cả từ sau lưng.
 - Loé trắng một khung: do một điểm phản sáng vô hạn/NaN bị bloom phóng to; `A()` trong lớp `Mo` (cảnh có `net:1`) đã chặn trần 12. Sau khi render cả phim, luôn so từng khung với khung kế, kể cả khung đầu và cuối mỗi cảnh.
+
+## Giọng có điểm nhấn
+- Dùng `cartesia:sonic-3.6` (ghim trong `constraints.allowedProviders.tts`) và chèn thẻ ngay trong `text`: `<emotion value="scared"/>` (mysterious, excited, sad, surprised, affectionate, determined, calm, proud...), `<speed ratio="0.92"/>`, `<volume ratio="1.5"/>`, `<break time="800ms"/>`. Thẻ không bị đọc thành tiếng nhưng có tính tiền theo ký tự. Dấu "..." trước từ khoá tạo quãng nín, "!" làm câu vút lên.
+- Đặt `<break time="800ms"/>` giữa hai cảnh để cắt sạch. Chép lời bằng hai máy (có và không có `word_timestamps`) vì mỗi máy nghe sai kiểu khác nhau; chỉ thu lại câu mà cả hai cùng sai.
+- `cat.json`: phần tử thứ tư là dB nhấn từng dòng (+1 đến +3 cho từ khoá). `giong.py` tự nâng cụm bị nhỏ và chừa `HOI` giây lấy hơi. Không đẩy to rồi chặn trần: chỗ nhấn sẽ bị san phẳng.
+- Hành động khớp lời: `(t,k,m)=>` với `m[i]` = giây bắt đầu dòng phụ đề i, đừng ghi mốc giây cố định.
