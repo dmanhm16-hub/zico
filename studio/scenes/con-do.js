@@ -84,6 +84,7 @@ const phong=(sc,o={})=>{ sc.background=new THREE.Color('#120a0c'); sc.add(lights
    B(.62,.06,.5,'#8a5c34',1.42,.80,-1.05); for(const x of[-.25,.25])for(const z of[-.18,.18])B(.05,.8,.05,'#6b4224',1.42+x,.4,-1.05+z); const l=denBan(true); l.scale.setScalar(1.15); l.position.set(1.40,.83,-1.1); sc.add(l); const bat=new THREE.Mesh(new THREE.LatheGeometry([[.03,0],[.05,.0],[.09,.05],[.105,.09],[.095,.09],[.08,.05],[0,.02]].map(p=>new THREE.Vector2(...p)),28),new THREE.MeshStandardMaterial({color:'#e8e4d8',roughness:.4,side:THREE.DoubleSide})); bat.position.set(1.22,.83,-.9); sc.add(bat);
    const phap=t=>{ const th=Math.sin(t*3.4); for(let i=0;i<pc.count;i++){ const q=ch0[i]; pc.setXYZ(i,q[0],q[1]+.014*th*Math.max(0,1-(q[2]+.2)*1.3)*Math.exp(-(((q[0]-gx)/.4)**4)),q[2]); } pc.needsUpdate=true; ch.computeVertexNormals(); }; return {m,h:null,gx,phap,B}; };
 
+export { river, inBoat, bong, pl, may, V, N, MAN, SAU }; // cho ảnh bìa (con-do-bia.js)
 export const film={ vignette:.28, shots:[
  // ---- MÓC CÂU
  { dur:3, net:1, cap:['Ở khúc sông này','có một con đò','không người lái.'], build(sc,c){ river(sc,N,{moonX:-5}); const b=boat(); b.rotation.y=.35; sc.add(b,reeds(46,[-1.5,-.55,3.9,4.7],()=>-.2,3),reeds(30,[.75,1.4,4.0,4.8],()=>-.3,8)); return (t,k)=>{ b.userData.float(t); b.position.set(-.5+k*.6,b.position.y,-3+k*1.6); may(c,k,t,[[-.45,.24,6.9],[0,.80,-2]],[[.05,1.0,6.1],[.05,1.15,-1.4]],{net:[0,.8,-2]}); }; } },
