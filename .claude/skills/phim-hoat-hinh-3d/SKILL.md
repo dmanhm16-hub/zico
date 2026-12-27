@@ -12,7 +12,7 @@ description: Làm video dọc hoạt hình 3D kể chuyện kiểu "đầu tròn
    - `character({shirt,style:'spiky|cap|scarf',hat,beard})` rồi `userData.pose(t,{pose,mood,mouth,talk,walk,look,sweat,shake})`
    - pose: idle lamp panic wave think. mood: calm shock worry angry happy squint. mouth: flat smile sad wavy talk open scream teeth
    - bối cảnh: `MOODS.night|dawn`, sky water mud hut planks lamp sparks sun lights
-5. **Kiểm tra ảnh tĩnh** từng cảnh, rồi mới render:
+5. **Kiểm tra ảnh tĩnh** ít nhất 5 thời điểm mỗi cảnh, xem ở cỡ lớn (rộng ≥ 370px/khung), rồi mới render. Một khung nhỏ mỗi cảnh không đủ để thấy lỗi tay, cổ, nón:
    ```
    cd studio && npm i && npm run still -- --still 0.8,3.2 --w 540 --h 960
    npm run render            # lần đầu tạo out/meta.json
@@ -21,6 +21,10 @@ description: Làm video dọc hoạt hình 3D kể chuyện kiểu "đầu tròn
    `node shots.mjs .6` in mốc của mọi cảnh để đưa vào `--still`. Không cần tiếng: thêm `--silent`. Phim dài: render chạy nền.
    Sông nước: `boat rope palm reeds mist bankY`; pose `pull`; style `pigtail long`.
 # Bẫy đã gặp
+- Sương (`mist`) phải nằm sau nhân vật, nếu không chân bị mờ như ma: tham số `mz` của `river`.
+- Kim loại sát nguồn sáng bị cháy trắng: dùng `nenSang()` trong `world.js`. Áo trắng cạnh đèn cầm tay cũng cháy: chọn màu ngà, giảm `sang`.
+- Sao và mặt trời đặt ở lớp 1 (`layers.set(1)`) thì nước không phản chiếu thành mảng vụn.
+- Ba người đứng hàng: người trước nhỏ và thấp hơn, hai người sau lệch x khoảng ±0,9, để không ai che mặt ai.
 - Trăng/mặt trời đặt giữa khung sẽ phản chiếu thành mảng trắng sau chân nhân vật: dời sang bên hoặc tắt.
 - PointLight thật chỉ cho nhân vật chính (~1.5); quá mạnh là cháy mặt và bloom nhuộm cả trời. Đám đông chỉ dùng lửa + sprite.
 - Cảnh toàn ban đêm cần thêm đèn phụ dọc đường, nếu không mặt đám đông đen kịt.
@@ -28,15 +32,18 @@ description: Làm video dọc hoạt hình 3D kể chuyện kiểu "đầu tròn
 - Mọi chuyển động là hàm của `t`, ngẫu nhiên dùng `rng(seed)`, để render song song không lệch khung.
 - Không sao chép nhân vật, logo hay nhạc của kênh khác; học công thức, tự vẽ nhân vật.
 
-## Nhân vật: dùng v3
+## Nhân vật: dùng `nhanVat()`
 Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat.js` (tỉ lệ đo từ 22 mẫu, xem `docs/phan-tich-nhan-vat.md`), **không** dùng `character()` cũ: tay chân quá dày, chân quá ngắn. Đơn vị khác nhau: v3 lấy bề ngang đầu = 1, cao khoảng 2,57.
 - `h.userData.pose(t, {...})` với t tính từ đầu cảnh; tuỳ chọn: pose, mood, mouth, level (độ mở miệng 0..1), walk, run, shake, look, sweat, blush, frozen, eye, seed.
 - Đổi biểu cảm bằng cách đổi tham số tức thì, không nội suy; đặt ngay sau cái chớp mắt.
-- Cầm đèn: `h.userData.hold.add(lamp(...))`; để đèn thật chiếu lên mặt, không tô sẵn sáng tối.
+- Cầm đèn: `h.userData.hold.add(denTreo(true,seed))` (gốc toạ độ ở quai, đèn tự lắc theo tay). `lamp()` là đèn đặt đất, `denBan()` là đèn dầu để bàn; để đèn thật chiếu lên mặt, không tô sẵn sáng tối.
 - Xem mẫu: `SCENE=bang-nhan-vat npm run build` rồi render.
 - Thêm cho phim: `hair:'pigtail'`, `hatUp:true` (nón đội cao, thấy mắt), `blinkAt` (lệch nhịp chớp mắt cho đám đông), pose `reach`. Mẫu dùng trong cảnh đầy đủ: `scenes/con-do.js` (hệ số `U=.84` đổi sang đơn vị cảnh).
-- Nhân vật dựng để nhìn chính diện: quay quá khoảng 45° thì giảm `h.userData.head.position.z`, nếu không đầu sẽ rời khỏi thân.
-- Sau khi sửa khớp, tư thế hay râu tóc: render `SCENE=soi-nhan-vat` (8 tư thế x 4 góc quay) để bắt lỗi hở vai, xuyên thân trước khi render phim. Lỗi kiểu này không thấy khi chỉ nhìn chính diện.
+- Mặt dán ôm theo khối đầu, vai nằm trong thân, nên quay góc nào cũng được; không chỉnh `head.position.z` bằng tay nữa.
+- `walk`/`run` là VẬN TỐC (đơn vị nhân vật/giây = tốc độ trong cảnh ÷ tỉ lệ nhân vật); đặt đúng thì chân không trượt. `step:0..1` là một bước đơn.
+- Chuyển tư thế: `pose:'soi', from:'lamp', k:0..1`. Nắm vật thật: `hands:[V|null,V|null]` theo toạ độ thế giới (gọi `updateMatrixWorld` của vật trước). Kéo dây: xem hàm `keo`, `tren`, `cuon` trong `scenes/con-do.js`.
+- Nón lá: `hat:'non'`, màu quai `quai`; `hatUp:false` là đội sụp che mắt. Vành phải chạm tóc, có bóng đổ trên trán, nếu không nón trông lơ lửng. Quai và chi tiết nhỏ dùng nét cùng tông, không dùng viền đen vì ở cỡ nhỏ chỉ còn thấy vệt đen.
+- Sau khi sửa khớp, tư thế hay râu tóc: render `SCENE=soi-nhan-vat` (tư thế x 4 góc, chu kỳ chạy, trang phục) và `SCENE=soi-do-vat` (đèn, nón, đò, dây cỡ lớn) trước khi render phim. Lỗi kiểu này không thấy khi chỉ nhìn chính diện.
 - Râu, ria, tóc mai (`beard:true`) là khối 3D có lọn; đổi màu bằng `beardColor`, `beardDark`.
 - Giọng đọc: connector Speko, `voices_search` với language `vi`; xem giá và số dư trước, file trả về rất nhỏ tiếng nên phải tăng âm lượng.
 
