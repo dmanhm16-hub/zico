@@ -1,0 +1,7 @@
+out/tmp/
+out/preview/
+__pycache__/
+out/frames/
+models/
+out/*.log
+out/faces/
