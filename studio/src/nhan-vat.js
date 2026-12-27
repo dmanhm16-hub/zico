@@ -139,7 +139,7 @@ export function nhanVat(o={}){
   const m4=new THREE.Matrix4(), smooth=k=>{ k=Math.min(1,Math.max(0,k)); return k*k*(3-2*k); };
   root.userData={ non:head.userData.non, hold, head, face, body, bob, kieu:c, an:{tay:[aL,aR,hL,hR],chan:[lL,lR,fL,fR]},
     /** t: giây TỪ ĐẦU CẢNH. s: {pose, from+k (chuyển tư thế), mood, mouth, level(0..1 độ mở miệng), look:[x,y], sweat, blush, walk|run = vận tốc theo đơn vị nhân vật/giây, shake, tilt, lean, crouch, frozen, seed, hands:[V|null,V|null] toạ độ THẾ GIỚI để nắm vật,
-        tayThan:[V|null,V|null] như hands nhưng theo toạ độ thân (bob), chan:[V,V] điểm đặt cổ chân ngoài mặt đất (thế giới, dùng khi được cõng), dai, daiChan = giãn tay, chân, hong:true giữ hông trên bàn chân khi khom} */
+        tayThan:[V|null,V|null] như hands nhưng theo toạ độ thân (bob), hong:true giữ hông trên bàn chân khi khom} */
     pose(t,s={}){ s={pose:'idle',mood:'calm',mouth:'flat',look:[0,0],sweat:false,blush:c.blush,walk:0,run:0,shake:0,tilt:0,tear:false,lean:0,crouch:0,frozen:false,seed:0,eye:1,blinkAt:.35,...s};
       const v=s.run||s.walk, f=s.run?2.4:2.1, dut=s.run?.42:.58, ph=t*f+s.seed*.37, cyc=x=>x-Math.floor(x), shock=s.mood==='shock', sk=s.shake?Math.sin(t*6.4*6.2832):0, keo=s.pose==='pull', nhip=Math.sin(t*3.6+(s.seed||0)*.15), tho=s.frozen?0:Math.sin(t*2.1+s.seed*1.7);
       // THÂN: thở nhẹ, dồn trọng tâm; đi thì nhún theo bước; kéo dây thì ngả ra sau theo nhịp
@@ -159,7 +159,7 @@ export function nhanVat(o={}){
         if(s.pose==='wave'&&i){ h.x+=Math.sin(t*2.2*6.2832)*.10; h.y+=Math.cos(t*4.4*6.2832)*.015; }
         if(s.pose==='reach'){ const w=Math.sin(t*3.2+i*Math.PI); h.z+=.10*w; h.y+=.07*Math.cos(t*3.2+i*Math.PI); }
         if(keo&&!nam) h.z+=nhip*.05; if(nam) h.copy(nam).applyMatrix4(m4.copy(root.matrixWorld).invert()).applyMatrix4(m4.copy(bob.matrix).invert());
-        const tt=s.tayThan&&s.tayThan[i]; if(tt){ h.copy(tt); pole.set(q*.9,-.1,-1); } if(s.chan) pole.set(q*.5,.9,.2); const p=V(VAI.x*q,VAI.y,VAI.z),[e,Q]=xuong(p,h,LA*(s.dai||1),LA*(s.dai||1),pole); H.position.copy(Q); L.userData.set(p,Q,e); });
+        const tt=s.tayThan&&s.tayThan[i]; if(tt){ h.copy(tt); pole.set(q*.9,-.1,-1); } const p=V(VAI.x*q,VAI.y,VAI.z),[e,Q]=xuong(p,h,LA,LA,pole); H.position.copy(Q); L.userData.set(p,Q,e); });
       // vật cầm tay treo thẳng đứng dưới bàn tay, lắc theo quán tính
       hold.position.copy(hR.position).applyMatrix4(bob.matrix); hold.rotation.set(v?Math.sin(ph*2*6.2832-.6)*.16-.08:Math.sin(t*2.6+s.seed)*.035, 0, v?Math.sin(ph*6.2832-.5)*.14:Math.sin(t*2.1+s.seed+1)*.05+sk*.08*s.shake);
       // CHÂN: pha trụ bàn chân lùi đúng bằng vận tốc nên không trượt; pha đưa nhấc gối
@@ -167,7 +167,7 @@ export function nhanVat(o={}){
         if(v){ const c=cyc(ph+o); if(c<dut) z=bien*(1-2*c/dut); else { const w=(c-dut)/(1-dut),e=smooth(w); z=-bien+2*bien*e; y=Math.sin(Math.PI*w)*(s.run?.20:.10); rx=(1-w)*.7*Math.sin(Math.PI*w)-.25*w*Math.sin(Math.PI*w); } }
         else if(keo){ z=q<0?.20:-.16; }
         else if(s.step){ const w=Math.min(1,Math.max(0,s.step*2-(q>0?0:1))); y=Math.sin(Math.PI*w)*.13; }
-        const hip=V(HONG*q,TILE.legVis+.10,0).applyMatrix4(bob.matrix), tr=s.chan&&s.chan[q<0?0:1], ank=tr?V().copy(tr).applyMatrix4(m4.copy(root.matrixWorld).invert()):V(x,.085+y,z), gd=tr?s.daiChan||s.dai||1:1; if(tr) rx=.35; const [e,Q]=xuong(hip,ank,LL*gd,LL*gd,tr?V(q*.55,.55,1):V(q*.12,.0,1)); L.userData.set(hip,Q,e); F.position.set(Q.x+.008*q,Q.y-.045,Q.z+.045); F.rotation.x=rx; });
+        const hip=V(HONG*q,TILE.legVis+.10,0).applyMatrix4(bob.matrix), ank=V(x,.085+y,z), [e,Q]=xuong(hip,ank,LL,LL,V(q*.12,.0,1)); L.userData.set(hip,Q,e); F.position.set(Q.x+.008*q,Q.y-.045,Q.z+.045); F.rotation.x=rx; });
       // chớp mắt: đóng/mở tức thì, giữ 5 khung; đứng sốc thì không chớp
       const bt=t-s.blinkAt, blink=(!shock||!!s.run)&&bt>=0&&(bt%4)<1/6, sq=s.mood==='squint', hap=s.mood==='joy', mo_=!blink&&!sq&&!hap;
       const kE=shock?TILE.eyeShock/TILE.eye:s.eye, kp=shock?TILE.pupilShock/(TILE.eye*TILE.pupil):s.eye; eyes.forEach(e=>{ for(const q of['vo','tr','ng','dom']) e[q].visible=mo_; e.bl.visible=blink&&!sq&&!hap; e.sq.visible=sq; e.hp.visible=hap; if(mo_){ const px=e.x+s.look[0]*.036*kE-(shock?.006*e.s:0),py=ey+s.look[1]*.036*kE; dat(e.vo,e.x,ey,0,kE); dat(e.tr,e.x,ey,0,kE*(shock?1.03:1)); dat(e.ng,px,py,0,kp); dat(e.dom,px-pr*.3*kp,py+pr*.4*kp,0,kp); } });
