@@ -63,6 +63,30 @@ V=[]
 for c in range(2):
     x=R.normal(size=N); b=[F(x,'band',[f*.72,f*1.38]) for f in(190,330,560)]; k=lfo(0,2,.45); V.append(sum(b[i]*np.clip(1-abs(k-i),0,1)*(1,1.1,1.25)[i] for i in range(3))*lfo(.35,1,.6)+F(F(R.normal(size=N),'band',[840,905],2),'band',[840,905],2)*lfo(-.6,.75,.5).clip(0)*1.6)
 V=np.stack(V)*env(K['gio'],.5)
+# ---- tuỳ chọn: de = tiếng dế theo cảnh, sap = [[mốc, độ to]] cửa đập, lop = [[file, mốc, dB]] tiếng nền thu sẵn (rì rầm, đọc đồng thanh)
+DE=np.zeros((2,N))
+if 'de' in K:
+    for f,pan,nhip in((4150,-.6,.62),(4480,.5,.83),(3890,.1,1.27)):
+        q=R.uniform(0,.5)
+        while q<T[-1]-.4: n=int(.30*SR); u=np.arange(n)/SR; add(DE,q,np.sin(2*np.pi*f*u)*(np.sin(np.pi*((u*21)%1))**2)*np.sin(np.pi*u/.30)**.6,R.uniform(.5,1),pan); q+=nhip*R.uniform(.92,1.12)
+    DE=rev(DE,1.2,.25,7000)*env(K['de'],.25)
+SF=np.zeros((2,N))
+for s,g in K.get('sap',[]):
+    u=np.arange(int(.9*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),np.sin(2*np.pi*(62*u+2.2*(1-np.exp(-u*30))))*np.exp(-u*11)+.8*F(x,'low',900)*np.exp(-u*26)+.35*F(x,'band',[900,3200])*np.exp(-u*60),g*.32)
+for s,g in K.get('trongto',[]):   # trống trường: thân vang + tiếng dùi
+    u=np.arange(int(1.1*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),np.sin(2*np.pi*(88*u+1.5*(1-np.exp(-u*24))))*np.exp(-u*5.5)+.45*np.sin(2*np.pi*143*u)*np.exp(-u*9)+.5*F(x,'low',1400)*np.exp(-u*45),g*.24)
+for s,g in K.get('soat',[]):      # lá tre xào xạc
+    u=np.arange(int(.55*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),F(x,'band',[2200,7000])*(.4+.6*np.abs(np.sin(2*np.pi*17*u)))*np.minimum(1,u/.03)*np.exp(-u*6),g*.22,.2)
+SF=rev(SF,1.4,.25)
+CH=np.zeros((2,N))
+if 'chim' in K:                   # chim sớm: vài loài, hót từng tràng ngắn
+    for lo,hi,pan,nghi in((2900,4300,-.6,1.5),(3600,5200,.55,2.1),(2200,3000,.1,3.1)):
+        q=R.uniform(.1,1)
+        while q<T[-1]-1.2:
+            f0,f1=R.uniform(lo,hi,2); n=int(R.integers(2,6)); d=R.uniform(.06,.13)
+            for i in range(n): u=np.arange(int(d*SR))/SR; k=u/d; f=f0+(f1-f0)*k+140*np.sin(2*np.pi*38*u); add(CH,q+i*d*1.45,np.sin(2*np.pi*np.cumsum(f)/SR)*np.sin(np.pi*k)**1.3,R.uniform(.4,1),pan)
+            q+=n*d*1.45+R.exponential(nghi)+.3
+    CH=rev(CH,1.6,.35,7000)*env(K['chim'],.25)
 # ---- trộn: nền tự lùi khi có giọng
 sr,v=wavfile.read('out/audio.wav'); v=v.astype('f8')/32768; v=np.pad(v,(0,max(0,N-len(v))))[:N]
 def lufs(x): wavfile.write('out/_d.wav',SR,(np.clip(x,-1,1).T).astype('f4')); return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i','out/_d.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
@@ -70,6 +94,11 @@ ph=sosfiltfilt(butter(1,3.2,fs=SR,output='sos'),(np.abs(v)>.02).astype(float)); 
 vv*=10**((-14.4-lufs(vv))/20); X=vv.copy()   # đo ở dạng 2 kênh: giọng mono trải ra 2 loa to thêm 3 dB
 for n,s,dd in(('nhac',M,L['lui']),('nuoc',W,L['lui']*.75),('gio',V,L['lui']*.75)):
     s=s*10**((L[n]-lufs(s*.2/np.abs(s).max()))/20)*.2/np.abs(s).max(); s=s*10**(-dd*du/20); wavfile.write(f'out/nen-{n}.wav',SR,s.T.astype('f4')); X+=s
+if 'de' in K: X+=DE*10**((L['de']-lufs(DE*.2/np.abs(DE).max()))/20)*.2/np.abs(DE).max()*10**(-L['lui']*.6*du/20)
+if 'chim' in K: X+=CH*10**((L['chim']-lufs(CH*.2/np.abs(CH).max()))/20)*.2/np.abs(CH).max()*10**(-L['lui']*.6*du/20)
+X+=SF
+for n,s,db in K.get('lop',[]):
+    x=wavfile.read(f'out/giong/{n}.wav')[1].astype('f8'); x=x[:N-int(at(s)*SR)]; x=x/np.sqrt((x**2).mean())*10**(db/20); f=int(.12*SR); x[:f]*=np.linspace(0,1,f); x[-f:]*=np.linspace(1,0,f); B=np.zeros((2,N)); add(B,at(s),x); X+=rev(B,1.3,.35)
 wavfile.write('out/_d.wav',SR,X.T.astype('f4'))
 subprocess.run(['ffmpeg','-v','error','-y','-i','out/_d.wav','-af','alimiter=limit=-1.8dB:level=0:attack=3:release=80','-ar',str(SR),'-c:a','pcm_s16le','out/am-thanh.wav'],check=True)
 b=X-vv; on=du>.8; r=lambda x,m:10*np.log10((F(x[0],'band',[300,3400])[m]**2).mean()); print('dai %.2f LUFS %.1f | trong dai tieng noi: giong hon nen %.1f dB (khi noi)'%(T[-1],lufs(X),r(vv,on)-r(b,on)))

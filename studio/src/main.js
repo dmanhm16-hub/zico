@@ -18,6 +18,8 @@ import cla from '@fontsource/barlow-condensed/files/barlow-condensed-latin-800-i
 import cle from '@fontsource/barlow-condensed/files/barlow-condensed-latin-ext-800-italic.woff2';
 import tvi from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-800-normal.woff2';
 import tla from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-800-normal.woff2';
+import hvi from '@fontsource/patrick-hand/files/patrick-hand-vietnamese-400-normal.woff2';
+import hla from '@fontsource/patrick-hand/files/patrick-hand-latin-400-normal.woff2';
 const FPS=30; let W,H,R,out,ctx,cur=-1,S;
 const shots=[]; { let a=0; for(const s of film.shots){ shots.push({...s,t0:a}); if(s.cap&&s.at){ if(s.at.length!==s.cap.length)throw new Error('lệch số dòng phụ đề: '+s.cap[0]); (film.captions??=[]).push(...s.cap.map((c,i)=>[a+s.at[i][0],a+s.at[i][1],c])); } else if(s.cap){ film.captions??=[]; const L=s.cap.map(c=>c.length+5),S=L.reduce((x,y)=>x+y),D=s.dur-(s.hold||0)-.08; let q=a+.04; s.cap.forEach((c,i)=>{ const d=D*L[i]/S; film.captions.push([q,q+d-.04,c]); q+=d; }); } if(s.card)(film.cards??=[]).push({at:a+.25+(s.card.tre||0),dur:s.dur-.3-(s.card.tre||0),...s.card}); a+=s.dur; } film.dur=a; }
 // Phụ đề: hiện trong 3 khung, phóng 1.08 -> 1, tâm ở 66% chiều cao
@@ -28,7 +30,7 @@ function overlay(t){ const u=W/720;
 window.init=async(w,h)=>{ W=w;H=h; const f=(n,u,style)=>new FontFace(n,`url(${u})`,{weight:'800',style:'normal'}).load().then(x=>document.fonts.add(x));
   // mỗi subset cần tên riêng rồi gộp qua unicode-range
   const rg={vi:'U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB',la:'U+0000-00FF,U+2000-206F',le:'U+0100-0101,U+0104-010F,U+0112-0127'};
-  for(const [n,u,r] of [['Cap',cvi,rg.vi],['Cap',cla,rg.la],['Cap',cle,rg.le],['Ttl',tvi,rg.vi],['Ttl',tla,rg.la]]){ const x=new FontFace(n,`url(${u})`,{weight:'800',unicodeRange:r}); await x.load(); document.fonts.add(x); }
+  for(const [n,u,r] of [['Cap',cvi,rg.vi],['Cap',cla,rg.la],['Cap',cle,rg.le],['Ttl',tvi,rg.vi],['Ttl',tla,rg.la],['Tay',hvi,rg.vi],['Tay',hla,rg.la]]){ const x=new FontFace(n,`url(${u})`,{weight:n==='Tay'?'400':'800',unicodeRange:r}); await x.load(); document.fonts.add(x); }
   R=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true}); R.setSize(W,H,false); R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFShadowMap; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.15;
   out=document.createElement('canvas'); out.width=W; out.height=H; ctx=out.getContext('2d'); return {dur:film.dur,fps:FPS,cuts:shots.map(s=>s.t0)}; };
 window.frame=(i)=>{ const t=i/FPS; let k=shots.findIndex(s=>t<s.t0+s.dur-1e-6); if(k<0)k=shots.length-1; const sh=shots[k];

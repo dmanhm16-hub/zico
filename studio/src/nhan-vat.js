@@ -129,7 +129,7 @@ export function nhanVat(o={}){
       [[0,.05,-.2,.046],[-.05,.02,-.24,.042],[.05,.0,-.14,.036],[-.1,.04,-.17,.038]].forEach(([dz,y0,y1,r0],i)=>head.add(outlined(lon([[.462*s,y0+.05,.05+dz],[.492*s,(y0+y1)/2+.03,.055+dz],[.455*s,y1+.02,.07+dz],[.425*s,y1-.03,.085+dz]],r0,1,i*1.3),hm(),.010))); } }
   const giot=k=>shape(s=>{ s.moveTo(0,.075+k*1.3);s.bezierCurveTo(.055+k,-.01,.042+k,-.06-k,0,-.06-k);s.bezierCurveTo(-.042-k,-.06-k,-.055-k,-.01,0,.075+k*1.3); }),dr=[dan(giot(.013),ink(),.014),dan(giot(0),flat('#a9d0f5',.45),.018),dan(ellipse(.009,.018,14),flat('#ffffff',.7),.022)]; dr.forEach(q=>face.add(q));
   // TAY CHÂN
-  const aL=limb(c.shirt,TILE.arm/2),aR=limb(c.shirt,TILE.arm/2),lL=limb(c.pants,TILE.leg/2),lR=limb(c.pants,TILE.leg/2); bob.add(aL,aR); root.add(lL,lR); const hand=()=>outlined(new THREE.SphereGeometry(TILE.hand/2-O*.85,22,16),std(c.skin),O*.85),hL=hand(),hR=hand(); bob.add(hL,hR); const hold=new THREE.Group(); root.add(hold);
+  const aL=limb(c.shirt,TILE.arm/2),aR=limb(c.shirt,TILE.arm/2),lL=limb(c.pants,TILE.leg/2),lR=limb(c.pants,TILE.leg/2); bob.add(aL,aR); root.add(lL,lR); const hand=()=>outlined(new THREE.SphereGeometry(TILE.hand/2-O*.85,22,16),std(c.tay||c.skin),O*.85),hL=hand(),hR=hand(); bob.add(hL,hR); const hold=new THREE.Group(); root.add(hold);
   const foot=()=>{ const g=new THREE.SphereGeometry(1,22,14); g.scale(.088,.036,.13); g.computeVertexNormals(); return outlined(g,std(c.shoe||'#5a2b22'),.014); },fL=foot(),fR=foot(); root.add(fL,fR);
   const VAI=V(.235*bw,1.305,-.01), LA=.385, HONG=.142*Math.sqrt(bw), LL=.276;   // khớp vai nằm TRONG thân: tay mọc ra từ cạnh vai, không thấy đầu ống
   // tư thế: vị trí bàn tay [x,y,z] + hướng khuỷu [x,y,z] cho tay trái rồi tay phải (tự co về nếu quá tầm với)

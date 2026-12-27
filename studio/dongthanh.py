@@ -1,0 +1,22 @@
+# Tiếng cả xóm đọc đồng thanh, ghép từ 3 giọng rời X1..X3 (mỗi giọng nhân bản nhiều người bằng đổi cao độ + lệch nhịp). Ra out/giong/DM.wav (Ma ×3, mỗi giây một tiếng), DV.wav (Mờ a ma, sắc má, đúng nhịp người kể), RR.wav (rì rầm 6 giây)
+import subprocess,numpy as np
+from scipy.io import wavfile
+SR=44100; R=np.random.default_rng(4)
+M={'X1':[(.10,.65),(1.87,2.39),(3.35,3.87),(5.34,5.90),(6.50,6.81),(7.46,8.03),(9.40,9.60),(10.14,10.77)],'X2':[(.13,.45),(1.47,1.79),(2.78,3.08),(4.27,4.72),(5.35,5.65),(6.39,6.71),(8.0,8.28),(9.10,9.47)],'X3':[(.18,.57),(1.74,2.14),(3.36,3.71),(5.27,5.90),(6.81,7.09),(7.96,8.34),(10.02,10.24),(11.11,11.50)]}
+T={}
+for f,ms in M.items():
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'out/giong/{f}.wav','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,'<f4')
+    for i,(a,b) in enumerate(ms): y=x[int((a-.03)*SR):int((b+.08)*SR)].copy(); n=int(.02*SR); y[:n]*=np.linspace(0,1,n); y[-3*n:]*=np.linspace(1,0,3*n); T[f,i]=y/np.sqrt((y**2).mean())*.1
+def doi(y,st): r=2**(st/12); return np.interp(np.arange(0,len(y)-1,r),np.arange(len(y)),y)
+DAN=[('X1',0),('X1',-2.2),('X1',1.4),('X2',-.6),('X2',-3),('X2',1),('X3',0),('X3',-2.4),('X3',1.8),('X3',-4)]
+def hop(i,le=.05):
+    o=np.zeros(int(1.3*SR))
+    for f,s in DAN: y=doi(T[f,i],s+R.uniform(-.25,.25)); k=int(R.uniform(0,le)*SR); y=y[:len(o)-k]; o[k:k+len(y)]+=y*R.uniform(.6,1)
+    return o
+def ghi(n,d,L):
+    o=np.zeros(int(d*SR))
+    for t,y,g in L: k=int(t*SR); y=y[:len(o)-k]; o[k:k+len(y)]+=y*g
+    wavfile.write(f'out/giong/{n}.wav',SR,(o/np.abs(o).max()*.8).astype('f4'))
+ghi('DM',3.4,[(i,hop(i),1) for i in range(3)])
+ghi('DV',4.4,[(t-12.75,hop(i+3),1) for i,t in enumerate((12.75,13.53,14.0,15.03,15.59))])
+ghi('RR',6,[(R.uniform(0,5.2),doi(T[f,int(R.integers(0,8))],s-1),R.uniform(.3,1)) for f,s in DAN*7])
