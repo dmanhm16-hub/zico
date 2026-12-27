@@ -1,14 +1,14 @@
 // Nhân vật "đầu tròn": khối 3D trơn + viền vỏ lật ngược (inverted hull) + mặt 2D dán trước đầu.
 import * as THREE from 'three';
 const INK='#160a0c';
-const std=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.78,...o});
-const flat=(c,e=.0)=>new THREE.MeshStandardMaterial({color:c,roughness:.9,emissive:c,emissiveIntensity:e,side:THREE.DoubleSide});
-const ink=()=>new THREE.MeshBasicMaterial({color:INK,side:THREE.DoubleSide});
-function hullMat(w){ const m=new THREE.MeshBasicMaterial({color:INK,side:THREE.BackSide}); m.onBeforeCompile=s=>{ s.vertexShader=s.vertexShader.replace('#include <begin_vertex>',`vec3 transformed=position+normalize(normal)*${w.toFixed(4)};`); }; m.customProgramCacheKey=()=>'hull'+w; return m; }
+export const std=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.78,...o});
+export const flat=(c,e=.0)=>new THREE.MeshStandardMaterial({color:c,roughness:.9,emissive:c,emissiveIntensity:e,side:THREE.DoubleSide});
+export const ink=()=>new THREE.MeshBasicMaterial({color:INK,side:THREE.DoubleSide});
+export function hullMat(w){ const m=new THREE.MeshBasicMaterial({color:INK,side:THREE.BackSide}); m.onBeforeCompile=s=>{ s.vertexShader=s.vertexShader.replace('#include <begin_vertex>',`vec3 transformed=position+normalize(normal)*${w.toFixed(4)};`); }; m.customProgramCacheKey=()=>'hull'+w; return m; }
 export function outlined(geo,mat,w=.018){ const g=new THREE.Group(),a=new THREE.Mesh(geo,mat); a.castShadow=true; g.add(a,new THREE.Mesh(geo,hullMat(w))); return g; }
-const ellipse=(rx,ry,s=40)=>{ const g=new THREE.CircleGeometry(1,s); g.scale(rx,ry,1); return g; };
-const shape=(pts)=>{ const s=new THREE.Shape(); pts(s); return new THREE.ShapeGeometry(s,20); };
-const line=(pts,r)=>new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(p=>new THREE.Vector3(p[0],p[1],0))),20,r,6);
+export const ellipse=(rx,ry,s=40)=>{ const g=new THREE.CircleGeometry(1,s); g.scale(rx,ry,1); return g; };
+export const shape=(pts)=>{ const s=new THREE.Shape(); pts(s); return new THREE.ShapeGeometry(s,20); };
+export const line=(pts,r)=>new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(p=>new THREE.Vector3(p[0],p[1],0))),20,r,6);
 
 function mouths(){
   const M={}, add=(k,...m)=>{ const g=new THREE.Group(); m.forEach(([geo,mat,x=0,y=0,z=0])=>{ const q=new THREE.Mesh(geo,mat); q.position.set(x,y,z); g.add(q); }); M[k]=g; };

@@ -27,3 +27,10 @@ description: Làm video dọc hoạt hình 3D kể chuyện kiểu "đầu tròn
 - Màu áo phải khác màu da, vì đèn cam kéo hai màu lại gần nhau.
 - Mọi chuyển động là hàm của `t`, ngẫu nhiên dùng `rng(seed)`, để render song song không lệch khung.
 - Không sao chép nhân vật, logo hay nhạc của kênh khác; học công thức, tự vẽ nhân vật.
+
+## Nhân vật: dùng v3
+Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat.js` (tỉ lệ đo từ 22 mẫu, xem `docs/phan-tich-nhan-vat.md`), **không** dùng `character()` cũ: tay chân quá dày, chân quá ngắn. Đơn vị khác nhau: v3 lấy bề ngang đầu = 1, cao khoảng 2,57.
+- `h.userData.pose(t, {...})` với t tính từ đầu cảnh; tuỳ chọn: pose, mood, mouth, level (độ mở miệng 0..1), walk, run, shake, look, sweat, blush, frozen, eye, seed.
+- Đổi biểu cảm bằng cách đổi tham số tức thì, không nội suy; đặt ngay sau cái chớp mắt.
+- Cầm đèn: `h.userData.hold.add(lamp(...))`; để đèn thật chiếu lên mặt, không tô sẵn sáng tối.
+- Xem mẫu: `SCENE=bang-nhan-vat npm run build` rồi render.

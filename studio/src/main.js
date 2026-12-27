@@ -14,7 +14,7 @@ const shots=[]; { let a=0; for(const s of film.shots){ shots.push({...s,t0:a}); 
 // Phụ đề: hiện trong 3 khung, phóng 1.08 -> 1, tâm ở 66% chiều cao
 function text(s,y,size,font,fill,a,k=1){ ctx.save(); ctx.globalAlpha=a; ctx.translate(W/2,y); ctx.scale(k,k); ctx.font=`800 ${size}px ${font}`; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.lineJoin='round'; ctx.shadowColor='rgba(0,0,0,.85)'; ctx.shadowBlur=5*W/720; ctx.shadowOffsetY=3*W/720; ctx.strokeStyle='#000'; ctx.lineWidth=size*.2; ctx.strokeText(s,0,0); ctx.shadowColor='transparent'; ctx.fillStyle=fill; ctx.fillText(s,0,0); ctx.restore(); }
 function overlay(t){ const u=W/720;
-  for(const [a,b,s] of film.captions) if(t>=a&&t<b){ const k=Math.min(1,(t-a+1/FPS)/.1); text(s.toUpperCase(),H*.662,36*u,'"Cap"','#fff',k,1.08-.08*k); }
+  for(const [a,b,s] of film.captions||[]) if(t>=a&&t<b){ const k=Math.min(1,(t-a+1/FPS)/.1); text(s.toUpperCase(),H*.662,36*u,'"Cap"','#fff',k,1.08-.08*k); }
   for(const c of film.cards||[]) if(t>=c.at&&t<c.at+c.dur){ const k=Math.min(1,(t-c.at)/.25,(c.at+c.dur-t)/.2); text(c.title,H*.175,54*u,'"Ttl"','#fff3d9',k,.96+.04*k); text(c.sub,H*.231,27*u,'"Ttl"','#ffc98a',k); } }
 window.init=async(w,h)=>{ W=w;H=h; const f=(n,u,style)=>new FontFace(n,`url(${u})`,{weight:'800',style:'normal'}).load().then(x=>document.fonts.add(x));
   // mỗi subset cần tên riêng rồi gộp qua unicode-range
