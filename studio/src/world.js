@@ -34,11 +34,11 @@ export function sky(m){
 // Nước = gương phẳng (Reflector) + gợn sóng + sương
 export function water(m,w=720,h=1280){
   const r=new Reflector(new THREE.PlaneGeometry(120,120),{ textureWidth:w/2,textureHeight:h/2,
-    shader:{ uniforms:{ color:{value:null},tDiffuse:{value:null},textureMatrix:{value:null},t:{value:0},fc:{value:new THREE.Color(m.fog)},fd:{value:m.fogD},tint:{value:new THREE.Color(m.mid)} },
+    shader:{ uniforms:{ color:{value:null},tDiffuse:{value:null},textureMatrix:{value:null},t:{value:0},fc:{value:new THREE.Color(m.fog)},fd:{value:m.fogD},tint:{value:new THREE.Color(m.mid)},lim:{value:m.stars?.16:.62} },
     vertexShader:'uniform mat4 textureMatrix;varying vec4 u;varying vec3 w;varying float z;void main(){u=textureMatrix*vec4(position,1.);w=(modelMatrix*vec4(position,1.)).xyz;vec4 q=modelViewMatrix*vec4(position,1.);z=-q.z;gl_Position=projectionMatrix*q;}',
-    fragmentShader:`uniform sampler2D tDiffuse;uniform vec3 fc,tint;uniform float t,fd;varying vec4 u;varying vec3 w;varying float z;${NOISE}
+    fragmentShader:`uniform sampler2D tDiffuse;uniform vec3 fc,tint;uniform float t,fd,lim;varying vec4 u;varying vec3 w;varying float z;${NOISE}
     void main(){vec4 q=u;vec2 k=vec2(n(w.xz*2.+t*.6),n(w.xz*vec2(2.,5.)-t*.5))-.5;q.xy+=k*.035*q.w;
-    vec3 c=texture2DProj(tDiffuse,q).rgb*.72+tint*.05;float f=1.-exp(-fd*fd*z*z);gl_FragColor=vec4(mix(c,fc,f),1.);}` }});
+    vec3 c=texture2DProj(tDiffuse,q).rgb*.72+tint*.05;float hi=max(c.r,max(c.g,c.b));c*=min(1.,(lim+max(0.,hi-lim)*.06)/max(hi,1e-4)); /* nén bóng trăng/mặt trời */float f=1.-exp(-fd*fd*z*z);gl_FragColor=vec4(mix(c,fc,f),1.);}` }});
   r.rotation.x=-Math.PI/2; r.userData.tick=t=>{ r.material.uniforms.t.value=t; }; return r;
 }
 // Bùn: nhấp nhô quanh mực nước 0 => tự tạo vũng; roughness thấp => lấp lánh ánh đèn
