@@ -85,3 +85,5 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Vật dán lên người bằng raycast (`dinh`): bỏ qua vật đã dán trước đó, nếu không thang đo dẹt của nó phóng to vật sau thành mảng che kín hình.
 - `nen.json` có thêm: `de` (dế), `chim`, `trongto` (trống trường), `soat` (lá tre), `sap` (cửa sập), `lop` (lớp tiếng thu sẵn).
 - Ảnh bìa: `scenes/<phim>-bia.js` + `node bia.mjs nen.jpg ra.png phim "dòng 1|dòng 2"`.
+- **Chân nhân vật**: trước khi render chạy `node soat-chan.mjs <phim>`: đo bàn chân lún, hở hay bị gò đất che ở 4 thời điểm mỗi cảnh. Chỉ bỏ qua cảnh nằm giường, rơi xuống nước, bóng trên vách.
+- Ngồi: đặt gốc nhân vật thấp hơn sàn `D*scale*U` và gán `h.userData.ngoi=D` (gối tự gập, bàn chân đúng mặt sàn), kèm ghế; xem `ngoi()` trong `scenes/nha-hoang.js`. Không dìm nhân vật đứng xuống sàn.
