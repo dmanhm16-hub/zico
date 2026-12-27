@@ -3,14 +3,22 @@ import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js';
 import { film } from 'film';
+// Xoá phông: gom 22 điểm quanh mỗi pixel, điểm nào mờ đủ rộng mới lan tới. cam.userData.net = khoảng cách nét, .mo = độ mở ống kính
+class Mo extends ShaderPass{ constructor(cam){ super({ uniforms:{tDiffuse:{value:null},dz:{value:null},net:{value:5},mo:{value:1},n:{value:.12},f:{value:200},px:{value:new THREE.Vector2(1/W,1/H)},R:{value:W/720*13}},
+  vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  fragmentShader:`uniform sampler2D tDiffuse,dz;uniform float net,mo,n,f,R;uniform vec2 px;varying vec2 v;
+  float Z(vec2 u){float d=texture2D(dz,u).r;return n*f/(f-d*(f-n));} float C(float z){float c=abs(1./net-1./z)*net;return z>95.?0.:clamp((c-.10)*1.25,0.,1.)*mo*(z<net?1.25:1.);}
+  void main(){float z=Z(v),c0=C(z);vec3 s=texture2D(tDiffuse,v).rgb;float w=1.;for(int i=0;i<22;i++){float r=sqrt((float(i)+.5)/22.),a=float(i)*2.39996;vec2 u=v+vec2(cos(a),sin(a))*r*R*px;float zi=Z(u),ci=C(zi);if(zi>z*1.02)ci=min(ci,c0);float k=smoothstep(r-.12,r+.04,ci);s+=min(texture2D(tDiffuse,u).rgb,vec3(3.))*k;w+=k;}gl_FragColor=vec4(s/w,1.);}` }); this.cam=cam; }
+  render(r,w,b,...a){ const u=this.uniforms,q=this.cam.userData; u.dz.value=b.depthTexture; u.net.value=q.net||6; u.mo.value=q.mo??1; super.render(r,w,b,...a); } }
 import cvi from '@fontsource/barlow-condensed/files/barlow-condensed-vietnamese-800-italic.woff2';
 import cla from '@fontsource/barlow-condensed/files/barlow-condensed-latin-800-italic.woff2';
 import cle from '@fontsource/barlow-condensed/files/barlow-condensed-latin-ext-800-italic.woff2';
 import tvi from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-800-normal.woff2';
 import tla from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-800-normal.woff2';
 const FPS=30; let W,H,R,out,ctx,cur=-1,S;
-const shots=[]; { let a=0; for(const s of film.shots){ shots.push({...s,t0:a}); if(s.cap&&s.at){ if(s.at.length!==s.cap.length)throw new Error('lệch số dòng phụ đề: '+s.cap[0]); (film.captions??=[]).push(...s.cap.map((c,i)=>[a+s.at[i][0],a+s.at[i][1],c])); } else if(s.cap){ film.captions??=[]; const L=s.cap.map(c=>c.length+5),S=L.reduce((x,y)=>x+y),D=s.dur-(s.hold||0)-.08; let q=a+.04; s.cap.forEach((c,i)=>{ const d=D*L[i]/S; film.captions.push([q,q+d-.04,c]); q+=d; }); } if(s.card)(film.cards??=[]).push({at:a+.25,dur:s.dur-.3,...s.card}); a+=s.dur; } film.dur=a; }
+const shots=[]; { let a=0; for(const s of film.shots){ shots.push({...s,t0:a}); if(s.cap&&s.at){ if(s.at.length!==s.cap.length)throw new Error('lệch số dòng phụ đề: '+s.cap[0]); (film.captions??=[]).push(...s.cap.map((c,i)=>[a+s.at[i][0],a+s.at[i][1],c])); } else if(s.cap){ film.captions??=[]; const L=s.cap.map(c=>c.length+5),S=L.reduce((x,y)=>x+y),D=s.dur-(s.hold||0)-.08; let q=a+.04; s.cap.forEach((c,i)=>{ const d=D*L[i]/S; film.captions.push([q,q+d-.04,c]); q+=d; }); } if(s.card)(film.cards??=[]).push({at:a+.25+(s.card.tre||0),dur:s.dur-.3-(s.card.tre||0),...s.card}); a+=s.dur; } film.dur=a; }
 // Phụ đề: hiện trong 3 khung, phóng 1.08 -> 1, tâm ở 66% chiều cao
 function text(s,y,size,font,fill,a,k=1){ ctx.save(); ctx.globalAlpha=a; ctx.translate(W/2,y); ctx.scale(k,k); ctx.font=`800 ${size}px ${font}`; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.lineJoin='round'; ctx.shadowColor='rgba(0,0,0,.85)'; ctx.shadowBlur=5*W/720; ctx.shadowOffsetY=3*W/720; ctx.strokeStyle='#000'; ctx.lineWidth=size*.2; ctx.strokeText(s,0,0); ctx.shadowColor='transparent'; ctx.fillStyle=fill; ctx.fillText(s,0,0); ctx.restore(); }
 function overlay(t){ const u=W/720;
@@ -23,7 +31,7 @@ window.init=async(w,h)=>{ W=w;H=h; const f=(n,u,style)=>new FontFace(n,`url(${u}
   R=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true}); R.setSize(W,H,false); R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFShadowMap; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.15;
   out=document.createElement('canvas'); out.width=W; out.height=H; ctx=out.getContext('2d'); return {dur:film.dur,fps:FPS,cuts:shots.map(s=>s.t0)}; };
 window.frame=(i)=>{ const t=i/FPS; let k=shots.findIndex(s=>t<s.t0+s.dur-1e-6); if(k<0)k=shots.length-1; const sh=shots[k];
-  if(k!==cur){ cur=k; if(S){ S.scene.traverse(o=>{ o.geometry?.dispose(); if(o.isReflector)o.dispose(); else if(o.material)[].concat(o.material).forEach(m=>m.dispose()); if(o.isLight)o.dispose?.(); }); S.c.passes.forEach(p=>p.dispose?.()); S.c.dispose(); } const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(sh.fov||38,W/H,.12,200); cam.layers.enable(1); S={scene,cam,up:sh.build(scene,cam)}; const rt=new THREE.WebGLRenderTarget(W,H,{samples:4,type:THREE.HalfFloatType}); S.c=new EffectComposer(R,rt); S.c.addPass(new RenderPass(scene,cam)); S.c.addPass(new UnrealBloomPass(new THREE.Vector2(W/2,H/2),sh.bloom??.32,.5,1.0)); S.c.addPass(new OutputPass()); }
+  if(k!==cur){ cur=k; if(S){ S.scene.traverse(o=>{ o.geometry?.dispose(); if(o.isReflector)o.dispose(); else if(o.material)[].concat(o.material).forEach(m=>m.dispose()); if(o.isLight)o.dispose?.(); }); S.c.passes.forEach(p=>p.dispose?.()); S.c.dispose(); } const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(sh.fov||38,W/H,.12,200); cam.layers.enable(1); S={scene,cam,up:sh.build(scene,cam)}; const rt=new THREE.WebGLRenderTarget(W,H,{samples:4,type:THREE.HalfFloatType}); if(sh.net) rt.depthTexture=new THREE.DepthTexture(W,H); S.c=new EffectComposer(R,rt); S.c.addPass(new RenderPass(scene,cam)); if(sh.net) S.c.addPass(new Mo(cam)); S.c.addPass(new UnrealBloomPass(new THREE.Vector2(W/2,H/2),sh.bloom??.32,.5,1.0)); S.c.addPass(new OutputPass()); }
   const lt=t-sh.t0; S.up(lt,lt/sh.dur); S.scene.traverse(o=>{ if(o.userData.tick)o.userData.tick(t); }); S.c.render();
-  ctx.drawImage(R.domElement,0,0); const g=ctx.createRadialGradient(W/2,H*.5,H*.3,W/2,H*.5,H*.66); g.addColorStop(0,'rgba(5,0,15,0)'); g.addColorStop(1,`rgba(5,0,15,${film.vignette??.5})`); ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  ctx.filter=sh.loc||'none'; ctx.drawImage(R.domElement,0,0); ctx.filter='none'; const g=ctx.createRadialGradient(W/2,H*.5,H*.3,W/2,H*.5,H*.66); g.addColorStop(0,'rgba(5,0,15,0)'); g.addColorStop(1,`rgba(5,0,15,${film.vignette??.5})`); ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
   overlay(t); return out.toDataURL('image/jpeg',.95).slice(23); };

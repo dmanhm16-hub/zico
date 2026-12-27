@@ -28,7 +28,7 @@ export function sky(m){
   g.add(new THREE.Mesh(new THREE.SphereGeometry(90,48,32),mat));
   if(m.stars){ const r=rng(4),p=[]; for(let i=0;i<260;i++){ const a=r()*6.283,y=.12+r()*.85,q=Math.sqrt(1-y*y); p.push(Math.cos(a)*q*85,y*85,Math.sin(a)*q*85); }
     const b=new THREE.BufferGeometry(); b.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
-    g.add(new THREE.Points(b,new THREE.PointsMaterial({color:'#dfe9ff',size:3.2,sizeAttenuation:false,fog:false}))); g.children.at(-1).layers.set(1); /* lớp 1: chỉ máy quay thấy, nước không phản chiếu thành mảng vụn */ }
+    g.add(new THREE.Points(b,new THREE.PointsMaterial({color:'#dfe9ff',size:3.2,sizeAttenuation:false,fog:false,depthWrite:false}))); g.children.at(-1).layers.set(1); /* lớp 1: chỉ máy quay thấy, nước không phản chiếu thành mảng vụn */ }
   g.userData.tick=t=>{ mat.uniforms.t.value=t; }; return g;
 }
 // Nước = gương phẳng (Reflector) + gợn sóng + sương

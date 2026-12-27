@@ -82,7 +82,7 @@ export function nhanVat(o={}){
     // cạp vành: vòng tre quấn chỉ; chóp nón: mũ lá nhỏ + ba vòng chỉ
     const chi=new THREE.MeshStandardMaterial({map:chiNon(),roughness:.8}),cap_=outlined(new THREE.TorusGeometry(R0-.002,.0165,12,120),chi,.009); cap_.rotation.x=Math.PI/2; ng.add(cap_);
     { const g=new THREE.LatheGeometry([[.078,-.056],[.052,-.034],[.026,-.010],[.012,.010],[0,.015]].map(p=>new THREE.Vector2(...p)),32); g.computeVertexNormals(); const m=outlined(g,std('#c99a55',{roughness:.7}),.009); m.position.y=H+.004; ng.add(m); for(const [r,y] of[[.072,-.049],[.079,-.055]]){ const t=M(new THREE.TorusGeometry(r,.0046,6,36),std('#8a5a2a')); t.rotation.x=Math.PI/2; t.position.y=H+.004+y; ng.add(t); } }
-    ng.position.set(0,low?.15:.188,-.025); ng.rotation.x=low?.02:-.185; head.add(ng);
+    ng.position.set(0,low?.15:.188,-.025); ng.rotation.x=low?.02:-.185; head.add(ng); head.userData.non=ng;
     if(!low){ const b=dan(new THREE.PlaneGeometry(.90,.20,48,10),new THREE.MeshBasicMaterial({map:bongNon(),transparent:true,depthWrite:false}),.054); dat(b,0,.205); face.add(b); }   // bóng nón đổ lên tóc và trán
     // quai lụa: ôm má từ hai bên vành xuống cằm, thắt nút dưới cằm
     const n=60,w=.030,P=[],I=[],mq=c.quai||'#c98aa0',qm=std(mq,{side:THREE.DoubleSide,roughness:.55}); qm.emissive=new THREE.Color(mq); qm.emissiveIntensity=.12;
@@ -137,7 +137,7 @@ export function nhanVat(o={}){
   const POSE={ idle:[idL,idR], lamp:[idL,[.52*W,1.17,.40,1,-.7,-.1]], soi:[idL,[.50,1.12,.60,1,-.5,0]], hip:[[-.345*W,.86,.13,-1,.2,-.3],[.345*W,.86,.13,1,.2,-.3]], up:[[-.68,1.78,.2,-1,-.6,0],[.68,1.78,.2,1,-.6,0]], panic:[[-.70,1.66,.16,-.5,-1,0],[.70,1.66,.16,.5,-1,0]], hoang:[[-.70,1.66,.16,-.5,-1,0],[.66,1.32,.34,.6,-1,0]],
     wave:[idL,[.74,1.72,.14,.6,-1,0]], think:[[-.02,1.02,.36,-1,-.3,.2],[.13,1.36,.43,1,-.8,0]], carry:[[-.6,1.0,.2,-1,0,0],[.44,2.02,.14,1,-.3,0]], run:[[-.42,1.15,.3,-1,-.6,-.4],[.42,1.15,.3,1,-.6,-.4]], reach:[[-.2,1.50,.72,-1,-.6,0],[.22,1.28,.74,1,-.6,0]], pull:[[-.05,1.10,.46,-1,-.35,0],[.07,1.02,.36,1,-.35,0]], bam:[[-.56,.80,.18,-1,.4,-.2],[.56,.80,.18,1,.4,-.2]], goi:[[-.17,1.42,.46,-1,-.5,0],[.68,1.70,.16,.6,-1,0]], ngam:[[-.09,1.24,.36,-1,-.6,0],[.09,1.24,.36,1,-.6,0]] };
   const m4=new THREE.Matrix4(), smooth=k=>{ k=Math.min(1,Math.max(0,k)); return k*k*(3-2*k); };
-  root.userData={ hold, head, face, body, bob, kieu:c, an:{tay:[aL,aR,hL,hR],chan:[lL,lR,fL,fR]},
+  root.userData={ non:head.userData.non, hold, head, face, body, bob, kieu:c, an:{tay:[aL,aR,hL,hR],chan:[lL,lR,fL,fR]},
     /** t: giây TỪ ĐẦU CẢNH. s: {pose, from+k (chuyển tư thế), mood, mouth, level(0..1 độ mở miệng), look:[x,y], sweat, blush, walk|run = vận tốc theo đơn vị nhân vật/giây, shake, tilt, lean, crouch, frozen, seed, hands:[V|null,V|null] toạ độ THẾ GIỚI để nắm vật} */
     pose(t,s={}){ s={pose:'idle',mood:'calm',mouth:'flat',look:[0,0],sweat:false,blush:c.blush,walk:0,run:0,shake:0,tilt:0,tear:false,lean:0,crouch:0,frozen:false,seed:0,eye:1,blinkAt:.35,...s};
       const v=s.run||s.walk, f=s.run?2.4:2.1, dut=s.run?.42:.58, ph=t*f+s.seed*.37, cyc=x=>x-Math.floor(x), shock=s.mood==='shock', sk=s.shake?Math.sin(t*6.4*6.2832):0, keo=s.pose==='pull', nhip=Math.sin(t*3.6+(s.seed||0)*.15), tho=s.frozen?0:Math.sin(t*2.1+s.seed*1.7);

@@ -61,3 +61,11 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Chỉ đổi âm thanh thì không render lại hình: `ffmpeg -i phim.mp4 -i out/am-thanh.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k ...`.
 - Đo LUFS ở dạng 2 kênh (giọng mono trải ra 2 loa to thêm 3 dB). Mốc: cả bản -14, nền tự lùi 4–5 dB khi có lời, giọng hơn nền ≥ 10 dB trong dải 300–3400 Hz.
 - Hồi hộp dồn trống tới cú lật, cắt nhạc khoảng nửa giây ngay trước "Khoan đã", sau đó chuyển sang hợp âm trưởng.
+
+## Kịch bản và góc máy
+- Viết `docs/kich-ban-<phim>.md` trước (mẫu: `docs/kich-ban-con-do.md`): mỗi cảnh có lời đọc, hình ảnh, góc máy. Soát lỗ hổng truyện: ai làm gì, vì sao giấu, kết quả có được cho xem không, một đồ vật nhỏ nối đầu với cuối.
+- Dùng `may()` (điểm đầu → điểm cuối, có `fov`, `nghieng`, `tay`, `net`, `mo`) và `vong()` (đi vòng quanh tâm) trong `scenes/con-do.js`. Hai cảnh liền nhau phải khác cỡ hoặc khác hướng; góc máy có lý do: thấp và nghiêng khi sợ, thẳng và êm sau cú lật, lặp góc để gợi nhớ.
+- Xoá phông bật bằng `net:1` ở cảnh. Vật không ghi độ sâu (trời, sao) phải `depthWrite:false`, nếu không sao nhoè thành bông hoa. Toàn cảnh xa thì giảm `mo` về .3–.4.
+- Trăng, mặt trời bọc bằng `khongBong()` để nước không phản chiếu thành mảng lem.
+- Máy đi vòng làm nhân vật che mặt nhau: giữ góc trong khoảng ±0,1 rad khi có ba người đứng hàng ngang. Phụ đề ở 66% chiều cao, đừng để mặt rơi vào đó.
+- Chèn cảnh thì phải đánh số lại `cat.json` và mọi chỉ số trong `nen.json`, rồi render lại cả phim.
