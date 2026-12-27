@@ -39,3 +39,12 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Sau khi sửa khớp, tư thế hay râu tóc: render `SCENE=soi-nhan-vat` (8 tư thế x 4 góc quay) để bắt lỗi hở vai, xuyên thân trước khi render phim. Lỗi kiểu này không thấy khi chỉ nhìn chính diện.
 - Râu, ria, tóc mai (`beard:true`) là khối 3D có lọn; đổi màu bằng `beardColor`, `beardDark`.
 - Giọng đọc: connector Speko, `voices_search` với language `vi`; xem giá và số dư trước, file trả về rất nhỏ tiếng nên phải tăng âm lượng.
+
+## Ghép giọng đọc (Speko)
+1. Giọng: gọi `voice_clones_list`; giọng nhân bản "Giọng kể chuyện" ghim `allowedProviders.tts=["cartesia"]`. Chỉ nhân bản khi chủ giọng đã đồng ý. Tạo giọng cần link công khai tới đoạn sạch 10–20 giây: để người dùng tự tải lên và chia sẻ, xong nhắc họ tắt.
+2. Đọc theo đoạn truyện 6–8 cảnh liền mạch (không đọc từng câu rời), số viết thành chữ. Lưu vào `studio/out/giong/<A..>.wav`.
+3. `audio_transcribe` với `word_timestamps` để lấy mốc và bắt chữ đọc sai; chữ nghi ngờ thì so thêm bộ chép lời thứ hai, sai thật thì đọc lại.
+4. Ghi mốc vào `scenes/<phim>.cat.json`, chạy `python3 giong.py <phim>` → `out/audio.wav` + `scenes/<phim>.giong.json` (tự nới cảnh thiếu chỗ), rồi render lại vì phụ đề nằm trong hình.
+- Dòng phụ đề đọc dưới ~0,35 giây thì gộp với dòng bên cạnh.
+- So độ giống giọng bằng mô hình nhận dạng người nói sau khi lọc nhạc; so cao độ trên file còn nhạc cho kết quả sai.
+- File giọng không đưa lên git (repo công khai).
