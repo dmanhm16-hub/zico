@@ -11,8 +11,12 @@ const curve=(pts,r,dz=.01)=>new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pt
 const M=(g,m)=>new THREE.Mesh(g,m);
 const dim=(c,k)=>new THREE.Color(c).multiplyScalar(k);
 
+/** ống tay: hai đoạn thẳng nối bằng cung tròn ở khuỷu */
+class Elbow extends THREE.Curve{ constructor(p,e,q){ super(); const k=(x)=>Math.min(.5,.13/Math.max(.001,x.distanceTo(e))); this.p=p.clone(); this.q=q.clone(); this.e=e; this.a=e.clone().lerp(p,k(p)); this.b=e.clone().lerp(q,k(q)); const l1=this.p.distanceTo(this.a),l3=this.b.distanceTo(this.q),l2=this.a.distanceTo(this.b)*1.12,L=l1+l2+l3; this.t1=l1/L; this.t2=(l1+l2)/L; }
+  getPoint(t,o=new THREE.Vector3()){ if(t<=this.t1) return o.copy(this.p).lerp(this.a,this.t1?t/this.t1:1); if(t>=this.t2) return o.copy(this.b).lerp(this.q,(t-this.t2)/Math.max(1e-6,1-this.t2)); const u=(t-this.t1)/(this.t2-this.t1); return o.set(0,0,0).addScaledVector(this.a,(1-u)*(1-u)).addScaledVector(this.e,2*u*(1-u)).addScaledVector(this.b,u*u); } }
 function limb(col,r){ const g=new THREE.Group(),a=M(new THREE.BufferGeometry(),std(col)),b=M(new THREE.BufferGeometry(),new THREE.MeshBasicMaterial({color:INKC,side:THREE.BackSide})),c1=M(new THREE.SphereGeometry(r-O,16,12),a.material),c2=M(new THREE.SphereGeometry(r,16,12),b.material); a.castShadow=true; g.add(a,b,c1,c2);
-  g.userData.set=(p,q,bend)=>{ const e=p.clone().add(q).multiplyScalar(.5).add(bend.clone().multiplyScalar(1.25)),c=new THREE.CatmullRomCurve3([p,p.clone().lerp(e,.42),p.clone().lerp(e,.82),q.clone().lerp(e,.82),q.clone().lerp(e,.42),q],false,'centripetal'); /* khuỷu bo tròn nhưng rõ góc */ a.geometry.dispose();b.geometry.dispose(); a.geometry=new THREE.TubeGeometry(c,18,r-O,14); b.geometry=new THREE.TubeGeometry(c,18,r,14); c1.position.copy(p); c2.position.copy(p); }; return g; }
+  g.userData.set=(p,q,bend)=>{ const e=p.clone().add(q).multiplyScalar(.5).add(bend.clone().multiplyScalar(1.25)),c=new Elbow(p,e,q);
+    a.geometry.dispose();b.geometry.dispose(); a.geometry=new THREE.TubeGeometry(c,30,r-O,14); b.geometry=new THREE.TubeGeometry(c,30,r,14); c1.position.copy(p); c2.position.copy(p); }; return g; }
 /** Mũ/tóc: vỏ bán cầu, mép dưới theo hàm edge(x) */
 function cap(col,edge,k=1.05){ const g=new THREE.SphereGeometry(1,56,28,0,Math.PI*2,0,Math.PI/2); const p=g.attributes.position; for(let i=0;i<p.count;i++){ const x=p.getX(i),y=p.getY(i),z=p.getZ(i),X=x*RX*k,e=edge(X)+(-.4-edge(X))*Math.min(1,Math.max(0,(-z-.12)/.5)); /* gáy: tóc hạ thấp dần ra sau */ const Y=e+(RY*k-e)*y, w=Math.sqrt(Math.max(0,1-(Y/(RY*k))**2)), h=Math.hypot(x,z)||1; p.setXYZ(i,x/h*w*RX*k*(y>.999?0:1),Y,z/h*w*RZ*k*1.04*(y>.999?0:1)); } g.computeVertexNormals(); const m=std(col,{roughness:.6}); m.side=THREE.DoubleSide; const a=M(g,m); a.castShadow=true; const G=new THREE.Group(); G.add(a,M(g,hullMat(.016))); return G; }
 
@@ -64,15 +68,31 @@ export function nhanVat(o={}){
   let lastA=-1; const setTalk=(a,shock)=>{ const key=a+(shock?9:0); if(Math.abs(key-lastA)<.02)return; lastA=key; const w=shock?.062+.028*a:.105-.028*a,top=shock?.055*a+.02:.034,bot=-(shock?.05+.12*a:.022+.115*a); // trên gần như cố định, hàm dưới hạ xuống
     const sh=(k)=>shock?(()=>{ const g=ellipse(w+k,(top-bot)/2+k); g.translate(0,(top+bot)/2,0); return g; })():shape(s=>{ s.moveTo(-w-k,top*(shock?0:.6)); s.bezierCurveTo(-w-k,top+k*1.2,w+k,top+k*1.2,w+k,top*(shock?0:.6)); s.bezierCurveTo(w+k,bot*1.28-k*1.3,-w-k,bot*1.28-k*1.3,-w-k,top*(shock?0:.6)); });
     const T=[sh(.013),sh(0),shape(s=>{ if(shock){ s.moveTo(0,0); s.lineTo(.0001,0); s.lineTo(0,.0001); return; } s.moveTo(-w*.86,top*.72); s.lineTo(w*.86,top*.72); s.quadraticCurveTo(w*.7,-.002,0,-.004); s.quadraticCurveTo(-w*.7,-.002,-w*.86,top*.72); }),ellipse(w*.55,Math.max(.006,-bot*.26))]; T[3].translate(0,bot*.62,0); tk.forEach((m,i)=>{ m.geometry.dispose(); m.geometry=T[i]; }); }; setTalk(0,false);
-  if(c.beard){ const w=flat('#f4e9dc',.14),tri=k=>shape(s=>{ s.moveTo(-.185-k,.012+k); s.quadraticCurveTo(0,-.045+k,.185+k,.012+k); s.lineTo(.03+k,-.42-k); s.quadraticCurveTo(0,-.46-k*1.6,-.03-k,-.42-k); }); const a=M(tri(.018),ink()),b=M(tri(0),w); a.position.set(0,-.275,.345); b.position.set(0,-.275,.35); face.add(a,b);
-    for(const s of[-1,1]){ face.add(M(curve([[.0,-.135],[.08*s,-.14],[.15*s,-.17],[.2*s,-.22]],.026,.02),w)); const e=outlined(new THREE.BoxGeometry(.075,.27,.12),std('#f0e6da'),.014); e.position.set(.478*s,.0,.02); e.rotation.z=-.06*s; head.add(e); } }
+  if(c.beard){ // râu tóc bạc: khối 3D có lọn, gốc ôm cằm, ngọn thuôn và so le
+    const LI=new THREE.Color(c.beardColor||'#fbf6ee'),DK=new THREE.Color(c.beardDark||'#a99c92'),hm=()=>new THREE.MeshStandardMaterial({vertexColors:true,roughness:.95,side:THREE.DoubleSide,emissive:'#f0e6da',emissiveIntensity:.07});
+    const soft=(a,b,x)=>{ x=Math.min(1,Math.max(0,(x-a)/(b-a))); return x*x*(3-2*x); };
+    // khối râu: u quanh thân lọn, v từ gốc (0) tới ngọn (1)
+    const loft=(nu,nv,fn)=>{ const P=[],C=[],I=[]; for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++){ const [x,y,z,k]=fn(i/nu*6.2832,j/nv); P.push(x,y,z); const q=DK.clone().lerp(LI,Math.min(1,Math.max(0,k))); C.push(q.r,q.g,q.b); } const n=nu+1; for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){ const a=j*n+i; I.push(a,a+1,a+n,a+1,a+n+1,a+n); } const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(P,3)); g.setAttribute('color',new THREE.Float32BufferAttribute(C,3)); g.setIndex(I); g.computeVertexNormals(); return g; };
+    const cam=loft(180,36,(u,v)=>{ const lock=Math.cos(u*13+Math.sin(v*4)*.9),fine=Math.cos(u*47+v*7),gr=soft(.05,.4,v);
+      const W=(.2*(1+.12*Math.sin(3.1416*v))*Math.pow(1-v*.985,.68)+.004)*(1+.055*lock*gr), D=(.012+.092*Math.pow(Math.sin(3.1416*Math.min(1,v*.62+.05)),.9)*Math.pow(1-v*.97,.4))*(1+.12*lock*gr);
+      const x=Math.cos(u)*W+.02*Math.sin(v*2.6)*v, top=-.292+.1*Math.min(1,(x/.2)**2), bot=-.80+.075*(.5-.5*lock)+.05*Math.abs(Math.cos(u)), y=top+(bot-top)*v;
+      const zf=fz(Math.max(-.44,Math.min(.44,x)),Math.max(-.5,y)), zh=.285+.05*v*v, cz=zf+(zh-zf)*soft(.0,.42,v);
+      return [x,y,cz+Math.sin(u)*D,.62+.30*lock*(.35+.65*gr)+.16*fine]; });
+    face.add(outlined(cam,hm(),.013));
+    // lọn thuôn dần (ria, tóc mai)
+    const lon=(pts,r0,flatZ=1,seed=0)=>{ const cu=new THREE.CatmullRomCurve3(pts.map(p=>V(...p))),nv=26,F=cu.computeFrenetFrames(nv,false),c0=[...Array(nv+1)].map((_,i)=>cu.getPointAt(i/nv)); return loft(40,nv,(u,v)=>{ const k=Math.round(v*nv),lock=Math.cos(u*5+seed+v*2),R=r0*(.62+.55*Math.sin(3.1416*Math.min(1,v*.75+.12)))*Math.pow(1-v*.97,.55)*(1+.1*lock),a=F.normals[k],b=F.binormals[k],p=c0[k]; return [p.x+(a.x*Math.cos(u)+b.x*Math.sin(u))*R,p.y+(a.y*Math.cos(u)+b.y*Math.sin(u))*R,p.z+(a.z*Math.cos(u)+b.z*Math.sin(u))*R*flatZ,.68+.28*lock+.12*Math.cos(u*17)]; }); };
+    const on=(x,y,d)=>[x,y,fz(x,y)+d];
+    for(const s of[-1,1]){ // ria: 3 lọn mỗi bên, rẽ giữa, rủ xuống nhập vào râu cằm
+      [[.034,0,.26,0],[.027,.014,.215,1.7],[.022,-.016,.29,3.1]].forEach(([r0,dy,xe,sd])=>face.add(outlined(lon([on(.004*s,-.148+dy*.5,.018),on(.075*s,-.142+dy,.03),on(.15*s,-.172+dy,.03),on(xe*.86*s,-.235+dy*1.6,.022),on(xe*.9*s,-.30+dy*2,.012)],r0,.8,sd),hm(),.009)));
+      // tóc mai: 4 lọn rủ từ chân tóc
+      [[0,.05,-.2,.046],[-.05,.02,-.24,.042],[.05,.0,-.14,.036],[-.1,.04,-.17,.038]].forEach(([dz,y0,y1,r0],i)=>head.add(outlined(lon([[.462*s,y0+.05,.05+dz],[.492*s,(y0+y1)/2+.03,.055+dz],[.455*s,y1+.02,.07+dz],[.425*s,y1-.03,.085+dz]],r0,1,i*1.3),hm(),.010))); } }
   const drop=M(shape(s=>{ s.moveTo(0,.075);s.bezierCurveTo(.055,-.01,.042,-.06,0,-.06);s.bezierCurveTo(-.042,-.06,-.055,-.01,0,.075); }),flat('#a9d0f5',.45)),dropI=M(shape(s=>{ s.moveTo(0,.093);s.bezierCurveTo(.07,-.01,.055,-.074,0,-.074);s.bezierCurveTo(-.055,-.074,-.07,-.01,0,.093); }),ink()),dr=new THREE.Group(); dropI.position.z=-.003; dr.add(dropI,drop); dr.position.set(-.2,.14,fz(-.2,.14)+.05); face.add(dr);
   // TAY CHÂN
   const aL=limb(c.shirt,TILE.arm/2),aR=limb(c.shirt,TILE.arm/2),lL=limb(c.pants,TILE.leg/2),lR=limb(c.pants,TILE.leg/2); bob.add(aL,aR); root.add(lL,lR); const hand=()=>outlined(new THREE.SphereGeometry(TILE.hand/2-O*.85,22,16),std(c.skin),O*.85),hL=hand(),hR=hand(); bob.add(hL,hR); const hold=new THREE.Group(); hold.position.set(0,.13,.06); hR.add(hold);
   const foot=()=>{ const g=new THREE.SphereGeometry(1,22,14); g.scale(.088,.036,.13); g.computeVertexNormals(); return outlined(g,std(c.shoe||'#5a2b22'),.014); },fL=foot(),fR=foot(); root.add(fL,fR);
-  const S={x:.262*Math.sqrt(bw),y:1.33};
+  const S={x:.236*bw,y:1.33,z:.135} /* tâm khớp vai nằm sát mặt áo: nhìn nghiêng không hở */;
   // tư thế: [tay trái, tay phải] = [x,y,z, khuỷu x, khuỷu y]
-  const POSE={ idle:[[-.41*bw,.8,.27,-.19,0],[.41*bw,.8,.27,.19,0]], lamp:[[-.41*bw,.8,.27,-.19,0],[.27*bw,1.03,.4,.27,-.02]], hip:[[-.36*bw,.95,.24,-.24,-.03],[.36*bw,.95,.24,.24,-.03]], up:[[-.5,1.95,.27,-.12,-.1],[.5,1.95,.27,.12,-.1]], panic:[[-.72,1.62,.27,-.1,-.17],[.72,1.62,.27,.1,-.17]], wave:[[-.41*bw,.8,.27,-.19,0],[.62,1.8,.27,.1,-.14]], think:[[-.36*bw,.95,.24,-.24,-.03],[.1,1.53,.42,.2,-.16]], carry:[[-.6,1.0,.2,-.1,.13],[.44,2.02,.14,.1,-.05]], run:[[-.66,1.5,.27,-.06,-.12],[.66,1.5,.27,.06,-.12]], reach:[[-.16,1.46,.98,-.02,-.05],[.2,1.16,.96,.02,-.05]], pull:[[-.08,1.12,.5,-.24,-.05],[.1,1.02,.54,.24,-.05]] };
+  const POSE={ idle:[[-.41*bw,.8,.27,-.19,0],[.41*bw,.8,.27,.19,0]], lamp:[[-.41*bw,.8,.27,-.19,0],[.27*bw,1.03,.4,.27,-.02]], hip:[[-.36*bw,.95,.24,-.24,-.03],[.36*bw,.95,.24,.24,-.03]], up:[[-.5,1.95,.27,-.12,-.1],[.5,1.95,.27,.12,-.1]], panic:[[-.72,1.62,.27,-.1,-.17],[.72,1.62,.27,.1,-.17]], wave:[[-.41*bw,.8,.27,-.19,0],[.62,1.8,.27,.1,-.14]], think:[[-.36*bw,.95,.24,-.24,-.03],[.1,1.53,.42,.15,-.25]], carry:[[-.6,1.0,.2,-.1,.13],[.44,2.02,.14,.1,-.05]], run:[[-.66,1.5,.27,-.06,-.12],[.66,1.5,.27,.06,-.12]], reach:[[-.16,1.46,.98,-.02,-.05],[.2,1.16,.96,.02,-.05]], pull:[[-.08,1.12,.5,-.24,-.05],[.1,1.02,.54,.24,-.05]] };
   root.userData={ hold, head, face, kieu:c,
     /** t: giây TỪ ĐẦU CẢNH. s: {pose, mood, mouth, level(0..1 độ mở miệng), look:[x,y], sweat, blush, walk|run, shake, tilt, frozen, seed} */
     pose(t,s={}){ s={pose:'idle',mood:'calm',mouth:'flat',look:[0,0],sweat:false,blush:c.blush,walk:0,run:0,shake:0,tilt:0,frozen:false,seed:0,eye:1,blinkAt:.35,...s};
@@ -86,7 +106,7 @@ export function nhanVat(o={}){
       if(s.pose==='reach'){ const q=Math.sin(t*5)*.06; l.y+=q; r.y-=q; }
       if(s.pose==='panic'){ const q=Math.sin(t*2.4*6.2832+s.seed)*.09; l.y+=q; r.y-=q; }
       if(s.pose==='wave') r.x+=Math.sin(t*2.2*6.2832)*.09; if(s.pose==='pull'){ const q=Math.sin(t*3.6+s.seed*.15); l.z+=q*.08; r.z+=q*.08; bob.rotation.x=-.06+q*.06; } else bob.rotation.x=0;
-      hL.position.copy(l);hR.position.copy(r); aL.userData.set(V(-S.x,S.y,.27),l,eL); aR.userData.set(V(S.x,S.y,.27),r,eR);
+      hL.position.copy(l);hR.position.copy(r); aL.userData.set(V(-S.x,S.y,S.z),l,eL); aR.userData.set(V(S.x,S.y,S.z),r,eR);
       [[lL,fL,-1,ph],[lR,fR,1,ph+Math.PI]].forEach(([L,F,q,p])=>{ const a=mv?Math.sin(p):0,up=mv?Math.max(0,Math.cos(p))*(s.run?.2:.13):0,x=.142*q*Math.sqrt(bw)+a*.09*(mv?1:0),fy=.04+up; F.position.set(x+.01*q,fy,a*.2+.05); L.userData.set(V(.142*q*Math.sqrt(bw),y0+.12+bob.position.y,0),V(x,fy+.05,a*.2),V(mv?.03*q:0,0,.03+up*.4)); });
       // chớp mắt: đóng/mở tức thì, giữ 5 khung (1/6 s), lần đầu ~0.35 s sau khi vào cảnh, sau đó ~4 s/lần; đứng sốc thì không chớp, vừa chạy vừa sốc thì có
       const bt=t-s.blinkAt, blink=(!shock||!!s.run)&&bt>=0&&(bt%4)<1/6, sq=s.mood==='squint', hap=s.mood==='joy';

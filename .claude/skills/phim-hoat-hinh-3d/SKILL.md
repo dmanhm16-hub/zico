@@ -36,3 +36,6 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Xem mẫu: `SCENE=bang-nhan-vat npm run build` rồi render.
 - Thêm cho phim: `hair:'pigtail'`, `hatUp:true` (nón đội cao, thấy mắt), `blinkAt` (lệch nhịp chớp mắt cho đám đông), pose `reach`. Mẫu dùng trong cảnh đầy đủ: `scenes/con-do.js` (hệ số `U=.84` đổi sang đơn vị cảnh).
 - Nhân vật dựng để nhìn chính diện: quay quá khoảng 45° thì giảm `h.userData.head.position.z`, nếu không đầu sẽ rời khỏi thân.
+- Sau khi sửa khớp, tư thế hay râu tóc: render `SCENE=soi-nhan-vat` (8 tư thế x 4 góc quay) để bắt lỗi hở vai, xuyên thân trước khi render phim. Lỗi kiểu này không thấy khi chỉ nhìn chính diện.
+- Râu, ria, tóc mai (`beard:true`) là khối 3D có lọn; đổi màu bằng `beardColor`, `beardDark`.
+- Giọng đọc: connector Speko, `voices_search` với language `vi`; xem giá và số dư trước, file trả về rất nhỏ tiếng nên phải tăng âm lượng.
