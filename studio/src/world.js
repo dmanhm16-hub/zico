@@ -46,13 +46,13 @@ let BUN;
 export const mudY=(x,z)=>(fbm(x*.55+3,z*.55+9)-.5)*1.1+Math.max(0,.13-Math.abs(x)*.1);
 export function mud(yfn=mudY){
   const g=new THREE.PlaneGeometry(44,60,260,340); g.rotateX(-Math.PI/2); const p=g.attributes.position;
-  for(let i=0;i<p.count;i++){ const x=p.getX(i),z=p.getZ(i); p.setY(i,yfn(x,z)+(fbm(x*5,z*5,3)-.44)*.09); }
+  for(let i=0;i<p.count;i++){ const x=p.getX(i),z=p.getZ(i); p.setY(i,yfn(x,z)+(yfn===mudY?(fbm(x*5,z*5,3)-.44)*.09:-fbm(x*5,z*5,3)*.02)); } // gợn nhỏ chỉ được trũng xuống, không cao hơn chỗ đặt chân
   g.computeVertexNormals();
   const N=512,d=BUN||new Uint8Array(N*N*4),H=(i,j)=>{ let a=.5,v=0,p=8; const x=((i%N)+N)%N/N,y=((j%N)+N)%N/N; for(let o=0;o<5;o++){ const X=x*p,Y=y*p,I=Math.floor(X),J=Math.floor(Y); let u=X-I,w=Y-J; u=u*u*(3-2*u); w=w*w*(3-2*w); const q=(m,n)=>h2(m%p+o*57,n%p+o*31); v+=a*((q(I,J)*(1-u)+q(I+1,J)*u)*(1-w)+(q(I,J+1)*(1-u)+q(I+1,J+1)*u)*w); a*=.5; p*=2; } return v; };
   if(!BUN)for(let j=0;j<N;j++)for(let i=0;i<N;i++){ const e=H(i,j),n=new THREE.Vector3((e-H(i+1,j))*13,(e-H(i,j+1))*13,1).normalize(),k=(j*N+i)*4; d[k]=n.x*127+128;d[k+1]=n.y*127+128;d[k+2]=n.z*127+128;d[k+3]=255; }
   BUN=d; const nt=new THREE.DataTexture(d,N,N); nt.anisotropy=8; nt.wrapS=nt.wrapT=THREE.RepeatWrapping; nt.repeat.set(11,15); nt.magFilter=THREE.LinearFilter; nt.minFilter=THREE.LinearMipmapLinearFilter; nt.generateMipmaps=true; nt.needsUpdate=true;
   const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:'#4a2c1c',roughness:.46,metalness:.02,normalMap:nt,normalScale:new THREE.Vector2(1,1)}));
-  m.receiveShadow=true; return m;
+  m.receiveShadow=true; m.userData.dat=true; return m;
 }
 const box=(w,h,d,c,r=.8)=>{ const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshStandardMaterial({color:c,roughness:r})); m.castShadow=m.receiveShadow=true; return m; };
 export function hut(seed=1,roof='#8a6a35'){
@@ -124,7 +124,7 @@ export function sun(x=0,y=4,z=-60,r=5,c='#ffdf9e'){ const m=new THREE.Mesh(new T
 
 // ---- Sông nước ----
 /** Bờ đất: dir=+1 đất nằm phía z>z0, dir=-1 đất nằm phía z<z0 */
-export const bankY=(z0,dir)=>(x,z)=>Math.max(-1.2,Math.min(.4,(z-z0)*dir*.32+Math.sin(x*.7)*.12))+(fbm(x*.8+3,z*.8+9)-.47)*.3;
+export const bankY=(z0,dir)=>(x,z)=>Math.max(-1.2,Math.min(.4,(z-z0)*dir*.32+Math.sin(x*.7)*.12))+(fbm(x*.8+3,z*.8+9)-.47)*.08; // gợn nhẹ: gò cao quá thì chân nhân vật bị che khi máy đặt thấp
 const wood=(c='#8a5830')=>new THREE.MeshStandardMaterial({color:c,roughness:.6,side:THREE.DoubleSide});
 let VG; const vanGo=()=>{ if(VG)return VG; const cv=document.createElement('canvas'); cv.width=512; cv.height=128; const x=cv.getContext('2d'),r=rng(12); x.fillStyle='#fff'; x.fillRect(0,0,512,128); for(let i=0;i<420;i++){ const y=r()*128,X=r()*512,l=60+r()*260; x.strokeStyle=`rgba(${60+r()*50|0},${34+r()*30|0},${18+r()*18|0},${.05+r()*.13})`; x.lineWidth=.6+r()*1.6; const a1=(r()-.5)*7,a2=(r()-.5)*7,a3=(r()-.5)*3; for(const o of[0,-512]){ x.beginPath(); x.moveTo(X+o,y); x.bezierCurveTo(X+o+l*.3,y+a1,X+o+l*.7,y+a2,X+o+l,y+a3); x.stroke(); } } for(let i=0;i<7;i++){ const X=r()*512,y=r()*128; for(let k=5;k>0;k--){ x.strokeStyle=`rgba(70,38,18,${.12})`; x.beginPath(); x.ellipse(X,y,k*3.4,k*1.6,0,0,6.3); x.stroke(); } } VG=new THREE.CanvasTexture(cv); VG.wrapS=VG.wrapT=THREE.RepeatWrapping; VG.colorSpace=THREE.SRGBColorSpace; return VG; };
 export function boat(withLamp=true){

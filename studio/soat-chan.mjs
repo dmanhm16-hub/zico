@@ -1,0 +1,5 @@
+// node soat-chan.mjs <phim> : liệt kê nhân vật bị lún chân (>4 cm phim), hở đất, hoặc bàn chân bị gò đất che
+import { createRequire } from 'module'; import { execFileSync } from 'child_process'; import fs from 'fs'; const { chromium }=createRequire(import.meta.url)('playwright');
+const P=process.argv[2],D=`dist/chan-${P}-${process.pid}.js`; execFileSync('npx',['esbuild','src/soat-chan.js','--bundle',`--alias:film=./scenes/${P}.js`,'--format=iife',`--outfile=${D}`,'--loader:.woff2=dataurl','--log-level=error'],{stdio:'inherit'});
+const b=await chromium.launch(),p=await b.newPage(); p.on('pageerror',x=>console.error(x.message)); await p.setContent('<html></html>'); await p.addScriptTag({path:D}); fs.unlinkSync(D); const R=await p.evaluate(()=>soat(720,1280,[.05,.35,.65,.95])); await b.close();
+const X=R.filter(r=>r[2]>.04||r[3]>.05||r[4]>0); console.log(P,'nhan vat do',R.length,'loi',X.length); for(const [c,j,l,h,e,n,v] of X) console.log(`canh ${c} nv ${j}: ${l>.04?'LUN '+l+' '+v:''}${h>.05?' HO '+h:''}${e?` CHE ${e}/${n}`:''}`);
