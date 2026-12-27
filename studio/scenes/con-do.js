@@ -14,7 +14,7 @@ const FOLK=[{hat:'non',shirt:'#2f7480',pants:'#231a28',quai:'#b58496'},{shirt:'#
 const U=.84; // đổi đơn vị nhân vật (đầu rộng 1) sang đơn vị cảnh
 /** dựng sông; bank=[z0,dir]. Sương luôn nằm SAU nhân vật để không làm mờ chân. */
 function river(sc,m,o={}){ sc.fog=new THREE.FogExp2(m.fog,o.fogD||m.fogD); sc.background=new THREE.Color(m.fog); sc.add(sky(m),water({...m,fogD:o.fogD||m.fogD}),lights(m)); let y=()=>0; const mz=o.mz||(o.bank?(o.bank[0]>0?[-18,-6]:[-26,-15]):[-17,-4]);
-  if(o.bank){ y=bankY(...o.bank); sc.add(mud(y)); const [z0,d]=o.bank,za=Math.min(z0-1,z0+d*3),zb=Math.max(z0+1,z0+d*3); sc.add(reeds(260,[-9,o.lau??-1.9,za,zb],y),reeds(260,[1.9,9,za,zb],y,9),co(620,[-4.5,4.5,Math.min(z0,z0+d*9),Math.max(z0,z0+d*9)],y));
+  if(o.bank){ y=bankY(...o.bank); sc.add(mud(y)); const [z0,d]=o.bank,za=Math.min(z0-1,z0+d*3),zb=Math.max(z0+1,z0+d*3); if(o.lau!==false)sc.add(reeds(260,[-9,o.lau??-1.9,za,zb],y),reeds(260,[1.9,9,za,zb],y,9)); sc.add(co(620,[-4.5,4.5,Math.min(z0,z0+d*9),Math.max(z0,z0+d*9)],y));
     if(o.palms!==false)[[-3.4,3],[3.6,4.5],[-5.6,7],[6,8],[2.6,10]].forEach(([x,q],i)=>{ const p=palm(i+2,3.8+i*.4); p.position.set(x,.2,z0+d*q); sc.add(p); }); }
   sc.add(m.stars?mist(o.mist??9,'#7fa6cf',.16,[-8,8,...mz]):mist(6,'#ffd9c0',.14,[-8,8,...mz])); if(m.stars&&o.moon!==false)sc.add(khongBong(sun(o.moonX??-9,o.moonY??26,-60,3.4,'#fff0c8'))); return y; }
 const khongBong=g=>{ g.traverse(o=>o.layers.set(1)); return g; }; // trăng, mặt trời: không cho nước phản chiếu thành mảng lem
@@ -84,7 +84,7 @@ const phong=(sc,o={})=>{ sc.background=new THREE.Color('#120a0c'); sc.add(lights
    B(.62,.06,.5,'#8a5c34',1.42,.80,-1.05); for(const x of[-.25,.25])for(const z of[-.18,.18])B(.05,.8,.05,'#6b4224',1.42+x,.4,-1.05+z); const l=denBan(true); l.scale.setScalar(1.15); l.position.set(1.40,.83,-1.1); sc.add(l); const bat=new THREE.Mesh(new THREE.LatheGeometry([[.03,0],[.05,.0],[.09,.05],[.105,.09],[.095,.09],[.08,.05],[0,.02]].map(p=>new THREE.Vector2(...p)),28),new THREE.MeshStandardMaterial({color:'#e8e4d8',roughness:.4,side:THREE.DoubleSide})); bat.position.set(1.22,.83,-.9); sc.add(bat);
    const phap=t=>{ const th=Math.sin(t*3.4); for(let i=0;i<pc.count;i++){ const q=ch0[i]; pc.setXYZ(i,q[0],q[1]+.014*th*Math.max(0,1-(q[2]+.2)*1.3)*Math.exp(-(((q[0]-gx)/.4)**4)),q[2]); } pc.needsUpdate=true; ch.computeVertexNormals(); }; return {m,h:null,gx,phap,B}; };
 
-export { river, inBoat, bong, pl, may, V, N, MAN, SAU }; // cho ảnh bìa (con-do-bia.js)
+export { river, inBoat, bong, pl, may, V, N, MAN, SAU, FOLK }; // cho ảnh bìa (con-do-bia.js, kenh.js)
 export const film={ vignette:.28, shots:[
  // ---- MÓC CÂU
  { dur:3, net:1, cap:['Ở khúc sông này','có một con đò','không người lái.'], build(sc,c){ river(sc,N,{moonX:-5}); const b=boat(); b.rotation.y=.35; sc.add(b,reeds(46,[-1.5,-.55,3.9,4.7],()=>-.2,3),reeds(30,[.75,1.4,4.0,4.8],()=>-.3,8)); return (t,k)=>{ b.userData.float(t); b.position.set(-.5+k*.6,b.position.y,-3+k*1.6); may(c,k,t,[[-.45,.24,6.9],[0,.80,-2]],[[.05,1.0,6.1],[.05,1.15,-1.4]],{net:[0,.8,-2]}); }; } },
