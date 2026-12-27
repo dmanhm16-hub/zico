@@ -1,4 +1,4 @@
-// Nhận diện kênh "Đèn Dầu Kể Chuyện". Giây 0: đại diện ông Sáu, 1: đại diện ngọn đèn (vuông), 2: ảnh bìa ngang 16:9
+// Nhận diện kênh "Xóm Lá". Giây 0: đại diện ông Sáu, 1: đại diện ngọn đèn (vuông), 2: ảnh bìa ngang 16:9
 import * as THREE from 'three'; import { glow, boat, denTreo, lamp, sky, lights, reeds, bankY } from '../src/world.js';
 import { river, pl, may, put, P, V, cam_den, N, MAN, SAU, FOLK } from './con-do.js';
 const quang=(sc,x,y,z,s,a=.5,c='#ffb060')=>{ const q=new THREE.Sprite(new THREE.SpriteMaterial({map:glow(),color:c,blending:THREE.AdditiveBlending,depthWrite:false,fog:false,opacity:a,transparent:true})); q.scale.setScalar(s); q.position.set(x,y,z); sc.add(q); };
