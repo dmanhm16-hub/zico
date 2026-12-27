@@ -6,7 +6,7 @@ Bản v8 · 40 cảnh · 104.0 giây · khung dọc 720×1280. Mốc giây lấy
 
 **Sợi dây cảm xúc:** chiếc nón nhỏ của con gái ông Sáu. Nó ở trên lưng em (cảnh 25–27), nằm lại trên bãi (28), rồi được ai đó treo lên cọc đèn (38) và theo con đò tới hết phim (39–40).
 
-**Quy ước góc máy:** nửa đầu máy đặt thấp, khung nghiêng, rung tay để gây bất an. Từ cú lật, khung thẳng lại và máy êm hơn. Cảnh 26–27 lặp lại góc của cảnh 7 và 6, để người xem nhận ra ông Sáu từng đứng đúng chỗ của Mận.
+**Quy ước góc máy:** nửa đầu máy đặt thấp, khung nghiêng, rung tay để gây bất an. Từ cú lật, khung thẳng lại và máy êm hơn. Cảnh 26 lặp lại góc của cảnh 7, để người xem nhận ra ông Sáu từng đứng đúng chỗ của Mận.
 
 ## Móc câu
 
@@ -63,7 +63,7 @@ Bản v8 · 40 cảnh · 104.0 giây · khung dọc 720×1280. Mốc giây lấy
 |---|---|---|---|---|
 | 25 | 58.1–60.9 | Năm xưa, con gái ông cũng sốt một đêm nước lớn. | Hồi tưởng: ông Sáu trẻ cõng con gái sốt | Ngang ngực, tiến chậm, màu phai |
 | 26 | 60.9–63.2 | Đêm đó, bến không có đò. | Hai cha con trước sông vắng | Sau lưng, cần cẩu lùi lên cao, lặp lại cảnh 7 |
-| 27 | 63.2–65.8 | Ông cõng con, gọi đến khản giọng. | Ông giơ đèn gọi khản giọng | Từ mép nước nhìn lên, tiến, lặp lại cảnh 6 |
+| 27 | 63.2–65.8 | Ông cõng con, gọi đến khản giọng. | Ông khom lưng cõng con, một tay đỡ chân con, một tay giơ đèn gọi | Thấp, nghiêng bên hông để thấy trọn dáng cõng, tiến dần |
 | 28 | 65.8–69.1 | Sáng ra, chỉ còn lại chiếc nón nhỏ. | Chiếc nón nhỏ nằm lại, ông đứng xa mờ | Nón rõ nét ở gần, người cha nhoè phía sau |
 | 29 | 69.1–72.3 | Nên từ ấy, đêm nào nước lên, ông cũng kéo một con đò trống. | Ông Sáu già kéo con đò trống | Từ cận mặt cất cao, lộ dây rồi lộ đò |
 

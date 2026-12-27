@@ -10,7 +10,7 @@ class Mo extends ShaderPass{ constructor(cam){ super({ uniforms:{tDiffuse:{value
   vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
   fragmentShader:`uniform sampler2D tDiffuse,dz;uniform float net,mo,n,f,R;uniform vec2 px;varying vec2 v;
   float Z(vec2 u){float d=texture2D(dz,u).r;return n*f/(f-d*(f-n));} float C(float z){float c=abs(1./net-1./z)*net;return z>95.?0.:clamp((c-.10)*1.25,0.,1.)*mo*(z<net?1.25:1.);}
-  void main(){float z=Z(v),c0=C(z);vec3 s=texture2D(tDiffuse,v).rgb;float w=1.;for(int i=0;i<22;i++){float r=sqrt((float(i)+.5)/22.),a=float(i)*2.39996;vec2 u=v+vec2(cos(a),sin(a))*r*R*px;float zi=Z(u),ci=C(zi);if(zi>z*1.02)ci=min(ci,c0);float k=smoothstep(r-.12,r+.04,ci);s+=min(texture2D(tDiffuse,u).rgb,vec3(3.))*k;w+=k;}gl_FragColor=vec4(s/w,1.);}` }); this.cam=cam; }
+  void main(){float z=Z(v),c0=C(z);vec3 s=texture2D(tDiffuse,v).rgb;float mx=c0;for(int i=0;i<8;i++){float a=float(i)*.7854;mx=max(mx,C(Z(v+vec2(cos(a),sin(a))*(i%2==0?.95:.5)*R*px)));}if(mx<.04){gl_FragColor=vec4(s,1.);return;}float w=1.;for(int i=0;i<22;i++){float r=sqrt((float(i)+.5)/22.),a=float(i)*2.39996;vec2 u=v+vec2(cos(a),sin(a))*r*R*px;float zi=Z(u),ci=C(zi);if(zi>z*1.02)ci=min(ci,c0);float k=smoothstep(r-.12,r+.04,ci);s+=min(texture2D(tDiffuse,u).rgb,vec3(3.))*k;w+=k;}gl_FragColor=vec4(s/w,1.);}` }); this.cam=cam; }
   render(r,w,b,...a){ const u=this.uniforms,q=this.cam.userData; u.dz.value=b.depthTexture; u.net.value=q.net||6; u.mo.value=q.mo??1; super.render(r,w,b,...a); } }
 import cvi from '@fontsource/barlow-condensed/files/barlow-condensed-vietnamese-800-italic.woff2';
 import cla from '@fontsource/barlow-condensed/files/barlow-condensed-latin-800-italic.woff2';

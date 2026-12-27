@@ -69,3 +69,4 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Trăng, mặt trời bọc bằng `khongBong()` để nước không phản chiếu thành mảng lem.
 - Máy đi vòng làm nhân vật che mặt nhau: giữ góc trong khoảng ±0,1 rad khi có ba người đứng hàng ngang. Phụ đề ở 66% chiều cao, đừng để mặt rơi vào đó.
 - Chèn cảnh thì phải đánh số lại `cat.json` và mọi chỉ số trong `nen.json`, rồi render lại cả phim.
+- Cõng người: dùng `cong()` + `KHOM()`. Người được cõng gắn vào `bob` của người cõng, `chan` đặt cổ chân lùi sau hông để gối gập, `tayThan` đưa tay ra sau đỡ chân; người cõng phải khom và chùng gối. Soi 8 góc bằng `scenes/soi-cong.js`; quay nghiêng bên hông mới thấy chân gập, quay chính diện chân trông thẳng.

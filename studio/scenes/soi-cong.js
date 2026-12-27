@@ -1,0 +1,3 @@
+// Soi dáng cõng con từ 8 góc (mỗi giây một góc)
+import * as THREE from 'three'; import { cong, KHOM, put, cam_den, P, SAU_TRE } from './con-do.js';
+export const film={ vignette:0, shots:[0,-.35,-.7,-1.1,-1.57,-2.4,3.14,1.57].map((g,i)=>({ dur:1, fov:30, build(sc,c){ sc.background=new THREE.Color('#8fa3bd'); sc.add(new THREE.HemisphereLight('#fff','#99a',2.4)); const d=new THREE.DirectionalLight('#fff',2); d.position.set(3,5,4); sc.add(d); const h=cam_den(put(sc,SAU_TRE,0,0,0)),be=cong(h); return t=>{ P(h,t,KHOM(t,{pose:i%2?'goi':'lamp',mood:'sad',mouth:'sad'})); be(t); c.position.set(Math.sin(g)*5.4,1.2,Math.cos(g)*5.4); c.lookAt(0,1.05,0); }; } })) };
