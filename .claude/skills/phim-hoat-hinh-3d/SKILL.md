@@ -34,3 +34,5 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Đổi biểu cảm bằng cách đổi tham số tức thì, không nội suy; đặt ngay sau cái chớp mắt.
 - Cầm đèn: `h.userData.hold.add(lamp(...))`; để đèn thật chiếu lên mặt, không tô sẵn sáng tối.
 - Xem mẫu: `SCENE=bang-nhan-vat npm run build` rồi render.
+- Thêm cho phim: `hair:'pigtail'`, `hatUp:true` (nón đội cao, thấy mắt), `blinkAt` (lệch nhịp chớp mắt cho đám đông), pose `reach`. Mẫu dùng trong cảnh đầy đủ: `scenes/con-do.js` (hệ số `U=.84` đổi sang đơn vị cảnh).
+- Nhân vật dựng để nhìn chính diện: quay quá khoảng 45° thì giảm `h.userData.head.position.z`, nếu không đầu sẽ rời khỏi thân.
