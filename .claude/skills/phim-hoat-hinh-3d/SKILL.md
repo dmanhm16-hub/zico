@@ -170,3 +170,12 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - `src/nuoc4.js`: `nuoc4` (nước phản chiếu, bọt quanh ghe), `troi4`. `src/cho-noi.js`: `choNoi`, `ghe`, `gheSau`, `xuong`, `thau`, `xeDap`, `toHu`, `xapTien`, `bien`, `vachDo`, `laBeo`. Soi bằng `scenes/soi-v4.js`, `scenes/soi-cho-noi.js`. Các hàm dàn cảnh dùng lại được nằm ở đầu `scenes/cho-noi.js` (`CHO, GS, HUT, SEVEN, nguOng, wp`).
 - Dàn cảnh trên ghe: xoay ghe nằm ngang khung hình (`ry` 1,15–1,3) rồi xếp người dọc theo ghe. Máy đặt trước mũi ghe thì mũi và cây sào che mặt người.
 - Vai mới trong `giong_vai.py`: `Y` (cô Bảy).
+
+## Không để dính nhau, mở đầu giữ chân (từ tập 13, 14)
+- **Trước mỗi lần render** chạy cả hai: `node soat-dinh.mjs <phim>` (đầu, tay, thân cắm vô nhau hay vô đồ vật, mặt bị che) và `node soat-chan.mjs <phim>`. Chủ kênh đã chê tập 13 "dính vô nhau". Máy dò KHÔNG thấy tay thọc vô nồi, thau, rổ đứng sát người: tự soi các cảnh đó ở cỡ lớn.
+- Vật giơ cao hay ôm trước ngực phải cách đầu và thân một khoảng (hàm `ne()` trong `scenes/cho-noi.js`); hai người ôm nhau, đập tay thì đứng cách ít nhất một bề ngang đầu; mui ghe, vòm cửa phải cao hơn đỉnh tóc.
+- Khung 9:16: nửa bề ngang nhìn thấy = khoảng cách × tan(fov/2) × 0,5625. Tính trước để không cắt mất người.
+- **Mở đầu:** giây 0 đã có chuyện phi lý đang xảy ra, có dòng chữ móc to; trong 16 giây đầu phải có nhiệm vụ, đồng hồ đếm ngược, cái giá phải trả và một câu hỏi chưa trả lời. Giữa phim thêm một trò cho người xem (đố tìm, đếm 3-2-1); cuối phim nói thẳng với người xem.
+- Cảnh đã có chữ to (`chuHet`, `chu`) thì ẩn phụ đề trùng bằng `*câu`.
+- `src/cai-bong.js`: `bongNguoi` (cái bóng diễn được: `k` 0 nằm bẹp → 1 đứng thẳng, `L` hướng ngã, `s` cỡ, `mat` biểu cảm, `a` độ đậm), `daTo` (cây đa), `diaBanh`, `luBe`, `tuongNha`, `hinhVe`. Bóng nằm nên ngã RA XA máy (L có z âm) thì mới thấy mặt.
+- `nen.json`: `nuoc` để `.01` khi không có nước (số 0 làm hỏng bản trộn); có `de` thì thêm `muc.de`.
