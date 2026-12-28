@@ -1,6 +1,6 @@
 # 15 tập mới
 
-Tập 1: kịch bản đã duyệt, đang dựng (`videos/noon-gravity/`). Tập 2: kịch bản đã duyệt, đang thu giọng (`videos/thought-rain/`). Các tập 3 đến 15: từng kịch bản sẽ gửi duyệt trước khi thu giọng.
+Cả 15 tập đã dựng xong bản đầy đủ. Video và nhạc nền không nằm trong kho này vì kho công khai.
 
 Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của bạn, Nico và Waffles, góc máy mỗi cảnh một kiểu.
 
@@ -28,13 +28,13 @@ Giữ nguyên: giọng Aiden, 262 từ/phút, cú nhấn và twist, nhạc của
 | 6 ✅ đã xong | Lost Toys Come Home | Đồ chơi bị bỏ quên tự đi bộ về nhà | Waffles từng là đồ chơi của Nico | Đoàn quân đồ chơi diễu hành trong mưa | Phố chợ đêm |
 | 7 ✅ đã xong | Winter Is a Person | Mùa đông là một người, phải mời mới tới | Ông ấy lạnh vì chưa từng được ai ôm | Người khổng lồ tuyết ngồi vừa cái ghế trẻ con | Núi tuyết và nhà ga |
 | 8 ✅ đã xong | The Midnight Train Brings Your Future Self | Nửa đêm, bạn của tương lai xuống tàu | Tàu của Nico luôn trống, vì cậu tương lai đang lái tàu | Tàu lửa chạy trên biển mây | Núi tuyết và nhà ga |
-| 9 🎬 đang kết xuất | Never Waste Your Food | Đồ ăn bỏ thừa sẽ lớn lên và quay lại | Bông cải khổng lồ chỉ muốn được ai đó thích | Trận chiến với vua Bông Cải | Núi tuyết và nhà ga |
-| 10 🎬 chờ kết xuất | Your Dreams Escape at Night | Quên đóng cửa sổ là giấc mơ bay ra ngoài | Nico chính là giấc mơ của một cậu bé khác | Cá voi giấc mơ bơi trên mái nhà | Cảng biển và hải đăng |
-| 11 🎬 chờ kết xuất | The Statues Move When You Blink | Chớp mắt là tượng nhích lại gần | Chúng xếp thành tường để chắn thứ ở sau lưng bạn | Nghìn bức tượng trên bờ biển lúc sóng thần tới | Cảng biển và hải đăng |
-| 12 🎬 chờ kết xuất | Every Door Goes Somewhere Else | Không cửa nào dẫn về đúng chỗ | Cánh cửa Nico luôn sợ mở dẫn thẳng về nhà | Hành lang vô tận nghìn cánh cửa | Cảng biển và hải đăng |
-| 13 🎬 chờ kết xuất | Everyone Has One Button | Ai cũng có một cái nút, chỉ bấm một lần | Nút của Nico không làm gì, nên cậu là người duy nhất tự do | Cả thành phố đồng loạt bấm nút | Thành phố neon |
-| 14 🎬 chờ kết xuất | Everyone Has a Robot Copy | Ai cũng có một người máy y hệt để đi làm thay | Nico mới là bản sao | Nhà máy với hàng nghìn Nico | Thành phố neon |
-| 15 🎬 chờ kết xuất | Nobody Asks Why | Đừng bao giờ hỏi vì sao | Mọi luật cùng xảy ra một lúc: 14 tập trước là một câu chuyện mà bạn đang kể | Mọi quái vật và nhân vật gặp nhau | Tất cả |
+| 9 ✅ đã xong | Never Waste Your Food | Đồ ăn bỏ thừa sẽ lớn lên và quay lại | Bông cải khổng lồ chỉ muốn được ai đó thích | Trận chiến với vua Bông Cải | Núi tuyết và nhà ga |
+| 10 ✅ đã xong | Your Dreams Escape at Night | Quên đóng cửa sổ là giấc mơ bay ra ngoài | Nico chính là giấc mơ của một cậu bé khác | Cá voi giấc mơ bơi trên mái nhà | Cảng biển và hải đăng |
+| 11 ✅ đã xong | The Statues Move When You Blink | Chớp mắt là tượng nhích lại gần | Chúng xếp thành tường để chắn thứ ở sau lưng bạn | Nghìn bức tượng trên bờ biển lúc sóng thần tới | Cảng biển và hải đăng |
+| 12 ✅ đã xong | Every Door Goes Somewhere Else | Không cửa nào dẫn về đúng chỗ | Cánh cửa Nico luôn sợ mở dẫn thẳng về nhà | Hành lang vô tận nghìn cánh cửa | Cảng biển và hải đăng |
+| 13 ✅ đã xong | Everyone Has One Button | Ai cũng có một cái nút, chỉ bấm một lần | Nút của Nico không làm gì, nên cậu là người duy nhất tự do | Cả thành phố đồng loạt bấm nút | Thành phố neon |
+| 14 ✅ đã xong | Everyone Has a Robot Copy | Ai cũng có một người máy y hệt để đi làm thay | Nico mới là bản sao | Nhà máy với hàng nghìn Nico | Thành phố neon |
+| 15 ✅ đã xong | Nobody Asks Why | Đừng bao giờ hỏi vì sao | Mọi luật cùng xảy ra một lúc: 14 tập trước là một câu chuyện mà bạn đang kể | Mọi quái vật và nhân vật gặp nhau | Tất cả |
 
 ---
 
