@@ -7,7 +7,7 @@ from scipy.io import wavfile
 from giong_sach import SR,to,chan,keo,rms,sang
 P=sys.argv[1]; C=json.load(open(f'scenes/{P}.loi.json')); W={}
 # vóc = tỉ lệ khoang miệng (trên 1: trẻ con, dưới 1: người già to tiếng), cao = nửa cung cộng thêm sau đó
-VAI={'K':dict(voc=1,cao=0),'T':dict(voc=1.10,cao=0),'S':dict(voc=.89,cao=0),'B':dict(voc=.96,cao=-1),'I':dict(voc=1.12,cao=.5),'M':dict(voc=1.07,cao=1),'V':dict(voc=1.0,cao=0)}
+VAI={'K':dict(voc=1,cao=0),'T':dict(voc=1.10,cao=0),'S':dict(voc=.89,cao=0),'B':dict(voc=.96,cao=-1),'I':dict(voc=1.12,cao=.5),'M':dict(voc=1.07,cao=1),'V':dict(voc=1.0,cao=0),'U':dict(voc=1.20,cao=0),'C':dict(voc=1,cao=0),'G':dict(voc=.70,cao=0),'X':dict(voc=.70,cao=0)}   # U kiến Út, C cả bầy, G / X người khổng lồ (bà Tư / Tèo)
 MUC={'t':-21.0,'nhe':-19.3,'k':-17.6,'n':-15.2,'h':-12.8,'H':-11.0}
 def take(n):
     if n not in W: W[n]=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'out/giong/{n}.wav','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,'<f4').astype('f8')
