@@ -152,3 +152,13 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Trong nhà hay trong hang có vật sáng màu gần đèn: đèn dưới 1, `bloom` dưới .05, kẻo trắng xoá.
 - Lồng tiếng động trùng chữ đầu câu dễ che lời: chạy `lan.py`, tiếng va lớn nên rơi trước lời khoảng 0,2 giây hoặc giảm còn một nửa.
 
+## Vòng lặp thời gian, lịch biết diễn (tập 12)
+- `src/de-mai.js` (soi bằng `scenes/soi-de-mai.js`): `toNguoi` (tờ lịch có tay chân, mặt), `lichTreo` (lật tờ `nang`, rơi `roi`, mặt tờ sau `sau`), `voChuoi`, `chuoi`, `mua` (mưa), `dot` (giọt dột), `xo`, `canCau`/`phaoCau`/`dayCau`, `vong` (võng), `kinhMat`, `maiLa` (mái vá dần `va(k)`), `vachDem` (vách vạch nét), `giuong` + `nam` (nằm ngửa trên giường), mood đêm `DEM`, bình minh `RANG`.
+- Hàm dựng cảnh dùng lại được trong `scenes/de-mai.js`: `te`/`TE` (té ngửa vì vỏ chuối), `demSo` (bảng đếm lần), `cauVan` + `ngoiMep` + `camCan` (ngồi mép cầu câu cá), `buongNgu`, `phongCho`, `loMai` (nhìn xuống qua lỗ mái), `cuaSang` (cửa sổ sáng đèn), `canhTe`.
+- Lặp ngày: dùng đúng một bối cảnh cố định `XOM(m)` và lặp y nguyên góc máy, chỉ đổi biểu cảm một người; người xem tự nhận ra.
+- Đêm: `DEM` phải có đèn chính rọi từ phía máy (`nang` z dương) và `ground` sáng, nếu không mặt đen kịt.
+- Cú máy dài đi trước nhân vật: máy đi ngang từng người TRƯỚC nhân vật khoảng 3 giây, nhớ né sang bên kia đúng lúc đó, nếu không ống kính chui vào đầu người ta.
+- `song:[nx,nz,d]` không nhận d âm (lỗi shader). `quay` khoá `n` là điểm 3D, không phải số.
+- Cần câu nghiêng ra ngoài (`camCan(…, s)` với s=±1), nếu không cần và dây chắn ngang mặt.
+- `nen.json`: `capto` là MỘT SỐ (độ to chung), mốc nằm trong `cap`; mưa thu sẵn đặt bằng `lop` khoảng -34 dB.
+- Chạy nhạc mới phải chép `out/audio.wav` đúng của phim đó trước.
