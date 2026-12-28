@@ -61,7 +61,7 @@ W=A*(.22+sw)*.5; q=.3
 while q<T[-1]-.2:
     d=R.uniform(.05,.12); z=np.arange(int(d*SR))/SR; f=R.uniform(480,1300); add(W,q,np.sin(2*np.pi*(f*z+f*3.2*z*z))*np.exp(-z*38)*np.minimum(1,z/.004),R.uniform(.08,.3),R.uniform(-.8,.8)); q+=R.exponential(.42)
 W=rev(W,1.1,.22)*env(K['nuoc'])
-for s,g in K['te_nuoc']:
+for s,g in K.get('te_nuoc',[]):
     z=np.arange(int(1.9*SR))/SR; S=np.zeros((2,N))
     for p in(-.6,.6): x=R.normal(size=len(z)); add(S,at(s),(F(x,'band',[350,2600])*np.exp(-z*3.2)+.6*F(x,'high',2500)*np.exp(-z*5.5))*np.minimum(1,z/.05),g,p)
     for _ in range(26): d=R.uniform(.04,.1); u=np.arange(int(d*SR))/SR; f=R.uniform(600,2000); add(S,at(s)+.15+R.exponential(.45),np.sin(2*np.pi*(f*u+f*3*u*u))*np.exp(-u*45),R.uniform(.1,.3)*g,R.uniform(-1,1))
@@ -115,6 +115,14 @@ for s,g in K.get('vanh',[]):
     u=np.arange(int(1.6*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),F(x,'high',4200)*np.exp(-u*3.6)+.4*F(x,'band',[2500,5200])*np.exp(-u*7),g*.09,.15)
 for s,g in K.get('phin',[]):
     u=np.arange(int(.62*SR))/SR; q=np.cumsum(190+150*np.exp(-u*3)+55*np.sin(2*np.pi*13*u)*np.exp(-u*4))/SR; add(SF,at(s),(np.sin(2*np.pi*q)+.5*np.sin(4*np.pi*q)+.25*np.sin(8*np.pi*q))*np.exp(-u*5.5)*np.minimum(1,u/.004),g*.17)
+# ---- tiếng hét: bum = nổ / dội trầm [mốc, to, dài], thoi = luồng gió thốc theo tiếng hét [mốc, dài, to], utai = ù tai sau tiếng quá to [mốc, dài, to]
+for s,g,d in K.get('bum',[]):
+    u=np.arange(int(d*2.2*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),1.1*np.sin(2*np.pi*(38*u+3.6*(1-np.exp(-u*16))))*np.exp(-u*3.4/d)+.8*F(x,'low',420)*np.exp(-u*5/d)+.30*F(x,'band',[420,2600])*np.exp(-u*13/d),g*.36)
+for s,d,g in K.get('thoi',[]):
+    u=np.arange(int(d*SR))/SR; k=u/d
+    for pn in(-.8,.8): x=R.normal(size=len(u)); add(SF,at(s),(F(x,'band',[180,900])+.5*F(x,'band',[900,2400])*(.6+.4*np.sin(2*np.pi*5.3*u+pn)))*np.minimum(1,u/.08)*(1-k)**1.2,g*.15,pn)
+for s,d,g in K.get('utai',[]):
+    u=np.arange(int(d*SR))/SR; add(SF,at(s),np.sin(2*np.pi*3180*u)*np.minimum(1,u/.05)*(1-u/d)**1.6,g*.030)
 # ---- vo = muỗi vo ve [bắt đầu, kết thúc, to, cao độ, [[tỉ lệ, to 0..1, lệch loa]]], ech = ếch ộp, buoc = cả đám chạy rầm rập [từ, đến, bước, to]
 VO=np.zeros((2,N))
 for s,e,g,f0,ks in K.get('vo',[]):
@@ -140,7 +148,7 @@ if 'chim' in K:                   # chim sớm: vài loài, hót từng tràng n
 sr,v=wavfile.read('out/audio.wav'); v=v.astype('f8')/32768; v=np.pad(v,(0,max(0,N-len(v))))[:N]
 def lufs(x): wavfile.write('out/_d.wav',SR,(np.clip(x,-1,1).T).astype('f4')); return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i','out/_d.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
 ph=sosfiltfilt(butter(1,3.2,fs=SR,output='sos'),(np.abs(v)>.02).astype(float)); du=np.clip(ph*1.5,0,1); vv=np.stack([v,v]); L=K['muc']
-vv*=10**((-14.4-lufs(vv))/20); X=vv.copy()   # đo ở dạng 2 kênh: giọng mono trải ra 2 loa to thêm 3 dB
+vv*=10**((K['giong'] if 'giong' in K else -14.4-lufs(vv))/20); X=vv.copy()   # đo ở dạng 2 kênh: giọng mono trải ra 2 loa to thêm 3 dB
 for n,s,dd in(('nhac',M,L['lui']),('nuoc',W,L['lui']*.75),('gio',V,L['lui']*.75)):
     s=s*10**((L[n]-lufs(s*.2/np.abs(s).max()))/20)*.2/np.abs(s).max(); s=s*10**(-dd*du/20); wavfile.write(f'out/nen-{n}.wav',SR,s.T.astype('f4')); X+=s
 if 'de' in K: X+=DE*10**((L['de']-lufs(DE*.2/np.abs(DE).max()))/20)*.2/np.abs(DE).max()*10**(-L['lui']*.6*du/20)

@@ -120,3 +120,13 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Hay hỏng: máy bay vòng xuyên qua người đi sau đoàn (bán kính từ 5 trở lên, cao trên 2), đầu người đứng gần che mất người nói, cận mặt cắt mất đỉnh đầu, phụ đề (66% chiều cao) đè lên thứ cần đọc.
 - `src/tin-don.js`: `muoi` (con muỗi diễn được), `muiSung`, `saoDo`, `noiChe`, `khoi`, `rao`, `duongLang` (phố làng dài hai bên nhà), `chao`, `choi`, `ech`, `khucGo`, `kien`, và lớp 2D `bong` (bong bóng thoại có hình), `hamSau` (hàm cá sấu chuyển cảnh). Soi bằng `scenes/soi-tin-don.js`.
 - `nen.json` có thêm: `vo` (muỗi vo ve, chạy theo loa trái phải), `ech`, `buoc` (cả đám chạy rầm rập). `ghep-tiep.py`: ghép tiếng cả xóm từ hai giọng rời.
+
+## Giọng v2: to nhỏ thật sự (từ tập 9, chủ kênh yêu cầu nâng cấp lớn phần giọng)
+- **Thu:** câu hét phải là giọng hét thật, đừng lấy câu kể rồi vặn to. Trong lời gửi Speko: `<emotion value="angry|scared|excited"/><volume ratio="2"/>` cho câu hét, `<emotion value="mysterious"/><volume ratio="0.5"/>` cho câu thầm. Thu tiếng hét thành lượt riêng, chừa `<break>` từ 800ms.
+- **Tiếng hét cao trào:** `python3 het.py <phim>` đọc `scenes/<phim>.het.json`: kéo dài nguyên âm, ép chặt, thêm gắt, chồng thêm giọng, dội, biến thành giọng loa tay.
+- **Mức to từng cụm** trong `cat.json`, viết chữ thay cho số dB: `t` thầm, `nhe`, `k` kể, `n` nhấn, `h` la, `H` HÉT, `g` giữ nguyên tiếng đã qua `het.py`. Hét phải hơn kể khoảng 10 dB. Muốn hét nghe to thì xung quanh phải nhỏ: trước cú hét lớn nhất để các câu thầm rồi khoảng 1 giây im hẳn.
+- `nen.json` thêm `"giong": -2.6` (giữ nguyên to nhỏ, không cào bằng), `bum` (dội trầm, nổ), `thoi` (gió thốc theo tiếng hét), `utai` (ù tai). Tắt nhạc (`lang`) trong lúc hét.
+- `giong.py` ra thêm `scenes/<phim>.mieng.json` = độ to thật của giọng. Trong cảnh dùng `ml(t)` để mở miệng, rung máy, đẩy kim máy đo, phóng chữ, nên hình luôn khớp tiếng.
+- Phụ đề: `^câu` = la (to, vàng, rung), `~câu` = thầm (nhỏ, xanh nhạt), `*câu` = ẩn vì cảnh tự vẽ chữ khổng lồ bằng `chuHet`.
+- `src/hoi-la.js`: `mayDo`, `songAm`, `loaTay`, `bucQua`, `ca`, `gaTrong`, `quaDua`, `buong`, `matTrang`, `cayDa`, `vuTru`, `nui`, và lớp 2D `chuHet`, `vongSong`, `cotDo`, `uTai`. Soi bằng `scenes/soi-hoi-la.js`.
+- Hay hỏng: máy lùi nhanh xuyên qua đầu người đang bay (chừa trống giữa đường), chữ khổng lồ đè lên mặt người đang hét, phụ đề đè lên miệng ở cảnh cận mặt.
