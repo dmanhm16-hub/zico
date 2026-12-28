@@ -100,3 +100,7 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Kết phim bằng một câu cao trào: người kể hô trước, cả xóm hô theo (`dongthanh.py`, `lop` trong `nen.json`).
 - Chữ viết HOA toàn bộ trong lời gửi Speko dễ bị đọc sai: viết thường, nhấn bằng "!!!" và `<volume ratio="2"/>`.
 - Google Drive qua kết nối này chỉ nhận file dưới 7 MB: nén bản nhẹ bằng x265 hai lượt (khoảng 6,5 MB), bản gốc để người dùng tự tải lên.
+- **Kho cảnh chợ và hành động** `src/cho.js` (xem nhanh bằng `scenes/soi-cho.js`): vịt mẹ `vit`, vịt con `vitCon`, trứng nở `trungNo`, sạp hàng `sap`, cả cái chợ `cho`, cổng `cong`, loa `loa`, lồng `long`, lưới `luoi`, bụi mù `bui`/`vongBui`, lông bay `longVu`.
+- **Lớp vẽ 2D từng cảnh**: thêm `ve(x,o){…}` cạnh `build` (`o` = W, H, u, t, k, m, T, cam), vẽ dưới phụ đề. Có sẵn trong `src/cho.js`: `bangTiSo`, `theTen` (thẻ tên), `nhan` (nhãn nổ "HỤT!"), `chuLon`, `vach` (vạch tốc độ), `quayCham`, `khoanh`. Nhãn nổ phải nằm ở góc, đừng đè mặt nhân vật.
+- `nen.json` có thêm tiếng hành động: `coi` (còi: [mốc, dài, mức]), `cap` (vịt kêu: [mốc, mức, cao độ]; vịt con cao độ 2,3–2,6), `bop` (va bẹp), `reng` (thắng két), `vut` (vật bay vụt), `vanh` (chũm choẹ), `phin` (lò xo hụt).
+- Cảnh hài: để 1–2 giây im lặng sau mỗi pha hụt cho người xem kịp cười; luôn cho thấy hậu quả ở cảnh sau (cà chua, trứng, bùn còn dính trên người).

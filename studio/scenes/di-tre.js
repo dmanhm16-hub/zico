@@ -54,7 +54,7 @@ const ga=(vit=false)=>{ const g=new THREE.Group(),m=std(vit?'#ffe9a8':'#fbf4e6')
 const dan=(sc,y,L,ry=0)=>L.map(([k,x,z,s=1,r=0])=>put(sc,k,x,y(x,z)-.01,z,s,ry+r));
 const XOM=[SAU,FOLK[1],FOLK[6],FOLK[4],FOLK[5]];
 
-export { san, buiTre, bun, vac, dan, TEO, XOM, SANG, song, dinh, LADET, NA, GIAO, kinh };
+export { cau, MAT, san, buiTre, bun, vac, dan, TEO, XOM, SANG, song, dinh, LADET, NA, GIAO, kinh };
 export const film={ vignette:.16, shots:[
  // ==== I. THẰNG ĐI TRỄ
  { dur:2.8, fov:32, net:1, bloom:.12, cap:['Sáng nào cũng vậy,','trống trường vừa dứt,'], build(sc,c){ const y=san(sc); truong(sc,y,.2,-6,1.4,-.05); const T=trongTruong(sc,.55,y(.55,.0),0,1.0),h=dui(kinh(put(sc,GIAO,-.62,y(-.62,.10)-.01,.10,1,.75))); return (t,k,m)=>{ const g=t<m[1]+.9?Math.max(0,Math.sin(t*2*Math.PI*1.55)):0; h.updateMatrixWorld(true); const X=V(-.02+.10*g,1.30-.02*g,.52-.12*g); P(h,t,{hands:[null,X],mood:'happy',mouth:'smile',look:[.5,-.1],lean:.05*g}); T.userData.G.scale.setScalar(1+.035*g); may(c,k,t,[[.4,2.0,8.6],[.05,1.75,-1]],[[-.05,1.35,6.0],[.0,1.18,0]],{net:[0,1.2,0],mo:.35}); }; } },

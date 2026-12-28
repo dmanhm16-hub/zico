@@ -16,7 +16,7 @@ def add(B,s,x,g=1,pan=0):
     i=int(s*SR); x=x[:max(0,N-i)]; B[0,i:i+len(x)]+=x*g*np.cos((pan+1)*np.pi/4); B[1,i:i+len(x)]+=x*g*np.sin((pan+1)*np.pi/4)
 def rev(B,d=2.2,w=.35,f=4500):
     n=int(d*1.3*SR); e=np.exp(-6.9*np.arange(n)/SR/d); return B+w*np.stack([fftconvolve(c,(lambda h:h/np.sqrt((h**2).sum()))(F(R.normal(size=n)*e,'low',f)))[:N] for c in B])
-# ---- nhạc cụ
+# ---- nhạc cụ 
 def pad(ms,d,a=.7,r=1.2,br=900):
     n=int((d+r)*SR); q=np.arange(n)/SR; o=np.zeros((2,n))
     for m in ms:
@@ -100,6 +100,21 @@ for s,g in K.get('po',[]):
     u=np.arange(int(.14*SR))/SR; add(SF,at(s),np.sin(2*np.pi*(420*u+3400*u*u))*np.sin(np.pi*np.minimum(1,u/.12))**1.5*np.exp(-u*10),g*.20,R.uniform(-.3,.3))
 for s,g in K.get('chuong',[]):
     for i,m in enumerate((84,88,91,96)): u=np.arange(int(1.2*SR))/SR; f=hz(m); add(SF,at(s)+i*.07,(np.sin(2*np.pi*f*u)+.35*np.sin(2*np.pi*f*2.76*u)*np.exp(-u*6))*np.exp(-u*4.2)*np.minimum(1,u/.002),g*.055,(-.4,.4)[i%2])
+# ---- trận đấu: coi = còi trọng tài [mốc, dài, to], cap = vịt kêu [mốc, to, cao độ], bop = va mềm / bẹp, reng = thắng két, vut = vật bay vụt, vanh = trống chũm choẹ, phin = tiếng lò xo hụt
+for s,d,g in K.get('coi',[]):
+    u=np.arange(int(d*SR))/SR; m=1+.55*np.sin(2*np.pi*31*u); a=np.minimum(1,u/.012)*np.minimum(1,(d-u)/.03); add(SF,at(s),(np.sin(2*np.pi*(2350*u)+2.2*np.sin(2*np.pi*31*u))+.55*np.sin(2*np.pi*2920*u))*m*a+.25*F(R.normal(size=len(u)),'band',[1800,4200])*a,g*.075)
+for s,g,p in K.get('cap',[]):
+    d=.19/p**.5; u=np.arange(int(d*SR))/SR; k=u/d; f0=(215+70*np.sin(np.pi*k)-60*k)*p; q=np.cumsum(f0)/SR; w=2*(q%1)-1+.18*R.normal(size=len(u)); y=F(w,'band',[850*p**.6,1500*p**.6])*1.3+.8*F(w,'band',[2300*p**.4,3300*p**.4])+.25*F(w,'band',[350*p,700*p]); add(SF,at(s),y/np.abs(y).max()*np.minimum(1,u/.012)*(1-k)**.55,g*.20,R.uniform(-.35,.35))
+for s,g in K.get('bop',[]):
+    u=np.arange(int(.45*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),np.sin(2*np.pi*(95*u+3.4*(1-np.exp(-u*32))))*np.exp(-u*14)+.7*F(x,'band',[300,1500])*np.exp(-u*24)*(1+.6*np.sin(2*np.pi*26*u)),g*.34)
+for s,d,g in K.get('reng',[]):
+    u=np.arange(int(d*SR))/SR; k=u/d; q=np.cumsum(1250+260*np.sin(np.pi*k)+45*np.sin(2*np.pi*23*u)+R.normal(size=len(u)).cumsum()*.02)/SR; add(SF,at(s),(np.sin(2*np.pi*q)+.5*np.sin(4*np.pi*q)+.3*np.sin(6*np.pi*q))*np.sin(np.pi*k)**.6*(1+.4*F(R.normal(size=len(u)),'low',60)),g*.06)
+for s,d,g in K.get('vut',[]):
+    u=np.arange(int(d*SR))/SR; k=u/d; x=R.normal(size=len(u)); a=F(x,'band',[500,1300]); b=F(x,'band',[1500,4200]); add(SF,at(s),(a*(1-k)+b*np.sin(np.pi*k))*np.sin(np.pi*k)**1.6,g*.20,-.2)
+for s,g in K.get('vanh',[]):
+    u=np.arange(int(1.6*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),F(x,'high',4200)*np.exp(-u*3.6)+.4*F(x,'band',[2500,5200])*np.exp(-u*7),g*.09,.15)
+for s,g in K.get('phin',[]):
+    u=np.arange(int(.62*SR))/SR; q=np.cumsum(190+150*np.exp(-u*3)+55*np.sin(2*np.pi*13*u)*np.exp(-u*4))/SR; add(SF,at(s),(np.sin(2*np.pi*q)+.5*np.sin(4*np.pi*q)+.25*np.sin(8*np.pi*q))*np.exp(-u*5.5)*np.minimum(1,u/.004),g*.17)
 SF=rev(SF,1.4,.25)
 CH=np.zeros((2,N))
 if 'chim' in K:                   # chim sớm: vài loài, hót từng tràng ngắn
