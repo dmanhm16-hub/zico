@@ -11,7 +11,7 @@ Dài 138 giây, 41 cảnh.
 | 3 | 6.2 | Lá rụng xuống chôn ông Sáu tới râu | Ông Sáu nói: “Tại xóm mình nhiều lá!” |
 | 4 | 9.2 | Cô Ba khoe cái bánh gói lá to tướng, Tèo há miệng thèm | Cô Ba nói: “Tại bánh tui gói bằng lá!” |
 | 5 | 12.3 | Thầy Tâm lật sách, một cuốn rơi trúng đầu | Thầy Tâm nói: “Để… thầy tra lại!” |
-| 6 | 16.0 | Máy hạ thấp, Tèo ngước nhìn đàn cò rồi chỉ lên trời | Chỉ có Tèo, ngước lên trời: “Muốn biết, thì phải lên cao mà nhìn!” |
+| 6 | 16.0 | Tèo ngước lên, máy ngước theo lên trời: đàn cò bay qua thành hình chữ V, hai con sượt sát ống kính, rồi máy hạ xuống Tèo chỉ tay | Chỉ có Tèo, ngước lên trời: “Muốn biết, thì phải lên cao mà nhìn!” |
 | 7 | 21.0 | Con diều phồng to dần theo từng nhịp, máy lùi ra mới đủ khung | Thế là Tèo làm diều. Con diều to nhất xóm! |
 | 8 | 25.0 | Diều đứng cạnh nhà, vạch đo cao bằng nhau, "BẰNG NHAU!" | To bằng… cái nhà! |
 | 9 | 28.2 | Tèo chạy kéo dây, gió thổi, diều bốc lên | Gió lên! Diều bay! |
