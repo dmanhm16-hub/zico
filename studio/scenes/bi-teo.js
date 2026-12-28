@@ -194,3 +194,5 @@ function caXom(sc){ const O=[[TEO,.74,0,.95,0],[BATU,1.04,-.52,-.95,.08],[SAU,1.
   bay:f=>H.forEach((h,i)=>{ const v=[[9,9,1],[7,11,-2],[12,8,-1],[8,12,3],[13,10,2]][i],g=h.userData.g0; lon(h,g[0]+v[0]*f,1.0+v[1]*f-7*f*f,g[1]+v[2]*f,-f*(9+i)); P(h,f+i,{pose:'panic',mood:'shock',mouth:'scream',level:.95}); h.userData.ch.position.set(g[0]+v[0]*f*1.25+.4,1.4+v[1]*f*1.2-7*f*f,g[1]+v[2]*f+.5); h.userData.ch.rotation.set(f*11,f*7,i); }) }; }
 export const film={ v3:1, vignette:.14, ten(r){ return {T:{ten:'TÈO',mau:'#ffd42e'},X:{ten:'TÈO',mau:'#ffd42e',phu:'khổng lồ'},B:{ten:'BÀ TƯ',mau:'#ff9ecb'},G:{ten:'BÀ TƯ',mau:'#ff9ecb',phu:'khổng lồ'},U:{ten:'KIẾN ÚT',mau:'#8ff0c8'},C:{ten:'CẢ BẦY KIẾN',mau:'#ffb27a'}}[r.v]||null; }, shots:[...S0,...S1,...S2,...S3,...S4,...S5,...S6,...S7] };
 film.shots.forEach((s,i)=>{ const g=GIONG[i]; s.net??=1; s.bloom??=.16; s.dur=g.dur; s.at=g.loi.length?g.loi.map(r=>[r.a,r.b]):undefined; s.loi=g.loi; });
+
+export { rung, san, teo, kien, khieng, HL };   // cho ảnh bìa

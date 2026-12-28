@@ -142,3 +142,13 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - **Đạo cụ:** `src/doi-nguoi.js`: `duaThan`, `hon`, `vet`, `saoChoang`, `oc`, `gayTre`, `xichDu`, `muong`, `toe`, `tuaLai`, `no`.
 - Hai người đứng cạnh nhau (x ±.45) ở khung 9:16 cần khoảng cách máy ≥ 5,2 với fov 34; gần hơn là mất mặt một người.
 - Hay hỏng: `chen(1)` là chén CƠM (chè phải dùng `chen(0)` rồi đổ chè); `vt` của tập 6 ngậm cọng rơm, tập khác dùng `C.vit({})`; `Points` không có `map` sẽ ra hạt vuông ở 1080p.
+
+## Thế giới tí hon (từ tập 11)
+- `src/ti-hon.js`: `kien` (kiến diễn được, `UT` đội nón lá, `DAN` cả bầy), `hatCom` (hạt cơm có mặt), `gaCon` (gà con khổng lồ: `toi` bóng đen, `ha` há mỏ, `do` đỏ mặt, `phong` phun lửa), `ot`, `giot`, `coBaLa`, `rungCo`, `datGan` (đất nhìn sát, trả về `theo` để nắng đi theo), `dua` (đũa khổng lồ), `banTay` (bàn tay búng), `hang` + `nam` (tổ kiến, nấm phát sáng). Soi bằng `scenes/soi-ti-hon.js`.
+- Làm cho nhân vật trông tí hon: máy sát đất, tiền cảnh to và mờ, đi kèm một vật ai cũng biết cỡ (trái ớt, chén cơm, chiếu, cây chổi).
+- `lang({trong:[x0,x1,z0,z1]})`: chừa một ô không mọc cỏ, dùng chỗ trải chiếu.
+- Mắt gắn lên khối cong: vành mắt là hình xuyến, tròng là khối dẹt đặt đúng mặt cong và nghiêng theo; hai quả cầu chạm nhau sẽ ra viền răng cưa.
+- `giong_vai.py` có thêm vai: `U` kiến Út, `C` cả bầy kiến, `G` bà Tư khổng lồ, `X` Tèo khổng lồ (hạ giọng .70).
+- Trong nhà hay trong hang có vật sáng màu gần đèn: đèn dưới 1, `bloom` dưới .05, kẻo trắng xoá.
+- Lồng tiếng động trùng chữ đầu câu dễ che lời: chạy `lan.py`, tiếng va lớn nên rơi trước lời khoảng 0,2 giây hoặc giảm còn một nửa.
+
