@@ -1,0 +1,6 @@
+// node soat-dinh.mjs <phim> [cảnh,cảnh] : nhân vật dính vào nhau, tay xuyên người, vật đâm qua đầu/thân, mặt bị che
+import { createRequire } from 'module'; import { execFileSync } from 'child_process'; import fs from 'fs'; const { chromium }=createRequire(import.meta.url)('playwright');
+const P=process.argv[2],chi=(process.argv[3]||'').split(',').filter(Boolean).map(Number),D=`dist/dinh-${P}-${process.pid}.js`; execFileSync('npx',['esbuild','src/soat-dinh.js','--bundle',`--alias:film=./scenes/${P}.js`,'--format=iife',`--outfile=${D}`,'--loader:.woff2=dataurl','--log-level=error'],{stdio:'inherit'});
+const n=JSON.parse(fs.readFileSync(`scenes/${P}.giong.json`)).length,I=chi.length?chi:[...Array(n)].map((_,i)=>i+1),J=4,b=await chromium.launch();
+const R=(await Promise.all([...Array(J)].map(async(_,j)=>{ const q=I.filter((_,k)=>k%J===j); if(!q.length)return []; const p=await b.newPage(); p.on('pageerror',x=>console.error(x.message)); await p.setContent('<html></html>'); await p.addScriptTag({path:D}); return p.evaluate(q=>soat(1080,1920,[.04,.15,.28,.42,.56,.70,.84,.97],q),q); }))).flat(); await b.close(); fs.unlinkSync(D);
+R.sort((a,b)=>a[0]-b[0]); let c=0; for(const [i,k,d,f] of R){ if(i!==c){ process.stdout.write(`\n${i}: `); c=i; } process.stdout.write(`${k} ${d}@${f} | `); } console.log('\ntong',R.length,'canh',new Set(R.map(r=>r[0])).size);
