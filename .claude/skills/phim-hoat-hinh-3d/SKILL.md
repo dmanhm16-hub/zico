@@ -111,3 +111,12 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Người nằm ngửa giữa trời nhìn từ trên xuống: xoay nhóm `rotation.x=-π/2`, máy đặt lệch một chút trên trục z để `lookAt` không bị lật.
 - Nhấn một phần của bản đồ: `vet(x,o,điểm3D,k)` vẽ nét sáng chạy theo đường đã chiếu ra màn hình.
 - `bui(sc,n)` tạo ra mà không gọi mỗi khung thì các cụm bụi hiện nguyên cỡ ở gốc toạ độ: đừng tạo nếu không dùng.
+
+## Máy quay v2 (từ tập 8, chủ kênh yêu cầu nâng cấp lớn góc quay)
+- Mỗi cảnh phải có một **ý đồ máy** riêng, viết ra trước khi dựng. Đừng lặp lại kiểu tiến chậm ngang tầm mắt; hai cảnh liền nhau khác cỡ khung và khác độ cao máy.
+- `src/may-quay.js`: `quay(c,[[giây,[vị trí],[điểm nhìn],{f,r,n,mo}],…],{bay,dau,cuoi,tay,rung})` đường bay theo mốc (`bay:1` lượn mềm, `r` nghiêng khung, `n` điểm lấy nét để kéo nét giữa hai người); `(t,{dp:[0,0,Z]})` để bám người chạy; `vongQuanh`, `vertigo` (dolly-zoom), `xoayCho` (đứng một chỗ quất máy), `beGio` (chậm, đứng hình), `nangTheo` (bóng nắng đi theo người chạy), `datMay` (đặt tay).
+- `film.nhoe='auto'`: máy tự đo khung hình trôi bao nhiêu để nhoè chuyển động, chỗ cắt thì không nhoè. Cảnh có người quay hay chạy nhanh thì thêm `nhoe:nhoe([từ,đến,số lát])`.
+- Lia vút nối cảnh: cuối cảnh trước và đầu cảnh sau cùng quất về một hướng trong khoảng 0,18 giây, đặt `cuoi:1`.
+- Hay hỏng: máy bay vòng xuyên qua người đi sau đoàn (bán kính từ 5 trở lên, cao trên 2), đầu người đứng gần che mất người nói, cận mặt cắt mất đỉnh đầu, phụ đề (66% chiều cao) đè lên thứ cần đọc.
+- `src/tin-don.js`: `muoi` (con muỗi diễn được), `muiSung`, `saoDo`, `noiChe`, `khoi`, `rao`, `duongLang` (phố làng dài hai bên nhà), `chao`, `choi`, `ech`, `khucGo`, `kien`, và lớp 2D `bong` (bong bóng thoại có hình), `hamSau` (hàm cá sấu chuyển cảnh). Soi bằng `scenes/soi-tin-don.js`.
+- `nen.json` có thêm: `vo` (muỗi vo ve, chạy theo loa trái phải), `ech`, `buoc` (cả đám chạy rầm rập). `ghep-tiep.py`: ghép tiếng cả xóm từ hai giọng rời.

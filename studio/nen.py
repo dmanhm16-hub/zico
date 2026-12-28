@@ -115,6 +115,17 @@ for s,g in K.get('vanh',[]):
     u=np.arange(int(1.6*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),F(x,'high',4200)*np.exp(-u*3.6)+.4*F(x,'band',[2500,5200])*np.exp(-u*7),g*.09,.15)
 for s,g in K.get('phin',[]):
     u=np.arange(int(.62*SR))/SR; q=np.cumsum(190+150*np.exp(-u*3)+55*np.sin(2*np.pi*13*u)*np.exp(-u*4))/SR; add(SF,at(s),(np.sin(2*np.pi*q)+.5*np.sin(4*np.pi*q)+.25*np.sin(8*np.pi*q))*np.exp(-u*5.5)*np.minimum(1,u/.004),g*.17)
+# ---- vo = muỗi vo ve [bắt đầu, kết thúc, to, cao độ, [[tỉ lệ, to 0..1, lệch loa]]], ech = ếch ộp, buoc = cả đám chạy rầm rập [từ, đến, bước, to]
+VO=np.zeros((2,N))
+for s,e,g,f0,ks in K.get('vo',[]):
+    n=int((at(e)-at(s))*SR); u=np.arange(n)/SR; k=np.arange(n)/n; X_=[q[0] for q in ks]; v_=np.interp(k,X_,[q[1] for q in ks]); pn=np.interp(k,X_,[q[2] for q in ks]); dv=np.gradient(v_)*SR
+    q=np.cumsum(f0*(1+.05*np.sin(2*np.pi*3.3*u)+.03*np.sin(2*np.pi*7.9*u)+.10*np.clip(dv,-1,1)))/SR; w=2*(q%1)-1+.5*np.sin(2*np.pi*2*q); y=F(w,'band',[380,4200])*(1+.25*np.sin(2*np.pi*27*u))*v_*np.minimum(1,u/.04)*np.minimum(1,(u[-1]-u)/.05+1e-4); i=int(at(s)*SR); n=min(n,N-i); VO[0,i:i+n]+=(y*np.cos((pn+1)*np.pi/4))[:n]*g*.060; VO[1,i:i+n]+=(y*np.sin((pn+1)*np.pi/4))[:n]*g*.060
+SF+=VO
+for s,g,p in K.get('ech',[]):
+    u=np.arange(int(.34*SR))/SR; k=u/.34; q=np.cumsum((92+46*k)*p)/SR; w=F(2*(q%1)-1,'band',[260*p,1500*p]); add(SF,at(s),w/np.abs(w).max()*np.sin(np.pi*k)**.5*(1+.5*np.sin(2*np.pi*41*u)),g*.22,R.uniform(-.4,.4))
+for s,e,b_,g in K.get('buoc',[]):
+    q=at(s)
+    while q<at(e)-.05: u=np.arange(int(.12*SR))/SR; x=R.normal(size=len(u)); add(SF,q+R.uniform(0,.035),np.sin(2*np.pi*(78*u+1.2*(1-np.exp(-u*60))))*np.exp(-u*42)+.5*F(x,'band',[500,2400])*np.exp(-u*60),g*.15*R.uniform(.6,1),R.uniform(-.7,.7)); q+=b_*R.uniform(.55,1.2)
 SF=rev(SF,1.4,.25)
 CH=np.zeros((2,N))
 if 'chim' in K:                   # chim sớm: vài loài, hót từng tràng ngắn
