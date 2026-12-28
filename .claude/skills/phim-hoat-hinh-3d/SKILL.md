@@ -162,3 +162,11 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Cần câu nghiêng ra ngoài (`camCan(…, s)` với s=±1), nếu không cần và dây chắn ngang mặt.
 - `nen.json`: `capto` là MỘT SỐ (độ to chung), mốc nằm trong `cap`; mưa thu sẵn đặt bằng `lop` khoảng -34 dB.
 - Chạy nhạc mới phải chép `out/audio.wav` đúng của phim đó trước.
+
+## Đồ hoạ v4 và chợ nổi (từ tập 13, chủ kênh yêu cầu "đạo diễn khó tính")
+- Bật bằng `film={v3:1, v4:1, …}` (`src/ve4.js`). Có: viền đậm nhạt theo màu vật, vân vải, cổ áo, nút, viền tay áo, mắt có tròng và ánh sáng, bóng đổ mềm, sáng viền. Phim cũ không đổi. Render khoảng 75 khung/phút (chậm gấp đôi v3): phim 3 phút mất khoảng 70 phút.
+- **Tóc Tèo** (chủ kênh chê kiểu gai "nhìn kì"): lọn mềm ôm đầu, mái xéo, một chỏm nhỏ trên đỉnh (`lonToc`, `om:1`). Không quay lại kiểu gai nhọn.
+- **Giọng kể chuyện gốc KHÔNG được thay** (chủ kênh dặn). Trước khi ghép tiếng, so giọng mới thu với `giong-goc.wav`: mốc đạt là ≥ .90.
+- `src/nuoc4.js`: `nuoc4` (nước phản chiếu, bọt quanh ghe), `troi4`. `src/cho-noi.js`: `choNoi`, `ghe`, `gheSau`, `xuong`, `thau`, `xeDap`, `toHu`, `xapTien`, `bien`, `vachDo`, `laBeo`. Soi bằng `scenes/soi-v4.js`, `scenes/soi-cho-noi.js`. Các hàm dàn cảnh dùng lại được nằm ở đầu `scenes/cho-noi.js` (`CHO, GS, HUT, SEVEN, nguOng, wp`).
+- Dàn cảnh trên ghe: xoay ghe nằm ngang khung hình (`ry` 1,15–1,3) rồi xếp người dọc theo ghe. Máy đặt trước mũi ghe thì mũi và cây sào che mặt người.
+- Vai mới trong `giong_vai.py`: `Y` (cô Bảy).
