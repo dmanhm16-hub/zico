@@ -6,7 +6,7 @@ import { sky, lights, rng, palm, hut, co } from './world.js';
 import { std, outlined } from './character.js';
 const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z), TAU=6.2832, G_=()=>new THREE.Group(), cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ez=k=>{ k=cl(k); return k*k*(3-2*k); };
 const cau=(r,a=20,b=14)=>new THREE.SphereGeometry(r,a,b), LA=(p,n=40)=>new THREE.LatheGeometry(p.map(q=>new THREE.Vector2(...q)),n), hop=(w,h,d,r=.02)=>new RoundedBoxGeometry(w,h,d,2,Math.min(r,w*.45,h*.45,d*.45));
-const dat=(m,x,y,z,rx=0,ry=0,rz=0)=>{ m.position.set(x,y,z); m.rotation.set(rx,ry,rz); return m; };
+export const dat=(m,x,y,z,rx=0,ry=0,rz=0)=>{ m.position.set(x,y,z); m.rotation.set(rx,ry,rz); return m; };
 const anh=(w,h,ve)=>{ const c=document.createElement('canvas'); c.width=w; c.height=h; ve(c.getContext('2d'),w,h); const t=new THREE.CanvasTexture(c); t.colorSpace=THREE.SRGBColorSpace; t.anisotropy=8; return t; };
 export const TROI={top:'#3f8fdc',mid:'#8fcdf2',low:'#d8eef5',cloud:'#ffffff',fog:'#cfe4e4',fogD:.016,key:'#ffe9bd',keyI:3.0,hemi:'#d9eaff',ground:'#c4a67c',hemiI:2.0,stars:0};
 

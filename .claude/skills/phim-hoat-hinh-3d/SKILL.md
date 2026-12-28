@@ -104,3 +104,10 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - **Lớp vẽ 2D từng cảnh**: thêm `ve(x,o){…}` cạnh `build` (`o` = W, H, u, t, k, m, T, cam), vẽ dưới phụ đề. Có sẵn trong `src/cho.js`: `bangTiSo`, `theTen` (thẻ tên), `nhan` (nhãn nổ "HỤT!"), `chuLon`, `vach` (vạch tốc độ), `quayCham`, `khoanh`. Nhãn nổ phải nằm ở góc, đừng đè mặt nhân vật.
 - `nen.json` có thêm tiếng hành động: `coi` (còi: [mốc, dài, mức]), `cap` (vịt kêu: [mốc, mức, cao độ]; vịt con cao độ 2,3–2,6), `bop` (va bẹp), `reng` (thắng két), `vut` (vật bay vụt), `vanh` (chũm choẹ), `phin` (lò xo hụt).
 - Cảnh hài: để 1–2 giây im lặng sau mỗi pha hụt cho người xem kịp cười; luôn cho thấy hậu quả ở cảnh sau (cà chua, trứng, bùn còn dính trên người).
+
+## Cảnh trên trời, chuỗi người, bản đồ nhìn từ trên cao (tập 7)
+- `src/troi.js`: `troi` (bầu trời không mặt đất), `dieu` (diều có mặt, đổi biểu cảm bằng `userData.mat('vui'|'lo'|'so'|'ngu')`), `chuoi` (người sau nắm cổ chân người trước, không hở khớp), `conCo`, `dayMay`, `cayRom`, `laRoi`, `dongLa`, dù tự chế, `xomTren({hinh:'la'|'dep'})`, `doCao`, `tia`. Soi bằng `scenes/soi-troi.js`.
+- Tay treo lủng lẳng: `pose(t,{dai:2.3,tayThan:[…],chanThan:[…],dc:1.1})`. Chuỗi người kéo từ đất lên: cho gốc chuỗi đi lên đúng bằng `userData.buoc` của từng người thì người kế tiếp luôn đứng đúng mặt đất lúc nắm chân.
+- Người nằm ngửa giữa trời nhìn từ trên xuống: xoay nhóm `rotation.x=-π/2`, máy đặt lệch một chút trên trục z để `lookAt` không bị lật.
+- Nhấn một phần của bản đồ: `vet(x,o,điểm3D,k)` vẽ nét sáng chạy theo đường đã chiếu ra màn hình.
+- `bui(sc,n)` tạo ra mà không gọi mỗi khung thì các cụm bụi hiện nguyên cỡ ở gốc toạ độ: đừng tạo nếu không dùng.
