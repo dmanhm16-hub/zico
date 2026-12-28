@@ -13,6 +13,7 @@ def wav(n):
 B=lambda x,k,f,o=2:sosfilt(butter(o,f,k,fs=SR,output='sos'),x)
 def doan(f,a,b,k=1,cao=0):
     x=wav(f)[int((a-.03)*SR):int((b+.09)*SR)].copy(); n=int(.015*SR); m=int(.08*SR); x[:n]*=np.linspace(0,1,n); x[-m:]*=np.linspace(1,0,m)**1.3; return keo(x/rms(x)*.12,k,cao)
+MOC={}
 for ten,h in H.items():
     x=np.zeros(0); mk=[]
     for f,a,b,k,ngh in h['tu']: y=doan(f,a,b,k,h.get('cao',0)); y=y/rms(y)*.12; m=len(x)/SR; x=np.r_[x,y,np.zeros(int(ngh*SR))]; mk.append((round(m+.03,3),round((len(x)-int(ngh*SR))/SR-.06,3)))
@@ -24,4 +25,5 @@ for ten,h in H.items():
     for tre,g in h.get('vang',[]): y=B(D,'low',max(1300,4200-2600*tre)); y=y-.7*B(y,'low',260); i=int(tre*SR); E[i:]+=y[:n-i]*db(g)
     e=np.sqrt(np.maximum(0,uniform_filter1d(D**2,int(.05*SR)))); V+=E*(1-.88*uniform_filter1d(np.clip(e/.05,0,1),int(.08*SR)))   # tiếng dội chỉ nở ra khi miệng ngưng, không đè lên giọng cho đục
     V*=db(h['muc'])/rms(V[:len(x)]); pk=np.abs(V).max(); V=chan(V); e=np.where(np.abs(V)>db(-46))[0][-1]; V=V[:min(n,e+int(.1*SR))]; V[-int(.08*SR):]*=np.linspace(1,0,int(.08*SR))
-    wavfile.write(f'out/giong/{ten}.wav',SR,V.astype('f4')); print(ten,'dai %.2f'%(len(V)/SR),'tieng',mk,'RMS %.1f dinh truoc chan %.2f'%(20*np.log10(rms(V[:len(x)])),pk))
+    wavfile.write(f'out/giong/{ten}.wav',SR,V.astype('f4')); MOC[ten]=[m[0] for m in mk]+[round(len(V)/SR-.02,3)]; print(ten,'dai %.2f'%(len(V)/SR),'tieng',mk,'RMS %.1f dinh truoc chan %.2f'%(20*np.log10(rms(V[:len(x)])),pk))
+json.dump(MOC,open('out/giong/het-moc.json','w'))   # mốc đầu từng tiếng trong file đã làm

@@ -98,7 +98,7 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Vật cầm trên tay phải thấy rõ khi xem trên điện thoại: đừng giơ ra sau hay lên quá đầu nhân vật (đầu to che hết, tay lại ngắn), ôm trước ngực bằng `om()`.
 - Nhiều đèn gần đồ sứ trắng, tóc bạc rất dễ cháy sáng: cảnh bàn tiệc giữ đèn dưới 6 và `bloom` dưới .08.
 - Kết phim bằng một câu cao trào: người kể hô trước, cả xóm hô theo (`dongthanh.py`, `lop` trong `nen.json`).
-- Chữ viết HOA toàn bộ trong lời gửi Speko dễ bị đọc sai: viết thường, nhấn bằng "!!!" và `<volume ratio="2"/>`.
+- Chữ viết HOA toàn bộ trong lời gửi Speko dễ bị đọc sai: viết thường, nhấn bằng "!" và cảm xúc vui, không dùng thẻ volume lớn (xem "Giọng v2").
 - Google Drive qua kết nối này chỉ nhận file dưới 7 MB: nén bản nhẹ bằng x265 hai lượt (khoảng 6,5 MB), bản gốc để người dùng tự tải lên.
 - **Kho cảnh chợ và hành động** `src/cho.js` (xem nhanh bằng `scenes/soi-cho.js`): vịt mẹ `vit`, vịt con `vitCon`, trứng nở `trungNo`, sạp hàng `sap`, cả cái chợ `cho`, cổng `cong`, loa `loa`, lồng `long`, lưới `luoi`, bụi mù `bui`/`vongBui`, lông bay `longVu`.
 - **Lớp vẽ 2D từng cảnh**: thêm `ve(x,o){…}` cạnh `build` (`o` = W, H, u, t, k, m, T, cam), vẽ dưới phụ đề. Có sẵn trong `src/cho.js`: `bangTiSo`, `theTen` (thẻ tên), `nhan` (nhãn nổ "HỤT!"), `chuLon`, `vach` (vạch tốc độ), `quayCham`, `khoanh`. Nhãn nổ phải nằm ở góc, đừng đè mặt nhân vật.
@@ -122,7 +122,9 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - `nen.json` có thêm: `vo` (muỗi vo ve, chạy theo loa trái phải), `ech`, `buoc` (cả đám chạy rầm rập). `ghep-tiep.py`: ghép tiếng cả xóm từ hai giọng rời.
 
 ## Giọng v2: to nhỏ thật sự (từ tập 9, chủ kênh yêu cầu nâng cấp lớn phần giọng)
-- **Thu:** câu hét phải là giọng hét thật, đừng lấy câu kể rồi vặn to. Trong lời gửi Speko: `<emotion value="angry|scared|excited"/><volume ratio="2"/>` cho câu hét, `<emotion value="mysterious"/><volume ratio="0.5"/>` cho câu thầm. Thu tiếng hét thành lượt riêng, chừa `<break>` từ 800ms.
+- **Thu:** câu la phải là tiếng GỌI thoải mái, vui, mở miệng: `<emotion value="happy"/>` hoặc `excited`, `<speed ratio="0.6–0.95"/>`, KHÔNG dùng `angry` và KHÔNG dùng thẻ `<volume>` trên 1. Chủ kênh đã chê hai lần: "angry" + volume 2 làm giọng vọt lên 300–370 Hz (bình thường 125 Hz), nghe như người mất giọng cố hét. Giọng nam người kể nên giữ dưới khoảng 280 Hz; các câu gọi cao, dài thì dùng giọng nữ Linh `935a9060-…` (HNR 20–25 dB). To là do mức âm lượng và do chỗ xung quanh nhỏ, không phải do gồng. Câu thầm: `mysterious` + `<volume ratio="0.5"/>`. Chừa `<break>` từ 800ms.
+- **Kéo dài và đổi cao độ vừa phải:** ưu tiên ≤ 1,8 lần (tối đa 2,4) và trong khoảng ±3 nửa cung. "Á" nghe chói, dùng "Ớ".
+- **Tiếng vịt:** `python3 vit.py <file> <từ> <đến>` biến một tiếng "cạp" đọc bằng Speko thành tiếng vịt rõ chữ (`out/giong/CAP.wav`), bật bằng `capto` trong `nen.json` (≈0,88 là to hơn lời kể 5 dB). Mỏ vịt mở đúng từng tiếng.
 - **Tiếng hét cao trào:** `python3 het.py <phim>` đọc `scenes/<phim>.het.json`: kéo dài nguyên âm, nén êm, sáng tiếng, tiếng dội, giọng loa tay (cần `pip install praat-parselmouth`).
 - **Giữ giọng TRONG (chủ kênh đã chê bản đầu nghe như khàn, mất giọng).** Tuyệt đối không: bóp méo (`tanh`), chồng thêm lớp lệch cao độ hay hạ quãng tám, kéo dài bằng `rubberband`, để tiếng dội hay tiếng gió xì đè lên lúc đang hét. Làm to bằng `giong_sach.py`: PSOLA để kéo dài, nén chậm, nâng nhẹ 3 kHz và 7 kHz, gọt phụ âm bật, chặn đỉnh nhìn trước. Kiểm bằng Praat: câu hét phải có HNR ≥ 10 dB và shimmer ≤ 7%, ngang tiếng thu gốc (bản khàn đo được 3,4 dB và 19%).
 - **Mức to từng cụm** trong `cat.json`, viết chữ thay cho số dB: `t` thầm, `nhe`, `k` kể, `n` nhấn, `h` la, `H` HÉT, `g` giữ nguyên tiếng đã qua `het.py`. Hét phải hơn kể khoảng 10 dB. Muốn hét nghe to thì xung quanh phải nhỏ: trước cú hét lớn nhất để các câu thầm rồi khoảng 1 giây im hẳn.

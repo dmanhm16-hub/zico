@@ -24,7 +24,13 @@ def rms(n,a,b): w=take(n)[int(a*SR):int(b*SR)]; return 20*np.log10(np.sqrt((w**2
 def bu(n,a,b): return float(np.clip(-18.5-rms(n,a,b),0,3.5))   # cụm bị đọc nhỏ thì nâng lên cho không chìm
 for c,d in zip(C,D):
     if isinstance(c,dict):
-        R=c['roi']; put+=[(n,[a],b,t0+at,[(g[0] if g else ('g' if MOI else 0))]) for n,a,b,at,*g in R]; at=[x[3] for x in R]; end=at[-1]+R[-1][2]-R[-1][1]; d=max(d,np.ceil((end+HOI-.12)*20)/20); J.append({'dur':round(d,3),'at':[[round(max(.03,a-.04),3),round((at+[min(d-.06,end+.35)])[i+1]-.07,3)] for i,a in enumerate(at)]}); t0+=d; continue
+        R=[]
+        for r in c['roi']:   # [file,từ,đến,đặt tại,mức,(kéo dài),(nửa cung)]
+            if len(r)>5:
+                from giong_sach import keo
+                w=take(r[0]).astype('f8')[int((r[1]-.03)*SR):int((r[2]+.12)*SR)]; key=f'{r[0]}@{r[1]}'; W[key]=keo(w,r[5],r[6] if len(r)>6 else 0,.05 if r[5]>1 else 0); r=[key,.03,len(W[key])/SR-.12,r[3],r[4]]
+            R.append(r)
+        put+=[(n,[a],b,t0+at,[(g[0] if g else ('g' if MOI else 0))]) for n,a,b,at,*g in R]; at=[x[3] for x in R]; end=at[-1]+R[-1][2]-R[-1][1]; d=max(d,np.ceil((end+HOI-.12)*20)/20); J.append({'dur':round(d,3),'at':[[round(max(.03,a-.04),3),round((at+[min(d-.06,end+.35)])[i+1]-.07,3)] for i,a in enumerate(at)]}); t0+=d; continue
     n,s,e,*g=c; g=g[0] if g else [0]*len(s); L=e-s[0]; d=np.ceil((L+HOI)*20)/20 if L+HOI>d else d; slack=d-L; lead=.12+min(.3,.3*max(0,slack-HOI))
     g=(['k']*len(s) if MOI and not any(isinstance(x,str) for x in g) else g); G=g if MOI else [bu(n,a,b)+x for a,b,x in zip(s,s[1:]+[e],g)]; put.append((n,s,e,t0+lead,G))
     q=[lead+x-s[0] for x in s]+[min(d-.06,lead+L+.35)]; J.append({'dur':round(d,3),'at':[[round(max(.03,a-.04),3),round(b-.07,3)] for a,b in zip(q,q[1:])]}); t0+=d

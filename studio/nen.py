@@ -103,7 +103,10 @@ for s,g in K.get('chuong',[]):
 # ---- trận đấu: coi = còi trọng tài [mốc, dài, to], cap = vịt kêu [mốc, to, cao độ], bop = va mềm / bẹp, reng = thắng két, vut = vật bay vụt, vanh = trống chũm choẹ, phin = tiếng lò xo hụt
 for s,d,g in K.get('coi',[]):
     u=np.arange(int(d*SR))/SR; m=1+.55*np.sin(2*np.pi*31*u); a=np.minimum(1,u/.012)*np.minimum(1,(d-u)/.03); add(SF,at(s),(np.sin(2*np.pi*(2350*u)+2.2*np.sin(2*np.pi*31*u))+.55*np.sin(2*np.pi*2920*u))*m*a+.25*F(R.normal(size=len(u)),'band',[1800,4200])*a,g*.075)
+import os
+CAP=wavfile.read('out/giong/CAP.wav')[1].astype('f8') if K.get('capto') and os.path.exists('out/giong/CAP.wav') else None   # vit.py
 for s,g,p in K.get('cap',[]):
+    if CAP is not None: n_=int(len(CAP)/p); add(SF,at(s),np.interp(np.arange(n_)*p,np.arange(len(CAP)),CAP),g*K['capto'],R.uniform(-.2,.2)); continue
     d=.19/p**.5; u=np.arange(int(d*SR))/SR; k=u/d; f0=(215+70*np.sin(np.pi*k)-60*k)*p; q=np.cumsum(f0)/SR; w=2*(q%1)-1+.18*R.normal(size=len(u)); y=F(w,'band',[850*p**.6,1500*p**.6])*1.3+.8*F(w,'band',[2300*p**.4,3300*p**.4])+.25*F(w,'band',[350*p,700*p]); add(SF,at(s),y/np.abs(y).max()*np.minimum(1,u/.012)*(1-k)**.55,g*.20,R.uniform(-.35,.35))
 for s,g in K.get('bop',[]):
     u=np.arange(int(.45*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),np.sin(2*np.pi*(95*u+3.4*(1-np.exp(-u*32))))*np.exp(-u*14)+.7*F(x,'band',[300,1500])*np.exp(-u*24)*(1+.6*np.sin(2*np.pi*26*u)),g*.34)
