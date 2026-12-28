@@ -123,9 +123,10 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 
 ## Giọng v2: to nhỏ thật sự (từ tập 9, chủ kênh yêu cầu nâng cấp lớn phần giọng)
 - **Thu:** câu hét phải là giọng hét thật, đừng lấy câu kể rồi vặn to. Trong lời gửi Speko: `<emotion value="angry|scared|excited"/><volume ratio="2"/>` cho câu hét, `<emotion value="mysterious"/><volume ratio="0.5"/>` cho câu thầm. Thu tiếng hét thành lượt riêng, chừa `<break>` từ 800ms.
-- **Tiếng hét cao trào:** `python3 het.py <phim>` đọc `scenes/<phim>.het.json`: kéo dài nguyên âm, ép chặt, thêm gắt, chồng thêm giọng, dội, biến thành giọng loa tay.
+- **Tiếng hét cao trào:** `python3 het.py <phim>` đọc `scenes/<phim>.het.json`: kéo dài nguyên âm, nén êm, sáng tiếng, tiếng dội, giọng loa tay (cần `pip install praat-parselmouth`).
+- **Giữ giọng TRONG (chủ kênh đã chê bản đầu nghe như khàn, mất giọng).** Tuyệt đối không: bóp méo (`tanh`), chồng thêm lớp lệch cao độ hay hạ quãng tám, kéo dài bằng `rubberband`, để tiếng dội hay tiếng gió xì đè lên lúc đang hét. Làm to bằng `giong_sach.py`: PSOLA để kéo dài, nén chậm, nâng nhẹ 3 kHz và 7 kHz, gọt phụ âm bật, chặn đỉnh nhìn trước. Kiểm bằng Praat: câu hét phải có HNR ≥ 10 dB và shimmer ≤ 7%, ngang tiếng thu gốc (bản khàn đo được 3,4 dB và 19%).
 - **Mức to từng cụm** trong `cat.json`, viết chữ thay cho số dB: `t` thầm, `nhe`, `k` kể, `n` nhấn, `h` la, `H` HÉT, `g` giữ nguyên tiếng đã qua `het.py`. Hét phải hơn kể khoảng 10 dB. Muốn hét nghe to thì xung quanh phải nhỏ: trước cú hét lớn nhất để các câu thầm rồi khoảng 1 giây im hẳn.
-- `nen.json` thêm `"giong": -2.6` (giữ nguyên to nhỏ, không cào bằng), `bum` (dội trầm, nổ), `thoi` (gió thốc theo tiếng hét), `utai` (ù tai). Tắt nhạc (`lang`) trong lúc hét.
+- `nen.json` thêm `"giong": -1.6` (giữ nguyên to nhỏ, không cào bằng), `bum` (dội trầm, nổ), `thoi` (gió thốc theo tiếng hét), `utai` (ù tai). Tắt nhạc (`lang`) trong lúc hét.
 - `giong.py` ra thêm `scenes/<phim>.mieng.json` = độ to thật của giọng. Trong cảnh dùng `ml(t)` để mở miệng, rung máy, đẩy kim máy đo, phóng chữ, nên hình luôn khớp tiếng.
 - Phụ đề: `^câu` = la (to, vàng, rung), `~câu` = thầm (nhỏ, xanh nhạt), `*câu` = ẩn vì cảnh tự vẽ chữ khổng lồ bằng `chuHet`.
 - `src/hoi-la.js`: `mayDo`, `songAm`, `loaTay`, `bucQua`, `ca`, `gaTrong`, `quaDua`, `buong`, `matTrang`, `cayDa`, `vuTru`, `nui`, và lớp 2D `chuHet`, `vongSong`, `cotDo`, `uTai`. Soi bằng `scenes/soi-hoi-la.js`.

@@ -12,16 +12,13 @@ def take(n):
         f=f'out/giong/{n}.wav'; I=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
         W[n]=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,'<f4'); W['*'+n]=W[n]; W[n]=W[n]*10**((-18-I)/20)   # mọi lượt đọc cùng độ to
     return W[n]
-MUC={'t':-21.3,'nhe':-19.6,'k':-17.5,'n':-14.3,'h':-11.3,'H':-9.0}; MOI='"k"' in json.dumps(C) or '"g"' in json.dumps(C)
+MUC={'t':-21.3,'nhe':-19.6,'k':-17.8,'n':-15.0,'h':-12.4,'H':-10.6}; MOI='"k"' in json.dumps(C) or '"g"' in json.dumps(C)
 def on(x): return x[np.abs(x)>3e-3]
-def la(p,q):   # câu la/hét trong lời kể: ép chặt, thêm gắt 2-4 kHz, dội nhẹ → to thật chứ không chỉ vặn volume
-    from scipy.signal import butter,sosfilt
-    B=lambda x,k,f:sosfilt(butter(2,f,k,fs=SR,output='sos'),x); p=p/np.sqrt((on(p)**2).mean())*.12; e=np.sqrt(np.convolve(p**2,np.ones(1323)/1323,'same'))+1e-4; p=p*np.minimum((.12/e)**(.35+.15*q),3); p=p-.25*B(p,'low',180)+(.25+.2*q)*B(p,'band',[1900,4300]); p=np.tanh(p*(2.2+1.4*q))/(2.2+1.4*q)
-    if q>1: y=np.pad(p,(int(.15*SR),0))[:len(p)]; p=p+.16*B(y,'low',3000)
-    return p
+from giong_sach import to,chan
+def la(p,q): return to(p,q)   # câu la trong lời kể: nén êm + sáng tiếng, KHÔNG làm méo
 def giong_moi(p,g):
     if g=='g': return p
-    p=la(p,{'n':.4,'h':1,'H':2}[g]) if g in('n','h','H') else p; return p*10**(MUC[g]/20)/np.sqrt((on(p)**2).mean()+1e-9)
+    p=la(p,{'n':.4,'h':1,'H':2}[g]) if g in('n','h','H') else p; p=p*10**(MUC[g]/20)/np.sqrt((on(p)**2).mean()+1e-9); return chan(p) if g in('n','h','H') else p
 put=[]; J=[]; t0=0; HOI=.46   # HOI: quãng lấy hơi tối thiểu giữa hai cảnh; dưới .3 nghe như hụt hơi
 def rms(n,a,b): w=take(n)[int(a*SR):int(b*SR)]; return 20*np.log10(np.sqrt((w**2).mean())+1e-9)
 def bu(n,a,b): return float(np.clip(-18.5-rms(n,a,b),0,3.5))   # cụm bị đọc nhỏ thì nâng lên cho không chìm
