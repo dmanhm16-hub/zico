@@ -76,7 +76,7 @@ export function story(A) {
 
   // =============== 3. under the market ===============
   shot(at('ran'), (t, p) => { // between all the legs
-    mk(t, { m: 'late' }); const q = hop(t, 4.6, .6), z = 5.2 - (t - S.ran.s) * 9.5; frogAt(.2 + sin(t * 5) * .35, .02, z, PI, .85); crowd(t, [lady, driver, kids[0], pj[0], mayor, teacher], 7, -9.5); put(nico, -.5, z + 4.6, PI, 'shock'); nico.run(t * 15, 1); nico.armR.rotation.set(-2.2, 0, 0);
+    mk(t, { m: 'late' }); W.jHuge.visible = W.plinth.visible = false; const q = hop(t, 4.6, .6), z = 5.2 - (t - S.ran.s) * 9.5; frogAt(.2 + sin(t * 5) * .35, .02, z, PI, .85); crowd(t, [lady, driver, kids[0], pj[0], mayor, teacher], 7, -9.5); put(nico, -.5, z + 4.6, PI, 'shock'); nico.run(t * 15, 1); nico.armR.rotation.set(-2.2, 0, 0);
     look(lerp(1.1, .3, p), lerp(.75, .6, p), z + lerp(-3.2, -2.2, p), 0, 1.15, z + 2.4, 62, lerp(.16, -.1, p)); A.speed(.35); focus(0, 1, z, 10); A.aim(2.9); A.soft(.6); });
   shot(w('ran', 'away') + .28, (t, p) => { // down
     away('stairs'); const g = W.steps; g.visible = true; const u = (t - w('ran', 'away')) * 3.4, i = floor(u) * 1.4 + ss(.1, .9, u % 1) * 1.4 + 3, y = 8.1 - i * .42 - .16, z = 208 - i * .8; const k = sin((u % 1) * PI); frogAt(200.2 + sin(u) * .5, y, z, PI, .85); duck.b.position.y = .75 * k; duck.b.scale.set(1 - .13 * k, 1 + .17 * k, 1 - .13 * k); g.t.forEach((q, j) => W.flames[j % 4] && j < 4 && W.flames[j].on(t, q[0], q[1], q[2], .55)); const n = i - 4.4; put(nico, 199.5, 208 - n * .8, PI, 'worried', 8.1 - n * .42 - .12); nico.run(t * 13, .8); light(0, 200.6, y + 3, z + 2.4, 5, 0xffb060, 16); light(1, 199.4, y + .4, z - 3.6, 5, 0x5fe07a, 14);
