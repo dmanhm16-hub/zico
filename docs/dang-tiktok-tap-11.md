@@ -7,7 +7,7 @@
 **Tiêu đề**
 1. **Bỏ một hạt cơm… ngủ dậy bị teo nhỏ bằng hạt cơm 🍚😱** (nên dùng)
 2. Con quái vật sau hè này… bạn từng nuôi rồi đó 🐥
-3. 20 con kiến khiêng một hạt cơm, và lý do Tèo khóc không nổi 🐜
+3. 20 con kiến khiêng một hạt cơm… và một câu làm Tèo im re 🐜
 
 **Mô tả**
 Tèo búng hạt cơm đi: "Có một hạt à!". Ngủ trưa dậy, Tèo nhỏ xíu bằng đúng hạt cơm đó 🍚
