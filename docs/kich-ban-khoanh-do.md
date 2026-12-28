@@ -1,10 +1,10 @@
 # Kịch bản phân cảnh: Ngày bị khoanh đỏ
 
-48 cảnh · 155.1 giây · khung dọc 720×1280 · đăng dịp Tết Dương lịch 1/1. Mốc giây lấy từ `studio/scenes/khoanh-do.giong.json`.
+54 cảnh · 178.9 giây · khung dọc 720×1280 · đăng dịp Tết Dương lịch 1/1. Mốc giây lấy từ `studio/scenes/khoanh-do.giong.json`.
 
 **Ý chính:** đêm giao thừa, nhà nào ở Xóm Lá cũng được treo tặng một cuốn lịch có một ngày khoanh đỏ. Cả xóm đoán đủ kiểu, hoá ra đó là sinh nhật từng người. Người treo là ông Năm đưa thư, người duy nhất không biết mình sinh ngày nào.
 
-**Không khí:** vui từ giây đầu (đếm ngược, pháo hoa, đèn lồng), không mở bằng cảnh u ám. Chỉ chùng xuống khoảng 20 giây ở phần ông Năm rồi vỡ oà.
+**Không khí:** vui từ giây đầu (đếm ngược, pháo hoa, đèn lồng), không mở bằng cảnh u ám. Chỉ chùng xuống khoảng 20 giây ở phần ông Năm rồi vỡ oà. Kết phim là câu hô "Chúc mừng năm mới!" to nhất phim.
 
 **Đầu mối gài trước:** lỗ tròn cạnh dấu dép là đầu gậy (cảnh 17, giải ở cảnh 32); vách tên có cả ngày của từng người (cảnh 23); tờ của ông Năm chỉ có dấu hỏi (cảnh 34).
 
@@ -86,4 +86,15 @@
 | 45 | 139.3–143.1 | Bảy mươi tuổi, lần đầu tiên, ông được thổi nến. | Bánh kem, ông thổi nến, khói bay lên |
 | 46 | 143.1–146.9 | Từ đó, cứ ngày đầu năm, cả xóm lại mừng sinh nhật ông. | Cả xóm chụp hình chung, đèn máy ảnh loé |
 | 47 | 146.9–150.5 | Và mừng cho tất cả những ai, không biết mình sinh ngày nào. | Tờ "ông Năm ?" đổi thành 1/1, ông ôm Mận và Tí |
-| 48 | 150.5–155.1 | Năm mới rồi. Nhà bạn, có ai sinh ngày một tháng một không? | Ông cầm lịch, bốn đứa nhỏ vẫy chào người xem |
+
+## Tiệc đêm và lời chúc
+
+| Cảnh | Giây | Lời đọc | Hình ảnh |
+|---|---|---|---|
+| 48 | 150.5–153.5 | Cả Xóm Lá mở tiệc! | Bàn tiệc dài dưới đèn lồng: gà, dưa hấu, bánh kem, cả xóm ngồi hai bên, ông Năm đầu bàn |
+| 49 | 153.5–157.7 | Người gắp, người mời, ai cũng no căng bụng! | Tí gắp đùi gà mời Mận, Tèo gặm hai đùi gà rồi bụng căng tròn, "Ợ!" |
+| 50 | 157.7–161.3 | Còn bà Tư, cuối cùng… cũng được ăn chè! | Bà Tư nghĩ tới chén chè, bóng nghĩ biến thành chén chè thật Mận bưng tới |
+| 51 | 161.3–166.3 | Rồi cả xóm ngồi sát bên nhau, cùng ngước nhìn pháo hoa. | Nhìn từ sau lưng: cả xóm ngồi chung ghế dài, khoác vai nhau, pháo hoa nở trước mặt |
+| 52 | 166.3–170.9 | Năm mới rồi. Nhà bạn, có ai sinh ngày một tháng một không? | Ông cầm lịch, bốn đứa nhỏ vẫy chào người xem |
+| 53 | 170.9–173.3 | "Nào cả nhà! Hai… ba!" | Ông Năm vung tay bắt nhịp, cả xóm nhún theo |
+| 54 | 173.3–178.9 | "Chúc mừng… năm mới! Chúc mừng năm mới!!!" | Cả xóm nhảy lên hô hai lần, máy lùi xa, chữ "CHÚC MỪNG NĂM MỚI!" bật ra, pháo hoa xếp thành số 2027 |

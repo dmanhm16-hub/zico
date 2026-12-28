@@ -94,3 +94,9 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Có sẵn cho cảnh vui trong `scenes/khoanh-do.js`: `hoi` (sân đêm hội có đèn lồng), `denDay`, `phao` (pháo hoa), `giayMau`, `dayCo`, `banhKem`, `mayNghi` (bóng nghĩ có hình vẽ), `no` (chữ nổ kiểu truyện tranh), `lich` (lịch bloc lật tờ, tự khoanh đỏ), `kinhLup`, `phong` (buồng gỗ ngày/đêm, cửa và cửa sổ), `nhaCua` (nhà có cửa mở được), `ong`/`tui` (ông Năm đưa thư).
 - `nen.json` có thêm: `nhun` (đệm nhún nhảy: [từ, tới, hợp âm "F2,A3,C4,F4 ...", nhịp, mức]), `phao`, `go` (gõ cửa), `po` (bóng nghĩ bật ra), `chuong` (lấp lánh).
 - Cảnh trong nhà có đèn cách mặt dưới 1,5 đơn vị rất dễ cháy sáng: giữ cường độ dưới 3 và `bloom` dưới .08.
+- Tiệc và cao trào trong `scenes/khoanh-do.js`: `tiec` (dãy bàn dài cả xóm ngồi ăn), món `ga`, `dui`, `dua`, `che`, `ly`; `chuTo` (hai dòng chữ to bật nảy), `chuPhao` (pháo hoa xếp thành chữ hoặc số).
+- Vật cầm trên tay phải thấy rõ khi xem trên điện thoại: đừng giơ ra sau hay lên quá đầu nhân vật (đầu to che hết, tay lại ngắn), ôm trước ngực bằng `om()`.
+- Nhiều đèn gần đồ sứ trắng, tóc bạc rất dễ cháy sáng: cảnh bàn tiệc giữ đèn dưới 6 và `bloom` dưới .08.
+- Kết phim bằng một câu cao trào: người kể hô trước, cả xóm hô theo (`dongthanh.py`, `lop` trong `nen.json`).
+- Chữ viết HOA toàn bộ trong lời gửi Speko dễ bị đọc sai: viết thường, nhấn bằng "!!!" và `<volume ratio="2"/>`.
+- Google Drive qua kết nối này chỉ nhận file dưới 7 MB: nén bản nhẹ bằng x265 hai lượt (khoảng 6,5 MB), bản gốc để người dùng tự tải lên.

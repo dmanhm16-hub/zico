@@ -48,3 +48,11 @@ for f,ms in M4.items():
 dam=lambda t,i:[(t+R.uniform(0,.05),doi(T[f,i],s+R.uniform(-.2,.2)),R.uniform(.6,1)) for f in M4 for s in (-1.6,-.4,.6,1.6)]
 ghi('DN',2.7,dam(.02,2)+dam(.86,3)+dam(1.70,4))
 ghi('CN',1.5,dam(.02,0)+dam(.02,1))
+# câu hô kết phim 5 và tiếng reo: W6 (người kể), WC, WD
+M5={'W6':[(2.46,3.98),(5.11,5.90)],'WC':[(2.95,4.00),(5.40,6.39)],'WD':[(2.90,4.03),(5.27,6.24)]}
+for f,ms in M5.items():
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'out/giong/{f}.wav','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,'<f4')
+    for i,(a,b) in enumerate(ms): y=x[int((a-.03)*SR):int((b+.12)*SR)].copy(); n=int(.02*SR); y[:n]*=np.linspace(0,1,n); y[-3*n:]*=np.linspace(1,0,3*n); T[f,i]=y/np.sqrt((y**2).mean())*.1
+nhieu=lambda f,i,S,t=.02:[(t+R.uniform(0,.06),doi(T[f,i],s+R.uniform(-.2,.2)),R.uniform(.6,1)) for s in S]
+ghi('C2',1.5,nhieu('W6',1,(0,-1.5,1.6))+nhieu('WC',0,(-1.2,0,1.2,2))+nhieu('WD',0,(-1.6,-.3,1,2)))
+ghi('YE',1.8,nhieu('WC',1,(-1.5,0,1.6))+nhieu('WD',1,(-1,.8,2.2))+nhieu('WC',1,(-.6,1),.45)+nhieu('WD',1,(-2,1.4),.5))
