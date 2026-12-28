@@ -1,0 +1,202 @@
+[
+ {
+  "id": "hook",
+  "act": 1,
+  "t": "In this town, everybody has a countdown! Mine says thirty!",
+  "gap": 0.12,
+  "hit": {
+   "countdown": 4.5,
+   "thirty": 5.5
+  }
+ },
+ {
+  "id": "run",
+  "act": 1,
+  "t": "What happens at zero? Nobody knows. Everybody just runs!",
+  "gap": 0.313,
+  "hit": {
+   "runs": 4.5
+  }
+ },
+ {
+  "id": "baker",
+  "act": 1,
+  "t": "The baker hit zero on Monday. Boom! We only found his hat.",
+  "gap": 0.462,
+  "hit": {
+   "boom": 5.5
+  }
+ },
+ {
+  "id": "mayor",
+  "act": 1,
+  "t": "The mayor saw ten, and locked himself in the bank!",
+  "gap": 0.377,
+  "hit": {
+   "locked": 4.0
+  }
+ },
+ {
+  "id": "gran",
+  "act": 1,
+  "t": "And Grandma is broken. Hers always says zero!",
+  "gap": 0.674,
+  "hit": {
+   "always": 4.5
+  }
+ },
+ {
+  "id": "me",
+  "act": 2,
+  "t": "My name is Nico, and I have eighteen seconds.",
+  "gap": 0.12,
+  "hit": {
+   "eighteen": 4.5
+  }
+ },
+ {
+  "id": "flee",
+  "act": 2,
+  "t": "So I ran! Past the school. Past the station. It ran with me!",
+  "gap": 0.12,
+  "hit": {
+   "ran": 4.0
+  }
+ },
+ {
+  "id": "hide",
+  "act": 2,
+  "t": "I hid in a fridge. I hid in a pot. It kept counting!",
+  "gap": 0.16,
+  "hit": {
+   "kept": 4.5
+  }
+ },
+ {
+  "id": "frog",
+  "act": 2,
+  "t": "Then I heard it. Up on the clock tower. One tiny frog!",
+  "gap": 0.14,
+  "hit": {
+   "tiny": 4.5
+  }
+ },
+ {
+  "id": "same",
+  "act": 2,
+  "t": "And over his head was a number. The same as mine!",
+  "gap": 1.25,
+  "hit": {
+   "same": 5.5
+  }
+ },
+ {
+  "id": "yell",
+  "act": 3,
+  "t": "Everybody yelled, Nico, run away!",
+  "gap": 0.12,
+  "hit": {
+   "away": 4.5
+  }
+ },
+ {
+  "id": "turn",
+  "act": 3,
+  "t": "So I ran. To him!",
+  "gap": 1.058,
+  "hit": {
+   "him": 5.5
+  }
+ },
+ {
+  "id": "c3",
+  "act": 3,
+  "t": "Three.",
+  "gap": 0.642,
+  "hit": {}
+ },
+ {
+  "id": "c2",
+  "act": 3,
+  "t": "Two.",
+  "gap": 0.71,
+  "hit": {}
+ },
+ {
+  "id": "c1",
+  "act": 3,
+  "t": "One.",
+  "gap": 0.683,
+  "hit": {}
+ },
+ {
+  "id": "zero",
+  "act": 3,
+  "t": "Got you!",
+  "gap": 0.5,
+  "hit": {
+   "got": 6.0
+  }
+ },
+ {
+  "id": "truth",
+  "act": 4,
+  "t": "Zero was never the end. Zero is when you meet somebody!",
+  "gap": 0.16,
+  "hit": {
+   "meet": 5.0
+  }
+ },
+ {
+  "id": "bak2",
+  "act": 4,
+  "t": "The baker? He crashed into a girl with a cake. They got married!",
+  "gap": 0.14,
+  "hit": {
+   "married": 5.0
+  }
+ },
+ {
+  "id": "may2",
+  "act": 4,
+  "t": "The mayor is still in the bank. And still at ten!",
+  "gap": 0.16,
+  "hit": {
+   "ten": 4.5
+  }
+ },
+ {
+  "id": "gran2",
+  "act": 4,
+  "t": "And Grandma's is always zero. Because I am always there.",
+  "gap": 0.2,
+  "hit": {
+   "there": 3.5
+  }
+ },
+ {
+  "id": "waf",
+  "act": 4,
+  "t": "And that is how I met Waffles.",
+  "gap": 0.2,
+  "hit": {
+   "waffles": 4.0
+  }
+ },
+ {
+  "id": "you",
+  "act": 5,
+  "t": "And you? Look up. Yours just started!",
+  "gap": 0.16,
+  "hit": {
+   "yours": 5.5
+  }
+ },
+ {
+  "id": "loop",
+  "act": 5,
+  "t": "Because in this town...",
+  "gap": 0.02,
+  "hit": {}
+ }
+]
