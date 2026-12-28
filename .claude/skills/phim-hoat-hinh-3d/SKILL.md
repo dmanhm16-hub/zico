@@ -133,3 +133,12 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Phụ đề: `^câu` = la (to, vàng, rung), `~câu` = thầm (nhỏ, xanh nhạt), `*câu` = ẩn vì cảnh tự vẽ chữ khổng lồ bằng `chuHet`.
 - `src/hoi-la.js`: `mayDo`, `songAm`, `loaTay`, `bucQua`, `ca`, `gaTrong`, `quaDua`, `buong`, `matTrang`, `cayDa`, `vuTru`, `nui`, và lớp 2D `chuHet`, `vongSong`, `cotDo`, `uTai`. Soi bằng `scenes/soi-hoi-la.js`.
 - Hay hỏng: máy lùi nhanh xuyên qua đầu người đang bay (chừa trống giữa đường), chữ khổng lồ đè lên mặt người đang hét, phụ đề đè lên miệng ở cảnh cận mặt.
+
+## Engine v3, nhiều giọng, làng mới (từ tập 10, chủ kênh yêu cầu nâng cấp mọi mặt)
+- Bật bằng `film={v3:1, ten, shots}`; phim cũ không đổi. Thêm bóng tiếp xúc, nhoè chuyển động thật theo máy quay, chỉnh màu cuối, phụ đề chạy từng chữ. Render 1080x1920: `node render.mjs --silent --jobs 4 --w 1080 --h 1920 --dir out/frames-x --out …` (khoảng 100–140 khung/phút).
+- Tuỳ chọn cảnh: `bam:1` = giữ nhân vật ở mặt nét khỏi bị nhoè khi máy chạy theo (cảnh rượt đuổi, bay vòng), `pd` = độ cao phụ đề (mặc định .735; cận mặt dùng .80–.87), `khe:0` tắt bóng tiếp xúc, `mau` = độ đậm chỉnh màu.
+- **Nhiều giọng:** `python3 giong_vai.py <phim>` đọc `scenes/<phim>.loi.json` (vai, lời, file, từ, đến, mức, nghỉ). Ra `giong.json` có `loi` (mốc từng chữ), `mieng.json`, `out/audio.wav`. Trong cảnh: `N(h,t,'T',{…})` để đúng người mở miệng đúng lúc. `film.ten(r,shot,cap)` trả tên và màu chữ của người nói.
+- **Làng:** `src/lang-que.js` → `lang(sc,{m:SANG|TRUA|CHIEU, duong, song, cay, nha, bui, hoa, …})`. Gọi `vienSang()` một lần đầu file phim. Nhân vật chạy xa thì gọi `S.theo(x,z)` để bóng nắng đi theo.
+- **Đạo cụ:** `src/doi-nguoi.js`: `duaThan`, `hon`, `vet`, `saoChoang`, `oc`, `gayTre`, `xichDu`, `muong`, `toe`, `tuaLai`, `no`.
+- Hai người đứng cạnh nhau (x ±.45) ở khung 9:16 cần khoảng cách máy ≥ 5,2 với fov 34; gần hơn là mất mặt một người.
+- Hay hỏng: `chen(1)` là chén CƠM (chè phải dùng `chen(0)` rồi đổ chè); `vt` của tập 6 ngậm cọng rơm, tập khác dùng `C.vit({})`; `Points` không có `map` sẽ ra hạt vuông ở 1080p.
