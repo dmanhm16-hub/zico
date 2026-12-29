@@ -158,6 +158,16 @@ for s,g in K.get('nut',[]):
 for s,d,g in K.get('xeo',[]):
     u=np.arange(int(d*SR))/SR; k=u/d
     for pn in(-.6,.6): x=R.normal(size=len(u)); add(SF,at(s),(F(x,'high',3600)+.5*F(x,'band',[1500,3600]))*(.7+.3*F(R.normal(size=len(u)),'low',30)*9).clip(.2,1.4)*np.minimum(1,u/.015)*(1-k)**1.5,g*.13,pn)
+# ---- tằm (tập 21): mua = mưa rào [từ, đến, to], nhai = ngàn miệng nhai lá [từ, đến, to, số miếng mỗi giây], nap = tim đập [mốc, to]
+for s,e,g in K.get('mua',[]):
+    d=at(e)-at(s); u=np.arange(int(d*SR))/SR; ev=np.minimum(1,u/.35)*np.clip((d-u)/.10,0,1)
+    for pn in(-.8,.8): x=R.normal(size=len(u)); add(SF,at(s),(.55*F(x,'band',[500,2200])+F(x,'band',[2200,8500])*(.8+.2*np.sin(2*np.pi*.7*u+pn)))*ev,g*.075,pn)
+    for q in R.uniform(0,max(.01,d-.05),int(d*70)): z=np.arange(int(.03*SR))/SR; add(SF,at(s)+q,np.sin(2*np.pi*R.uniform(1100,3600)*z)*np.exp(-z*170),g*R.uniform(.01,.05),R.uniform(-1,1))
+for s,e,g,r_ in K.get('nhai',[]):
+    d=at(e)-at(s)
+    for q in R.uniform(0,max(.01,d-.08),int(d*r_)): z=np.arange(int(R.uniform(.018,.05)*SR))/SR; f_=R.uniform(1300,3600); add(SF,at(s)+q,F(R.normal(size=len(z)+64),'band',[f_*.6,f_*1.7])[64:]*np.exp(-z*R.uniform(70,170)),g*R.uniform(.03,.13)*min(1,(q+.05)/.2),R.uniform(-1,1))
+for s,g in K.get('nap',[]):
+    for q,h in((0,1),(.19,.62)): u=np.arange(int(.30*SR))/SR; add(SF,at(s)+q,np.sin(2*np.pi*np.cumsum(46+44*np.exp(-u*40))/SR)*np.exp(-u*15)*np.minimum(1,u/.004),g*h*.42)
 # ---- vo = muỗi vo ve [bắt đầu, kết thúc, to, cao độ, [[tỉ lệ, to 0..1, lệch loa]]], ech = ếch ộp, buoc = cả đám chạy rầm rập [từ, đến, bước, to]
 VO=np.zeros((2,N))
 for s,e,g,f0,ks in K.get('vo',[]):
