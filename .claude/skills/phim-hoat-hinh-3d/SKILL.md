@@ -208,3 +208,12 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Nhảy, rơi, đáp: lấy đà (nén) → giãn → bẹp → nảy tắt dần bằng `nen(v,s)`; chân đạp lệch nhịp bằng `dapChan`.
 - Thuyền trên nước chảy: `vienBot` ôm mép nước; rơi xuống nước: `vuongMien` + `toe` + `cotBot`. Máy bám sát vật đang rơi, nếu không vật bị bóng ma vì nhoè.
 - `nuocXiet` đặt trên cao phải truyền `cao` (độ cao mặt nước), nếu không nước trắng xoá. Vệt tím lạ trên nước là bóng khe của vật chìm: đặt `khe:0` cho cảnh đó.
+
+## Tập 18: sông cạn, tường nước, kèn (`src/cai-nut.js`)
+- `Q.long` (lòng sông cạn, `cao(x,z)` cho mặt bùn, `theo(x,z)` cho bóng nắng đi theo), `mucNuoc` (mặt sông hạ/dâng bằng `position.y`), `tuong` (tường nước ập tới, `userData.set(t)`), `xoay` (nước xoáy), `xich` (xích mắc theo điểm), `nut`, `kinhLan` (kính lặn), `danCa`, `khoDo`, `thanhNang` (thanh mặt trời đếm giờ), `cuon` (cả khung hình xoáy vô lỗ).
+- Kính đeo: dây chỉ chạy sau đầu, không được vắt ngang mặt kính (chủ kênh đã bắt lỗi). Soi ở 4 góc bằng `scenes/soi-kinh.js`.
+- Phim lặp liền mạch: cảnh cuối dựng lại đúng cảnh 1, cho thời gian chạy lùi về 0 (`t - dur`), máy đứng ở vị trí giây 0.
+- `nen.json` có thêm: `ken` (harmonica: "G4:.7 C5:2 -"), `hut` (ống cống rút cạn), `gam` (tường nước gầm), `keng` (xích sắt), `tong` (giọt rơi), `bot` (bọt khí).
+- Hoàng hôn: màu mây và sương quá cam làm cả khung bệt một màu; giữ đèn trời ngả tím lạnh và cho nắng chính ở phía trước mặt nhân vật.
+- Hạt, bọt khí, vòng gợn tạo ra mà không gọi mỗi khung sẽ hiện nguyên cỡ ở gốc toạ độ thành khối trắng: đừng tạo nếu không dùng.
+- Ảnh bìa lấy thẳng cảnh trong phim: `film.shots[i].build(...)` rồi đặt lại máy, xem `scenes/cai-nut-bia.js`.
