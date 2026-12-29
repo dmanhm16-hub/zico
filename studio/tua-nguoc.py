@@ -5,7 +5,7 @@ a,b=int(T[ca-1]),int(T[ca]); n=b-a
 goc=[cv2.imread(d%i) for i in range(a,b)]                       # khung gốc của cảnh: lấy lớp chữ "TUA LẠI" ở góc trên trái
 chon=[47,44,37,33,27,20,13,4]; m=n//(len(chon)+1); R=np.random.default_rng(7); L=[]
 for s in chon:                                                  # mỗi cảnh cũ chạy lùi m khung, nhanh gấp 5
-    e=int(T[s])-4; L+=[max(int(T[s-1])+1,e-5*k) for k in range(m)]
+    e=int(T[s])-(26 if s==4 else 4); L+=[max(int(T[s-1])+1,e-5*k) for k in range(m)]
 con=n-len(L); L+=[int(round(x)) for x in np.linspace(T[0]+32,T[0],con)]  # về đúng khung đầu phim
 h,w=goc[0].shape[:2]; u=w/720; g0=goc[min(25,n-1)]; Y0,Y1=int(52*u),int(172*u); vang=np.abs(g0[int(80*u),:].astype(int)-np.array([40,201,255])).sum(1)<60; X1=int(np.where(vang[:int(w*.8)])[0].max()+10*u); X0=int(30*u)
 MAT=np.zeros((h,w),np.float32); r=int(33*u); cv2.rectangle(MAT,(X0+r,Y0+int(3*u)),(X1-r,Y1-int(3*u)),1,-1); cv2.rectangle(MAT,(X0,Y0+int(3*u)+r),(X1,Y1-int(3*u)-r),1,-1)
