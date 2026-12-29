@@ -146,6 +146,18 @@ for s,g in K.get('tong',[]):
 for s,e,g in K.get('bot',[]):
     c_=at(s)
     while c_<at(e): f_=R.uniform(260,760); u=np.arange(int(.10*SR))/SR; add(SF,c_,np.sin(2*np.pi*np.cumsum(f_*(1+1.1*u/.10))/SR)*np.sin(np.pi*u/.10)**1.3,g*.10*R.uniform(.4,1),R.uniform(-.6,.6)); c_+=R.uniform(.035,.15)
+# ---- ăn trăng (tập 19): cruop = cắn bánh giòn RỘP [mốc, to], ot = bụng réo [mốc, dài, to], nut = nứt gãy [mốc, to], xeo = chảo xèo / lửa gặp nước [mốc, dài, to]
+for s,g in K.get('cruop',[]):
+    u=np.arange(int(.55*SR))/SR; x=R.normal(size=len(u)); add(SF,at(s),.9*F(x,'band',[500,2600])*np.exp(-u*34)+.8*np.sin(2*np.pi*(120*u+1.8*(1-np.exp(-u*50))))*np.exp(-u*24),g*.30)
+    for _ in range(34): q=abs(R.normal())*.085; z=np.arange(int(R.uniform(.006,.022)*SR))/SR; add(SF,at(s)+q,F(R.normal(size=len(z)+64),'band',[1400,7800])[64:]*np.exp(-z*R.uniform(150,420)),g*R.uniform(.12,.42)*np.exp(-q*7),R.uniform(-.5,.5))
+for s,d,g in K.get('ot',[]):
+    u=np.arange(int(d*SR))/SR; k=u/d; q=np.cumsum(88+46*np.sin(2*np.pi*(1.4*k+.1))+26*np.sin(2*np.pi*6.5*u))/SR; w=2*(q%1)-1; y=F(w,'band',[110,620])*(.35+.65*np.maximum(0,np.sin(2*np.pi*(9+7*k)*u))**1.4); add(SF,at(s),y/np.abs(y).max()*np.sin(np.pi*k)**.6,g*.34)
+for s,g in K.get('nut',[]):
+    q=0.
+    for i in range(11): z=np.arange(int(.09*SR))/SR; x=R.normal(size=len(z)); add(SF,at(s)+q,(F(x,'band',[700,5200])*np.exp(-z*85)+.8*np.sin(2*np.pi*R.uniform(130,260)*z)*np.exp(-z*48)),g*.30*(1 if i==0 else R.uniform(.15,.55)),R.uniform(-.5,.5)); q+=R.exponential(.045)+.012
+for s,d,g in K.get('xeo',[]):
+    u=np.arange(int(d*SR))/SR; k=u/d
+    for pn in(-.6,.6): x=R.normal(size=len(u)); add(SF,at(s),(F(x,'high',3600)+.5*F(x,'band',[1500,3600]))*(.7+.3*F(R.normal(size=len(u)),'low',30)*9).clip(.2,1.4)*np.minimum(1,u/.015)*(1-k)**1.5,g*.13,pn)
 # ---- vo = muỗi vo ve [bắt đầu, kết thúc, to, cao độ, [[tỉ lệ, to 0..1, lệch loa]]], ech = ếch ộp, buoc = cả đám chạy rầm rập [từ, đến, bước, to]
 VO=np.zeros((2,N))
 for s,e,g,f0,ks in K.get('vo',[]):
