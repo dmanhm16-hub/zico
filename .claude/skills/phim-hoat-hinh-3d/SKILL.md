@@ -200,3 +200,11 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Khối đá lấy từ `IcosahedronGeometry` phải `mergeVertices` rồi mới tính pháp tuyến, nếu không lộ mặt phẳng đa giác.
 - Vật cầm sát bụng: chạy `soat-dinh.mjs` trước khi render, nó bắt được bàn, thuyền, cuống lá đâm vào người.
 - Phim không lời: `giong.json` chỉ cần `dur`, `out/audio.wav` là im lặng, rồi chuẩn âm lượng bằng `loudnorm`.
+
+## Soi chuyển động (bài học bản 2 "Chiếc thuyền giấy", chủ kênh chê lỗi hoạt ảnh)
+- Ảnh tĩnh đẹp vẫn giấu lỗi cử động. Sau khi render, soi từng cảnh bằng dãy khung liền nhau: `python3 cong-cu/soi-dong.py out/frames-x <khung đầu> <bước 6–13> 12 6 316 out/s.jpg`. Hai bộ `soat-dinh`, `soat-chan` không bắt được tay cầm hụt hay tư thế giật.
+- **Tay phải chạm thứ nó làm chuyển động.** Dùng `tayMoc(h,t,[[giây,trái,phải],…])` trong `src/thuyen-giay.js`: mỗi mốc là điểm trên vật (hàm theo t), toạ độ thân `[x,y,z]` hoặc toạ độ cảnh; tay lướt êm giữa các mốc. Không đổi `tayThan`/`hands` đột ngột. Tay ngắn quá thì `dai:1.1–1.55`.
+- Vật rơi khỏi tay chỉ được rời tay SAU khi chạm chỗ mới (thuyền chạm nước rồi mới buông).
+- Nhảy, rơi, đáp: lấy đà (nén) → giãn → bẹp → nảy tắt dần bằng `nen(v,s)`; chân đạp lệch nhịp bằng `dapChan`.
+- Thuyền trên nước chảy: `vienBot` ôm mép nước; rơi xuống nước: `vuongMien` + `toe` + `cotBot`. Máy bám sát vật đang rơi, nếu không vật bị bóng ma vì nhoè.
+- `nuocXiet` đặt trên cao phải truyền `cao` (độ cao mặt nước), nếu không nước trắng xoá. Vệt tím lạ trên nước là bóng khe của vật chìm: đặt `khe:0` cho cảnh đó.
