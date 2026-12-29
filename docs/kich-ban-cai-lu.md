@@ -1,4 +1,4 @@
-# Tập 21: Cái lu nuốt tiếng
+# Kịch bản để dành: Cái lu nuốt tiếng
 
 **Một câu:** Bị cả xóm réo dậy sớm, Tèo chui đầu vô cái lu cổ la "Im hết đi!", và cái lu làm thiệt: nó nuốt sạch mọi thứ tiếng trong xóm. Tới lúc lạc trong sương, bà Tư gọi ngay sau lưng mà Tèo không nghe, Tèo mới biết mình vừa đánh mất thứ gì.
 
