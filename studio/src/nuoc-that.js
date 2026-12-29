@@ -27,7 +27,7 @@ export const matNuoc=(w,d,{kieu=0,day='#5a4024',seed=1,moi='#3a2512',px=[420,746
  vec2 g=(gon(p*4.6,1.)+gon(p*7.9+3.,2.)*.7)*mua;vec2 s=(vec2(n_(p*vec2(1.6,4.2)+t*vec2(.5,.7)),n_(p*vec2(2.1,5.0)-t*vec2(.6,.45)))-.5)*song*.55+(vec2(n_(p*3.+t*.5),n_(p*3.+9.-t*.45))-.5)*.10;vec2 e=g*.55+s;
  vec4 q2=u;q2.xy+=e*.085*q2.w*min(1.,3.5/z);vec3 R=min(texture2DProj(tDiffuse,q2).rgb,vec3(2.2));
  float ct=clamp(V.y+e.x*.10,0.,1.),F=.16+.84*pow(1.-ct,2.6);vec3 N=normalize(vec3(-e.x*.75,1.,-e.y*.75)),H=normalize(NG+V);float sp=pow(max(dot(N,H),0.),240.)*2.2;
- vec3 day=mix(DAY,DAY*1.35,n_(p*6.));vec3 c=mix(day,R*.96+.015,clamp(F+.16,0.,.93));c+=vec3(1.,.96,.86)*sp;c+=vec3(.9,.97,1.)*max(0.,g.y*.8-g.x*.5)*.34;
+ vec3 day=mix(DAY,DAY*1.35,n_(p*6.));float doc_=1.-smoothstep(.17,.42,F);vec3 R2=mix(R*.96+.015,R*vec3(.42,.82,.92),doc_*.85);vec3 c=mix(mix(day,day*vec3(.62,.80,.86),doc_),R2,clamp(F+.16+.10*doc_,0.,.93));c+=vec3(1.,.96,.86)*sp;c+=vec3(.9,.97,1.)*max(0.,g.y*.8-g.x*.5)*.34;
  ${kieu===0?`c+=vec3(1.)*smoothstep(.835,.865,f)*smoothstep(.90,.872,f)*.09;`:''}
  vec3 am=mix(MOI,R,.10+.30*pow(1.-ct,3.));float a=${kieu===2?'.97':'mix(U*.52,.94,M)'};c=mix(am,c,M);gl_FragColor=vec4(c,a);}`}});
  r.material.transparent=true; r.material.depthWrite=false; r.material.polygonOffset=true; r.material.polygonOffsetFactor=-3; r.rotation.x=-Math.PI/2; r.renderOrder=2;
