@@ -12,7 +12,7 @@
 **Mô tả**
 Lỡ rút một cái… cạn queo cả dòng sông 🫣
 Mà cạn rồi mới thấy: mười bảy chiếc dép, cái nồi mất mười năm, với một cây kèn năm mươi năm chưa ai tìm lại.
-Nghe kỹ ba tiếng gõ ở giây thứ 2 nha, gần cuối phim mới biết là ai 🚪
+Nghe kỹ ba tiếng gõ ở giây thứ 3 nha, gần cuối phim mới biết là ai 🚪
 (Truyện hư cấu)
 
 #kechuyen #truyenngan #hoathinh3d #phimhoathinh #xomla
