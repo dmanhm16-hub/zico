@@ -217,3 +217,6 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Hoàng hôn: màu mây và sương quá cam làm cả khung bệt một màu; giữ đèn trời ngả tím lạnh và cho nắng chính ở phía trước mặt nhân vật.
 - Hạt, bọt khí, vòng gợn tạo ra mà không gọi mỗi khung sẽ hiện nguyên cỡ ở gốc toạ độ thành khối trắng: đừng tạo nếu không dùng.
 - Ảnh bìa lấy thẳng cảnh trong phim: `film.shots[i].build(...)` rồi đặt lại máy, xem `scenes/cai-nut-bia.js`.
+- Lớp phủ màu 2D trong `ve` kiểu `multiply` chỉ để dưới .15: đậm hơn là cả cảnh đỏ quạch, chìm mặt nhân vật (cú nhảy ở cảnh 39 từng bị). So cảnh trong phim với ảnh bìa lấy từ cùng cảnh để phát hiện.
+- Nhãn nổ `sfx`: tâm và cỡ phải chừa nửa bề ngang ngôi sao (khoảng 1,3 lần cỡ chữ x số chữ / 2) trong khung 720, nếu không bị cắt mép.
+- Người cắm mặt, kính đội trên trán: nhìn từ trên xuống trông như cái miệng há; giữ góc đầu để thấy mắt mũi.
