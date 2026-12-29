@@ -220,3 +220,13 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Lớp phủ màu 2D trong `ve` kiểu `multiply` chỉ để dưới .15: đậm hơn là cả cảnh đỏ quạch, chìm mặt nhân vật (cú nhảy ở cảnh 39 từng bị). So cảnh trong phim với ảnh bìa lấy từ cùng cảnh để phát hiện.
 - Nhãn nổ `sfx`: tâm và cỡ phải chừa nửa bề ngang ngôi sao (khoảng 1,3 lần cỡ chữ x số chữ / 2) trong khung 720, nếu không bị cắt mép.
 - Người cắm mặt, kính đội trên trán: nhìn từ trên xuống trông như cái miệng há; giữ góc đầu để thấy mắt mũi.
+
+## Trăng, vũ trụ, xóm nhìn từ trên cao (tập 19)
+- `src/can-trang.js`: `trang(R,{dat,nhat,nong})` là khối cắn được thật (`userData.set([[x,y,z,r]…])`, `lat(độ dày, hướng)` cho trăng khuyết; `nong:1` thành mặt trời), `vetTrang` (vệt trăng cong lên trời), `quaDat`, `khe` (đường nứt chạy), `rungDen` (hàng trăm lồng đèn chở bánh), `hoi` (khói, hơi nước), `caMen`, `ongTre`, `banh('xeo'|'u'|'it'|'tet')`, `trungOp`, `moChay`. Soi bằng `scenes/soi-can-trang2.js`.
+- Trong `scenes/can-trang.js` có sẵn: `KG` (trời vũ trụ + đèn), `MT`/`dungMT` (đứng trên mặt trăng cong), `XOMCAO` (xóm nhìn từ trên, cửa sổ sáng dần), `TRMUI` (treo người ở đầu mũi trăng), `NS_`/`SUN` (miệng sún khi nói), `CHEO`, `nhuom` (nhuộm cảnh nền sang đêm, gọi TRƯỚC khi thêm nhân vật).
+- `nen.json` thêm: `cruop` (cắn giòn RỘP), `ot` (bụng réo), `nut` (nứt gãy), `xeo` (chảo xèo, lửa gặp nước).
+- `InstancedMesh`: phần tử chưa đặt ma trận nằm nguyên cỡ ở gốc toạ độ. Luôn đặt tỉ lệ 0 cho tất cả lúc tạo.
+- `P()`/`pose()` đặt lại `scale` của thân mỗi khung: muốn phồng bụng thì nhân `scale` SAU khi gọi.
+- `rung:[[giây, biên độ, tắt]]` chỉ nhận số; nghiêng khung là `xoay`, không phải `r`, khi gọi `datMay`.
+- Người bám tay treo: một tay nắm, một tay vẫy, thân lệch sang bên để cánh tay không khuất sau đầu.
+- Người ngồi hàng dọc trên đò cần cách nhau ≥ 0,95, gần hơn là đầu dính vào nhau.
