@@ -185,3 +185,11 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Nhiều bong bóng chữ nổ cùng lúc: tự kẹp trong khung và ẩn cái nhỏ khi chạm nhau (`quacChu` trong `scenes/remote.js`), đừng đặt tay từng cái.
 - `tua-nguoc.py`: ghép cảnh cuối tua ngược cả phim về đúng khung đầu để TikTok lặp liền mạch. Chạy SAU khi render, phải cất khung gốc của cảnh cuối trước vì nó ghi đè.
 - Đừng để phụ đề đè lên thứ đang được nhắc tới (nút đỏ, chữ trên remote): xem lại `pd` và điểm nhìn của máy ở cảnh cận.
+
+## Tập 17: CHUẨN ĐỒ HOẠ BẮT BUỘC từ nay (chủ kênh chê các tập sau xuống cấp so với tập 1)
+- Trước khi dựng tập mới, mở phim tập 1 ra đối chiếu: nước soi bóng, đất ướt loáng, tương phản sáng tối mạnh, thớ gỗ và sợi dây thấy rõ, có chiều sâu. Không cần giống y, nhưng không được kém hơn. Không quay lại sửa các tập cũ.
+- `src/nuoc-that.js`: `cotMua` (mưa trong suốt, giọt bắn, vũng nước soi bóng; `dat:1` = mưa cả sân), `matNuoc` (kieu 0 vũng, 1 đất ướt loang, 2 sông), `vatGiot` (giọt nước khúc xạ), `uotNguoi`. Đừng vẽ mưa bằng que nhựa, vũng nước bằng miếng phẳng tô màu.
+- `chatLieu(sc,uot)` trong `scenes/may-con.js`: thớ gỗ cho ván (define `GO4`), đất gồ ghề (`DAT4`), sỏi lề đường. Ở `ve4.js`, phim cũ không đổi.
+- Mỗi đoạn truyện một thứ ánh sáng: `SG`, `TR`, `KHO_` (hạn), `KHO2` (chiều xiên), `MUA_` (mưa), `TOI_` (chạng vạng) + `luaHat` (lửa bếp hắt), `DEM2` + đèn bão `lamp`. Đừng để cả phim một màu nắng phẳng.
+- Đổi bối cảnh: truyền `G2`, `G3` cho `SAN/HAN/XOM` để không lặp lại hai cái chòi ở mọi cảnh.
+- Hay hỏng: trời tím ngả đỏ khi mặt trời cam gặp nền tím (giữ trời xanh, chỉ để cam ở chân trời); đèn lửa quá đỏ làm da đỏ gạch (dùng `#ffa04e`); mưa sát ống kính thành vệt dày (đã tự mờ khi z<3,4); lớp mưa thu sẵn trong `lop` để khoảng -29 đến -35, để -13 là lấn hết lời kể.

@@ -20,10 +20,22 @@ export const sang4=({troi='#bfe0ff',vien=.34}={})=>{ V4.on=1; bong4(); const c=n
 #ifdef TOC4
  float s4=n4(vec2(atan(vO4.x,vO4.z+.35)*34.,vO4.y*2.6))*.6+n4(vec2(atan(vO4.x,vO4.z+.35)*88.,vO4.y*4.+9.))*.4; diffuseColor.rgb*=.62+.76*s4;
 #endif
+#ifdef GO4
+ { float u=vO4.x+vO4.z+diffuseColor.r*37.,y=vO4.y,w=u+.050*n4(vec2(u*2.6,y*.9))+.018*n4(vec2(u*9.,y*3.)); float g=.5+.5*sin(w*92.),s=n4(vec2(u*70.,y*2.2))*.6+n4(vec2(u*150.,y*5.))*.4; float mat=smoothstep(.93,.985,n4(vec2(u*4.1+7.,y*1.55))); float e=abs(fract((vO4.x+vO4.z)/.30+.5)-.5)*.30; diffuseColor.rgb*=(.70+.24*g*n4(vec2(u*5.,y*.7))+.36*s)*(1.-.45*mat)*mix(.42,1.,smoothstep(.150,.128,e)); diffuseColor.rgb*=mix(.62,1.,smoothstep(-1.02,-.55,y)); }
+#endif
 #ifdef DA4
  diffuseColor.rgb*=.975+.05*f4(vO4.xy*9.+vO4.z*7.); diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*vec3(1.06,.90,.86),smoothstep(.10,-.45,vO4.y)*.35);
 #endif`)
     .replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+#if defined(DAT4)||defined(GO4)
+ {
+#ifdef DAT4
+ vec2 q5=vO4.xy; float h=.030*f4(q5*2.6)+.011*n4(q5*13.)+.0045*n4(q5*41.);
+#else
+ float u5=vO4.x+vO4.z,h=.0035*n4(vec2(u5*60.,vO4.y*2.2))-.010*smoothstep(.128,.150,abs(fract(u5/.30+.5)-.5)*.30);
+#endif
+ vec3 p5=-vViewPosition,sx=dFdx(p5),sy=dFdy(p5),r1=cross(sy,normal),r2=cross(normal,sx); float d5=dot(sx,r1)*faceDirection; vec3 g5=sign(d5)*(dFdx(h)*r1+dFdy(h)*r2); normal=normalize(abs(d5)*normal-g5*clamp(1.6-length(p5)*.07,0.,1.)); }
+#endif
 #ifdef VAI4
  { float x4=vO4.x,y4=vO4.y,q4=x4*1.0+vO4.z*.55; float e4=smoothstep(.62,.10,y4),v4=smoothstep(.58,.86,y4); float h=.0085*sin(q4*24.+3.0*n4(vec2(q4*3.,y4*2.)))*e4+.0065*n4(vec2(q4*6.+y4*4.,y4*7.-q4*3.))+.007*sin((abs(x4)*1.4+y4)*34.+3.*n4(vec2(q4*5.,y4*5.)))*v4*smoothstep(.06,.22,abs(x4));
    vec3 p4=-vViewPosition,sx=dFdx(p4),sy=dFdy(p4),r1=cross(sy,normal),r2=cross(normal,sx); float d4=dot(sx,r1)*faceDirection; vec3 g=sign(d4)*(dFdx(h)*r1+dFdy(h)*r2); normal=normalize(abs(d4)*normal-g); }
