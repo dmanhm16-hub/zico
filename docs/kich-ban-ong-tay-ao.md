@@ -2,7 +2,7 @@
 
 **Một câu:** Ông bà dặn "đừng nuôi ong tay áo", còn Tèo thì nuôi thiệt: một con ong ướt mưa, giấu trong ống tay áo. Tới khi con ong nhỏ đó về rủ thêm mười ngàn chị em dọn tới ở chung.
 
-**Độ dài dự kiến:** 49 cảnh, tính theo lời là 2 phút 20 giây; thu giọng xong thường dài thêm, khoảng 2 phút 45. Mốc giây sẽ chỉnh lại sau khi thu.
+**Độ dài thật:** 49 cảnh, 3 phút 09 giây sau khi thu giọng và chừa chỗ cho các đoạn không lời. Mốc giây trong bảng là bản dự tính trước khi thu.
 
 ## Phim nói gì
 "Nuôi ong tay áo" vốn là câu dặn đừng tin kẻ sẽ hại mình. Phim lật ngược câu đó: thứ kéo cả bầy ong tới không phải là mật, mà là một hơi thở ấm. Đến đêm mưa, cả xóm cùng dang tay áo ra cho ong trú.
@@ -132,7 +132,7 @@ Giữ nguyên giọng người kể gốc và các giọng Tèo, ông Sáu, bà 
 |---|---|---|---|---|---|
 | 28 | 1:10 | Giọt mưa đầu tiên, to như trái banh, rớt trúng một con ong. Đốm sáng tắt. Rồi hai. Rồi mười. | Chậm hẳn lại, bay cạnh giọt mưa | Tách… tách… tách | (không lời) |
 | 29 | 1:12 | Tèo khom người che bầy ong. Áo mưa không có, nón không có, chỉ có cái lưng nhỏ xíu. Ong ngoài tay áo rụng như tàn lửa. | Từ trên cao nhìn thẳng xuống: một chấm cam giữa sân mưa trống trơn | Mưa trút, vo ve yếu dần | **Người kể:** "Ong thì mười ngàn… mà Tèo chỉ có hai tay áo." |
-| 30 | 1:16 | Tèo ngẩng lên, gọi cả xóm. Tiếng gọi rẽ mưa thành vòng. | Vòng theo tiếng gọi, lướt qua từng cánh cửa đóng kín | Tiếng gọi trong, vang dài | **Tèo:** "Xóm ơi! Cho con mượn… tay áo!" |
+| 30 | 1:16 | Tèo ngẩng lên, gọi cả xóm. Tiếng gọi rẽ mưa thành vòng. | Vòng theo tiếng gọi, lướt qua từng cánh cửa đóng kín | Tiếng gọi trong, vang dài | **Tèo:** "Bà con ơi! Cho con mượn… tay áo!" |
 | 31 | 1:19 | Cửa đóng im ỉm. Mưa. Con Út ló ra, lấy hai chân ôm ngón tay Tèo. | Đứng yên, khung hình rộng và trống | Chỉ có mưa | (không lời) |
 | 32 | 1:21 | Kẹt. Một cánh cửa mở. Bà Tư, người sợ ong nhứt xóm, chân run lẩy bẩy, bước ra giữa mưa. Bà nhắm nghiền mắt… rồi dang rộng ống tay áo. | Đi lùi trước mặt bà, ngang tầm mắt, đèn nhà sau lưng viền mưa | Cửa kẹt, đàn vô khẽ | **Bà Tư:** "(nhẹ) Vô đây… lẹ đi mấy đứa." |
 | 33 | 1:24 | Ong ùa vô. Ống tay áo bà sáng lên màu mật, hắt sáng lên gương mặt ướt mưa. Bà hé một mắt, rồi cười. | Đẩy rất chậm vô mặt bà | Vo vo ấm như mèo kêu, nhạc nở | **Bà Tư:** "Ừ… ấm thiệt." |
