@@ -179,3 +179,9 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Cảnh đã có chữ to (`chuHet`, `chu`) thì ẩn phụ đề trùng bằng `*câu`.
 - `src/cai-bong.js`: `bongNguoi` (cái bóng diễn được: `k` 0 nằm bẹp → 1 đứng thẳng, `L` hướng ngã, `s` cỡ, `mat` biểu cảm, `a` độ đậm), `daTo` (cây đa), `diaBanh`, `luBe`, `tuongNha`, `hinhVe`. Bóng nằm nên ngã RA XA máy (L có z âm) thì mới thấy mặt.
 - `nen.json`: `nuoc` để `.01` khi không có nước (số 0 làm hỏng bản trộn); có `de` thì thêm `muc.de`.
+
+## Tập 16: remote, bong bóng chữ, tua ngược
+- `src/remote.js`: `remote` (4 nút + nút đỏ có nắp, màn hình pin), `osd` (nhãn DỪNG/TUA…), `dungHinh`, `pinTo`, `bang` (vạch băng từ), `goi`, `quatMo`, `vuongLa`, `dauVit`, `bangChu`.
+- Nhiều bong bóng chữ nổ cùng lúc: tự kẹp trong khung và ẩn cái nhỏ khi chạm nhau (`quacChu` trong `scenes/remote.js`), đừng đặt tay từng cái.
+- `tua-nguoc.py`: ghép cảnh cuối tua ngược cả phim về đúng khung đầu để TikTok lặp liền mạch. Chạy SAU khi render, phải cất khung gốc của cảnh cuối trước vì nó ghi đè.
+- Đừng để phụ đề đè lên thứ đang được nhắc tới (nút đỏ, chữ trên remote): xem lại `pd` và điểm nhìn của máy ở cảnh cận.

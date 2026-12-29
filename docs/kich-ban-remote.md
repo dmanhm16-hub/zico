@@ -4,7 +4,7 @@
 
 **Giữ chân người xem**
 - Giây 0–1,4: Tèo chĩa remote thẳng vô người xem và bấm. Giây 1,4: cả xóm đứng hình giữa không trung.
-- Giây 9: hứa trước cái nút đỏ "ĐỪNG BẤM", tới giây 65 mới bị bấm.
+- Giây 9: hứa trước cái nút đỏ "ĐỪNG BẤM", tới giây 69 mới bị bấm.
 - Hai lần người kể chuyện cũng bị dính lời nguyền (cảnh 31 và 46).
 - Kết: Bi bấm nhầm, cả phim tua ngược về đúng khung đầu tiên nên TikTok lặp lại liền mạch.
 
