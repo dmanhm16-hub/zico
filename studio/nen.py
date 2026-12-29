@@ -39,6 +39,13 @@ for s,seq,step,g in K['tranh']:
     for i,x in enumerate(seq.split()):
         if x!='-': add(M,at(s)+i*step+R.uniform(0,.012),tranh(note(x.strip('~')),b=.9 if '~' in x else 0),G['tranh']*g*R.uniform(.82,1),(-.35,.35)[i%2])
 for s,x,d,g in K['sao']: add(M,at(s),sao(note(x),d),G['sao']*g,.15)
+def ken(m,d,gl=-.35):                                  # kèn harmonica: hai lưỡi gà lệch nhẹ, rung hơi, sáng dần
+    n=int(d*SR); q=np.arange(n)/SR; e=np.minimum(1,q/.07)*np.clip((d-q)/.12,0,1); tr=1+.20*np.sin(2*np.pi*5.4*q)*np.clip((q-.25)/.35,0,1); y=np.zeros(n)
+    for det,a_ in((0,1),(.07,.75)): ph_=2*np.pi*np.cumsum(hz(m+det+gl*np.exp(-q*22)))/SR; y+=a_*sum(np.sin(h*ph_)*w for h,w in((1,.75),(2,1),(3,.62),(4,.55),(5,.30),(6,.24),(7,.12),(8,.08)))
+    return (y*.45+.10*F(R.normal(size=n),'band',[1500,4200]))*e*tr
+for s,seq,step,g in K.get('ken',[]):                   # "G4 A4:2 -": nốt:số phách
+    c_=at(s)
+    for x in seq.split(): nt,_,b_=x.partition(':'); d=float(b_ or 1)*step; (nt!='-') and add(M,c_,ken(note(nt),d*1.06),.105*g,.05); c_+=d
 for s,e,step,g0,g1 in K['trong']:
     a,b=at(s),at(e); q=a
     while q<b-.05: g=g0+(g1-g0)*(q-a)/(b-a); add(M,q,trong(),G['trong']*g); add(M,q+.19,trong(47),G['trong']*g*.6); q+=step
@@ -126,6 +133,19 @@ for s,d,g in K.get('thoi',[]):
     for pn in(-.8,.8): x=R.normal(size=len(u)); add(SF,at(s),(F(x,'band',[180,900])+.5*F(x,'band',[900,2400])*(.6+.4*np.sin(2*np.pi*5.3*u+pn)))*np.minimum(1,u/.08)*(1-k)**1.2,g*.15,pn)
 for s,d,g in K.get('utai',[]):
     u=np.arange(int(d*SR))/SR; add(SF,at(s),np.sin(2*np.pi*3180*u)*np.minimum(1,u/.05)*(1-u/d)**1.6,g*.030)
+# ---- nước rút / nước gầm / xích / bọt (tập 18): hut = ống cống rút cạn [mốc, dài, to], gam = tường nước gầm [từ, đến, to đầu, to cuối], keng = xích hay khoen sắt [mốc, to, cao độ], tong = giọt rơi [mốc, to], bot = bọt khí ùng ục [từ, đến, to]
+for s,d,g in K.get('hut',[]):
+    u=np.arange(int(d*SR))/SR; k=u/d; x=R.normal(size=len(u)); w=np.cumsum(5+22*k**2)/SR; gl=np.maximum(0,np.sin(2*np.pi*w))**2; q=np.cumsum(190+520*k**2+120*np.sin(2*np.pi*w))/SR; add(SF,at(s),(F(x,'band',[250,1400])*(.35+.9*gl)+.55*np.sin(2*np.pi*q)*gl)*np.minimum(1,u/.12)*np.clip((d-u)/.10,0,1),g*.20)
+for s,e,g0,g1 in K.get('gam',[]):
+    d=at(e)-at(s); u=np.arange(int(d*SR))/SR; k=u/d; ev=(g0+(g1-g0)*k**1.6)*np.minimum(1,u/.25)*np.clip((d-u)/.12,0,1)
+    for pn in(-.7,.7): x=R.normal(size=len(u)); add(SF,at(s),(1.5*F(x,'low',130)+.8*F(x,'band',[130,700])+.22*F(x,'band',[700,4500])*(.7+.3*np.sin(2*np.pi*1.7*u+pn)))*ev,.20,pn)
+for s,g,p in K.get('keng',[]):
+    u=np.arange(int(1.9*SR))/SR; y=sum(a_*np.sin(2*np.pi*p*r_*u+i)*np.exp(-u*(2.2+1.5*i)) for i,(r_,a_) in enumerate(((1,1),(2.76,.6),(5.40,.35),(8.93,.18)))); add(SF,at(s),y*np.minimum(1,u/.002),g*.070,.1)
+for s,g in K.get('tong',[]):
+    u=np.arange(int(.5*SR))/SR; add(SF,at(s),np.sin(2*np.pi*np.cumsum(700+900*(1-np.exp(-u*22)))/SR)*np.exp(-u*15)*np.minimum(1,u/.003),g*.22); add(SF,at(s)+.19,np.sin(2*np.pi*np.cumsum(900+900*(1-np.exp(-u*22)))/SR)*np.exp(-u*18)*np.minimum(1,u/.003),g*.08,.4)
+for s,e,g in K.get('bot',[]):
+    c_=at(s)
+    while c_<at(e): f_=R.uniform(260,760); u=np.arange(int(.10*SR))/SR; add(SF,c_,np.sin(2*np.pi*np.cumsum(f_*(1+1.1*u/.10))/SR)*np.sin(np.pi*u/.10)**1.3,g*.10*R.uniform(.4,1),R.uniform(-.6,.6)); c_+=R.uniform(.035,.15)
 # ---- vo = muỗi vo ve [bắt đầu, kết thúc, to, cao độ, [[tỉ lệ, to 0..1, lệch loa]]], ech = ếch ộp, buoc = cả đám chạy rầm rập [từ, đến, bước, to]
 VO=np.zeros((2,N))
 for s,e,g,f0,ks in K.get('vo',[]):
