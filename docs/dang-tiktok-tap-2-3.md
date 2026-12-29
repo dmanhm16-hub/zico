@@ -4,6 +4,22 @@
 
 ## Tập 2: Nhà hoang sáng đèn
 
+**Bản viết lại (dùng bản này)**
+
+Tiêu đề: **Nửa đêm, má lén đi vào NHÀ HOANG… sáng ra tay đen sì 😨**
+
+Mô tả:
+Đêm nào nhà hoang cuối xóm cũng tự sáng đèn 🏮
+Đêm nào má cũng lén đi. Sáng nào tay má cũng đen sì.
+Tí đi theo, ghé mắt vô khe vách… rồi nghe cả chục người cùng nói một tiếng: "Ma…"
+Coi tới câu cuối nha, chữ đó hông phải chữ bạn nghĩ đâu 🥹
+(Truyện hư cấu)
+#kechuyen #truyenngan #hoathinh3d #phimhoathinh #xomla
+
+Bình luận ghim: Chữ đầu tiên bạn biết viết là chữ gì? Tui là chữ "má" 👇
+
+**Bản cũ**
+
 **Tiêu đề**
 1. **Đêm nào nhà hoang cũng tự sáng đèn… và má tôi đi vào đó 😨** (nên dùng)
 2. Nửa đêm, cả xóm cùng cất tiếng: "Ma…"

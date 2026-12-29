@@ -193,3 +193,10 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Mỗi đoạn truyện một thứ ánh sáng: `SG`, `TR`, `KHO_` (hạn), `KHO2` (chiều xiên), `MUA_` (mưa), `TOI_` (chạng vạng) + `luaHat` (lửa bếp hắt), `DEM2` + đèn bão `lamp`. Đừng để cả phim một màu nắng phẳng.
 - Đổi bối cảnh: truyền `G2`, `G3` cho `SAN/HAN/XOM` để không lặp lại hai cái chòi ở mọi cảnh.
 - Hay hỏng: trời tím ngả đỏ khi mặt trời cam gặp nền tím (giữ trời xanh, chỉ để cam ở chân trời); đèn lửa quá đỏ làm da đỏ gạch (dùng `#ffa04e`); mưa sát ống kính thành vệt dày (đã tự mờ khi z<3,4); lớp mưa thu sẵn trong `lop` để khoảng -29 đến -35, để -13 là lấn hết lời kể.
+
+## Kho cảnh nước và đêm hoa đăng (phim demo "Chiếc thuyền giấy")
+- `src/thuyen-giay.js`: suối `SUOI`, nước xiết `nuocXiet` (vật nổi đọc độ cao bằng `songY`), `thac` + `vach`, `duoiNuoc`, `hoaDang`, hồ sen `dam`, `toGiay` gấp từng nếp. Mẫu dùng: `scenes/thuyen-giay.js`.
+- Vật trong suốt nằm trên mặt nước phải `renderOrder` từ 4 trở lên, nếu không mặt nước (2) vẽ đè lên và nó biến mất.
+- Khối đá lấy từ `IcosahedronGeometry` phải `mergeVertices` rồi mới tính pháp tuyến, nếu không lộ mặt phẳng đa giác.
+- Vật cầm sát bụng: chạy `soat-dinh.mjs` trước khi render, nó bắt được bàn, thuyền, cuống lá đâm vào người.
+- Phim không lời: `giong.json` chỉ cần `dur`, `out/audio.wav` là im lặng, rồi chuẩn âm lượng bằng `loudnorm`.
