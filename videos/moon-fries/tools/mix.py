@@ -172,11 +172,11 @@ def hops(t0, t1, r=2.3, ph=.19, g=.4):
     k = int(np.ceil((t0 + ph) * r)); 
     while k / r - ph < t1: put('hop %.2f' % (k / r - ph), nrm(splice(boom(.45, 58), whoosh(.3, 160, 2400, .35), .22)), max(0, k / r - ph), g); k += 1
 def feet(t0, t1, dt=.185, g=.13): loop('feet %.1f' % t0, lambda i: nrm(flt(nz(.07), 250, 2200) * env(.07, .002, 5)), t0, t1, dt, g)
-h = W_('horns', 'horns'); put('riser h', swell(.5), h - .5, .26); put('HORNS', splice(roar(.9), punch_hit(1., 64), .5), h - .03, .5)
+
 feet(0, s('place'), .22, .2)
 put('fall roar', splice(boom(1.6, 44), whoosh(1.0, 120, 2400), .6), W_('hook', 'falling') - .1, .6); put('comet', whoosh(.8, 900, 7000), .02, .22, -.6)
-put('cut', whoosh(.28, 300, 3800), s('place') - .2, .3); put('sign', ding(1568), W_('place', 'place'), .2); put('zoom', whoosh(.3, 500, 5000), W_('place', 'twenty-five') - .22, .34)
-for k in range(4): put('tick', click(2600 - 500 * (k % 2)), W_('place', 'twenty-five') + .02 + .22 * k, .34)
+put('cut', whoosh(.28, 300, 3800), s('place') - .2, .3); put('sign', ding(1568), W_('place', 'place'), .2); put('zoom', whoosh(.3, 500, 5000), W_('place', 'twentyfive') - .22, .34)
+for k in range(4): put('tick', click(2600 - 500 * (k % 2)), W_('place', 'twentyfive') + .02 + .22 * k, .34)
 put('space', shimmer(1.3), s('what') - .1, .2); put('moon comes', swell(1.2), s('what') + .2, .34); put('BONK', bonk(300), 4.32, .5)
 put('sea', wind(1.6), s('half') - .1, .3); put('sip', whoosh(.3, 900, 3000), s('half') + .5, .14); put('WAVE', splice(boom(1.5, 40), crash(1.3), .5), W_('half', 'eight') - .06, .6); put('water', wind(1.2), W_('half', 'eight'), .3)
 put('splash', splice(pop(260), whoosh(.6, 300, 5000, .2), .8), s('beach') - .06, .42); put('gull', squeak(.3), W_('beach', 'beach') - .05, .12, .5); put('horn', trom()[:int(.2 * SR)], W_('beach', 'now') + .05, .16, .4)
@@ -197,7 +197,7 @@ e = follow(vo, .004, .09); gdb = np.minimum(0, -(20 * np.log10(e + 1e-6) + 24) *
 # --- bed + ducking + dramatic dips
 bed, r = sf.read(BED); bed = bed[:N]; bed = np.pad(bed, ((0, N - len(bed)), (0, 0))); bed = bed / np.sqrt((bed ** 2).mean()) * .062
 act = follow(vo, .03, .22); act = np.clip(act / .09, 0, 1); g = 1 - .52 * act; tt = np.arange(N) / SR
-for b, d in [(W_('hook','falling'),.1),(W_('half','eight'),.12),(W_('fine',"it's"),.1),(W_('fries','fries'),.14)]: g *= 1 - .95 * np.clip((tt - b + d) / .05, 0, 1) * np.clip((b - .02 - tt) / .02, 0, 1)
+for b, d in [(W_('hook','falling'),.1),(W_('half','eight'),.12),(s('fine'),.1),(W_('fries','fries'),.14)]: g *= 1 - .95 * np.clip((tt - b + d) / .05, 0, 1) * np.clip((b - .02 - tt) / .02, 0, 1)
 bed = bed * g[:, None]; P_ = [(0, 1.1), (s('what'), .9), (s('half'), 1.0), (s('fine'), .84), (s('run'), 1.12), (D['duration'], 1.1)]; assert all(a[0] < b[0] for a, b in zip(P_, P_[1:])), P_; dyn = np.interp(tt, *zip(*P_)); vo = vo * np.interp(dyn, [.7, 1.12], [.82, 1.05]); bed = bed * dyn[:, None]
 mix = bed + sfx * (1 - .25 * act)[:, None] * .58 + vo[:, None]
 f = int(.02 * SR); mix[-f:] *= np.linspace(1, 0, f)[:, None]
