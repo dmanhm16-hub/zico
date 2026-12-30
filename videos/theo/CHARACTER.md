@@ -5,7 +5,7 @@ Dựng trong `theo.js` (nhân vật), `toon.js` (tám khuôn mặt), `theo-shots
 ## Không bao giờ đổi
 1. Lọn tóc tím hình dấu: `ask` = ?, `bang` = !, `dots` = …, `zap` = tia sét. Luôn quay về phía máy quay.
 2. Áo phao vàng có dấu hình nộm thử xe.
-3. Hai chiếc giày khác màu: phải của Theo xanh, trái hồng. Theo không bao giờ nhắc tới.
+3. Hai chiếc giày khác màu: chân phải của Theo hồng, chân trái xanh. Theo không bao giờ nhắc tới.
 
 ## Tính cách
 - Muốn: chứng minh mình đúng. Tật: chỉ nghĩ tới hậu quả thứ nhất, quên hậu quả thứ hai.
