@@ -293,3 +293,7 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 ## Nhạc chủ đề kênh (điện tử phiêu lưu, bí ẩn, lí lắc)
 - `python3 studio/nhac_chu_de.py dai|ngan [khong-giai-dieu] ra.wav`: tự sáng tác, tổng hợp từng nốt; 128 nhịp/phút, La thứ, 75 giây hoặc 30 giây, lặp liền (dùng WAV, vì MP3 chèn khoảng lặng ở đầu cuối). Bản không giai điệu để đặt dưới lời kể.
 - Soát bằng `cong-cu/do-nhac.py` và `cong-cu/soat-vong.py` (chỗ nối vòng lặp). Tiếng trầm phải nhỏ: bản đầu trầm lấn hết giai điệu.
+
+## Nhạc guitar thùng (kiểu video mẫu chủ kênh gửi, 30/12)
+- Mẫu đo được: MỘT cây guitar gảy ngón, Sol trưởng, ~145 nhịp/phút, không trống; liên tục dưới lời, nhỏ hơn giọng ~10 dB, **ngừng hẳn ở câu chốt**, chỉ búng 1–2 nốt lẻ rồi chơi tiếp.
+- `studio/nhac_dan.py` (mô hình dây rung, giai điệu tự viết): `nen.json` → `"dango":{"bpm":145,"doan":[[từ,tới,ô nhịp bắt đầu,"ngat|het|lo"]],"le":[[mốc,"E4 C#4",giây,mức]],"vuot":[[mốc,"G3 … G5",giây/nốt,mức]]}`, `muc.nhac` ≈ -23, `lui` 2. Mẫu dùng: `scenes/khen-nhau.nen.json`. Bản lặp liền: `python3 nhac_dan.py ra.wav 32`.
