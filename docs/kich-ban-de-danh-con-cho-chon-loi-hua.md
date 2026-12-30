@@ -1,4 +1,4 @@
-# Tập 29: Con chó chôn lời hứa
+# Để dành: Con chó chôn lời hứa
 
 **Một câu:** Trong xóm, ai hứa mà quên thì lời hứa rớt xuống thành một khúc xương, và con Vện tha hết đi chôn để dành. Tèo mắng người lớn toàn hứa xạo. Tới đêm, mớ xương đó ráp lại thành một con chó xương cao hơn nóc nhà, vẫy đuôi đi từng cửa đòi lời hứa. Khúc cuối cùng, nhỏ nhất, lại là của Tèo.
 

@@ -1,4 +1,4 @@
-# Tập 30: Con ốc sên bò ngang thời gian
+# Để dành: Con ốc sên bò ngang thời gian
 
 **Một câu:** Tèo nuôi một con ốc sên lạ: nó bò qua chỗ nào, thời gian chỗ đó chậm rì. Tèo xài nó để giờ ra chơi dài hoài, để viên kẹo ngậm không hết. Rồi Tèo thấy ông Sáu già, bèn cho con ốc bò một vòng quanh ghế ông, để ông đừng già nữa.
 
