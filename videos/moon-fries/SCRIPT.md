@@ -5,6 +5,7 @@ Nhân vật: Knox. Giọng: Alex (ElevenLabs), 262,5 từ/phút. Việc vặt: m
 | Cảnh | Lời đọc | Hình |
 |---|---|---|
 | hook | The Moon is falling! And the fry place closes in twenty-five seconds. | Mặt trăng choán trời, đám đông chạy ngược chiều, Knox nhìn đồng hồ |
+| what | So, what if the Moon got too close? | Mặt trăng trượt lại gần, bóng nó nuốt dần thị trấn |
 | half | At half the distance, the tides get eight times stronger. | Sóng cao hơn mái nhà, sau lưng Knox |
 | beach | My street is a beach now. | Knox lội nước, ly giơ cao |
 | fine | It's fine. | Cận mặt, ghế tắm nắng trôi qua |
@@ -19,7 +20,7 @@ Nhân vật: Knox. Giọng: Alex (ElevenLabs), 262,5 từ/phút. Việc vặt: m
 | win | I made it. And nobody is in line. Best day ever. | Quán vắng tanh, một túi khoai phát sáng |
 | ring | I look up. The Moon is a ring now. Earth looks like Saturn. | Vành đai sáng ngang trời, mọi người đứng ngắm |
 | loss | Then one tiny rock took my fries. | Túi khoai biến mất, đèn tai nghe đỏ |
-| loop | There is one more place across town. It closes in | Cắt ngang, nối vào câu đầu |
+| loop | But there is one more place across town! It closes in | Cắt ngang, nối vào câu đầu |
 
 ## Khoa học
 - Lực thủy triều tỷ lệ nghịch lập phương khoảng cách: gần gấp đôi thì mạnh gấp 8, gần gấp bốn thì gấp 64.
@@ -28,3 +29,7 @@ Nhân vật: Knox. Giọng: Alex (ElevenLabs), 262,5 từ/phút. Việc vặt: m
 ## Manh mối để xem lại
 - Hòn đá nhỏ lấy khoai đã bay ngang trời ngay khung hình đầu.
 - Con cá mập xuất hiện sau cửa kính xe buýt từ cảnh "beach".
+
+## Chỉ đạo giọng (yêu cầu của chủ kênh)
+Nam Mỹ trẻ kể chuyện kiểu YouTube: hào hứng, vui, tự nhiên, nhanh mà rõ. Tò mò khi nêu giả thuyết, nhấn hài ở chỗ vô lý, hạ giọng ở đoạn bí ẩn, ngừng một nhịp trước cú lật. Tránh giọng máy, trang trọng hay quảng cáo. Khán giả: người Mỹ chơi Roblox và game.
+Giọng kể sôi nổi, mặt Knox vẫn lạnh: hai thứ đối nhau là chỗ gây cười. Lời có thẻ cảm xúc nằm ở `VOICE.txt`.
