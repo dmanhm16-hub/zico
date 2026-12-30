@@ -6,7 +6,7 @@ Thay cho Theo, nhân vật đầu tiên, bị loại vì tóc, màu quần áo v
 ## Không bao giờ đổi
 1. Tóc trắng bồng, hoodie đen in mặt vuông xanh chanh.
 2. Đèn tai nghe theo tình hình: `fine` xanh, `hmm` vàng, `bad` đỏ.
-3. Ly slush luôn thẳng đứng, không đổ một giọt. Chỉ đổ ở tập đặc biệt, và đó là lúc duy nhất Knox hoảng.
+3. Hai tay để trống: bỏ ly slush từ tập 2 (theo yêu cầu của chủ kênh). Tay tự do để nhảy, chỉ trỏ, vung khi chạy.
 
 ## Tính cách
 - Thế giới sập, Knox chỉ muốn xong một việc vặt. Việc vặt đó đổi theo từng tập và là lý do người xem ở lại tới cuối.
