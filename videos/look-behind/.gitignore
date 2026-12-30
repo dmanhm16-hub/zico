@@ -1,0 +1,5 @@
+assets/audio/sfx.wav
+.hyperframes/
+# contain the attached music track; this repository is public
+assets/audio/mix.wav
+renders/*.mp4

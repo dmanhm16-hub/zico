@@ -1,0 +1,270 @@
+[
+{
+"id": "hook",
+"act": 1,
+"t": "Do not turn around!",
+"gap": 0.05,
+"hit": {
+"turn": 4.5
+}
+},
+{
+"id": "horns",
+"act": 1,
+"t": "It is right behind me, and it has horns!",
+"gap": 0.12,
+"hit": {
+"horns": 5.2
+}
+},
+{
+"id": "rule",
+"act": 1,
+"t": "In this town, everybody has one.",
+"gap": 0.06,
+"hit": {}
+},
+{
+"id": "never",
+"act": 1,
+"t": "And you must never look!",
+"gap": 0.14,
+"hit": {
+"never": 4.5
+}
+},
+{
+"id": "bake",
+"act": 1,
+"t": "The baker looked. He screamed!",
+"gap": 0.05,
+"hit": {
+"screamed": 5
+}
+},
+{
+"id": "bake2",
+"act": 1,
+"t": "Then he could not stop smiling.",
+"gap": 0.12,
+"hit": {}
+},
+{
+"id": "teach",
+"act": 1,
+"t": "The teacher looked. She screamed!",
+"gap": 0.05,
+"hit": {
+"screamed": 5
+}
+},
+{
+"id": "teach2",
+"act": 1,
+"t": "Then she cancelled all the homework.",
+"gap": 0.12,
+"hit": {
+"homework": 3.6
+}
+},
+{
+"id": "mayor",
+"act": 1,
+"t": "The mayor looked. He laughed for an hour!",
+"gap": 0.14,
+"hit": {
+"laughed": 4
+}
+},
+{
+"id": "ask",
+"act": 1,
+"t": "What did they see? They only say, look!",
+"gap": 0.16,
+"hit": {
+"look": 4.5
+}
+},
+{
+"id": "me",
+"act": 2,
+"t": "I am Nico, and I do not look.",
+"gap": 0.1,
+"hit": {
+"not": 3.6
+}
+},
+{
+"id": "run",
+"act": 2,
+"t": "I run! It runs too.",
+"gap": 0.1,
+"hit": {
+"run": 4.2
+}
+},
+{
+"id": "stop",
+"act": 2,
+"t": "I stop. It stops!",
+"gap": 0.14,
+"hit": {
+"stops": 3.8
+}
+},
+{
+"id": "mirror",
+"act": 2,
+"t": "I took a mirror.",
+"gap": 0.06,
+"hit": {}
+},
+{
+"id": "hid",
+"act": 2,
+"t": "It hid.",
+"gap": 0.35,
+"hit": {
+"hid": 3.4
+}
+},
+{
+"id": "ice",
+"act": 2,
+"t": "I dropped my ice cream.",
+"gap": 0.1,
+"hit": {}
+},
+{
+"id": "new",
+"act": 2,
+"t": "It bought me a new one?",
+"gap": 0.2,
+"hit": {
+"new": 4
+}
+},
+{
+"id": "bridge",
+"act": 3,
+"t": "Then the old bridge broke.",
+"gap": 0.08,
+"hit": {
+"broke": 4.6
+}
+},
+{
+"id": "fell",
+"act": 3,
+"t": "And I fell!",
+"gap": 0.75,
+"hit": {
+"fell": 5.2
+}
+},
+{
+"id": "ground",
+"act": 3,
+"t": "But I never hit the ground.",
+"gap": 0.18,
+"hit": {}
+},
+{
+"id": "hold",
+"act": 3,
+"t": "Something was holding me.",
+"gap": 0.14,
+"hit": {}
+},
+{
+"id": "turn",
+"act": 3,
+"t": "So I turned around.",
+"gap": 0.95,
+"hit": {}
+},
+{
+"id": "waf",
+"act": 4,
+"t": "Waffles?",
+"gap": 0.2,
+"hit": {
+"waffles": 4.6
+}
+},
+{
+"id": "frog",
+"act": 4,
+"t": "My frog! He grows when I am scared.",
+"gap": 0.12,
+"hit": {
+"frog": 4
+}
+},
+{
+"id": "crown",
+"act": 4,
+"t": "And those are not horns. It is his crown!",
+"gap": 0.16,
+"hit": {
+"crown": 5
+}
+},
+{
+"id": "some",
+"act": 4,
+"t": "Everybody has somebody big behind them.",
+"gap": 0.12,
+"hit": {
+"big": 4
+}
+},
+{
+"id": "peng",
+"act": 4,
+"t": "The baker has a penguin.",
+"gap": 0.08,
+"hit": {}
+},
+{
+"id": "dino",
+"act": 4,
+"t": "The teacher has a dinosaur.",
+"gap": 0.1,
+"hit": {}
+},
+{
+"id": "that",
+"act": 4,
+"t": "And the mayor has that!",
+"gap": 0.4,
+"hit": {
+"that": 4.4
+}
+},
+{
+"id": "you",
+"act": 5,
+"t": "You have one too.",
+"gap": 0.12,
+"hit": {
+"you": 4.2
+}
+},
+{
+"id": "now",
+"act": 5,
+"t": "It is behind you right now, waving!",
+"gap": 0.16,
+"hit": {
+"now": 4
+}
+},
+{
+"id": "loop",
+"act": 5,
+"t": "Just whatever you do,",
+"gap": 0.06,
+"hit": {}
+}
+]
