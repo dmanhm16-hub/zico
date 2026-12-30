@@ -274,3 +274,8 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Nhân bản trên MiniMax từ mẫu 90 giây đã tách nhạc, đọc bằng `minimax:speech-2.6-hd` (2.8 và Cartesia kém giống hơn). Lấy mã giọng bằng `voice_clones_list`.
 - Chủ kênh dặn: GIỮ bước nâng cao độ và đổi nhịp cho khớp mẫu: `python3 cong-cu/nang-giong.py vao.wav ra.wav 1.6 1.08 1.10` (PSOLA, đo lại phải ra khoảng 174 Hz, 5,3 tiếng/giây). `cong-cu/khop-tieng.py mau.wav vao.wav ra.wav 5` làm sáng âm sắc theo mẫu.
 - Độ giống tối đa thực tế (nửa mẫu so nửa mẫu) là 0,974, nên đừng đuổi theo con số vượt mức đó.
+
+## Giọng kể gốc bản nâng cấp (chủ kênh đặt số, đã đồng ý dùng từ tập 27)
+- Giọng gốc đã tạo lại trên tài khoản Speko mới, tên "Giọng kể chuyện" (Cartesia, lấy mã bằng `voice_clones_list`). Thu bằng `cartesia:sonic-3.6`, `excited` hoặc cảm xúc hợp cảnh, `<speed ratio="1.2"/>` và ít quãng nghỉ, để sau đó chỉ phải nói nhanh thêm khoảng 1,1 lần.
+- Đích: cao độ 175 Hz, độ lên xuống 6 nửa cung, 262–263 tiếng/phút. Chạy `python3 cong-cu/chinh-giong.py vao.wav ra.wav 175 6 262.5 <số tiếng>` rồi kiểm bằng `cong-cu/do-giong.py ra.wav <số tiếng>`. Chỉ áp cho giọng KỂ, không áp cho giọng nhân vật.
+- Chỉnh TRƯỚC khi chép lời lấy mốc, vì chỉnh xong mốc thời gian đổi hết.
