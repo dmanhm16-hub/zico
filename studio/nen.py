@@ -169,6 +169,21 @@ for s,e,g,r_ in K.get('nhai',[]):
     for q in R.uniform(0,max(.01,d-.08),int(d*r_)): z=np.arange(int(R.uniform(.018,.05)*SR))/SR; f_=R.uniform(1300,3600); add(SF,at(s)+q,F(R.normal(size=len(z)+64),'band',[f_*.6,f_*1.7])[64:]*np.exp(-z*R.uniform(70,170)),g*R.uniform(.03,.13)*min(1,(q+.05)/.2),R.uniform(-1,1))
 for s,g in K.get('nap',[]):
     for q,h in((0,1),(.19,.62)): u=np.arange(int(.30*SR))/SR; add(SF,at(s)+q,np.sin(2*np.pi*np.cumsum(46+44*np.exp(-u*40))/SR)*np.exp(-u*15)*np.minimum(1,u/.004),g*h*.42)
+# ---- đàn gảy tai trâu (tập 22): câu nhạc năm nốt "tưng tưng tửng tòeng tưng", nhịp RIF. dan = đàn lon sữa bò [mốc, nhịp, to, nốt thứ tư đúng?], hat = trâu hát [mốc, nhịp, to, nốt gốc midi, cái?, lệch loa], phach = đuôi quất nhịp [mốc, nhịp, to]
+RIF=[0,.36,.72,1.08,1.50]
+def dayLon(m,d=1.7):                                    # dây cước trên lon thiếc: dây gảy + thùng lon kêu "tưng"
+    y=tranh(m,d); q=np.arange(len(y))/SR; th=F(y,'band',[520,760])*1.5+F(y,'band',[1250,1700])*.9; z=.75*y+.55*th+.10*np.sin(2*np.pi*610*q)*np.exp(-q*26)+.05*np.sin(2*np.pi*1480*q)*np.exp(-q*34); return z/np.abs(z).max()*np.exp(-q*.9)
+for s,kk,g,dung in K.get('dan',[]):
+    for i,(r_,iv) in enumerate(zip(RIF,(0,0,4,7 if dung else 6,0))): y=dayLon(60+iv,1.7 if i<4 else 2.4); (i==3 and not dung) and (y:=np.interp(np.cumsum(2**((-.55*np.exp(-np.arange(len(y))/SR*9)+.30*np.sin(2*np.pi*7*np.arange(len(y))/SR)*np.exp(-np.arange(len(y))/SR*3))/12)),np.arange(len(y)),y,right=0)); add(SF,at(s)+r_*kk,y,g*(.30 if i!=3 else .38),(-.15,.1,-.05,.2,0)[i]); add(SF,at(s)+r_*kk,dayLon(72+iv,.8),g*.07,.1)
+def giongTrau(m,d,oe=0,cai=0):                          # dây thanh + khoang mũi to: "ò", nốt sai mở ra thành "òe"
+    n=int(d*SR); q=np.arange(n)/SR; k=q/d; f=hz(m-1.6*np.exp(-q*16)-(1.1*np.clip((k-.72)/.28,0,1)**2)+(.9*np.sin(np.pi*np.clip(k*1.4,0,1)) if oe else 0)+.24*np.sin(2*np.pi*5.2*q)*np.clip((q-.16)/.2,0,1)); p=np.cumsum(f)/SR; w=sum(np.sin(2*np.pi*h*p)/h**1.05 for h in range(1,34) if hz(m)*h<7000)+.05*R.normal(size=n)
+    c=1.18 if cai else .84; mo=np.clip((k-.22)/.30,0,1) if oe else np.zeros(n); Fr=lambda f1,f2,f3:F(w,'band',[f1*c*.82,f1*c*1.2],1)*1.0+F(w,'band',[f2*c*.88,f2*c*1.13],1)*.75+F(w,'band',[f3*c*.93,f3*c*1.08],1)*.20
+    y=(1-mo)*Fr(430,820,2350)+mo*Fr(560,1720,2500)*1.05+.22*F(w,'low',260); m0=np.clip(q/.09,0,1); y=y*m0+(1-m0)*F(w,'low',300)*.5; y/=np.sqrt((y**2).mean()); return y*np.minimum(1,q/.05)*np.clip((d-q)/.11,0,1)*(.75+.25*np.sin(np.pi*k))
+for s,kk,g,m0,cai,pn in K.get('hat',[]):
+    for i,(r_,iv,d) in enumerate(zip(RIF,(0,0,4,6,0),(.33,.33,.34,.41,.62))): add(SF,at(s)+r_*kk,giongTrau(m0+iv,d*kk*1.05,i==3,cai),g*(.105 if i!=3 else .135),pn)
+def phach_(g): u=np.arange(int(.16*SR))/SR; x=R.normal(size=len(u)); return g*(F(x,'band',[900,5200])*np.exp(-u*52)*np.minimum(1,u/.003)+.8*np.sin(2*np.pi*(150*u+1.0*(1-np.exp(-u*70))))*np.exp(-u*40))
+for s,kk,g in K.get('phach',[]):
+    for i,r_ in enumerate((0,.36,.72,.92,1.50)): add(SF,at(s)+r_*kk,phach_(1+.25*(i==3)),g*.30,(-.3,.3)[i%2]); add(SF,at(s)+r_*kk-.07,F(R.normal(size=int(.09*SR)),'band',[700,2400])*np.sin(np.pi*np.arange(int(.09*SR))/(.09*SR)),g*.05)
 # ---- vo = muỗi vo ve [bắt đầu, kết thúc, to, cao độ, [[tỉ lệ, to 0..1, lệch loa]]], ech = ếch ộp, buoc = cả đám chạy rầm rập [từ, đến, bước, to]
 VO=np.zeros((2,N))
 for s,e,g,f0,ks in K.get('vo',[]):
