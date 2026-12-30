@@ -12,8 +12,38 @@ MEL=["B4 - - D5|- - G5 -|- - G5 A5|B5 - A5 -","G5 - - E5|- - D5 -|B4 - D5 -|- - 
      "C6 - - A5|- - E5 -|C6 - - A5|- - E5 -","B5 - - G5|- - E5 -|B5 - - G5|- - E5 -","A5 A5 - A5|- A5 B5 -|C6 C6 - C6|- C6 D6 -","D6 - - -|D6 - - -|F#5 - - -|- - - -"]
 _g,_d=('G','G'),('D','D'); HA=[_g,('G','Em'),('C','C'),('G','D'),_g,('Em','Em'),('Am','D'),_g,('Em','Em'),_d,('C','C'),_g,('Am','Am'),('Em','Em'),('C','C'),_d]
 GOC={'G':43,'C':48,'D':50,'Em':40,'A':45,'Am':45}; HB={k:sorted({n%12 for n in v if n}) for k,v in TB.items()}
+# ba kiểu phụ, cùng nhịp với cả bài: "ren" rón rén tò mò, "am" ấm áp mà vẫn có nhịp chân, "duoi" rượt đuổi
+REN=["E4 - - -|G4 - - -|A4 - Bb4 B4|- - - -","- - B4 -|A4 - - -|G4 - F#4 E4|- - - -","A4 - - -|C5 - - -|D5 - Eb5 E5|- - - -","- - E5 -|D5 - B4 -|G4 - F#4 -|D#4 - - -"]; HR=['Em','Em','Am','B7']
+AM=["D5 - - -|B4 - D5 -|G5 - - -|- - A5 -","B5 - - -|A5 - G5 -|E5 - - -|- - - -","C5 - E5 -|G5 - - -|A5 - G5 -|E5 - - -","D5 - - -|- - E5 -|F#5 - A5 -|- - - -","B5 - - -|G5 - B5 -|D6 - - -|- - B5 -","E5 - G5 -|B5 - - -|A5 - G5 -|E5 - - -","C5 - E5 -|A5 - - -|F#5 - A5 -|D5 - - -","G5 - - -|- - D5 -|G5 - - -|- - - -"]; HM=['G','Em','C','D','G','Em','Am','G']
+TB3={**TB,'B7':[None,47,51,57,59,66]}
 class Ban(G2.Ban):
+    kieu='day'
+    def ren(s,t,b,B,g):
+        X=B/4; c=HR[b%4]; ns=[n for n in TB3[c] if n]; go={'Em':40,'Am':45,'B7':47}[c]; r=s.r; k=lambda n:n+CAO; S=s.e
+        for i,z in enumerate(REN[b%4].replace('|',' ').split()):
+            if z!='-': S.append((t+i*X+r(.003),5,k(note(z)),.80*g,t+i*X+X*1.1,0)); S.append((t+i*X,10,k(note(z)+24),.26*g,t+i*X+X*.6,0))
+        for i,n in((0,0),(6,7),(8,0),(10,12),(14,7)): S.append((t+i*X+r(.003),7,k(go-12+n if go>40 else go+n),(.80 if i%8==0 else .55)*g,t+i*X+X*1.1,0))
+        for i in range(16):
+            if i%4==0: S.append((t+i*X,9,(76,77)[i//4%2],(.42 if i%8==0 else .32)*g,0,0))
+            if i%2==0: S.append((t+i*X,9,82,(.18 if i%4 else .28)*g,0,0))
+        for i in(4,12): [S.append((t+i*X+.007*j,6,k(n),.30*g,t+i*X+X*.55,0)) for j,n in enumerate(ns[-3:])]
+        if b%2: [S.append((t+(13+j)*X,8,k(n),.34*g,t+(13+j)*X+X,0)) for j,n in enumerate((64,67,71))]
+    def am(s,t,b,B,g):
+        X=B/4; c=HM[b%8]; T_=TB[c]; ns=[n for n in T_ if n]; r=s.r; k=lambda n:n+CAO; S=s.e; tt=lambda i:t+i*X+(X*.12 if i%2 else 0)+r(.004)
+        for i,z in enumerate(AM[b%8].replace('|',' ').split()):
+            if z!='-': q=note(z); S.append((tt(i),5,k(q),.86*g,tt(i)+X*4.5,0)); S.append((tt(i)+.004,10,k(q),.24*g,tt(i)+X*3,0)) if b%8>3 else None
+        ro=[ns[0],ns[2],ns[-2],ns[1],ns[-1] if ns[-1]<66 else ns[-2],ns[2],ns[-2],ns[2]]
+        for i in range(16):
+            if i%2==0: S.append((tt(i),(1,2,3,2,3,2,3,2)[i//2],k(ro[i//2]),(.56 if i%8==0 else .34)*g,tt(i)+X*3.5,0))
+            S.append((tt(i),9,82,(.34,.12,.24,.14)[i%4]*g,0,0))
+        for i,n in((0,0),(6,0),(8,7),(12,12)): m=GOC[c]-12+n; m=m if m>=28 else m+12; S.append((tt(i),7,k(m),(.66 if i%8==0 else .44)*g,tt(i)+X*2.6,0))
+        for i in(4,12): S.append((tt(i),9,37,.30*g,0,0)); [S.append((tt(i)+.009*j,6,k(n),.26*g,tt(i)+X*2,0)) for j,n in enumerate([n for n in T_[2:] if n])]
+        for i in(0,8): S.append((tt(i),9,36,.50*g,0,0))
     def o(s,t,b,B,dem=1,nhe=1.,loi=None):
+        if s.kieu=='ren': return s.ren(t,b,B,nhe)
+        if s.kieu=='am': return s.am(t,b,B,nhe)
+        if s.kieu=='duoi': b=24+(b%8 if b%8<7 else 5)      # đoạn thứ, đủ ban, thêm giậm từng phách
+        if s.kieu=='duoi': [s.e.append((t+i*B/4,9,36 if i%4==0 else 45,(.66 if i%4==0 else .30)*nhe,0,0)) for i in(0,2,4,6,7,8,10,12,14,15)]
         b%=32; v2=b>=16; b_=b%16; h=HA[b_]; S=s.e; X=B/4; r=s.r; g=nhe*(.96 if b_<8 else .90 if b_<12 else 1.); khung=b_ in(7,15)      # ô khựng
         tt=lambda i:t+i*X+(X*.16 if i%2 else 0)+r(.0035)                                             # nhún móc kép
         k=lambda n:n+CAO
@@ -59,10 +89,19 @@ def hoan(X,SR):
     cu,G2.MAU=G2.MAU,MAU3
     try: return G2.hoan(X,SR)
     finally: G2.MAU=cu
-def cho_phim(SR,N,at,T,K):
-    G2.Ban,cu=Ban,G2.Ban; dn=K['dango']; cm,G2.MAU=G2.MAU,MAU3
-    try: return G2.cho_phim(SR,N,at,T,{**K,'dango':{**dn,'bpm':dn.get('bpm',BPM)}})
-    finally: G2.Ban=cu; G2.MAU=cm
+def cho_phim(SR,N,at,T,K):                          # doan: [từ, tới, ô bắt đầu, "ngat|het|lo", kiểu, mức]
+    k=K['dango']; B=60/k.get('bpm',BPM); bar=4*B; P=Ban()
+    for q_ in k['doan']:
+        a,z,b0,ket=q_[:4]; P.kieu=q_[4] if len(q_)>4 else 'day'; nhe=q_[5] if len(q_)>5 else 1.
+        t0=at(a); t1=min(at(z),T[-1]) if int(z)<len(T) else T[-1]; D=t1-t0; nb=max(1,round(D/bar*2)/2); bb=D/nb/4 if abs(D/(nb*bar)-1)<.06 else B; n0=len(P.e); t=t0; b=0
+        while t<t1-.05: P.o(t,b0+b,bb,1,nhe); t+=4*bb; b+=1
+        q=[e for e in P.e[n0:] if e[0]<t1-(.12 if ket!='lo' else 0)]
+        if ket=='ngat': q=[(a_,c,m,v,min(z_ or 1e9,t1),lv) for a_,c,m,v,z_,lv in q]+[(t1-.10,c,m,.5,t1-.065,0) for c,m in((2,52),(3,57))]
+        if ket=='het': q+=[(t1-.02+.014*j,j,m+CAO,.55+.03*j,0,0) for j,m in enumerate(TB['G']) if m]
+        P.e[n0:]=q
+    for a,s_,d,g in k.get('le',[]): P.e+=[(at(a)+i*d,4,note(x.strip('^'))+CAO,g,at(a)+i*d+.9,2 if x[0]=='^' else 0) for i,x in enumerate(s_.split()) if x!='-']
+    for a,s_,d,g in k.get('vuot',[]): P.e+=[(at(a)+i*d,3+i%3,note(x)+CAO,g*(.7+.3*i/len(s_.split())),0,0) for i,x in enumerate(s_.split())]
+    return hoan(P.nap(N/SR,SR),SR)
 if __name__=='__main__':
     SR=48000; ra=sys.argv[1]; B=60/BPM; L=32*4*B; P=Ban()
     for v in range(3):
