@@ -253,3 +253,11 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - `bay`: con đặt `s=0` vẫn có thể hiện ra; muốn giấu thì đẩy xuống `p.y=-9`.
 - Khung dọc rất hẹp: vật nằm ngang dài (cây tăm, sợi dây) phải nhìn chéo theo chiều dài, hoặc cho máy bay dọc theo nó.
 - Người cầm vật dài: lấy hai điểm bằng `vat.localToWorld(...)` trên cán làm `hands`, tay sẽ luôn dính vào cán.
+
+## Gà, mặt trời, trời đổi giờ (tập 25)
+- `src/ga-troi.js`: `ga('dt'|'tp')` (gà trống nhiều lớp lông, diễn được: gáy, phồng ngực, trùm cánh `che`, khàn tiếng, ngủ `nham`), `gaBong` (gà con), `matTo` (con mắt choán màn hình, cho móc câu và vòng lặp), `matTroi` (mặt trời có mặt, `mat`, `tham` quầng thâm, `moHoi`, `tay`), `nui` (núi, `userData.cao(x,z)` để đặt chân), `doiGio` (chỉnh trời, đèn, bóng theo giờ, không chớp). Soi bằng `scenes/soi-ga.js`.
+- Trong `scenes/ga-gay.js`: `TG25` (sân có mặt trời chạy theo giờ), `TLUNG` (thung lũng mặt trời ngủ), `MEN` (chăn mây), `LICHBAY` (bão tờ lịch), `KHANCAM` (khăn rằn cầm tay chuyền qua người khác), `RAUDAI`, `TOCPHU`, `HOI25` (hơi thở), `ZZZ25` (chữ ngáy), `GAY25`/`BE` (gáy khớp giọng, bể tiếng).
+- Vật khổng lồ tự phát sáng (mặt trời) đứng gần sẽ thành mảng vàng phẳng: giảm `sang` còn .55–.75, cho đáy tối hơn đỉnh, và lùi xa để thấy viền.
+- Hai người đối mặt ở khung dọc: xoay mỗi người khoảng 1,0 rad (không phải π/2) thì vẫn thấy mặt cả hai.
+- Bịt miệng, nắm râu: kê người bị bịt cao hơn hẳn, người kia lệch sang một bên, tay `dai` 2,2; đầu to nên đứng sát là che mất mặt nhau.
+- Hai câu nói cùng lúc: phụ đề chồng lên nhau, cắt khỏi `s.loi` rồi vẽ hai nhãn nổ hai bên.
