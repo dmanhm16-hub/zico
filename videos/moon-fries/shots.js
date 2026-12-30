@@ -1,0 +1,63 @@
+// "What If the Moon Got Too Close?" One new picture every second or so, wide lens, white light.
+import { clamp01, lerp, ss } from './world.js';
+import { WX, ZV, ZG } from './woods.js';
+export function story(A) {
+  const { W, w, at, S, mood, look, focus, light, shake, THREE } = A, { sin, cos, PI, abs, min, max, floor, ceil, exp } = Math, { guy, gran, teacher, mayor, girl, lady, kids, baker } = W, T = W.knoxes, L = [];
+  const V = (x, y, z) => new THREE.Vector3(x, y, z), H = (i, k) => { const v = sin(i * 127.1 + k * 311.7 + 3.3) * 43758.5453; return v - floor(v); }, out = k => 1 - (1 - clamp01(k)) ** 3;
+  const shot = (t0, f) => L.push([t0, f]);
+  const arm = (q, l, r, ll = 0, rl = 0) => { q.armL.rotation.set(...l); q.armR.rotation.set(...r); q.armL.low.rotation.x = ll; q.armR.low.rotation.x = rl; };
+  const put = (q, x, y, z, ry, f, lamp = 'fine') => { q.at(x, y, z, ry); q.root.visible = true; q.face(f); q.gaze = 0; q.lamp(lamp); q.live = () => q.face(f); return q; };
+  const cup = (q, side = 'armR', o = {}) => { const { up = -.1, out = .52 } = o, c = W.cups[T.indexOf(q)], s = q.root.scale.x; q.root.updateMatrixWorld(true); const p = q[side].low.localToWorld(V(0, -.62, out)); c.visible = true; c.scale.setScalar(s * 1.5); c.position.copy(p); c.position.y += up * s; c.rotation.set(0, q.root.rotation.y, 0); return c; };
+  const other = (q, x, z, ry, f, y = 0) => { q.at(x, y, z, ry); q.root.visible = true; q.face(f); q.live = () => q.face(f); return q; };
+  const RING = [W.fountain, W.kiosk, W.cart, ...W.tables, ...W.benches], town = (m, keep = []) => { mood(m); W.clouds.position.set(0, 0, 0); RING.forEach(q => { q.visible = keep.includes(q); }); W.bunting.visible = false; };
+  const show = (g, x, y, z, ry = 0, s = 1) => { g.visible = true; g.position.set(x, y, z); g.rotation.set(0, ry, 0); g.scale.setScalar(s); return g; };
+  const moon = (x, y, z, s, t = 0, c = 0xffe2d8) => { const m = show(W.moonB, x, y, z, 0, s); m.material.color.setHex(c); m.material.emissive.setHex(c); m.rotation.set(.2 + t * .05, .6 + t * .06, .1); return m; };
+  const notower = () => { W.tower.visible = W.bell.visible = false; W.hands.forEach(h => { h.root.visible = false; }); };
+  // every sentence has a place of its own. off() clears the last one
+  const off = (m = 'clear') => { mood(m); W.town.visible = W.clouds.visible = W.bell.visible = W.bunting.visible = false; W.hands.forEach(h => { h.root.visible = false; }); };
+  const CX = W.CX, RX = 600, RZ = 300, BX = 300, BZ = -300, KX = 200, KZ = 300;
+  // panic: both arms up and waving, each in its own time
+  const panic = (q, t, i = 0, rate = 13) => { q.run(t * rate + i * 1.7); arm(q, [-2.75 + .3 * sin(t * 21 + i), 0, -.3 - .2 * sin(t * 17 + i)], [-2.75 + .3 * sin(t * 19 + i * 2), 0, .3 + .2 * sin(t * 18 + i)], -.5, -.5); return q; };
+  // Knox runs with the legs only: one arm pumps, the other keeps the cup level
+  const jog = (q, t, rate = 14, lean = .16) => { q.run(t * rate); const y = q.body.position.y; q.armR.rotation.set(-.8, 0, .2); q.armR.low.rotation.x = -1.1; q.body.rotation.x = lean; cup(q); W.cups[T.indexOf(q)].position.y -= y * .5; return q; };
+  const chip = (t, t0, len, a, b, s = .35) => { const u = (t - t0) / len; if (u < 0 || u > 1) return; for (let i = 0; i < 9; i++) { const k = max(0, u - i * .018); W.S.statues.rFoam.put(lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k), 0, 0, 0, s * (i ? 1.1 - i * .1 : 1.9)); } };
+  const ROOF = typeof W.roofY === 'function' ? W.roofY(600, 300) : W.roofY;
+  // the clock: twenty-five when he says so, nought when the shutter comes down
+  const C0 = w('place', 'twenty-five') + .55, sec = t => 25 - max(0, ceil(t - C0));
+  // =============== hook ===============
+  shot(0, (t, p, d) => { off(); W.roofs.visible = true; W.clouds.visible = true; W.clouds.position.set(RX, 0, RZ); const k = p * p * .5 + p * .5; moon(RX + lerp(4, 3, k), lerp(38, 30, k), RZ - 84, lerp(30, 40, k), t, 0xffc79a);
+    chip(t, 0, .8, [RX - 20, 36, RZ - 30], [RX + 9, 17, RZ - 12], .5); const z = RZ - 2 + 2.4 * p, q = put(T[0], RX - .1, ROOF, z, .2, 'side'); jog(q, t); q.neck.rotation.set(-.05, .1, 0);
+    [[guy, 0, -5.4], [gran, .2, -8.4], [mayor, -.2, -11.6], [girl, 12, -9], [baker, -12, -3], [teacher, 12, -6], [kids[0], -12, -8]].forEach(([o, x, dz], i) => panic(other(o, RX + x, z + dz, 0, 'shock', x ? ROOF - .8 : ROOF), t, i)); focus(RX, ROOF + 2, RZ - 3, 26); look(RX + 1.25, ROOF + 1.3, z + 4.0, RX - .35, ROOF + 2.45, z - 4, 66, .06 - .04 * p); A.aim(4); shake(t, w('hook', 'falling'), .16, .5); });
+  // the fry place, and the clock on its roof
+  const P = at('place'), TW = w('place', 'twenty-five') - .04;
+  const shore = t => { off(); W.clouds.visible = true; W.clouds.position.set(BX, 0, BZ); W.shore.visible = true; W.shore.position.set(BX, 0, BZ); W.flood(t, -.22, { x0: BX, z0: BZ - 60, r: 90, a: 1.6, front: BZ - 12 }); show(W.shop, BX, 0, BZ - 1.6); [[-4.6, 5.0], [5.0, 3.2]].forEach(([x, z], i) => { if (!i) show(W.brolly, BX + x, 0, BZ + z, .4, .85); else show(W.ringB, BX + x, .25, BZ + z, 0, .9); }); };
+  shot(P, (t, p) => { shore(t); W.clock(25); moon(BX - 30, 50, BZ - 100, 28, t); const q = put(T[0], BX + lerp(-3.6, -1.9, out(p)), 0, BZ + 7.6 - 1.2 * p, 2.7, 'cool'); jog(q, t); q.root.rotation.y = lerp(1.9, 2.6, out(p)); focus(BX, 3, BZ + 2, 20); look(BX + lerp(-1.6, -.7, p), 1.1, BZ + lerp(15.4, 14.0, p), BX + .1, 3.9, BZ, 60, -.05); });
+  shot(TW, (t, p, d) => { shore(t); W.clock(sec(t)); const q = put(T[0], BX + lerp(-2.6, -1.35, out(p * 3)), lerp(.4, 1.55, out(p * 3)), BZ + 3.4, lerp(.5, .25, out(p * 3)), 'side'); arm(q, [.1, 0, -.1], [-.75, 0, .16], -.3, -1.15); cup(q); q.neck.rotation.set(-.12, .3 * out(p * 3), .1); focus(BX, 5, BZ + 1, 12); look(BX + lerp(.3, .1, p), 4.1, BZ + lerp(12.4, 11.0, out(p)), BX - .05, 4.75, BZ, 50, .03); });
+  // =============== what if: he stands on a small Earth, the Moon slides up to his head ===============
+  const EX = 900, EY = 0, EZ = 900;
+  shot(at('what'), (t, p) => { mood('space'); [W.town, W.clouds, W.bell, W.bunting].forEach(o => { o.visible = false; }); W.hands.forEach(h => { h.root.visible = false; }); const e = show(W.earth, EX, EY, EZ, 0, 2.6); e.ball.rotation.set(.25, .8 + t * .35, .1);
+    const k = ss(.0, .82, p) ** 1.5, q = put(T[0], EX - .15, EY + 2.56, EZ, .1, p > .72 ? 'brow' : 'cool', p > .72 ? 'hmm' : 'fine'); arm(q, [.12, 0, -.1], [-.75, 0, .16], -.3, -1.15); q.neck.rotation.set(-.08 * k, -.28 * k, -.2 * ss(.7, .95, p)); q.body.rotation.z = -.12 * ss(.7, .95, p); cup(q);
+    const m = moon(EX + lerp(-9, -1.72, k), EY + lerp(15, 6.15, k), EZ + lerp(-24, -.2, k), 1.75, t * 6); focus(EX, 3, EZ, 9); look(EX - .2, EY + 3.6, EZ + 11.2, EX - .25, EY + 3.9, EZ, lerp(54, 47, p), .03); });
+  // =============== half the distance: the sea stands up behind the roofs ===============
+  const E8 = w('half', 'eight') - .05;
+  // in a small boat, far out: the sea lifts him, he drinks
+  const SX = -200, SZ = -400, st = W.S.statues, boat = st.boats[0];
+  shot(at('half'), (t, p) => { off(); W.clouds.visible = true; W.clouds.position.set(SX, 0, SZ); moon(SX + 16, 34, SZ - 120, 26, t); st.waves.material.color.setHex(0x1f8fd0); const up = lerp(-.4, 2.6, ss(0, 1, p)); st.seaAt(t, SX, SZ, 90); st.waves.position.y = up; const tl = .1 * sin(t * 4), y = up + st.seaH(SX, SZ, t); show(boat, SX, y + .1, SZ, -.5, 1.05); boat.rotation.z = tl; boat.rotation.x = .08 * sin(t * 3); const q = put(T[0], SX + .75, y + .95, SZ + .35, .1, 'sip'); q.root.rotation.z = tl; arm(q, [.12, 0, -.1], [-1.22, 0, -.42], -.3, -1.0); q.neck.rotation.set(.04, .05, 0); cup(q, 'armR', { up: -.2 }); for (let i = 0; i < 70; i++) { const a = H(i, 1) * 6.28, r = 2.1 + .8 * H(i, 2), x = SX + cos(a) * r * 1.3, z = SZ + sin(a) * r * .8; W.foam(x, up + st.seaH(x, z, t), z, .3 + .4 * H(i, 3)); }
+    focus(SX, 2, SZ, 20); look(SX - .6, 2.6 + up * .55, SZ + 9.0, SX + .1, 2.9 + up * .75, SZ, 54, -.07 + .05 * sin(t * 3)); });
+  shot(E8, (t, p) => { town('clear'); W.surge(t, lerp(-42, -26, p), lerp(30, 42, out(p)), { curl: lerp(.6, .74, p), s: 2.2, n: 1500 }); [[guy, -1.2, 9.6, -.1], [gran, 1.4, 9.0, .1], [mayor, .1, 7.6, 0], [kids[1], -2.6, 8.0, -.3], [lady, 2.9, 7.4, .3]].forEach(([o, x, z, r], i) => { other(o, x, z, PI + r, 'shock'); arm(o, [0, 0, -2.4 - .2 * sin(t * 20 + i)], [0, 0, 2.4 + .2 * sin(t * 22 + i)]); o.neck.rotation.x = -.45; });
+    const q = put(T[0], -.15, 0, 11.6, PI - .25, 'cool'); arm(q, [.1, 0, -.1], [-.75, 0, .16], -.3, -1.15); cup(q); q.neck.rotation.x = -.3; focus(0, 4, 6, 26); look(.2, .7, 17.4, 0, 8.2, 0, 66, .05); shake(t, E8, .3, .7); });
+  // =============== the street is a beach: the big city under water ===============
+  shot(at('beach'), (t, p) => { off(); W.city.visible = true; W.screen('none'); light(0, CX - 2, 5, 16, 9, 0xfff4e4, 16); light(1, CX + 3, 5, 9, 7, 0xfff4e4, 14); W.clouds.visible = true; W.clouds.position.set(CX, 0, 0); moon(CX + 16, 74, -150, 26, t); W.flood(t, 1.05, { x0: CX }); const q = put(T[0], CX - .5, -.12, 12.2 - .5 * p, .12, 'cool'); q.run(t * 5, .4); arm(q, [-.3, 0, -.9], [-2.5, 0, .25], -.2, -.4); cup(q, 'armR', { up: .1, out: .1 }); W.wade(t, CX - .5, 1.05, 12.2 - .5 * p, .62);
+    show(W.ringB, CX + 1.9, 1.2 + W.floodH(CX + 2, 9.4, t), 9.4, t * .4, .9); const b = show(W.brolly, CX - 2.7, .9, 8.4, .3, .9); b.rotation.z = .12 + .05 * sin(t * 2); show(W.bus, CX - .7 + .8 * p, .1, 3.4, 0); show(W.shark, CX + 1.95 + .8 * p, 2.75, 4.55, .2 + .2 * sin(t * 4), .5); focus(CX, 2, 8, 24); look(CX + .35, 1.75, 16.6, CX + .1, 3.0, 6, 62, .04); });
+  // the kitchen under water
+  shot(at('fine'), (t, p) => { off('indoor'); W.kitchen.visible = true; W.kitchen.table.visible = false; W.flood(t, 1.5, { x0: KX, z0: KZ, r: 12, a: .5, half: 5.8, back: KZ - 4.7 }); const q = put(T[0], KX - .5, 0, KZ + 1.2, .1, 'side'); arm(q, [.1, 0, -.1], [-2.35, 0, .3], 0, -.7); cup(q, 'armR', { up: 0, out: .2 }); W.wade(t, KX - .5, 1.5, KZ + 1.2, .7);
+    const x = KX + lerp(1.0, 1.7, p), y = 1.68, z = KZ - 1.0; show(W.ringB, x, y, z, .5, 1.05); const m = other(mayor, x, z, -.1, 'happy', y - .75); m.sit(.6); m.body.rotation.x = -.35; arm(m, [-2.6, 0, -.7], [-2.6, 0, .7], -1.2, -1.2); show(W.sharkFin, KX + lerp(-2.4, -1.5, p), 1.42 + .05 * sin(t * 9), KZ - .4, PI / 2, .8); focus(KX, 2, KZ, 9); look(KX + .1, 2.5, KZ + 5.6, KX + .2, 2.35, KZ, 56, -.03); });
+  // =============== everybody runs from the water: a village in the mountains ===============
+  shot(at('run'), (t, p) => { off(); W.place('vill'); W.surge(t, ZV + lerp(-26, -15, p), 24, { curl: .7, s: 1.9, n: 1500, cx: WX }); [[guy, -.9, 0], [gran, 1.0, -.3], [baker, 2.5, -1.6], [teacher, -2.5, -1.2], [mayor, .1, -2.2], [girl, -1.7, -3.0], [lady, 1.8, -3.4], [kids[0], -.1, 1.3], [kids[1], 3.2, -.2]].forEach(([o, x, dz], i) => panic(other(o, WX + x + .2 * sin(t * 3 + i), ZV + 4.6 + dz + 3.2 * p, 0, 'shock'), t, i, 15)); const z = ZV + 10.6 + 2.8 * p; focus(WX, 2, ZV + 4, 24); look(WX + .3, .9, z, WX, 3.0, z - 9, 66, .05 * sin(t * 6)); });
+  // the rope bridge: they run that way, he runs this way
+  shot(at('me'), (t, p) => { off(); W.place('gorge'); W.falls(t); const f0 = lerp(.34, .56, p), B = W.bridge(t, -1, f0, .5), on = (o, f, dz = 0) => { const b = B(f); return other(o, b.x, b.z + dz, -PI / 2, 'shock', b.y + .06); }; [[guy, .62], [gran, .74], [baker, .86], [girl, .98], [mayor, .42], [lady, 1.1]].forEach(([o, f], i) => { const g = f - .36 * p; if (g > .01 && g < .99) panic(on(o, g, -.45), t, i, 15); }); const b = B(f0), q = put(T[0], b.x, b.y + .06, b.z + .35, PI / 2 - .35, 'side'); jog(q, t, 15); focus(b.x, 1, ZG, 18); look(b.x + .6, b.y + 1.9, ZG + 6.4, b.x + .35, b.y + 1.55, ZG, 62, -.05); });
+  // what he sees: nothing but fries
+  shot(at('fries'), (t, p, d) => { const F = w('fries', 'fries') - .04, k = out((t - F + .12) / .16), u = min(1, (t - at('fries')) / .8), X = 900, Z = -900; off('candy'); W.floor.visible = true; W.floor.position.set(X, 0, Z); W.floor.material.color.setHex(0x7a45f0); const q = put(T[0], X + .5, 0, Z, -.1, k > .4 ? 'smirk' : 'brow'); jog(q, t, 15, .2); q.armL.rotation.set(-1.4 - .1 * k, 0, .1); q.armL.low.rotation.x = 0; q.neck.rotation.set(-.12, 0, .06);
+    const g = show(W.fries, X - .62, .75 + .05 * sin(t * 9), Z + 2.6, .3, .52 + .1 * k); g.rotation.z = .12 * sin(t * 6); W.fryRain.forEach((o, i) => { const v = (H(i, 1) + t * (.5 + .3 * H(i, 2))) % 1; show(o, X + (H(i, 3) - .5) * 9, 7.5 - 8 * v, Z - 1.5 - 5 * H(i, 4), i, .5 + .35 * H(i, 5)); o.rotation.set(t * 2 + i, i, t * 3 * (H(i, 6) - .5)); }); focus(X, 2, Z, 10); look(X - .05, 1.3, Z + 5.4, X - .02, 1.95, Z, 58, .05); A.speed(.35 * k); });
+  return L;
+}

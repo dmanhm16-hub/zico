@@ -37,3 +37,6 @@ Giọng kể sôi nổi, mặt Knox vẫn lạnh: hai thứ đối nhau là ch�
 ## Giọng
 Bản thu của chủ kênh: `assets/audio/alex-raw.mp3` (ElevenLabs v4, Alex, elevenlabs.io). `tools/align.py` tìm mốc từng chữ, `tools/voice_alex.py` đưa về 262,5 từ/phút và giữ ba nhịp ngừng kịch tính.
 Từ "twenty-five seconds" tới hết "Two!" là 24,4 giây, nên đồng hồ trong phim chạy đúng giờ thật.
+
+## Bối cảnh (yêu cầu của chủ kênh: mỗi câu một nơi)
+Không quay hai câu liền nhau ở cùng một chỗ. 10 giây đầu: mái nhà, quán khoai trên bãi biển, Trái Đất tí hon, thuyền giữa biển, quảng trường bị sóng trùm, phố lớn ngập nước, nhà bếp ngập nước, làng gỗ trên núi, cầu treo, không gian khoai chiên.
