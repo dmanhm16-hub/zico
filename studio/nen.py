@@ -34,12 +34,12 @@ def sao(m,d,gl=-.7):                                   # sáo trúc: sin + hơi 
     return (np.sin(p)+.28*np.sin(2*p)+.1*np.sin(3*p)+.05*F(R.normal(size=n),'band',[1800,5200]))*e
 def trong(f=52,d=.55): q=np.arange(int(d*SR))/SR; return np.sin(2*np.pi*(f*q+f*.9*(1-np.exp(-q*28))/28))*np.exp(-q*8)+.5*np.sin(4*np.pi*f*q)*np.exp(-q*14)
 M=np.zeros((2,N)); G={'pad':.32,'tranh':.30,'sao':.17,'trong':.55}
-for s,e,ch,g,br in K['pad']:
+for s,e,ch,g,br in K.get('pad',[]):
     a,b=at(s),(T[-1] if e>=len(J)+1 else at(e)); p=pad([note(x) for x in ch.split()],b-a,br=br); add(M,a,p[0]*1.4,G['pad']*g,-1); add(M,a,p[1]*1.4,G['pad']*g,1)
-for s,seq,step,g in K['tranh']:
+for s,seq,step,g in K.get('tranh',[]):
     for i,x in enumerate(seq.split()):
         if x!='-': add(M,at(s)+i*step+R.uniform(0,.012),tranh(note(x.strip('~')),b=.9 if '~' in x else 0),G['tranh']*g*R.uniform(.82,1),(-.35,.35)[i%2])
-for s,x,d,g in K['sao']: add(M,at(s),sao(note(x),d),G['sao']*g,.15)
+for s,x,d,g in K.get('sao',[]): add(M,at(s),sao(note(x),d),G['sao']*g,.15)
 def ken(m,d,gl=-.35):                                  # kèn harmonica: hai lưỡi gà lệch nhẹ, rung hơi, sáng dần
     n=int(d*SR); q=np.arange(n)/SR; e=np.minimum(1,q/.07)*np.clip((d-q)/.12,0,1); tr=1+.20*np.sin(2*np.pi*5.4*q)*np.clip((q-.25)/.35,0,1); y=np.zeros(n)
     for det,a_ in((0,1),(.07,.75)): ph_=2*np.pi*np.cumsum(hz(m+det+gl*np.exp(-q*22)))/SR; y+=a_*sum(np.sin(h*ph_)*w for h,w in((1,.75),(2,1),(3,.62),(4,.55),(5,.30),(6,.24),(7,.12),(8,.08)))
@@ -47,7 +47,7 @@ def ken(m,d,gl=-.35):                                  # kèn harmonica: hai lư
 for s,seq,step,g in K.get('ken',[]):                   # "G4 A4:2 -": nốt:số phách
     c_=at(s)
     for x in seq.split(): nt,_,b_=x.partition(':'); d=float(b_ or 1)*step; (nt!='-') and add(M,c_,ken(note(nt),d*1.06),.105*g,.05); c_+=d
-for s,e,step,g0,g1 in K['trong']:
+for s,e,step,g0,g1 in K.get('trong',[]):
     a,b=at(s),at(e); q=a
     while q<b-.05: g=g0+(g1-g0)*(q-a)/(b-a); add(M,q,trong(),G['trong']*g); add(M,q+.19,trong(47),G['trong']*g*.6); q+=step
 for s,e,ds,nhip,g in K.get('nhun',[]):   # đệm nhún nhảy: trầm - chùm - trầm - chùm, kèm lắc maracas. ds = hợp âm mỗi 4 phách "F2,A3,C4,F4"
@@ -59,8 +59,11 @@ for s,e,ds,nhip,g in K.get('nhun',[]):   # đệm nhún nhảy: trầm - chùm -
             for j,m in enumerate(c[1:]): add(M,q+j*.012,tranh(m,.55),G['tranh']*g*.62,(-.4,.1,.45)[j%3])
         for h,w in((0,.5),(.5,1)): z=np.arange(int(.07*SR))/SR; add(M,q+h*nhip,F(R.normal(size=len(z)),'high',5200)*np.exp(-z*60)*np.minimum(1,z/.008),.050*g*w,.3)
         q+=nhip; i+=1
-for s,d in K['lang']: i=int(at(s)*SR); n=int(d*SR); f=int(.06*SR); m=np.ones(N); m[i:i+n]=.0; m=np.clip(fftconvolve(m,np.ones(f)/f,'same'),0,1); m[N-f:]=1; M*=m   # khoảng lặng trước cú lật
+for s,d in K.get('lang',[]): i=int(at(s)*SR); n=int(d*SR); f=int(.06*SR); m=np.ones(N); m[i:i+n]=.0; m=np.clip(fftconvolve(m,np.ones(f)/f,'same'),0,1); m[N-f:]=1; M*=m   # khoảng lặng trước cú lật
 M=rev(M); M*=np.minimum(1,t/.4)*np.clip((T[-1]-t)/1.3,0,1)
+if K.get('vui'):                                        # ban nhạc vui, một nhịp suốt phim (nhac_vui.py); các lớp cũ (tranh, sao…) chỉ là điểm xuyết
+    import nhac_vui; _v=wavfile.read('out/audio.wav')[1].astype('f8')/32768; _v=np.pad(_v,(0,max(0,N-len(_v))))[:N]; _d=np.clip(sosfiltfilt(butter(1,3.2,fs=SR,output='sos'),(np.abs(_v)>.02).astype(float))*1.5,0,1)
+    _n=nhac_vui.lam(SR,N,at,T,K,_d); M=M*.5*bool(K.get('tranh') or K.get('sao') or K.get('pad'))+_n
 # ---- nước: sóng vỗ + giọt + cú té nước
 A=np.stack([F(F(R.normal(size=N),'band',[260,1500]),'low',1900) for _ in 'LR']); sw=np.zeros((2,N)); q=.0
 while q<T[-1]:

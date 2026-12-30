@@ -284,3 +284,8 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Lời: cụm 2–6 chữ, nói tỉnh bơ; cụm trước bình thường, cụm sau là cú bất ngờ; người kể tự nhại lời thoại ("Bà Tư hỏi: ai biểu khen?"); từ tượng thanh miền Tây ("cái rột", "cái vèo", "mỏng lét"); một câu thoại quay lại cuối phim với nghĩa khác. Học cách làm, không chép lời hay nhân vật của họ.
 - Số đo mẫu: 227 tiếng/phút, cao độ giữa các cụm lệch 4,3 nửa cung, bước nhảy giữa hai cụm liền nhau thường 4, lớn nhất 15; nín 0,13–0,35 giây, riêng trước câu cao trào 0,7 giây. Chỗ nhấn chỉ to hơn khoảng 3–5 dB: nghịch là nhờ ĐỔI CAO ĐỘ, không phải la to.
 - Làm: đọc liền một lần, mỗi cụm một thẻ cảm xúc và `<break time="400ms"/>` ở giữa, rồi `python3 cong-cu/nhan-nha.py thu.wav ke-hoach.json ra.wav` (kế hoạch: [lời cụm, cao độ, nín trước, dB, nhịp cụm]). Dẫn chuyện 0 hoặc -3, chữ gây cười +5 đến +8, câu chốt tỉnh bơ -5 đến -7. Công cụ tự giữ 150 Hz, độ lên xuống 6, 262–263 tiếng/phút cho cả đoạn. Tham số `-` thay cho tên file ra để xem cụm nào ứng với lời nào.
+
+## Nhạc nền phải vui (chủ kênh chê nhạc tập 26 bản đầu "nghe buồn ngủ")
+- Không dùng tiếng nền kéo dài (`pad`) làm chính, không để nhạc đứt đoạn mỗi cảnh một nhịp. Dùng `"vui"` trong `nen.json` (máy ở `nhac_vui.py`): một nhịp 126–130 suốt phim, `"doan":[[từ,đến,kiểu,"C Am F G",giai điệu]]`; kiểu `len` (rón rén), `nhe`, `vui`, `duoi` (rượt đuổi), `am` (ấm nhưng vẫn có nhịp); giai điệu `1 2 3 r d a` hoặc null.
+- `lang` chỉ để nín trước cú chốt, mỗi lần dưới 1,3 giây. Khúc cảm động vẫn giữ nhịp nhẹ.
+- Mức: `nhac` -17 đến -18, `lui` 4.5–5.5; giọng vẫn phải hơn nền ≥ 10 dB khi nói. Đo bằng `cong-cu/do-nhac.py`: độ rõ nhịp ≥ 0,6 (bản buồn ngủ 0,21), độ sáng ≥ 900 Hz để loa điện thoại nghe được.
