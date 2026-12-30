@@ -33,3 +33,7 @@ Nhân vật: Knox. Giọng: Alex (ElevenLabs), 262,5 từ/phút. Việc vặt: m
 ## Chỉ đạo giọng (yêu cầu của chủ kênh)
 Nam Mỹ trẻ kể chuyện kiểu YouTube: hào hứng, vui, tự nhiên, nhanh mà rõ. Tò mò khi nêu giả thuyết, nhấn hài ở chỗ vô lý, hạ giọng ở đoạn bí ẩn, ngừng một nhịp trước cú lật. Tránh giọng máy, trang trọng hay quảng cáo. Khán giả: người Mỹ chơi Roblox và game.
 Giọng kể sôi nổi, mặt Knox vẫn lạnh: hai thứ đối nhau là chỗ gây cười. Lời có thẻ cảm xúc nằm ở `VOICE.txt`.
+
+## Giọng
+Bản thu của chủ kênh: `assets/audio/alex-raw.mp3` (ElevenLabs v4, Alex, elevenlabs.io). `tools/align.py` tìm mốc từng chữ, `tools/voice_alex.py` đưa về 262,5 từ/phút và giữ ba nhịp ngừng kịch tính.
+Từ "twenty-five seconds" tới hết "Two!" là 24,4 giây, nên đồng hồ trong phim chạy đúng giờ thật.
