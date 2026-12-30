@@ -124,5 +124,5 @@
 /* this channel: Lexend, white, red for the word that matters */
 @font-face { font-family: 'Lexend'; src: url('assets/fonts/Lexend-800.woff2') format('woff2'); font-weight: 800; }
 #caption-wrap { top: 1300px; }
-#caption-word { font: 800 78px/1.05 'Lexend', sans-serif; letter-spacing: -.01em; color: #fff; -webkit-text-stroke: 0; white-space: pre; text-transform: none; text-shadow: 0 0 6px #000a, 0 5px 5px #000b, 0 0 2px #000; }
+#caption-word { font: 800 78px/1.05 'Lexend', sans-serif; letter-spacing: -.01em; color: #fff; -webkit-text-stroke: 11px #10131c; paint-order: stroke fill; white-space: pre; text-transform: none; text-shadow: 0 0 6px #000a, 0 5px 5px #000b, 0 0 2px #000; }
 #caption-word .red { color: #ff2b2b; }

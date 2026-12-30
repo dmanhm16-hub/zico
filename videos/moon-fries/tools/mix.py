@@ -184,6 +184,29 @@ put('fine', bonk(520), W_('fine', 'fine') - .02, .26); put('drip', pop(700), s('
 put('run', splice(cheer(1.3), wind(1.2), .8), s('run') - .1, .34); put('roar', boom(1.1, 50), s('run'), .4); put('cut2', whoosh(.25, 300, 3800), s('me') - .16, .3)
 for k in range(7): put('plank', thud(.4), s('me') + .19 * k * .6, .22, -.3 if k % 2 else .3)
 put('FRIES', notes([784, 988, 1175, 1568], .06), W_('fries', 'fries') - .03, .45); put('fr boom', punch_hit(.8, 80), W_('fries', 'fries') - .02, .4); put('fr whoosh', whoosh(.3, 400, 5000), s('fries') - .14, .3)
+# the second half
+def smash(k=1.): return nrm(splice(boom(.9, 60 * k), rubble(.9), .7))
+put('chalk', write(.4), s('quarter') + .1, .26); put('tap', knock(), W_('quarter', 'quarter'), .22)
+put('WAVE2', splice(boom(1.5, 38), crash(1.3), .55), W_('sixty', 'stronger') - .06, .55); put('sea2', wind(1.1), s('sixty') - .1, .3); put('gull2', squeak(.3), s('sixty') + .4, .1, .5)
+put('shake', rumble(.95), s('shake') - .08, .6); put('rubble', rubble(.8), s('shake') + .05, .32)
+put('volc cut', whoosh(.25, 300, 3800), s('volc') - .16, .26); put('VOLCANO', splice(boom(1.4, 42), growl(1.0, 58), .7), W_('volc', 'wake') - .05, .6); put('lava', fire(.8), W_('volc', 'wake'), .3)
+put('shark horn', horn(.35), W_('shark', 'shark') + .28, .3, .3); put('shark bus', splice(whoosh(.7, 120, 2600, .4), rumble(.7), .6), W_('shark', 'shark') - .05, .42)
+put('okay', click(1400), s('okay') - .02, .2); steps('walk', 'walk', s('walk'), S['walk']['e'] + .1, .17, .24)
+put('cold', wind(1.5), s('crack') - .05, .2); put('ICE CRACK', splice(ice(), crackle(.6), .6), W_('crack', 'cracked') - .03, .6); put('low', boom(1.0, 38), W_('crack', 'cracked') + .1, .34)
+put('look down', servo(.25, 240), s('not') + .05, .08); put('riser', swell(.72), W_('moon', 'moon') - .74, .42)
+put('MOON CRACK', splice(splice(boom(1.7, 34), thunder(1.4), .6), crackle(.9, 24), .4), W_('moon', 'moon') - .05, .72)
+put('pull', swell(1.4), s('roche') + .1, .3); put('groan', growl(1.0, 48), s('roche') + .5, .22); put('APART', splice(splice(boom(1.8, 36), rubble(1.0), .7), glass(1.0), .22), W_('roche', 'apart') - .05, .75)
+for k, (dt, p) in enumerate(((.02, -.4), (.3, .5), (.55, -.2), (.8, .3))): put('rock %d' % k, splice(whoosh(.3, 500, 5000, .7), np.pad(smash(1 + .1 * k), (int(.18 * SR), 0)), .9), s('rain') + dt - .1, .36, p)
+put('splash tub', splice(pop(260), bubbles(.8), .7), s('mayor') - .02, .3); put('duck', squeak(.2), W_('mayor', 'bathtub') + .1, .26, .5); put('far rock', smash(1.2), W_('mayor', 'hiding'), .18, -.5)
+put('ice in cup', glass(.25), s('drink') + .1, .14); put('ONE', ding(1760, .8), W_('drop', 'one') - .02, .26); put('drop', drop(), W_('drop', 'drop'), .32)
+for k, x in enumerate(('five', 'four', 'three', 'two')): put('COUNT %d' % k, splice(ding(880 * 1.12 ** k, .5), punch_hit(.6, 78 + 8 * k), .8), W_('count', x) - .03, .42); put('wh %d' % k, whoosh(.24, 400, 5000), W_('count', x) - .15, .22)
+feet(W_('count', 'five'), s('made'), .16, .2); put('shutter', roller(.45, 90), W_('count', 'two'), .3)
+put('STOP', splice(clang(.8, 300), thud(1.), .8), s('made') - .01, .5); put('win', notes([784, 988, 1175], .06), W_('made', 'made') + .05, .3)
+put('nobody', wind(.9), s('line') - .05, .2); put('cricket', chirp(), W_('line', 'nobody') + .25, .14, .5)
+put('BEST', notes([523, 659, 784, 1047, 1319], .06), W_('best', 'ever') - .04, .42); put('yay', cheer(1.0), W_('best', 'ever') - .02, .3); put('best cut', whoosh(.25, 300, 3800), s('best') - .16, .24)
+put('ring', shimmer(1.5), s('ring') - .06, .28); put('ring pad', dreamy((392, 494, 587, 784), .1), s('ring') + .05, .22); put('saturn', dreamy(), s('saturn') + .05, .22)
+put('SNATCH', splice(whoosh(.32, 900, 8000, .8), np.pad(splice(pop(300), smash(1.4), .6), (int(.28 * SR), 0)), .9), W_('rock', 'took') - .31, .6); put('sad', trom(), W_('rock', 'fries') + .1, .24)
+put('but', servo(.2, 420), s('more') + .1, .06); put('one more', notes([659, 988], .08), W_('more', 'one') - .04, .34); put('zoom2', whoosh(.35, 400, 5000), W_('more', 'one') - .16, .3); put('last riser', swell(END - s('loop') + .1), s('loop') - .12, .4); feet(s('loop'), END - .06, .22, .2)
 sfx = sfx[:N]
 # --- room reverb on sfx
 ir = np.stack([R.standard_normal(int(.7 * SR)) * np.exp(-T(.7) * 9) for _ in range(2)], 1); ir /= np.sqrt((ir ** 2).sum(0)); wet = np.stack([fftconvolve(flt(sfx[:, c], 250), ir[:, c])[:N] for c in range(2)], 1); sfx = sfx + .16 * wet
@@ -197,8 +220,8 @@ e = follow(vo, .004, .09); gdb = np.minimum(0, -(20 * np.log10(e + 1e-6) + 24) *
 # --- bed + ducking + dramatic dips
 bed, r = sf.read(BED); bed = bed[:N]; bed = np.pad(bed, ((0, N - len(bed)), (0, 0))); bed = bed / np.sqrt((bed ** 2).mean()) * .062
 act = follow(vo, .03, .22); act = np.clip(act / .09, 0, 1); g = 1 - .52 * act; tt = np.arange(N) / SR
-for b, d in [(W_('hook','falling'),.1),(W_('half','eight'),.12),(s('fine'),.1),(W_('fries','fries'),.14)]: g *= 1 - .95 * np.clip((tt - b + d) / .05, 0, 1) * np.clip((b - .02 - tt) / .02, 0, 1)
-bed = bed * g[:, None]; P_ = [(0, 1.1), (s('what'), .9), (s('half'), 1.0), (s('fine'), .84), (s('run'), 1.12), (D['duration'], 1.1)]; assert all(a[0] < b[0] for a, b in zip(P_, P_[1:])), P_; dyn = np.interp(tt, *zip(*P_)); vo = vo * np.interp(dyn, [.7, 1.12], [.82, 1.05]); bed = bed * dyn[:, None]
+for b, d in [(W_('hook','falling'),.1),(W_('half','eight'),.12),(s('fine'),.1),(W_('fries','fries'),.14),(W_('crack','cracked'),.12),(W_('moon','moon'),.7),(W_('roche','apart'),.12),(W_('drop','one'),.1),(s('made'),.08),(W_('rock','took'),.12)]: g *= 1 - .95 * np.clip((tt - b + d) / .05, 0, 1) * np.clip((b - .02 - tt) / .02, 0, 1)
+bed = bed * g[:, None]; P_ = [(0, 1.1), (s('what'), .9), (s('half'), 1.0), (s('fine'), .84), (s('run'), 1.12), (s('shark'), 1.1), (s('okay'), .86), (s('crack'), .74), (W_('moon','moon') - .06, .72), (W_('moon','moon'), 1.12), (s('drink'), .9), (s('count'), 1.12), (s('line'), .92), (s('best'), 1.1), (s('up'), .86), (s('rock'), .92), (s('more'), 1.0), (D['duration'], 1.1)]; assert all(a[0] < b[0] for a, b in zip(P_, P_[1:])), P_; dyn = np.interp(tt, *zip(*P_)); vo = vo * np.interp(dyn, [.7, 1.12], [.82, 1.05]); bed = bed * dyn[:, None]
 mix = bed + sfx * (1 - .25 * act)[:, None] * .58 + vo[:, None]
 f = int(.02 * SR); mix[-f:] *= np.linspace(1, 0, f)[:, None]
 import pyloudnorm as pl

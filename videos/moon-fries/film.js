@@ -18,6 +18,7 @@ import { lips } from './rig.js';
 import { story } from './shots.js';
 import { addKnox } from './knox.js';
 import { addSea } from './sea.js';
+import { addMore } from './more.js';
 const { segs, words, duration, punch } = DATA, S = Object.fromEntries(segs.map(s => [s.id, s]));
 const SPOKEN = t => segs.some(s => t > s.s && t < s.e) && words.some(q => t >= q[0] && t < q[0] + .26);
 export const DUR = duration;
@@ -27,6 +28,9 @@ const at = id => S[id].s - .06, $ = id => document.getElementById(id), sin = Mat
 const MOODS = {
   clear:  { a: 0x1f78e0, b: 0xcfeaff, fog: 0xdcefff, n: 60, f: 300, hs: 0xe4f0ff, hg: 0xc8c4b8, hi: 1.55, kc: 0xfffaf0, ki: 3.5, d: [-.45, .8, .5], stars: 0, lamp: 0, exp: 1.0, fl: .7, fc: 0xffffff },
   indoor: { a: 0x1f78e0, b: 0xcfeaff, fog: 0xffffff, n: 60, f: 300, hs: 0xffffff, hg: 0xd8d0c8, hi: 1.7, kc: 0xffffff, ki: 1.6, d: [.35, .85, .5], stars: 0, lamp: 0, exp: 1.12, fl: .8, fc: 0xffffff },
+  hush:   { a: 0x3a6fd0, b: 0xe6f0ff, fog: 0xdce8ff, n: 50, f: 260, hs: 0xe4ecff, hg: 0xc8d4ee, hi: 1.4, kc: 0xfff0e0, ki: 2.6, d: [-.5, .6, .55], stars: 0, lamp: 0, exp: 1.0, fl: .8, fc: 0xffffff },
+  desert: { a: 0x2f86e8, b: 0xffe2b0, fog: 0xffdcae, n: 80, f: 360, hs: 0xfff4e4, hg: 0xe8b080, hi: 1.45, kc: 0xfff0d0, ki: 3.5, d: [-.45, .75, .55], stars: 0, lamp: 0, exp: .98, fl: .75, fc: 0xffffff },
+  eve:    { a: 0x2a1f7a, b: 0xff9a6a, fog: 0xff9e7a, n: 60, f: 320, hs: 0xffdcd0, hg: 0xb89098, hi: 1.35, kc: 0xffc898, ki: 3.0, d: [-.5, .5, .6], stars: .5, lamp: .3, exp: 1.05, fl: .9, fc: 0xffe4d4 },
   candy:  { a: 0x5a22e8, b: 0xa56cff, fog: 0x9a62ff, n: 60, f: 260, hs: 0xffffff, hg: 0xd8c8ff, hi: 1.5, kc: 0xffffff, ki: 2.7, d: [-.4, .85, .5], stars: 0, lamp: 0, exp: 1.02, fl: .8, fc: 0xffffff },
   space:  { a: 0x0a1040, b: 0x2a2f7a, fog: 0x1a2060, n: 200, f: 900, hs: 0xdce4ff, hg: 0x8088c0, hi: 1.35, kc: 0xfffaf0, ki: 3.4, d: [-.6, .55, .6], stars: 1, lamp: 0, exp: 1.05, fl: .8, fc: 0xffffff },
   studio: { a: 0x4a1fd0, b: 0x9b6bff, fog: 0x8f60f4, n: 40, f: 160, hs: 0xf4f0ff, hg: 0xa890e0, hi: 1.7, kc: 0xfff2dc, ki: 3.2, d: [-.5, .75, .6], stars: 0, lamp: 0, exp: 1.0, fl: .9, fc: 0xfff4e8 },
@@ -75,12 +79,12 @@ export async function initFilm() {
   const cam = new THREE.PerspectiveCamera(45, 1080 / 1920, .1, 6000);
   const hemi = new THREE.HemisphereLight(), key = new THREE.DirectionalLight(), rim = new THREE.DirectionalLight(0x9cc4ff, 1.1), pts = [0, 1].map(() => new THREE.PointLight(0xffbe4d, 0, 60, 1.4)); scene.add(hemi, key, key.target, rim, rim.target, ...pts);
   key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -.0006; key.shadow.normalBias = .05; key.shadow.radius = 2.4;
-  const W = buildWorld(scene, (a, s) => { addProps(a, s); addRooms(a, s); addDoors(a, s), addCity(a, s); addFactory(a, s); addAll(a, s); addNum(a); addWord(a); addWoods(a, s); addKnox(a, s); addSea(a, s); }), { duck } = W;
+  const W = buildWorld(scene, (a, s) => { addProps(a, s); addRooms(a, s); addDoors(a, s), addCity(a, s); addFactory(a, s); addAll(a, s); addNum(a); addWord(a); addWoods(a, s); addKnox(a, s); addSea(a, s); addMore(a, s); }), { duck } = W;
   // what can leave the ground, with the place it belongs to
   W.movers = [...W.houses, ...W.trees, ...W.tables, ...W.benches, W.school, W.bakery, W.bank, W.fountain, W.kiosk, W.cart, W.stop, W.tower, W.bell, ...W.hands.map(h => h.root)].map(o => ({ o, p: o.position.clone(), r: o.rotation.clone(), s: o.scale.clone() }));
   const c1 = new THREE.Color(), c2 = new THREE.Color(), dir = new THREE.Vector3(), aimAt = new THREE.Vector3(); let aim = 10, fillK = 1, T0 = 0, speed = 0, flash = 0, dark = 0, soft = 1, near = 1, iris = 0, irisB = 0, lid = 0;
   const mood = (A, B = A, k = 0) => { const a = MOODS[A], b = MOODS[B], C = (o, q) => o.setHex(a[q]).lerp(c2.setHex(b[q]), k), N = q => lerp(a[q], b[q], k);
-    C(W.sky.material.uniforms.a.value, 'a'); C(W.sky.material.uniforms.b.value, 'b'); C(scene.fog.color, 'fog'); scene.fog.near = N('n'); scene.fog.far = N('f'); C(hemi.color, 'hs'); C(hemi.groundColor, 'hg'); hemi.intensity = N('hi') * .56; scene.environmentIntensity = N('hi') * .22; W.clean = A === 'clear' || A === 'indoor' || A === 'space' || A === 'candy'; C(key.color, 'kc'); key.intensity = N('ki') * 1.06; C(rim.color, 'fc'); fillK = N('fl');
+    C(W.sky.material.uniforms.a.value, 'a'); C(W.sky.material.uniforms.b.value, 'b'); C(scene.fog.color, 'fog'); scene.fog.near = N('n'); scene.fog.far = N('f'); C(hemi.color, 'hs'); C(hemi.groundColor, 'hg'); hemi.intensity = N('hi') * .56; scene.environmentIntensity = N('hi') * .22; W.clean = A === 'clear' || A === 'indoor' || A === 'space' || ['candy', 'hush', 'desert', 'eve'].includes(A); C(key.color, 'kc'); key.intensity = N('ki') * 1.06; C(rim.color, 'fc'); fillK = N('fl');
     dir.set(...a.d).lerp(new THREE.Vector3(...b.d), k).normalize(); W.stars.material.opacity = N('stars'); W.stars.visible = N('stars') > .02; W.blade.emissiveIntensity = .5 * (1 - .92 * Math.min(1, N('lamp') * 1.2)); W.lamp.emissiveIntensity = N('lamp'); W.glass.emissiveIntensity = N('lamp') * .8; W.cloudMat.color.setHex(0xffffff).lerp(c1.copy(scene.fog.color), clamp01(N('stars') + .25)); W.cloudMat.emissiveIntensity = .28 * (1 - N('stars')); renderer.toneMappingExposure = N('exp'); };
   const focus = (x, y, z, r) => { aimAt.set(x, y, z); key.target.position.set(x, y, z); key.position.set(x + dir.x * 120, y + dir.y * 120, z + dir.z * 120); const s = key.shadow.camera; s.left = s.bottom = -r; s.right = s.top = r; s.near = 10; s.far = 260; s.updateProjectionMatrix(); };
   // the soft light comes from a little to the left of the camera
