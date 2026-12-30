@@ -261,3 +261,11 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Hai người đối mặt ở khung dọc: xoay mỗi người khoảng 1,0 rad (không phải π/2) thì vẫn thấy mặt cả hai.
 - Bịt miệng, nắm râu: kê người bị bịt cao hơn hẳn, người kia lệch sang một bên, tay `dai` 2,2; đầu to nên đứng sát là che mất mặt nhau.
 - Hai câu nói cùng lúc: phụ đề chồng lên nhau, cắt khỏi `s.loi` rồi vẽ hai nhãn nổ hai bên.
+
+## Mèo, đuôi lông dài, cục len người (tập 26)
+- `src/meo-duoi.js`: mèo diễn được, đuôi lông nhiều lớp đi theo đường cong bất kỳ (`MD.nhipLong(t)` mỗi khung cho lông gợn), chuột. Lông dùng nhiều lớp mỏng nên không lộ lõi; chóp đuôi phải có pháp tuyến riêng, nếu không thấy một cái lỗ ở đỉnh.
+- Mặt nước của `J.muong` chỉ soi bóng khi có đủ ba việc: `mg.nuoc.userData.nhuom=1` (không bị `L.nang` nhuộm đè), uniform `C` đặt bán kính lớn hơn bề ngang con mương, và gọi `mg.nuoc.userData.tick(t)`. Thiếu một cái là ra mảng xám phẳng.
+- Trong `scenes/meo-dai-duoi.js`: `VAN` (vầng sáng theo gốc di chuyển), `LAMP`, `CAKHO`, `CUCLEN` (cục len người), `CAXOM` (cả xóm trong cục len).
+- Tâm đầu người lớn ở y≈1,65, Tèo≈1,38, Bi≈1,15: ngắm máy theo số này, ngắm cao hơn là hụt mặt.
+- `cong-cu/tieng-meo.py` tổng hợp tiếng rừ rừ (`RU1`..`RU3`) và tiếng meo nhỏ (`MEO`), thả vào phim bằng `lop` trong `nen.json`.
+- `bam` cùng `net` giữ mặt người rõ khi máy lướt theo ngang; máy dừng ở từng điểm xem (cửa, mặt) rồi mới lướt tiếp thì người xem kịp thấy.
