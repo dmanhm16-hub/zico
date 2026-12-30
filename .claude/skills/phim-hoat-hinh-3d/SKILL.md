@@ -279,3 +279,8 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Giọng gốc đã tạo lại trên tài khoản Speko mới, tên "Giọng kể chuyện" (Cartesia, lấy mã bằng `voice_clones_list`). Thu bằng `cartesia:sonic-3.6`, `excited` hoặc cảm xúc hợp cảnh, `<speed ratio="1.2"/>` và ít quãng nghỉ, để sau đó chỉ phải nói nhanh thêm khoảng 1,1 lần.
 - Đích: cao độ 150 Hz (chủ kênh nghe bản 175 Hz rồi dặn hạ xuống 150), độ lên xuống 6 nửa cung, 262–263 tiếng/phút. Chạy `python3 cong-cu/chinh-giong.py vao.wav ra.wav 150 6 262.5 <số tiếng>` rồi kiểm bằng `cong-cu/do-giong.py ra.wav <số tiếng>`. Chỉ áp cho giọng KỂ, không áp cho giọng nhân vật.
 - Chỉnh TRƯỚC khi chép lời lấy mốc, vì chỉnh xong mốc thời gian đổi hết.
+
+## Nhấn nhá tinh nghịch (chủ kênh gửi video mẫu, muốn áp dụng; đo ngày 30/12)
+- Lời: cụm 2–6 chữ, nói tỉnh bơ; cụm trước bình thường, cụm sau là cú bất ngờ; người kể tự nhại lời thoại ("Bà Tư hỏi: ai biểu khen?"); từ tượng thanh miền Tây ("cái rột", "cái vèo", "mỏng lét"); một câu thoại quay lại cuối phim với nghĩa khác. Học cách làm, không chép lời hay nhân vật của họ.
+- Số đo mẫu: 227 tiếng/phút, cao độ giữa các cụm lệch 4,3 nửa cung, bước nhảy giữa hai cụm liền nhau thường 4, lớn nhất 15; nín 0,13–0,35 giây, riêng trước câu cao trào 0,7 giây. Chỗ nhấn chỉ to hơn khoảng 3–5 dB: nghịch là nhờ ĐỔI CAO ĐỘ, không phải la to.
+- Làm: đọc liền một lần, mỗi cụm một thẻ cảm xúc và `<break time="400ms"/>` ở giữa, rồi `python3 cong-cu/nhan-nha.py thu.wav ke-hoach.json ra.wav` (kế hoạch: [lời cụm, cao độ, nín trước, dB, nhịp cụm]). Dẫn chuyện 0 hoặc -3, chữ gây cười +5 đến +8, câu chốt tỉnh bơ -5 đến -7. Công cụ tự giữ 150 Hz, độ lên xuống 6, 262–263 tiếng/phút cho cả đoạn. Tham số `-` thay cho tên file ra để xem cụm nào ứng với lời nào.
