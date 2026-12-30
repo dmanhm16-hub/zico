@@ -230,3 +230,10 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - `rung:[[giây, biên độ, tắt]]` chỉ nhận số; nghiêng khung là `xoay`, không phải `r`, khi gọi `datMay`.
 - Người bám tay treo: một tay nắm, một tay vẫy, thân lệch sang bên để cánh tay không khuất sau đầu.
 - Người ngồi hàng dọc trên đò cần cách nhau ≥ 0,95, gần hơn là đầu dính vào nhau.
+
+## Trâu, đàn, sương (tập 22)
+- `src/con-trau.js` (con trâu diễn được: mắt, mi, tai, đuôi quất, nhai, cười, hát), `src/dan-lon.js` (đàn lon sữa bò, `suong`, `vongSuong`, `bienSuong`, gà, tay ngoắc). Soi bằng `scenes/soi-trau.js`.
+- `nen.json` có thêm: `dan` (đàn lon [mốc, nhịp, to, đúng nốt thứ tư?]), `hat` (trâu hát [mốc, nhịp, to, nốt gốc midi, giọng cái?, lệch loa]), `phach` (đuôi quất nhịp).
+- Mảng sương quay về máy mà cắt mặt đất thì hiện vệt ngang thẳng băng: cảnh cận trong sương phải ẩn mặt phẳng đất.
+- Máy quất nhanh ngang qua nhân vật: `nhoe` cần khoảng 26–30 lát, 7 lát sẽ thấy nhiều bóng người chồng lên nhau.
+- Ghế `T5.ghe(.76)` thì ngồi `ngoiGhe(h,x,z,ry,.285)`; cao hơn là chân lơ lửng.
