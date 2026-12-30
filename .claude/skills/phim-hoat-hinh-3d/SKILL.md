@@ -277,5 +277,5 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 
 ## Giọng kể gốc bản nâng cấp (chủ kênh đặt số, đã đồng ý dùng từ tập 27)
 - Giọng gốc đã tạo lại trên tài khoản Speko mới, tên "Giọng kể chuyện" (Cartesia, lấy mã bằng `voice_clones_list`). Thu bằng `cartesia:sonic-3.6`, `excited` hoặc cảm xúc hợp cảnh, `<speed ratio="1.2"/>` và ít quãng nghỉ, để sau đó chỉ phải nói nhanh thêm khoảng 1,1 lần.
-- Đích: cao độ 175 Hz, độ lên xuống 6 nửa cung, 262–263 tiếng/phút. Chạy `python3 cong-cu/chinh-giong.py vao.wav ra.wav 175 6 262.5 <số tiếng>` rồi kiểm bằng `cong-cu/do-giong.py ra.wav <số tiếng>`. Chỉ áp cho giọng KỂ, không áp cho giọng nhân vật.
+- Đích: cao độ 150 Hz (chủ kênh nghe bản 175 Hz rồi dặn hạ xuống 150), độ lên xuống 6 nửa cung, 262–263 tiếng/phút. Chạy `python3 cong-cu/chinh-giong.py vao.wav ra.wav 150 6 262.5 <số tiếng>` rồi kiểm bằng `cong-cu/do-giong.py ra.wav <số tiếng>`. Chỉ áp cho giọng KỂ, không áp cho giọng nhân vật.
 - Chỉnh TRƯỚC khi chép lời lấy mốc, vì chỉnh xong mốc thời gian đổi hết.
