@@ -1,0 +1,17 @@
+import * as THREE from 'three';
+import { sang4 } from '../src/ve4.js'; sang4();
+import * as CF from '../src/ca-phe.js';
+import * as HN from '../src/ha-noi.js';
+import * as L from '../src/lang-que.js';
+import { put } from './con-do.js';
+const nen=(sc,s=1)=>{ sc.background=new THREE.Color('#c9b08c'); sc.add(new THREE.HemisphereLight('#eef4ff','#b89a7a',1.6)); const d=new THREE.DirectionalLight('#fff0d4',3); d.position.set(-3*s,5*s,4*s); d.castShadow=true; d.shadow.mapSize.set(2048,2048); Object.assign(d.shadow.camera,{left:-2*s,right:2*s,top:2*s,bottom:-2*s,far:30*s}); d.shadow.normalBias=.01; sc.add(d); const m=new THREE.Mesh(new THREE.PlaneGeometry(40,40).rotateX(-1.5708),new THREE.MeshStandardMaterial({color:'#a8683a',roughness:.6})); m.receiveShadow=true; sc.add(m); return m; };
+const may=(c,p,l,f)=>{ c.position.set(...p); c.fov=f; c.updateProjectionMatrix(); c.lookAt(...l); };
+const GI={hair:'side',hairColor:'#2a2226',shirt:'#f6f1e6',pants:'#2b2a33',skin:'#e6b088'}, KH={hair:'side',hairColor:'#4a3226',shirt:'#8a5a7a',pants:'#3a3040',skin:'#eab48e'};
+export const film={ v3:1,v4:1, shots:[
+ {dur:2,net:0,build(sc,c){ L.nang(sc,{...L.CHIEU,fog:'#ffd98a',fogD:.03,key:'#fff0c8',keyI:3.4,nang:[-5,3.2,-4],hemi:'#ffe9c0',ground:'#d08a3a',hemiI:1.3}); const m=CF.bienMay(18,30); sc.add(m); return t=>may(c,[0,2.6,8],[0,1.0,0],46); }},
+ {dur:2,net:0,build(sc,c){ nen(sc,.4); const a=CF.ly(),b=CF.tach(),d=CF.lonSua(),e=CF.binhSua(.8),f=CF.trung(),g=CF.voTach(),h=CF.phin(),w=CF.phoi(1),u=CF.muong(1),n=CF.cumMay(.10),k=CF.longDo(.07),r=CF.riaBot(.3),s=CF.giotL(.04); a.position.set(-.35,0,.1); b.position.set(.2,.012,.25); d.position.set(.45,.10,-.2); e.position.set(0,0,-.35); f.position.set(-.05,.11,.5); g.position.set(-.45,.12,.55); g.userData.tach(1); h.position.set(-.6,0,-.2); w.position.set(.62,.42,.2); w.rotation.z=.2; u.position.set(.3,.03,.65); u.rotation.y=.7; n.position.set(-.25,.10,.72); k.position.set(.05,.07,.75); r.position.set(-.55,.45,-.1); s.position.set(-.3,.5,-.3); sc.add(a,b,d,e,f,g,h,w,u,n,k,r,s); return t=>{ k.userData.mem(t); may(c,[0,1.0,2.2],[0,.18,.12],36); }; }},
+ {dur:2,net:0,build(sc,c){ nen(sc,.4); const T=[0,.35,.7,1].map((k,i)=>{ const q=CF.to(.22,{H:.15}); q.position.set((i%2-.5)*.6,0,(i>1?-.35:.25)); q.userData.set(k); sc.add(q); return q; }); return t=>may(c,[0,1.1,1.5],[0,.1,0],36); }},
+ {dur:2,net:0,build(sc,c){ nen(sc,1); const g=put(sc,GI,-.55,0,0,.95,.25),k=put(sc,KH,.55,0,0,.95,-.25); CF.giLe(g); CF.tapDe(g); CF.kinhTron(g); const r=CF.ria(k); const R=CF.deoRiaBot(k); return t=>{ g.userData.pose(t,{mood:'calm',mouth:'smile'}); k.userData.pose(t,{mood:'happy',mouth:'flat'}); r.userData.set(t); R.userData.set(t>1?1:0); may(c,[0,1.5,4.9],[0,1.3,0],34); }; }},
+ {dur:2,net:0,build(sc,c){ L.nang(sc,HN.THU,{bong:9}); HN.pho(sc,{}); const t_=HN.tauDien(),x=HN.xichLo(),g=HN.ganhHoa(),l=HN.lich(),lb=HN.laBang(sc); t_.position.set(0,0,-4); x.position.set(-1.2,0,1.6); g.position.set(1.2,1.3,1.2); l.position.set(1.7,1.5,2.4); l.rotation.y=-.6; sc.add(t_,x,g,l); return t=>{ lb(t); l.userData.lat(t); may(c,[.6,1.6,7],[0,1.6,-3],52); }; }},
+ {dur:2,net:0,build(sc,c){ HN.khachSan(sc); const g=put(sc,GI,0,0,-.72,.95,0); CF.giLe(g); CF.tapDe(g); CF.kinhTron(g); const a=CF.ly({R:.10,H:.17}); a.position.set(.5,HN.BAR.top,.05); sc.add(a); return t=>{ g.userData.pose(t,{}); t<1?may(c,[.6,1.75,3.9],[0,1.35,-.4],44):may(c,[-1.2,2.2,-1.9],[.6,1.2,2.6],56); }; }},
+]};

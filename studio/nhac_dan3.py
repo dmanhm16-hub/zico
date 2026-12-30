@@ -98,6 +98,11 @@ def cho_phim(SR,N,at,T,K):                          # doan: [từ, tới, ô b�
         q=[e for e in P.e[n0:] if e[0]<t1-(.12 if ket!='lo' else 0)]
         if ket=='ngat': q=[(a_,c,m,v,min(z_ or 1e9,t1),lv) for a_,c,m,v,z_,lv in q]+[(t1-.10,c,m,.5,t1-.065,0) for c,m in((2,52),(3,57))]
         if ket=='het': q+=[(t1-.02+.014*j,j,m+CAO,.55+.03*j,0,0) for j,m in enumerate(TB['G']) if m]
+        sw=k.get('swing',.5)                                       # .5 = đều; .58 = nhún nhảy kiểu jazz
+        if sw!=.5:
+            def lac(x):
+                u=(x-t0)/bb; i=np.floor(u); f=u-i; return t0+bb*(i+(f*sw/.5 if f<.5 else sw+(f-.5)*(1-sw)/.5))
+            q=[(lac(e[0]) if e[0]<t1-.13 else e[0],)+tuple(e[1:]) for e in q]
         P.e[n0:]=q
     for a,s_,d,g in k.get('le',[]): P.e+=[(at(a)+i*d,4,note(x.strip('^'))+CAO,g,at(a)+i*d+.9,2 if x[0]=='^' else 0) for i,x in enumerate(s_.split()) if x!='-']
     for a,s_,d,g in k.get('vuot',[]): P.e+=[(at(a)+i*d,3+i%3,note(x)+CAO,g*(.7+.3*i/len(s_.split())),0,0) for i,x in enumerate(s_.split())]
