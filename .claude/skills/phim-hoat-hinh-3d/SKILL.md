@@ -269,3 +269,8 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Tâm đầu người lớn ở y≈1,65, Tèo≈1,38, Bi≈1,15: ngắm máy theo số này, ngắm cao hơn là hụt mặt.
 - `cong-cu/tieng-meo.py` tổng hợp tiếng rừ rừ (`RU1`..`RU3`) và tiếng meo nhỏ (`MEO`), thả vào phim bằng `lop` trong `nen.json`.
 - `bam` cùng `net` giữ mặt người rõ khi máy lướt theo ngang; máy dừng ở từng điểm xem (cửa, mặt) rồi mới lướt tiếp thì người xem kịp thấy.
+
+## Giọng kể mới (thử từ sau tập 26)
+- Nhân bản trên MiniMax từ mẫu 90 giây đã tách nhạc, đọc bằng `minimax:speech-2.6-hd` (2.8 và Cartesia kém giống hơn). Lấy mã giọng bằng `voice_clones_list`.
+- Chủ kênh dặn: GIỮ bước nâng cao độ và đổi nhịp cho khớp mẫu: `python3 cong-cu/nang-giong.py vao.wav ra.wav 1.6 1.08 1.10` (PSOLA, đo lại phải ra khoảng 174 Hz, 5,3 tiếng/giây). `cong-cu/khop-tieng.py mau.wav vao.wav ra.wav 5` làm sáng âm sắc theo mẫu.
+- Độ giống tối đa thực tế (nửa mẫu so nửa mẫu) là 0,974, nên đừng đuổi theo con số vượt mức đó.
