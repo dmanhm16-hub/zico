@@ -32,5 +32,13 @@ export function story(A) {
   shot(() => { town('day'); const d = frog(1.3, 0, 4.4, 5.2); d.root.rotation.set(0, -.25, 0); const q = put(T[0], -1.0, 0, 10.2, .25, 'brow', 'hmm'); q.neck.rotation.y = .25; hold(q); focus(0, 2, 8, 18); look(-.9, 1.1, 16.4, -.1, 2.9, 7, 46); });
   // 17: frozen, the cup is not
   shot(() => { town('blizz'); const q = put(T[0], 0, 0, 9, 0, 'cool', 'hmm'); W.iceB.visible = true; W.iceB.position.set(0, 1.38, 9.02); W.iceB.rotation.y = .06; arm(q, [0, 0, -.1], [0, 0, .1]); const c = W.cups[0]; c.visible = true; c.scale.setScalar(.95); c.position.set(.45, 2.88, 9.1); c.rotation.set(0, 0, 0); for (let i = 0; i < 240; i++) W.S.winter.rSnow.put((H(i, 1) - .5) * 14, H(i, 2) * 8, 2 + H(i, 3) * 10.5, 0, 0, 0, .5 + H(i, 4)); focus(0, 2, 9, 16); A.light(0, -2, 3.4, 12.8, 3, 0xffecd0, 12); look(.3, 2.2, 16.4, 0, 2.15, 9, 36); });
+  // ---------- the clean look: white light, sharp blocks, wide lens, one new place a picture ----------
+  const roam = (q, l, r) => arm(q, l, r, 0, 0);
+  // 18: the hook. The moon is right there, he is late for fries
+  shot(() => { town('clear', [W.fountain]); W.moonB.visible = true; W.moonB.position.set(9, 50, -78); W.moonB.scale.setScalar(33); W.moonB.rotation.set(.2, .6, .1); const q = put(T[0], -.55, 0, 11.2, .16, 'side'); q.legL.rotation.x = -.7; q.legR.rotation.x = .6; q.body.rotation.x = .1; q.gaze = 1; hold(q); q.armL.rotation.set(.8, 0, -.2); run(other(W.guy, 1.9, 8.2, .5, 'shock'), 1); run(other(W.gran, -2.4, 7.0, -.3, 'shock'), 2.4); run(other(W.mayor, .7, 5.2, .2, 'shock'), 3.4); focus(0, 2, 9, 26); look(.15, 1.0, 16.2, .1, 3.4, 5, 60, .04); });
+  // 19: close, wide lens, a hand at the camera
+  shot(() => { town('clear', [W.fountain]); const q = put(T[0], .1, 0, 11, -.12, 'brow', 'hmm'); q.neck.rotation.set(0, .16, .06); arm(q, [-1.42, .1, .06], [.1, 0, .1]); hold(q); q.armL.rotation.set(-1.4, 0, -.12); q.armL.low.rotation.x = 0; run(other(W.gran, 2.4, 6.4, -.5, 'shock'), 1.4); focus(0, 2, 9, 20); look(-.35, 1.9, 14.3, .05, 1.75, 11, 58, -.06); });
+  // 20: classroom
+  shot(() => { mood('indoor'); W.town.visible = W.clouds.visible = false; W.classroom.visible = true; const q = put(T[0], 200, .1, 1.75, PI, 'cool'); q.sit(1.4); q.root.position.y = -.12; arm(q, [-1.1, 0, .1], [-1.1, 0, -.1]); const c = W.cups[0]; c.visible = true; c.scale.setScalar(.9); c.position.set(200.55, 1.12, .3); c.position.z = .35; c.rotation.set(0, 0, 0); c.position.x = 200.6; run(other(W.guy, 202.6, 5.6, PI + .3, 'shock'), 1); run(other(W.gran, 197.6, 6.2, PI - .3, 'shock'), 2.6); focus(200, 2, 1, 14); look(199.2, 2.3, -3.0, 200.1, 1.55, 2.2, 58, .04); });
   return L;
 }

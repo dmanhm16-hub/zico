@@ -24,3 +24,11 @@ cool, side, brow, smirk, sip, huh, twitch, shook (để dành)
 
 ## Khung hình đầu
 Knox thấy rõ mặt, thảm họa đang diễn ra ngay sau lưng, chưa giải thích gì.
+
+## Phong cách hình (kiểu "sạch", mood `clear` và `indoor`)
+- Mặt vẽ phẳng: mắt tròn viền mảnh, tròng đen, không má hồng, không tai. Khối tay chân cạnh sắc.
+- Ánh sáng ban ngày trắng, gần như không quầng sáng, không mờ nền.
+- Ống kính rộng 58-62 độ, máy thấp, hơi nghiêng, tay với về phía máy quay.
+- Phụ đề Lexend 800 màu trắng, 2-3 chữ, từ khóa màu đỏ, cao 68% khung hình.
+- Mỗi ý một địa điểm mới, nhân vật phụ mỗi người một bộ đồ.
+- Học ngôn ngữ hình ảnh, không lấy nhân vật, cốt truyện hay hình của kênh khác.

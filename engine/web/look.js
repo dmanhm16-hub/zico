@@ -10,11 +10,11 @@
   // a film that takes colours away sets W.drain = { in: [12 hues], out: [12 hues], p: [x, y, z], r, s }
   const ALL = Array(12).fill(1), drain = () => { const d = f.W.drain; return d ? [...d.in, ...d.out, ...d.p, d.r, d.s, 1] : [...ALL, ...ALL, 0, 0, 0, 1, 1, 0]; };
   window.look = () => {
-    const T = TUNE, warm = (c, k) => [c.r + (fill.color.r - c.r) * T.warm, c.g + (fill.color.g - c.g) * T.warm, c.b + (fill.color.b - c.b) * T.warm].map(x => x * k), u = f.W.sky.material.uniforms, hi = hemi.intensity / .56, fog = S.fog;
+    const T = f.W.clean ? { ...TUNE, warm: .1, gnd: .8 } : TUNE, warm = (c, k) => [c.r + (fill.color.r - c.r) * T.warm, c.g + (fill.color.g - c.g) * T.warm, c.b + (fill.color.b - c.b) * T.warm].map(x => x * k), u = f.W.sky.material.uniforms, hi = hemi.intensity / .56, fog = S.fog;
     const env = [...v(u.a.value), ...v(u.b.value), ...warm(hemi.color, 1), ...v(hemi.groundColor, T.gnd), T.sky * hi, ...dir(sun), ...v(sun.color, sun.intensity * T.sun), T.sunR, ...v(fog.color), fog.near, fog.far,
       ...[0, 1].flatMap(i => pts[i].position.toArray()), ...[0, 1].flatMap(i => v(pts[i].color, pts[i].intensity * T.pts)), ...[0, 1].map(i => pts[i].intensity > 0 ? pts[i].distance || 60 : 0), 0, 8,
       ...dir(fill), ...v(fill.color, fill.intensity * T.fill), .35, ...warm(hemi.color, T.flat * hi), LM.cut.value, f.W.town.visible ? WET.kR.value : 0, ...drain()];
-    return { env, look: [R.toneMappingExposure, .34, .26, 1.1, focus, soft, .3, 0] };
+    return { env, look: f.W.clean ? [R.toneMappingExposure, .08, .05, 1.12, focus, 0, .06, 0] : [R.toneMappingExposure, .34, .26, 1.1, focus, soft, .3, 0] };
   };
   window.rtReady = true;
 })();
