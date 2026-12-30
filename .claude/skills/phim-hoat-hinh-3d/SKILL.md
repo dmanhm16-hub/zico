@@ -246,3 +246,10 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Nhân vật: `hair:'dao'` (tóc trái đào), `tai:1` (có tai), `userData.rau.scale` (râu mọc), tuỳ chọn tư thế `vua:1` (tay tự dài vừa tới đích, khuỷu ôm sát; dùng thay `dai` khi ôm, xoa đầu), `quy:1` cùng `userData.ngoi` (quỳ gối thay vì ngồi lơ lửng).
 - Ôm nhau: tay đặt lên hông người kia (cách tâm khoảng 0,2), mặt quay về phía máy; người nhỏ thấp hơn để đầu nằm ngang ngực.
 - `C.bui` tạo rồi mà có đoạn không gọi thì hiện nguyên cục hồng: gọi `bu(-1,…)` trong đoạn đó.
+
+## Đàn kiến, đồi cây đa, nước lụt (tập 24)
+- `src/dan-kien.js`: `bay(sc,n)` (hàng ngàn con kiến thật, mỗi khung đặt `p,d,n,s,di`), `me()` (kiến Mè diễn được), `dayKien` (sợi dây sống toàn kiến, không có lõi), `heoDat`, `manhHeo`, `rangGia`, `giuongMung`, `doi`, `daTo`, `chuKinh` (chữ dán trên kính, kiến khiêng đi được). Soi bằng `scenes/soi-kien.js`.
+- Trong `scenes/nuoi-kien.js`: `khieng` (đàn kiến khiêng một vật), `dongK` (dòng kiến theo đường cong), `DOIK` (đồi có đủ đồ của cả xóm), `LUTXOM` (xóm ngập, chỉ còn nóc nhà), `TRONGTHUNG`, `TIEC` (cả xóm quanh nồi cơm), `RANGDI` (hàm răng đi bộ), `GAO`, `DONCO` (nhổ cỏ che ống kính), `NUOCKINH` (nước tạt lên kính).
+- `bay`: con đặt `s=0` vẫn có thể hiện ra; muốn giấu thì đẩy xuống `p.y=-9`.
+- Khung dọc rất hẹp: vật nằm ngang dài (cây tăm, sợi dây) phải nhìn chéo theo chiều dài, hoặc cho máy bay dọc theo nó.
+- Người cầm vật dài: lấy hai điểm bằng `vat.localToWorld(...)` trên cán làm `hands`, tay sẽ luôn dính vào cán.
