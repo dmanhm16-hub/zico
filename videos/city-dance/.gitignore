@@ -1,0 +1,7 @@
+assets/audio/mix.wav
+assets/audio/sfx.wav
+assets/audio/vo.wav
+assets/audio/words.json
+assets/audio/cues.json
+assets/audio/*.mp3
+assets/audio/words_fast.json
