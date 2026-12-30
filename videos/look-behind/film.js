@@ -49,7 +49,7 @@ const MOODS = {
   paper:  { a: 0xf4f4ee, b: 0xfdfcf6, fog: 0xfbfaf4, n: 24, f: 90, hs: 0xffffff, hg: 0xe8e4dc, hi: 1.7, kc: 0xfff4e4, ki: 1.5, d: [.45, .8, .5], stars: 0, lamp: .4, exp: .96, fl: .5, fc: 0xfff0e0 },
   dusk:   { a: 0x2c2f86, b: 0xff9a78, fog: 0xc87a90, n: 26, f: 150, hs: 0xf0c4dc, hg: 0x8a6a90, hi: 1.15, kc: 0xffa868, ki: 2.8, d: [-.62, .4, .5], stars: .35, lamp: .8, exp: 1.1, fl: .8, fc: 0xffd8b8 },
   chase:  { a: 0x5fb0e8, b: 0xfff4d8, fog: 0xffecc4, n: 14, f: 96, hs: 0xfff0d8, hg: 0xd8a068, hi: 1.75, kc: 0xffd48c, ki: 4.3, d: [-.72, .62, .12], stars: 0, lamp: 0, exp: 1.14, fl: 1.35, fc: 0xffe6cc },
-  alpday: { a: 0x2f7fe0, b: 0xffe6c4, fog: 0xffe0c0, n: 46, f: 270, hs: 0xffeedc, hg: 0xd0a070, hi: 1.3, kc: 0xffdca0, ki: 3.6, d: [-.5, .62, .5], stars: 0, lamp: 0, exp: .95, fl: .8, fc: 0xfff0dc },
+  alpday: { a: 0x2f7fe0, b: 0xffe6c4, fog: 0xffe0c0, n: 46, f: 270, hs: 0xffeedc, hg: 0xd0a070, hi: 1.5, kc: 0xffdca0, ki: 3.6, d: [-.5, .62, .5], stars: 0, lamp: 0, exp: 1.02, fl: .8, fc: 0xfff0dc },
   gorge:  { a: 0x3f8fe0, b: 0xffd8b8, fog: 0xf6d4c0, n: 32, f: 190, hs: 0xe8ecff, hg: 0xb08a78, hi: 1.35, kc: 0xffd8a0, ki: 3.4, d: [-.35, .8, .42], stars: 0, lamp: 0, exp: 1.0, fl: .85, fc: 0xfff0e0 },
   glowset:{ a: 0x6a5ad0, b: 0xffb478, fog: 0xffbe90, n: 34, f: 200, hs: 0xffe0d0, hg: 0xc08070, hi: 1.4, kc: 0xffc070, ki: 3.7, d: [-.45, .6, .55], stars: 0, lamp: 0, exp: 1.02, fl: .95, fc: 0xffe8d0 },
   gold2:  { a: 0x5a9ae0, b: 0xffe6b0, fog: 0xffdf9e, n: 18, f: 120, hs: 0xfff0d4, hg: 0xd0a060, hi: 1.35, kc: 0xffcf80, ki: 3.6, d: [-.5, .7, .45], stars: 0, lamp: 0, exp: .98, fl: .9, fc: 0xffeed8 },

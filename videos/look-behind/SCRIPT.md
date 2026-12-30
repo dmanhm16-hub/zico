@@ -15,7 +15,7 @@ Sau lưng mỗi người ở thị trấn đều có một con gì đó, và lu�
 
 ## Manh mối để xem lại
 - Từ giây đầu, vai Nico không có Waffles.
-- Bụng chim cánh cụt và bàn chân cam sau lưng thợ bánh; bụng khủng long sau lưng giáo viên.
+- Bàn chân cam sau lưng thợ bánh (chim cánh cụt); đuôi xanh sau lưng giáo viên (khủng long).
 - Thị trưởng quay lại thì chẳng thấy gì, vì con vịt quá nhỏ.
 
 ## Bối cảnh và chuyển động mới
