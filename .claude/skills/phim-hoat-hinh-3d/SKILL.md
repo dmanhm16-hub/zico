@@ -237,3 +237,12 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Mảng sương quay về máy mà cắt mặt đất thì hiện vệt ngang thẳng băng: cảnh cận trong sương phải ẩn mặt phẳng đất.
 - Máy quất nhanh ngang qua nhân vật: `nhoe` cần khoảng 26–30 lát, 7 lát sẽ thấy nhiều bóng người chồng lên nhau.
 - Ghế `T5.ghe(.76)` thì ngồi `ngoiGhe(h,x,z,ry,.285)`; cao hơn là chân lơ lửng.
+
+## Cánh cửa về ngày xưa, gian bếp (tập 23)
+- `src/cua-xua.js`: `cong(sc,B,{geo})` là cửa sổ nhìn sang một `THREE.Scene` khác bằng cùng máy quay. Trong B chỉ trồng cỏ, lúa phía sau mặt cửa (z<-0,1), nếu không lúa của B hiện ra trước cửa.
+- Người bước qua cửa: đặt hai bản nhân vật cùng tư thế, một ở `sc`, một ở B, để cả hai hiện suốt; máy tự che đúng phần. Cửa nhìn ngang (già hoá trẻ): dùng `geo` là một tấm đứng cộng một tấm nằm sát đất, xem cảnh 28 trong `scenes/trung-khon-hon-vit.js`.
+- `cua(sc,B).mo(k)`, `canh`, `khung`, `matGo` (mắt sau lỗ gỗ), `bep(sc)` (gian bếp lá, `st(t,{nang,khoi,vat})`), `noiDat`, `caKho`, `hoi`. Vạt nắng `vat` đi ngang mặt người sẽ làm mặt đục: cận mặt trong bếp đặt `vat:0`.
+- `src/do-xua.js`: bưởi, mo cau, đèn pin, lu bể, heo cưỡi, ông địa vẽ râu, chó già, cơm cháy bẻ bốn, hai ngón út, phim cũ 2D. Soi bằng `scenes/soi-cua.js`, `scenes/soi-do23.js`.
+- Nhân vật: `hair:'dao'` (tóc trái đào), `tai:1` (có tai), `userData.rau.scale` (râu mọc), tuỳ chọn tư thế `vua:1` (tay tự dài vừa tới đích, khuỷu ôm sát; dùng thay `dai` khi ôm, xoa đầu), `quy:1` cùng `userData.ngoi` (quỳ gối thay vì ngồi lơ lửng).
+- Ôm nhau: tay đặt lên hông người kia (cách tâm khoảng 0,2), mặt quay về phía máy; người nhỏ thấp hơn để đầu nằm ngang ngực.
+- `C.bui` tạo rồi mà có đoạn không gọi thì hiện nguyên cục hồng: gọi `bu(-1,…)` trong đoạn đó.
