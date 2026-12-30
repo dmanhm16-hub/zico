@@ -7,7 +7,8 @@ P=sys.argv[1]; SR=44100; J=json.load(open(f'scenes/{P}.giong.json')); K=json.loa
 F=lambda x,k,f,o=2:sosfilt(butter(o,f,k,fs=SR,output='sos'),x)
 hz=lambda m:440*2**((m-69)/12)
 def note(s): return {'C':0,'D':2,'E':4,'F':5,'G':7,'A':9,'B':11}[s[0]]+(s[1]=='b')*-1+(s[1]=='#')+12*(int(s[-1])+1)
-at=lambda c:T[int(c)-1]+(c%1)*10                      # 12.05 = cảnh 12, giây thứ 0.5
+TD=float(__import__('os').environ.get('TD','1'))   # TD=1.4: phim tăng tốc 1,4 lần, mốc trong cảnh co lại theo
+at=lambda c:T[int(c)-1]+(c%1)*10/TD                      # 12.05 = cảnh 12, giây thứ 0.5
 def env(v,x=.3):                                       # mức theo cảnh, chuyển mượt quanh chỗ cắt
     y=np.zeros(N); 
     for i,g in enumerate(v): y[int(T[i]*SR):int(T[i+1]*SR)]=g
