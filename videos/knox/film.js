@@ -15,8 +15,8 @@ import DATA from './words.js';
 import { studio } from './solid.js';
 import { drawSpeedLines } from './world-3d.js';
 import { lips } from './rig.js';
-import { story } from './theo-shots.js';
-import { addTheo } from './theo.js';
+import { story } from './knox-shots.js';
+import { addKnox } from './knox.js';
 const { segs, words, duration, punch } = DATA, S = Object.fromEntries(segs.map(s => [s.id, s]));
 const SPOKEN = t => segs.some(s => t > s.s && t < s.e) && words.some(q => t >= q[0] && t < q[0] + .26);
 export const DUR = duration;
@@ -24,7 +24,7 @@ const w = (id, word, k = 0) => { const q = S[id], h = words.filter(x => x[0] >= 
 const at = id => S[id].s - .06, $ = id => document.getElementById(id), sin = Math.sin, cos = Math.cos, PI = Math.PI;
 // a, b sky; hs, hg, hi light from all around; kc, ki, d sun; fc, fl soft light from the camera's side
 const MOODS = {
-  studio: { a: 0x1597b8, b: 0x54d0e0, fog: 0x4cc8da, n: 40, f: 160, hs: 0xf0fbff, hg: 0x8fc4cc, hi: 1.5, kc: 0xfff2dc, ki: 3.2, d: [-.5, .75, .6], stars: 0, lamp: 0, exp: 1.0, fl: .9, fc: 0xfff4e8 },
+  studio: { a: 0x4a1fd0, b: 0x9b6bff, fog: 0x8f60f4, n: 40, f: 160, hs: 0xf4f0ff, hg: 0xa890e0, hi: 1.7, kc: 0xfff2dc, ki: 3.2, d: [-.5, .75, .6], stars: 0, lamp: 0, exp: 1.0, fl: .9, fc: 0xfff4e8 },
   day:    { a: 0x1c6be0, b: 0xc4e6ff, fog: 0xcbe6fa, n: 60, f: 280, hs: 0xdcebff, hg: 0xc4ab8c, hi: 1.4, kc: 0xffefd0, ki: 3.3, d: [-.42, .84, .42], stars: 0, lamp: 0, exp: .95, fl: .75, fc: 0xfff4e4 },
   gold:   { a: 0xf4bc6c, b: 0xfff0c4, fog: 0xffe9b8, n: 34, f: 170, hs: 0xffeccc, hg: 0xd8b070, hi: 1.35, kc: 0xffcf78, ki: 3.5, d: [-.5, .55, .45], stars: 0, lamp: 0, exp: 1.0, fl: .95, fc: 0xffe2b4 },
   storm:  { a: 0x1c2f66, b: 0x7f9ccc, fog: 0x7f98c4, n: 34, f: 170, hs: 0xd4e2fa, hg: 0x8fa4cc, hi: 1.35, kc: 0xe4eeff, ki: 1.3, d: [-.4, .7, .5], stars: 0, lamp: .6, exp: 1.0, fl: .9, fc: 0xfff0dc },
@@ -70,7 +70,7 @@ export async function initFilm() {
   const cam = new THREE.PerspectiveCamera(45, 1080 / 1920, .1, 6000);
   const hemi = new THREE.HemisphereLight(), key = new THREE.DirectionalLight(), rim = new THREE.DirectionalLight(0x9cc4ff, 1.1), pts = [0, 1].map(() => new THREE.PointLight(0xffbe4d, 0, 60, 1.4)); scene.add(hemi, key, key.target, rim, rim.target, ...pts);
   key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -.0006; key.shadow.normalBias = .05; key.shadow.radius = 2.4;
-  const W = buildWorld(scene, (a, s) => { addProps(a, s); addRooms(a, s); addDoors(a, s), addCity(a, s); addFactory(a, s); addAll(a, s); addNum(a); addWord(a); addWoods(a, s); addTheo(a, s); }), { duck } = W;
+  const W = buildWorld(scene, (a, s) => { addProps(a, s); addRooms(a, s); addDoors(a, s), addCity(a, s); addFactory(a, s); addAll(a, s); addNum(a); addWord(a); addWoods(a, s); addKnox(a, s); }), { duck } = W;
   // what can leave the ground, with the place it belongs to
   W.movers = [...W.houses, ...W.trees, ...W.tables, ...W.benches, W.school, W.bakery, W.bank, W.fountain, W.kiosk, W.cart, W.stop, W.tower, W.bell, ...W.hands.map(h => h.root)].map(o => ({ o, p: o.position.clone(), r: o.rotation.clone(), s: o.scale.clone() }));
   const c1 = new THREE.Color(), c2 = new THREE.Color(), dir = new THREE.Vector3(), aimAt = new THREE.Vector3(); let aim = 10, fillK = 1, T0 = 0, speed = 0, flash = 0, dark = 0, soft = 1, near = 1, iris = 0, irisB = 0, lid = 0;
@@ -120,7 +120,7 @@ export async function initFilm() {
     t = Math.max(0, Math.min(DUR - 1e-4, t)); let i = 0; while (i + 1 < shots.length && shots[i + 1][0] <= t) i++; const s0 = shots[i][0], s1 = shots[i + 1]?.[0] ?? DUR; T0 = t; speed = flash = 0; hideAll(); shots[i][1](t, (t - s0) / (s1 - s0), s1 - s0);
     const H = hit(t);
     if (H.k > 0) { cam.fov *= 1 - .16 * H.k; const q = t - H.t0; cam.rotateZ((H.big ? .06 : .035) * H.k * cos(q * 34)); cam.updateProjectionMatrix(); speed = Math.max(speed, (H.big ? .9 : .45) * H.k); if (H.big) flash = Math.max(flash, .7 * (1 - clamp01((q + .03) / .13))); }
-    W.leafTrim(cam.position, aim + .6); W.S.toys.marchGo(cam); W.numGo(cam); W.theoGo(cam); draw(t); lens.finish(cam, aim, near && aim > 26 ? 0 : soft); $('white-flash').style.opacity = flash; $('shade').style.opacity = dark; $('iris').style.opacity = iris > 0 ? 1 : 0; if (iris > 0) $('iris').style.background = `radial-gradient(ellipse ${lerp(1500, 330, iris).toFixed(0)}px ${lerp(2100, 420, iris).toFixed(0)}px at 50% 42%, rgba(12,10,22,0) ${(30 - 12 * iris).toFixed(1)}%, rgba(12,10,22,${(.97 * Math.min(1, iris * 1.6)).toFixed(3)}) 100%)`; drawSpeedLines(fx, Math.min(1, speed), t); lids(lid); caption(t);
+    W.leafTrim(cam.position, aim + .6); W.S.toys.marchGo(cam); W.numGo(cam);  draw(t); lens.finish(cam, aim, near && aim > 26 ? 0 : soft); $('white-flash').style.opacity = flash; $('shade').style.opacity = dark; $('iris').style.opacity = iris > 0 ? 1 : 0; if (iris > 0) $('iris').style.background = `radial-gradient(ellipse ${lerp(1500, 330, iris).toFixed(0)}px ${lerp(2100, 420, iris).toFixed(0)}px at 50% 42%, rgba(12,10,22,0) ${(30 - 12 * iris).toFixed(1)}%, rgba(12,10,22,${(.97 * Math.min(1, iris * 1.6)).toFixed(3)}) 100%)`; drawSpeedLines(fx, Math.min(1, speed), t); lids(lid); caption(t);
   }
   return { lens, scene, cam, renderAt, dur: DUR, starts, renderer, W };
 }

@@ -77,7 +77,7 @@ export function person({ skin = 0xffe9d6, shirt = 0x4dabf7, sleeve, top, front =
 
 // sculpted hair: one mesh of tapered locks over a tilted cap, so the brows stay free
 function hairdo(H, hm, hair, hat, glasses, beard, seed) {
-  if (hair !== 'bald') { const c = mesh(new THREE.SphereGeometry(.735, 30, 14, 0, 6.3, 0, PI * .5), hm, 0, .17, -.05); c.rotation.x = hair === 'swoop' ? -.3 : -.42; c.scale.set(1, .92, 1); if (hair === 'up') { c.scale.set(.9, .84, .9); c.rotation.x = -.55; } H.add(c); }
+  if (hair !== 'bald') { const c = mesh(new THREE.SphereGeometry(.735, 30, 14, 0, 6.3, 0, PI * .5), hm, 0, .17, -.05); c.rotation.x = hair === 'swoop' ? -.3 : -.42; c.scale.set(1, .92, 1); if (hair === 'fluff') { c.scale.set(.96, .92, .98); c.rotation.x = -.5; } H.add(c); }
   if (hair) H.add(mesh(locks(hairLocks(hair, seed)), hm));
   if (hair === 'bun') H.add(mesh(sph(.37, 22, 16), hm, 0, 1.0, -.12));
   if (hair === 'pigtails') for (const s of [-1, 1]) H.add(mesh(new THREE.TorusGeometry(.13, .06, 8, 18), mat(0xff5fa2), s * .78, .42, 0).rotateY(PI / 2));
