@@ -1,6 +1,7 @@
 // The cast. Same skeleton and proportions as before (head 0.58, limbs 0.50 of the torso width, solid limbs);
 // the drawing lives in toon.js: round white eyes with ink rims, brush strokes on cloth, sculpted streaky hair, matt skin.
 import * as THREE from './assets/vendor/three.module.js';
+import { flexible } from './flex.js';
 import { mat, mesh, rb, cyl, sph, box, grp, canvasTex, rng } from './world.js';
 import { toonFace, air, folds, belt as beltP, buckle, inkHem, sleeveInk, legInk, kicks, hairMat, hairLocks, locks, moustache, brush } from './toon.js';
 import { FACE_H, normalOf, dressSolid, wrap } from './solid.js';
@@ -59,8 +60,8 @@ export function person({ skin = 0xffe9d6, shirt = 0x4dabf7, sleeve, top, front =
   const aT = T(128, 256, st, air, cuffs, hand, sleeveInk(cuff)), sc = sleeve && typeof sleeve !== 'function' ? sleeve : pj || shirt, aM = six(aT, sc, skin);
   const shoes = side => (g, W, h) => { if (legSkin) { g.fillStyle = HX; g.fillRect(0, h * legSkin, W, h); brush(g, [-4, h * legSkin, W * .5, h * legSkin + 3, W + 4, h * legSkin - 1], 7); } kicks(shoe, side)(g, W, h); };
   const lM = six(T(128, 256, lg, air, legInk, shoes('s')), pj || pants, 0xf4f4f4, T(128, 256, lg, air, legInk, shoes('f')));
-  const arm = s => { const p = limb(softBox(.735, 1.22, .735, .02, 14, -.47, .14, 1.5), aM, -.5, .24); p.position.set(s * 1.13, 2.86, 0); body.add(p); return p; };
-  const legs = s => { const p = limb(softBox(.735, 1.5, .735, .02, 14, -.75, 0, 1.5), lM, -.7, .22); p.position.set(s * .375, 1.5, 0); body.add(p); return p; };
+  const arm = s => { const p = limb(softBox(.735, 1.22, .735, .02, 14, -.47, .14, 1.5), aM, -.5, .32); p.position.set(s * 1.13, 2.86, 0); body.add(p); return p; };
+  const legs = s => { const p = limb(softBox(.735, 1.5, .735, .02, 14, -.75, 0, 1.5), lM, -.7, .32, -1.15); p.position.set(s * .375, 1.5, 0); body.add(p); return p; };
   const P = { root, body, neck, H, shades, ncap, armL: arm(-1), armR: arm(1), legL: legs(-1), legR: legs(1), set: SET, cur: 'smile', lids: {}, tint() {}, face(n) { P.cur = n; put(pf(n)); },
     // small signs of life: a blink of 0.1 s every 2.6 to 3.6 s, and a mouth that moves while talking
     live(t, seed, speaking, lip = -1) { if (P.set !== SET) return; let n = P.cur; if (P.says && speaking) { if (n === 'talk' || n === 'talk2') n = 'smile'; put(pf(n, false, 0, lip < 0 ? 0 : lip)); return; } if (n === 'talk') n = speaking ? ['talk', 'talk2', 'talk', 'smile', 'talk2'][Math.floor(t * 8.5) % 5] : 'smile'; const c = 2.6 + (seed * .37) % 1; const q = Math.floor(t * .9 + seed * 1.7), look = ['smile', 'talk', 'talk2', 'worried', 'wonder', 'gasp'].includes(n) && P.gaze === undefined ? [0, 0, 1, 0, -1, 0, 0][q % 7] : P.gaze || 0; put(!['blink', 'frozen', 'wink'].includes(n) && (t + seed * 1.31) % c < .1 ? pf(n, true) : pf(n, false, look)); } };
@@ -68,6 +69,7 @@ export function person({ skin = 0xffe9d6, shirt = 0x4dabf7, sleeve, top, front =
   P.bend = (l = -.12, r = l, a = 0, b = a) => { P.armL.low.rotation.x = l; P.armR.low.rotation.x = r; P.legL.low.rotation.x = a; P.legR.low.rotation.x = b; };
   P.grip = P.point = () => {};   // hands are plain blocks
   P.reset = () => { P.gaze = undefined; P.says = false; for (const k of ['armL', 'armR', 'legL', 'legR']) P[k].low.rotation.set(0, 0, 0); P.bend(); P.grip(.28); root.visible = true; shades.visible = ncap.visible = false; body.position.set(0, 0, 0); body.rotation.set(0, 0, 0); body.scale.set(1, 1, 1); neck.rotation.set(0, 0, 0); neck.position.set(0, 3, 0); for (const k of ['armL', 'armR', 'legL', 'legR']) P[k].rotation.set(0, 0, 0); P.armL.rotation.z = -.05; P.armR.rotation.z = .05; root.rotation.set(0, 0, 0); };
+  flexible(P);
   P.at = (x, y, z, ry = 0) => { root.position.set(x, y, z); root.rotation.set(0, ry, 0); return P; };
   P.run = (ph, k = 1) => { const s = Math.sin(ph), c = Math.cos(ph); P.legL.rotation.x = -s * .85 * k - .12 * k; P.legR.rotation.x = s * .85 * k - .12 * k; P.armL.rotation.x = s * .85 * k; P.armR.rotation.x = -s * .85 * k; P.bend(-1.35 * k - .1, -1.35 * k - .1, (.25 + .95 * Math.max(0, c)) * k, (.25 + .95 * Math.max(0, -c)) * k); P.grip(1.4 * k); body.position.y = Math.abs(Math.cos(ph)) * .22 * k; body.rotation.x = .12 * k; body.rotation.z = Math.cos(ph) * .035 * k; };
   P.walk = (ph, k = 1) => { const s = Math.sin(ph), c = Math.cos(ph); P.legL.rotation.x = -s * .5 * k; P.legR.rotation.x = s * .5 * k; P.armL.rotation.x = s * .42 * k; P.armR.rotation.x = -s * .42 * k; P.bend(-.3, -.3, (.1 + .6 * Math.max(0, c)) * k, (.1 + .6 * Math.max(0, -c)) * k); body.position.y = Math.abs(c) * .07 * k; body.rotation.z = c * .025 * k; };

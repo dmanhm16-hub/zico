@@ -1,28 +1,25 @@
 // "What If a Whole City Had to Dance?" One tune and one dance for everybody, and the things they dance on.
 import * as THREE from './assets/vendor/three.module.js';
 import { mat, mesh, rb, sph, cyl, grp, canvasTex, rng, sign, lerp, clamp01 } from './world.js';
+import { perform, sway, tempo } from './flex.js';
+export { perform, sway, tempo };
 const { sin, cos, PI, abs, floor, max, min } = Math, V = (x, y, z) => new THREE.Vector3(x, y, z), H = (i, k) => { const v = sin(i * 127.1 + k * 311.7 + 3.3) * 43758.5453; return v - floor(v); };
 // the same numbers as in tools/songs.py
 export const BPM = { party: 136, cucaracha: 150, disco: 122, turca: 138, cancan: 160, circus: 150, phonk: 132, opera: 92, tell: 168, king: 140, fairy: 126, band: 132, swan: 84 };
 export const hitOf = b => (1 - (((b % 1) + 1) % 1)) ** 2.5;
 const arms = (q, l, r, ll = 0, rl = ll) => { q.armL.rotation.set(...l); q.armR.rotation.set(...r); q.armL.low.rotation.x = ll; q.armR.low.rotation.x = rl; }, up = (q, b, k = .22) => { q.body.position.y = k * abs(sin(PI * b)); };
 // b: the beat, counted from the start of the song
+const say = (name, o = {}) => (q, b, i = 0) => perform(q, name, b, { ...o, off: (o.off || 0) + i * 1.3 });
 export const MOVE = {
-  cancan(q, b) { const k = floor(b) % 2, u = b % 1, e = sin(PI * u) ** .8, [a, o] = k ? [q.legL, q.legR] : [q.legR, q.legL]; a.rotation.x = -2.1 * e; a.rotation.z = (k ? -1 : 1) * .1 * e; o.rotation.x = .1 * e; q.body.rotation.x = -.16 * e; up(q, b, .3); arms(q, [0, 0, -1.25 - .25 * sin(PI * b)], [0, 0, 1.25 - .25 * sin(PI * b)]); q.neck.rotation.z = .16 * (k ? 1 : -1) * e; },
-  juggle(q, b) { const s = sin(PI * b * 2); arms(q, [-1.25 - .55 * s, 0, .12], [-1.25 + .55 * s, 0, -.12], -.5, -.5); const k = floor(b / 2) % 2; (k ? q.legL : q.legR).rotation.x = -1.0; (k ? q.legL : q.legR).low.rotation.x = 1.5; q.body.rotation.z = (k ? -1 : 1) * .12; up(q, b, .24); q.neck.rotation.x = -.18; q.neck.rotation.z = .14 * s; },
-  phonk(q, b) { const h = hitOf(b), s = floor(b) % 2 ? 1 : -1, e = 1 - (1 - (b % 1)) ** 4; q.body.rotation.z = .17 * s * e; q.body.rotation.y = .32 * s * e; q.body.position.y = -.14 * h; q.neck.rotation.x = .42 * h; q.neck.rotation.z = -.12 * s; arms(q, [-.75 - .75 * (s > 0 ? e : 1 - e), 0, .28], [-.75 - .75 * (s < 0 ? e : 1 - e), 0, -.28], -1.1); q.legL.rotation.set(-.28 * (s > 0 ? e : 0), 0, -.24); q.legR.rotation.set(-.28 * (s < 0 ? e : 0), 0, .24); },
-  disco(q, b) { const s = floor(b) % 2 ? 1 : 0, e = 1 - (1 - (b % 1)) ** 3, k = s ? e : 1 - e; arms(q, [0, 0, -.6], [lerp(-.5, -.2, k), 0, lerp(-.55, 2.55, k)]); q.body.rotation.z = lerp(.16, -.16, k); q.body.rotation.y = lerp(-.3, .2, k); q.legL.rotation.z = -.2; q.legR.rotation.z = .22; up(q, b, .1); q.neck.rotation.y = lerp(-.3, .4, k); },
-  maracas(q, b) { const s = sin(PI * b); arms(q, [-2.3 + .35 * sin(PI * 4 * b), 0, -.5], [-2.3 - .35 * sin(PI * 4 * b), 0, .5], -.5); q.body.rotation.z = .2 * s; q.body.rotation.y = .3 * s; q.legL.rotation.x = -.7 * max(0, s); q.legR.rotation.x = -.7 * max(0, -s); q.legL.low.rotation.x = 1.0 * max(0, s); q.legR.low.rotation.x = 1.0 * max(0, -s); up(q, b, .16); },
-  hop(q, b, i = 0) { up(q, b, .55); const s = sin(PI * b); arms(q, [-2.8, 0, -.35 - .2 * s], [-2.8, 0, .35 - .2 * s]); q.legL.rotation.z = -.35 * abs(s); q.legR.rotation.z = .35 * abs(s); q.body.rotation.y = i * 6.283 + b * PI / 2; },
-  robot(q, b) { const k = floor(b * 2) % 4, e = 1 - (1 - (b * 2 % 1)) ** 6, P = [[-1.5, 0, 0, -1.5], [0, 0, -1.5, 0], [-1.5, 0, 0, 0], [0, 0, -1.5, -1.5]], a = P[(k + 3) % 4], c = P[k], m = a.map((v, i) => lerp(v, c[i], e)); arms(q, [m[0], 0, m[2]], [P[(k + 2) % 4][0], 0, -m[2]], m[3], -m[3] - 1.5); q.body.rotation.y = .35 * [1, 0, -1, 0][k]; q.neck.rotation.y = -.5 * [1, 0, -1, 0][k]; },
-  twist(q, b) { const s = sin(PI * b); q.body.rotation.y = .75 * s; q.neck.rotation.y = -.6 * s; arms(q, [-1.0 - .4 * s, 0, -.3], [-1.0 + .4 * s, 0, .3], -.9); q.body.position.y = -.1 + .1 * abs(s); q.legL.rotation.set(-.3, 0, -.18); q.legR.rotation.set(-.3, 0, .18); q.legL.low.rotation.x = q.legR.low.rotation.x = .5; },
-  wave(q, b) { const s = sin(PI * b / 1); arms(q, [-2.7, 0, -.4 - .5 * s], [-2.7, 0, .4 - .5 * s], -.2); q.body.rotation.z = -.18 * s; up(q, b, .3); q.legL.rotation.x = -.5 * max(0, s); q.legR.rotation.x = -.5 * max(0, -s); },
-  jig(q, b) { const k = floor(b) % 2, u = sin(PI * (b % 1)); (k ? q.legL : q.legR).rotation.x = -1.2 * u; (k ? q.legL : q.legR).low.rotation.x = 1.3 * u; up(q, b, .36); arms(q, [-2.5, 0, k ? -.7 : -.1], [-2.5, 0, k ? .1 : .7], -.3); q.body.rotation.z = (k ? 1 : -1) * .1; },
-  // on his toes; the right arm keeps the cup up
-  ballet(q, b) { q.body.position.y = .2; arms(q, [-2.85, 0, .42], [-2.85, 0, -.3], -.35); q.legR.rotation.set(-.75, 0, .75); q.legR.low.rotation.x = 1.75; },
-  arabesque(q, k = 1) { q.body.position.y = .12; q.body.rotation.x = .62 * k; q.legL.rotation.x = 1.55 * k; q.legR.rotation.x = -.62 * k; arms(q, [-1.5 * k, 0, -1.2 * k], [-2.5 * k, 0, .2]); q.neck.rotation.x = -.6 * k; },
+  kazak: say('kazak', { off: .55 }), cancan: say('kick', { off: .35 }), splits: say('split', { off: .1 }), crew: say('india', { off: 3 }), disco: say('salsa', { off: 2.2 }), maracas: say('salsa', { off: .5 }), chicken: say('chicken2', { off: .5 }), twist: say('groove'), hips: say('lamba'), jig: say('india2'), whirl: say('whirl'),
+  // the feet dance the Charleston, the hands are busy with three books
+  juggle(q, b) { perform(q, 'charles', b, {}); const s = sin(PI * b), c = q.chest(2.86).q; [[q.armL, -1, s], [q.armR, 1, -s]].forEach(([A, k, v]) => { A.rotation.set(-.55 - .35 * v, 0, k * .22); A.quaternion.premultiply(c); A.low.rotation.x = -1.15 - .35 * v; }); q.neck.rotation.set(-.25, .16 * s, .08 * s); },
+  // u seconds into the pirouette; the right arm ends high, with the cup
+  pirouette(q, u) { const v = tempo.v; tempo.v = 60; perform(q, 'pirou', u, { rate: 1, mir: true }); tempo.v = v; },
+  arabesque(q, u) { const v = tempo.v; tempo.v = 60; perform(q, 'ballet', u, { rate: 1, mir: true }); tempo.v = v; },
 };
-MOVE.any = (q, b, i) => [MOVE.wave, MOVE.disco, MOVE.jig, MOVE.robot, MOVE.maracas, MOVE.twist, MOVE.hop, MOVE.cancan, MOVE.phonk][i % 9](q, b + (i % 3) * .5, 0);
+const ANY = [['salsa2', 1], ['charles', 0], ['india', 1.5], ['groove', 0], ['chicken', 1.5], ['kick', 1], ['india2', 0], ['whirl', 1], ['mickey', 1], ['lamba', 0], ['cross', 1], ['kazak', .5]];
+MOVE.any = (q, b, i) => { const [n, o] = ANY[i % ANY.length]; perform(q, n, b, { off: o + floor(i / ANY.length) * 2 }); };
 const glow = (c, k = .5) => new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: k, roughness: .45 });
 export function addDance(W, scene) {
   const own = o => { o.visible = false; scene.add(o); W.extra.push(o); return o; }, wh = mat(0xffffff, { roughness: .6 }), dk = mat(0x1a1c24, { roughness: .5 }), gold = mat(0xffc53a, { metalness: .5, roughness: .3 }), wood = mat(0xb87a45, { roughness: .8 }), red = mat(0xc4162a, { roughness: .85 });

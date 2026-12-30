@@ -10,11 +10,11 @@ export function softBox(w, h, d, r, rows, cy, uvTop, uvLen) {
   for (let i = 0; i < p.count; i++) { q.set(pick(X, p.getX(i)), pick(Y, p.getY(i)), pick(Z, p.getZ(i))); c.set(cl(q.x, w / 2 - r), cl(q.y, h / 2 - r), cl(q.z, d / 2 - r)); const N = q.clone().sub(c); if (N.lengthSq() < 1e-9) N.set(n.getX(i), n.getY(i), n.getZ(i)); N.normalize(); const side = Math.abs(n.getY(i)) < .5, u = Math.abs(n.getX(i)) > .5 ? -Math.sign(n.getX(i)) * q.z / d + .5 : (n.getZ(i) < 0 ? -1 : 1) * q.x / w + .5; q.copy(c).addScaledVector(N, r); p.setXYZ(i, q.x, q.y + cy, q.z); n.setXYZ(i, N.x, N.y, N.z); if (side) uv.setXY(i, u, 1 - (uvTop - q.y - cy) / uvLen); }
   return g;
 }
-export function limb(geo, mats, jy, band = .2) {
-  const p = grp(), a = new THREE.Bone(), b = new THREE.Bone(), P = geo.attributes.position, I = new Uint16Array(P.count * 4), Wt = new Float32Array(P.count * 4); b.position.y = jy; a.add(b); p.add(a);
-  for (let i = 0; i < P.count; i++) { const t = Math.max(0, Math.min(1, (jy + band - P.getY(i)) / (2 * band))), k = t * t * (3 - 2 * t); I[i * 4 + 1] = 1; Wt[i * 4] = 1 - k; Wt[i * 4 + 1] = k; }
-  geo.setAttribute('skinIndex', new THREE.BufferAttribute(I, 4)); geo.setAttribute('skinWeight', new THREE.BufferAttribute(Wt, 4)); const m = new THREE.SkinnedMesh(geo, mats); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; p.add(m); p.updateMatrixWorld(true); m.bind(new THREE.Skeleton([a, b])); p.low = b; p.jy = jy; p.skin = m;
-  p.hang = o => { o.position.y -= jy; b.add(o); return o; };    // fasten something to the lower half, in the coordinates of the whole limb
+export function limb(geo, mats, jy, band = .2, fy = 0) {
+  const p = grp(), a = new THREE.Bone(), b = new THREE.Bone(), P = geo.attributes.position, I = new Uint16Array(P.count * 4), Wt = new Float32Array(P.count * 4); b.position.y = jy; a.add(b); p.add(a); const c = fy ? new THREE.Bone() : null; if (c) { c.position.y = fy - jy; b.add(c); }
+  for (let i = 0; i < P.count; i++) { const t = Math.max(0, Math.min(1, (jy + band - P.getY(i)) / (2 * band))), k = t * t * (3 - 2 * t); I[i * 4 + 1] = 1; Wt[i * 4] = 1 - k; Wt[i * 4 + 1] = k; if (c) { const e = Math.max(0, Math.min(1, (fy + .08 - P.getY(i)) / .16)), j = e * e * (3 - 2 * e); I[i * 4 + 2] = 2; Wt[i * 4 + 1] = k * (1 - j); Wt[i * 4 + 2] = k * j; } }
+  geo.setAttribute('skinIndex', new THREE.BufferAttribute(I, 4)); geo.setAttribute('skinWeight', new THREE.BufferAttribute(Wt, 4)); const m = new THREE.SkinnedMesh(geo, mats); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; p.add(m); p.updateMatrixWorld(true); m.bind(new THREE.Skeleton(c ? [a, b, c] : [a, b])); p.low = b; p.foot = c; p.jy = jy; p.skin = m;
+  p.hang = o => { if (c && (o.position.y < fy + .03 || o.position.z > .35)) { o.position.y -= fy; c.add(o); return o; } o.position.y -= jy; b.add(o); return o; };    // fasten something to the lower half, in the coordinates of the whole limb
   return p;
 }
 // ---------- lips ----------
