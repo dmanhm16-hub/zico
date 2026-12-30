@@ -289,3 +289,7 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Không dùng tiếng nền kéo dài (`pad`) làm chính, không để nhạc đứt đoạn mỗi cảnh một nhịp. Dùng `"vui"` trong `nen.json` (máy ở `nhac_vui.py`): một nhịp 126–130 suốt phim, `"doan":[[từ,đến,kiểu,"C Am F G",giai điệu]]`; kiểu `len` (rón rén), `nhe`, `vui`, `duoi` (rượt đuổi), `am` (ấm nhưng vẫn có nhịp); giai điệu `1 2 3 r d a` hoặc null.
 - `lang` chỉ để nín trước cú chốt, mỗi lần dưới 1,3 giây. Khúc cảm động vẫn giữ nhịp nhẹ.
 - Mức: `nhac` -17 đến -18, `lui` 4.5–5.5; giọng vẫn phải hơn nền ≥ 10 dB khi nói. Đo bằng `cong-cu/do-nhac.py`: độ rõ nhịp ≥ 0,6 (bản buồn ngủ 0,21), độ sáng ≥ 900 Hz để loa điện thoại nghe được.
+
+## Nhạc chủ đề kênh (điện tử phiêu lưu, bí ẩn, lí lắc)
+- `python3 studio/nhac_chu_de.py dai|ngan [khong-giai-dieu] ra.wav`: tự sáng tác, tổng hợp từng nốt; 128 nhịp/phút, La thứ, 75 giây hoặc 30 giây, lặp liền (dùng WAV, vì MP3 chèn khoảng lặng ở đầu cuối). Bản không giai điệu để đặt dưới lời kể.
+- Soát bằng `cong-cu/do-nhac.py` và `cong-cu/soat-vong.py` (chỗ nối vòng lặp). Tiếng trầm phải nhỏ: bản đầu trầm lấn hết giai điệu.
