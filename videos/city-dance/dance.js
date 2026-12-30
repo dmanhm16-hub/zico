@@ -14,7 +14,7 @@ export const MOVE = {
   kazak: say('kazak', { off: .55 }), cancan: say('kick', { off: .35 }), splits: say('split', { off: .1 }), crew: say('india', { off: 3 }), disco: say('salsa', { off: 2.2 }), maracas: say('salsa', { off: .5 }), chicken: say('chicken2', { off: .5 }), twist: say('groove'), hips: say('lamba'), jig: say('india2'), whirl: say('whirl'),
   // the feet dance the Charleston, the hands are busy with three books
   juggle(q, b) { perform(q, 'charles', b, {}); const s = sin(PI * b), c = q.chest(2.86).q; [[q.armL, -1, s], [q.armR, 1, -s]].forEach(([A, k, v]) => { A.rotation.set(-.55 - .35 * v, 0, k * .22); A.quaternion.premultiply(c); A.low.rotation.x = -1.15 - .35 * v; }); q.neck.rotation.set(-.25, .16 * s, .08 * s); },
-  // u seconds into the pirouette; the right arm ends high, with the cup
+  // u seconds into the pirouette; the right arm ends high
   pirouette(q, u) { const v = tempo.v; tempo.v = 60; perform(q, 'pirou', u, { rate: 1, mir: true }); tempo.v = v; },
   arabesque(q, u) { const v = tempo.v; tempo.v = 60; perform(q, 'ballet', u, { rate: 1, mir: true }); tempo.v = v; },
 };

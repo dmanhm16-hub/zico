@@ -27,3 +27,5 @@ The dances come from the CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.
 Every tune is an old public-domain melody or our own, and all are synthesised in `tools/songs.py`. No recording by anybody else is used.
 
 **True part:** in 1518 hundreds of people in Strasbourg danced for weeks, and the city hired musicians for them.
+
+**From this episode on Knox carries no cup.** Both hands are free.
