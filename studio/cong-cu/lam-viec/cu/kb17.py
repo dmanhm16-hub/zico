@@ -1,0 +1,81 @@
+import json
+C=[]; HINH=[]
+def c(h,tr,sau,*L,dur=None):
+    d={'truoc':tr,'sau':sau,'loi':[list(x) for x in L]}
+    if dur: d['dur']=dur
+    C.append(d); HINH.append(h)
+K1,K2,K3,T,B,S,I='T17K1 T17K2 T17K3 T17T T17B T17S T17I'.split()
+QU=lambda ng,g='t':('X','*Quạc!','BS1',0.13,0.2,g,ng)
+k=lambda s,f,a,b,g='k',ng=0,*o:('K',s,f,a,b,g,ng,*o)
+# 1-11 MỒI + gặp Bông
+c('Cận mặt Tèo ướt như chuột, nước xối ào ào mà nắng sau lưng vẫn chói',.10,.18,k('Trời nắng chang chang…',K1,.14,1.41,'n'))
+c('Máy bật lùi vọt lên cao: cả xóm khô ráo, đúng một cột mưa trên đầu Tèo',.10,.60,k('mưa…',K1,2.63,3.27,'n'),k('đúng một mình Tèo!',K1,3.64,4.56,'h',.18))
+c('Tèo bước qua trái, cột mưa qua trái; bước qua phải, cột mưa qua phải',.10,.55,('T','Ớ! Sao mưa theo tui?',T,.14,1.65,'h',0))
+c('Máy chạy ngang sát đất: Tèo co giò chạy, cột mưa rượt theo sau',.12,.35,k('Chạy vô nhà…',K1,5.80,6.44,'n'))
+c('Trong nhà: Tèo đóng cửa thở phào, mưa rớt ngay trong nhà',.45,.50,k('mưa luôn trong nhà!',K1,7.21,8.23,'h'))
+c('Nhìn từ trên trần xuống qua màn mưa: Tèo ngửa mặt ngó thẳng vô ống kính',.15,.35,('T','Ai… ai ở trên đó?',T,3.02,4.38,'nhe',0))
+c('Máy ngước từ Tèo lên: một đám mây nhỏ xíu đang khóc',.25,.25,k('Là một đám mây con…',K1,9.41,10.76,'k'),k('đang khóc.',K1,11.11,11.57,'k',.16),('J','Hu hu hu!',I,9.79,10.41,'n',.15))
+c('Tèo chỉ tay la: mây nín đúng nửa giây rồi khóc gấp ba',.12,.35,('T','Nín!',T,5.55,5.83,'h',0),('T','Nín đi! Ướt hết tui rồi!',T,6.24,7.74,'h',.95))
+c('Giữa trời xanh: mây mẹ dắt mây con, gió thốc một cái, mây con lăn đi mất',.55,.65,k('Nó đi lạc mẹ.',K1,12.74,13.63,'k'))
+c('Tèo với tay chùi nước mắt cho mây',.30,.45,('T','Thôi… về ở với tao nghen.',T,9.06,10.38,'k',0))
+c('Mây cười, cầu vồng bật ra khắp trời',.15,.70,k('Nó cười một cái,',K1,14.87,15.87,'k'),k('hiện cầu vồng!',K1,16.72,17.47,'h',.18))
+# 12-18 tính nết của Bông
+c('Con vịt rón rén lại gần, ngoạm vô đuôi mây; mây đỏ mặt',.15,.25,k('Nhưng coi chừng!',K1,18.68,19.45,'n'),k('Nó giận…',K1,20.36,20.92,'k',.22))
+c('ĐOÀNG: tia sét, con vịt đen thui bốc khói',.30,1.05,k('là có sét!',K1,21.63,22.29,'h'),QU(.55,'n'))
+c('Mây thấy con vịt đen thui, sợ run: tuyết rơi trắng sân, Bi trượt tuyết',.15,.45,k('Nó sợ…',K1,23.62,24.63,'k'),k('là có tuyết!',K1,25.25,26.03,'h',.12),('I','Lạnh quá hà!',I,.14,1.02,'n',.18))
+c('Cận mặt mây hít vô, hít vô, phồng to',.15,.40,k('Còn nó hắt xì…',K1,27.25,28.57,'k'),('J','*Hắt xì!',I,13.56,13.99,'H',.35))
+c('Gió thốc: áo quần bay sạch, râu ông Sáu dựng ngược qua đầu',.12,.55,('B','Ớ! Đồ của tui!',B,.14,1.55,'h',0))
+c('Tèo cột sợi dây, dắt mây đi dạo như dắt chó',.15,.35,k('Tèo đặt tên nó là Bông.',K1,29.73,31.02,'k'),('T','Đi, Bông!',T,11.81,12.50,'n',.22))
+c('Đêm trăng: Tèo gối đầu lên mây, hai đứa cùng phập phồng',.35,.75,k('Tối ngủ, Bông làm gối.',K1,32.27,33.89,'k'))
+# 19-24 hạn
+c('Cực cận đất nứt, máy lướt sát đất ra tới con vịt quạt phành phạch',.20,.35,k('Nhưng mà… xóm đang hạn.',K2,.13,2.15,'k'))
+c('Bà Tư dốc ngược cái xô: rớt ra đúng một hột bụi',.12,.45,k('Ba tháng,',K2,3.48,4.17,'k'),k('không một giọt mưa.',K2,4.87,5.82,'n',.18))
+c('Chiếc xuồng nằm phơi trên đáy sông nứt nẻ, ông Sáu ngồi buồn',.20,.45,('S','Ghe tui… thành cái ghế rồi.',S,.10,2.44,'k',0))
+c('Nhìn từ sau lưng Bông xuống: cả xóm từ từ ngước lên',.15,.65,k('Rồi cả xóm…',K2,6.95,8.55,'k'),k('cùng nhìn lên.',K2,9.32,10.01,'nhe',.10))
+c('Bà Tư sáng mắt',.12,.30,('B','Nó khóc là có mưa mà!',B,2.75,4.14,'n',0))
+c('Cả xóm ùa tới, máy lùi trước đám đông',.12,.30,k('Vậy là cả xóm thi nhau chọc nó khóc!',K2,11.22,12.99,'h'))
+# 25-31 thi chọc khóc
+c('Dao bay lia lịa, hành văng ngay trước mặt Bông',.15,.95,('B','Cắt hành nè!',B,5.41,6.01,'n',0))
+c('Ai cũng khóc ròng, chỉ có Bông tỉnh queo, nghiêng đầu ngó',.12,.55,('B','Hu hu hu! Cay quá!',B,7.20,8.97,'n',0))
+c('Ông Sáu kể khổ, cả xóm sụt sùi; Bông ngủ, bong bóng mũi phập phồng',.20,1.05,('S','Hồi xưa, ông nghèo lắm…',S,3.69,5.35,'k',0))
+c('Bi đội rổ nhảy ra hù; Bông sợ, tuyết trút xuống lấp Bi',.30,1.10,('I','Hù!',I,2.31,2.73,'h',0))
+c('Con vịt cầm cọng cỏ rón rén chọt: ĐOÀNG, đen thui lần nữa',2.10,.75,QU(0,'n'))
+c('Mọi người quay sang ngó Tèo, máy lao tới Tèo',.15,.55,k('Không ai làm được.',K2,14.13,14.88,'k'),k('Trừ một người.',K2,15.77,16.51,'k',.28))
+c('Bà Tư đặt tay lên vai Tèo, cây mạ héo trong chén',.20,.75,('B','Tèo… nó thương con nhất.',B,10.18,11.72,'k',0))
+# 32-36 nói xạo
+c('Cực cận tay Tèo tháo sợi dây, sợi dây rớt xuống (không lời)',.10,.10,dur=2.2)
+c('Tèo quay lưng, tay đẩy; Bông tưởng chơi, sáp lại',.25,.45,('T','Đi đi!',T,13.84,14.21,'n',0),('T','Tao… hết thương mày rồi!',T,15.35,16.88,'n',.85))
+c('Cận mặt Bông: nụ cười tắt từ từ, mắt đầy nước (không lời)',.10,.10,dur=2.7)
+c('Một giọt nước mắt rơi chậm, chạm đất nứt: tách (không lời)',.10,.10,dur=1.7)
+c('Mưa ào khắp xóm, mọi người nhảy tưng',.18,.55,k('Mưa rồi!',K2,17.72,18.28,'h'),k('Cả xóm, mưa rồi!',K2,19.10,20.37,'H',.22))
+# 37-43 Bông nhỏ lại
+c('Tèo đứng yên giữa mưa, sau lưng cả xóm nhảy múa mờ nhoè',.25,.45,k('Chỉ có Tèo… là không vui.',K2,21.70,23.34,'k'))
+c('Bông khóc, co lại từng nấc: bụp, bụp',.20,.30,k('Mà Bông càng khóc…',K2,24.61,25.68,'k'),k('càng nhỏ lại!',K2,26.44,27.35,'n',.28))
+c('So cỡ: cái nồi, trái cam, viên kẹo',.12,.40,k('Bằng cái nồi…',K2,35.93,36.56,'k'),k('bằng trái cam…',K2,34.22,35.10,'k',.22),k('bằng viên kẹo…',K2,32.52,33.40,'nhe',.22))
+c('Tèo chạy trong mưa, nhào tới hứng Bông vô lòng tay',.15,.30,('T','Đừng khóc nữa, Bông ơi!',T,18.13,19.63,'h',0))
+c('Tèo quỳ, hai tay bụm, nước mắt lẫn nước mưa',.20,.45,('T','Tao nói xạo đó!',T,20.88,21.62,'k',0),('T','Tao thương mày nhất!',T,22.75,23.39,'n',.28))
+c('Cực cận lòng bàn tay: Bông bé xíu cười, rồi mờ dần (không lời)',.10,.10,dur=2.5)
+c('Bi gãi đầu, mọi người quay phắt lại',.20,.55,('I','Mây… là hơi nước mà?',I,3.91,5.52,'k',0))
+c('Bà Tư chỉ tay ra lệnh, máy lia vút',.10,.20,('B','Nấu nước! Nấu nước lẹ lên!',B,12.99,14.50,'h',0))
+# 45-47 cứu Bông
+c('Một dãy bếp dài: nồi, ấm, chảo cùng bốc hơi, máy lướt dọc',.12,.35,k('Nồi nào cũng nấu,',K2,28.62,29.67,'n'),k('ấm nào cũng sôi!',K2,30.30,31.22,'h',.10))
+c('Hơi nước xoáy quanh bàn tay Tèo, Bông phồng lên từng nấc',.20,.35,k('Bằng viên kẹo…',K2,32.52,33.40,'k'),k('bằng trái cam…',K2,34.22,35.10,'n',.16),k('bằng cái nồi!',K2,35.93,36.56,'h',.16))
+c('BÙM: Bông bung to, đè Tèo ngã ngửa, hai đứa ôm nhau, máy vòng',.15,.60,('J','Ha ha ha ha!',I,15.21,16.19,'n',.0),k('Từ đó, cấm ai chọc Bông khóc.',K3,.14,2.10,'k',.45))
+# 48-53 chọc cười
+c('Bi thò đầu vô khung hình',.15,.40,('I','Vậy… chọc nó cười thì sao?',I,6.83,8.61,'n',0))
+c('Ông Sáu thắt nơ lên râu, bà Tư đội nồi, vịt đội xô, Tèo múa',.15,1.15,k('Thì cả xóm làm trò!',K3,3.35,4.35,'h'))
+c('Bông bụm miệng nín cười rồi phá lên',.20,.35,('J','Hí hí hí!',I,11.55,12.31,'n',0),('J','Ha ha ha ha!',I,15.21,16.19,'h',.15))
+c('Nước mắt cười vàng óng văng ra',.15,.35,k('Nó cười… tới chảy nước mắt!',K3,5.58,7.18,'n'))
+c('Cần cẩu vút lên: mưa nắng vàng rực, cầu vồng, cả xóm tắm mưa',.15,1.10,k('Mưa nắng!',K3,8.33,8.90,'h'),k('Mưa vui!',K3,9.81,10.57,'H',.30))
+c('Nước dâng, chiếc xuồng nổi lên, ông Sáu giơ tay',.20,.50,('S','Ghe tui… là ghe lại rồi!',S,6.70,8.68,'h',0))
+# 54-57 má tới
+c('Bóng đen trùm qua cả xóm, mọi người đứng khựng ngước lên',.30,.55,k('Rồi trời… tối thui.',K3,11.75,13.66,'k'))
+c('Góc sát đất: gương mặt mây khổng lồ cau có che hết trời',.35,.55,('B','Má nó… tới rồi.',B,15.79,17.34,'nhe',0))
+c('Bông bay vút lên dụi vô má mẹ, mây mẹ tan cơn giận',.20,.85,('J','Má! Má ơi!',I,17.33,18.71,'h',0))
+c('Tèo buộc sợi dây thành cái nơ cho Bông, vẫy tay',.35,.95,('T','Về nhà nghen, Bông.',T,24.79,25.86,'k',0))
+# 58-61 kết
+c('Tèo ngồi bờ ruộng giữa nắng, một giọt rớt trúng mũi',.20,.75,k('Từ đó, trời đang nắng mà có mưa,',K3,14.98,17.07,'k'),k('là Bông ghé thăm đó.',K3,18.01,19.03,'k',.22))
+c('Cả lớp mây con ùa tới: mưa, tuyết, sét, gió loạn xạ',.15,.40,k('Mà bữa nay…',K3,20.26,21.77,'k'),k('nó dắt theo cả lớp!',K3,22.41,23.26,'h',.12),('T','Từ từ! Từng đứa thôi!',T,27.19,29.22,'h',.25))
+c('Bông thò mặt sát ống kính, nửa khóc nửa cười',.20,.45,k('Còn bạn, đám mây của bạn bữa nay…',K3,24.60,27.63,'k'),k('khóc hay cười?',K3,28.26,29.11,'n',.25))
+c('Nước đổ ào trước ống kính, trở lại đúng khung hình đầu phim (không lời)',.10,.10,dur=1.1)
+json.dump(C,open('/home/user/zico/studio/scenes/may-con.loi.json','w'),ensure_ascii=False,indent=0); json.dump(HINH,open('/home/user/zico/studio/cong-cu/lam-viec/cu/hinh17.json','w'),ensure_ascii=False); print(len(C))

@@ -1,0 +1,5 @@
+exec(open('/home/user/zico/studio/cong-cu/lam-viec/cu/sua.py').read())
+sua(S+'cn8-1.js',[("sfx(x,o,'RỘT!',400,330,1.12,{co:170","sfx(x,o,'RỘT!',362,330,1.12,{co:146")])
+sua(S+'cn8-3.js',[("sfx(x,o,'QUẠC~',520,900","sfx(x,o,'QUẠC~',478,900")])
+sua(S+'cn8-5.js',[("sfx(x,o,'BOONG!',545,250,1.54,{co:88","sfx(x,o,'BOONG!',212,190,1.54,{co:76")])
+sua(S+'cn8-2.js',[("mix(.12,1.42,ng)","mix(.80,1.42,ng)")])

@@ -1,0 +1,68 @@
+import json
+C=[]; HINH=[]
+def c(h,tr,sau,*L,dur=None):
+    d={'truoc':tr,'sau':sau,'loi':[list(x) for x in L]}
+    if dur: d['dur']=dur
+    C.append(d); HINH.append(h)
+K1,K2,K3,T,B,S,I='RK1 RK2 RK3 RT1 RB1 RS1 RI1'.split()
+QU=lambda ng,g='t':('X','*Quạc!','BS1',0.13,0.2,g,ng)
+QK=lambda a,b,s,ng=0,g='n':('K',s,K3,a,b,g,ng)
+# 1-5 MỒI
+c('Cả xóm náo loạn: bà Tư rượt vịt, dép bay, ông Sáu phun trà. Tèo chĩa remote thẳng vô ống kính và bấm',.08,.30,('K','Tèo bấm một cái…',K1,.11,1.05,'n',0))
+c('CẢ XÓM ĐỨNG HÌNH giữa không trung, máy bay một vòng quanh; Tèo đi dạo giữa đám đông chọc ngón tay vô giọt nước',.12,1.55,('K','cả xóm đứng hình!',K1,2.28,3.14,'H',0))
+c('Tèo đứng ngay đường chiếc dép đang treo lơ lửng, bấm chạy lại: BỐP!',.10,.55,('K','Bấm cái nữa…',K1,4.37,5.05,'n',0),('T','Ui da!',T,.12,1.01,'h',.32))
+c('Remote xoay trước nắng, từng nút sáng lên',.15,.30,('K','Cái remote này,',K1,6.30,7.05,'n',0),('K','điều khiển được cả xóm!',K1,7.21,8.21,'h',.10))
+c('Cực cận cái nút đỏ có nắp che',.15,.55,('K','Chỉ có một nút…',K1,9.39,10.43,'k',0),('K','ghi là: ĐỪNG BẤM.',K1,11.47,12.80,'n',.25))
+# 6-17 Tèo làm chủ
+c('Bà Tư kể việc, chữ việc nhà rớt chồng lên đầu Tèo',.12,.25,('B','Tèo!',B,.12,.40,'h',0),('B','Rửa chén, quét nhà, phơi đồ, rồi đi chợ!',B,.81,3.45,'h',.10))
+c('TẮT TIẾNG: bà Tư vẫn nói say sưa mà không một tiếng động, Tèo nhún nhảy (không lời)',.10,.10,dur=2.5)
+c('Tèo sướng rơn ở tiền cảnh, bà Tư nhép miệng phía sau',.20,.45,('T','Êm quá trời!',T,2.13,3.18,'n',0))
+c('Bàn trà: ông Sáu vuốt râu kể, Tèo chống cằm ngáp',.15,.20,('K','Ông Sáu kể chuyện đời xưa.',K1,14.05,15.57,'k',0),('S','Hồi đó, ông câu được con cá…',S,.16,2.25,'k',.20))
+c('TUA NHANH: tay ông Sáu múa như quạt máy, nắng chạy vèo qua sân, giọng chí chóe',.12,.25,('T','Tua luôn!',T,4.30,4.89,'h',0),('S','nó bự bằng cái ghe, nó kéo ông ba ngày ba đêm, ra tới biển, rồi ông cưỡi nó về nhà ăn cơm!',S,3.51,9.50,'n',.12,.42,5))
+c('Ông Sáu thở hổn hển, râu dựng ngược; Tèo vỗ tay',.20,.45,('T','Hết chuyện! Hay quá ông!',T,6.21,7.74,'h',0))
+c('Bi trượt vỏ chuối, bay ngang trước ống kính rồi khựng lại giữa trời',.10,.45,('I','Ớ ớ ớ!',I,.11,.85,'h',0),('K','Bi sắp té?',K1,16.85,17.53,'n',.20))
+c('Tèo nhét cái gối xuống dưới, bấm chạy: PHỊCH, êm ru',.12,.45,('K','Dừng lại, nhét cái gối!',K1,18.70,19.97,'n',0),('I','Ủa? Êm re!',I,1.92,2.98,'n',.75))
+c('Con vịt đi thẳng vô ống kính mắt cá, vừa đi vừa quạc',.12,.95,('K','Còn con vịt…',K1,21.22,21.74,'n',0),QU(.20,'n'))
+c('Tèo chĩa remote; vịt há mỏ mà im re',.12,.45,('T','Tắt luôn!',T,8.91,9.42,'h',0),('K','mất luôn tiếng quạc.',K1,22.98,23.81,'k',.55))
+c('Cận con vịt: há mỏ ba lần, không ra tiếng nào (không lời)',.10,.10,dur=2.6)
+c('Kéo nét từ Tèo cười sang con vịt; mắt vịt nheo lại',.20,.75,('K','Tèo cười.',K1,25.09,25.60,'k',0),('K','Con vịt… thì KHÔNG.',K1,26.83,27.81,'n',.45))
+# 18-27 vịt cướp remote
+c('Máy sát đất: hai bàn chân vịt rón rén đi qua, cái remote bị kéo khỏi khung hình',.35,1.10,('K','Trưa đó, Tèo ngủ quên.',K2,.13,1.61,'k',0))
+c('Tèo bật dậy, lục tung chiếu; dấu chân vịt đầy mặt chiếu',.20,.40,('T','Ớ! Remote của tui đâu?',T,10.60,11.96,'h',0))
+c('Máy vút lên nóc cây rơm: con vịt đứng oai vệ bên cái remote, nắng sau lưng',.20,.70,('K','Con vịt…',K2,2.94,3.29,'n',0),('K','đang cầm REMOTE!',K2,4.15,5.14,'h',.28))
+c('Vịt mổ nút: Tèo đang chạy khựng lại, một chân trên không',.15,.80,('K','Nó bấm dừng.',K2,6.36,7.00,'n',0))
+c('Máy đi theo con vịt vòng quanh Tèo; nó đặt con ốc lên đầu Tèo',.15,1.60,('K','Rồi nó đi một vòng.',K2,8.19,9.13,'k',0))
+c('CHẠY CHẬM: bà Tư vác chổi rượt mà mỗi bước dài cả thước, giọng kéo trầm',.12,.45,('K','Nó bấm chậm!',K2,10.31,10.93,'h',0),('B','Tèo ơi!',B,4.72,5.24,'h',.20,2.4,-5))
+c('LẬT NGƯỢC: cả khung hình xoay 180 độ, mọi người rớt lên trời',.12,.60,('K','Nó bấm lật ngược!',K2,12.11,12.86,'h',0),('T','Ớ ớ ớ ớ!',T,13.20,14.24,'h',.10))
+c('Mắt vịt phản chiếu nút đỏ, máy lao vô cái nút',.20,.60,('K','Rồi nó ngó…',K2,14.02,14.96,'k',0),('K','cái NÚT ĐỎ.',K2,15.83,16.40,'n',.35))
+c('Tèo lao tới, hậu cảnh giãn ra kiểu vertigo',.15,.35,('T','Đừng! ĐỪNG BẤM!',T,15.46,16.35,'H',0))
+c('Mỏ vịt chạm nút. Im. Rồi vòng sóng đỏ quét qua cả xóm (không lời)',.10,.10,dur=2.2)
+# 28-32 quạc
+c('Bà Tư chống nạnh, câu la nửa chừng thành tiếng vịt',.20,.70,('B','Tèo!',B,6.62,6.92,'h',0),('B','QUẠC?',B,7.33,7.47,'h',.30))
+c('Lia sang ông Sáu bụm miệng, rồi Bi mếu',.20,.45,('S','Quạc quạc quạc?!',S,11.10,11.75,'h',0),('I','Quạc… quạc…',I,4.16,4.96,'n',.30))
+c('Máy bay lên cao: khắp xóm bong bóng QUẠC nổ như bắp rang',.15,1.10,('K','Cả xóm…',K2,17.58,18.41,'n',0),('K','nói TIẾNG VỊT!',K2,19.25,19.71,'H',.25))
+c('Mọi người ngước nhìn thẳng ống kính, chỗ người kể chuyện',.15,.75,('K','Tới người kể chuyện, cũng…',K2,20.95,23.53,'n',0),('K','QUẠC!',K2,24.42,24.62,'h',.40),('K','Quạc quạc quạc?',K2,25.51,26.23,'n',.45))
+c('Tèo ôm đầu la bằng tiếng vịt, phụ đề dịch',.20,.40,('T','(Dịch: Trời ơi, cứu tui!)',T,17.64,18.92,'h',0))
+# 33-37 vịt làm xóm trưởng
+c('Cả xóm xếp hàng đi lạch bạch theo con vịt, máy chạy ngang',.20,.70,QK(.20,1.50,'(Dịch: Con vịt lên làm xóm trưởng!)'))
+c('Vịt ngồi ghế cao, bà Tư dâng dĩa ốc, ông Sáu quạt',.20,.55,('B','(Dịch: Mời ngài xơi ốc!)',B,11.45,12.80,'n',0))
+c('Cận màn hình remote: pin 3%, chớp đỏ',.20,.60,QK(2.85,3.94,'(Dịch: Mà remote… sắp hết pin!)'))
+c('Bong bóng nghĩ: Tèo già râu bạc vẫn quạc quạc',.20,.70,QK(5.08,6.19,'(Dịch: Hết pin là quạc cả đời!)',0,'h'))
+c('Tèo phóng tới giựt; vịt mổ nút dừng, Tèo treo giữa trời, vịt bước qua một bên',.15,1.75,('T','(Dịch: Trả đây!)',T,20.29,20.77,'h',0))
+# 38-43 xin lỗi
+c('Tèo ngồi bệt thở. Con vịt há mỏ: không có tiếng (không lời)',.10,.10,dur=3.0)
+c('Cả xóm quạc nhoè phía sau, con vịt đứng một mình phía trước',.30,.80,QK(7.48,8.20,'(Dịch: Cả xóm quạc…',0,'k'),QK(9.24,10.22,'chỉ mình nó im re.)',.55,'k'))
+c('Nhớ lại, hình trắng đen: chính Tèo đã bấm tắt tiếng nó',.20,.65,('T','Tắt luôn!',T,8.91,9.42,'nhe',0))
+c('Tèo ngồi xuống ngang tầm con vịt',.30,.70,('T','(Dịch: Tao xin lỗi nghen.',T,22.16,22.83,'k',0),('T','Tại tao.)',T,23.35,23.80,'k',.40))
+c('Cận mắt vịt long lanh; pin 1% (không lời)',.10,.10,dur=2.3)
+c('Vịt đẩy remote qua; một ngón tay, một cái mỏ cùng bấm (không lời)',.10,.10,dur=2.4)
+# 44-51 chốt
+c('QUẠC!!! Con vịt lấy lại tiếng, sóng âm thổi rạp cả xóm, máy bay vòng',.55,1.55,QU(0,'H'))
+c('Bà Tư, ông Sáu nói lại được',.20,.40,('B','Ớ! Tui nói được rồi!',B,14.11,15.53,'h',0),('S','Tui cũng vậy!',S,12.75,13.42,'h',.12))
+c('Mọi người ngước nhìn người kể chuyện lần nữa',.20,.65,('K','Hết quạc rồi!',K3,11.41,12.38,'h',0),('K','QUẠC!',K3,14.60,14.75,'h',.45),('K','Ý, lộn.',K3,15.15,15.54,'k',.40))
+c('Cả xóm nhảy điệu vịt, giấy màu bay',.15,1.30,('K','Lần này, cả xóm quạc cho vui!',K3,16.83,18.75,'h',0))
+c('Tèo nhét remote vô bụi cây, ngó trước ngó sau',.20,.55,('K','Remote còn đúng một phần trăm.',K3,19.93,21.51,'k',0),('K','Tèo giấu kỹ lắm.',K3,22.75,23.75,'k',.25))
+c('Remote nằm giữa lá, bốn nút thay nhau sáng, hỏi người xem',.20,.90,('K','Còn bạn, có cái remote này,',K3,25.00,26.46,'n',0),('K','bạn bấm nút nào?',K3,27.35,28.06,'n',.20))
+c('Bàn tay nhỏ của Bi thò vô bụi cây, cầm lên, bấm',.25,.70,('I','Ủa? Nút này là nút gì?',I,6.14,7.52,'n',0))
+c('TUA NGƯỢC cả bộ phim về đúng khung đầu tiên, nối liền cảnh 1 (không lời)',.10,.10,dur=2.4)
+json.dump(C,open('scenes/remote.loi.json','w'),ensure_ascii=False,indent=0); json.dump(HINH,open('/home/user/zico/studio/cong-cu/lam-viec/cu/hinh16.json','w'),ensure_ascii=False); print(len(C))

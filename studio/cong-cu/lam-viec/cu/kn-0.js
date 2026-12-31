@@ -1,0 +1,16 @@
+/** gà mái của bà Tư: bộ lông vàng nâu, mào và đuôi nhỏ */
+const GAMAI=(sc,x,y,z,ry,s=.7)=>{ const g=G5.ga('mai'),s0=g.userData.set; g.userData.set=(t,o)=>{ s0(t,o); g.userData.mong.scale.multiplyScalar(.55); g.userData.du.scale.setScalar(.52); }; g.userData.set(0,{}); g.position.set(x,y,z); g.rotation.y=ry; g.scale.setScalar(s); sc.add(g); return g; };
+// ==== DEMO "KHEN NHAU": giọng kể nhấn nhá tinh nghịch ====
+/** râu lông trắng mọc dài: dùng chung lông của đuôi mèo, tô màu râu */
+const RAU=(sc,R=.10,n=200,o={})=>{ const d=DUOI(sc,R,n,{m:18,lop:12,dai:R*.85,nenM:'#d3cabb',...o}),U_=d.userData.U; U_.A.value.set('#efe8dc'); U_.B.value.set('#d8cfc0'); U_.C.value.set('#fffaf2'); return d; };
+/** gốc râu ở cằm ông Sáu (thế giới): [trong cằm, dưới cằm] */
+const CAM_=h=>[V(...diem(h,0,-.26,.34,'head')),V(...diem(h,0,-.46,.44,'head'))];
+/** mỏ vịt dài ra: k=1 bình thường */
+const MODAI=(v,k)=>{ const d=v.userData.dau,m=v.userData.mo,i=d.children.indexOf(m),tr=d.children[i-1],R=.185,w=1+.10*Math.min(4,k-1); tr.scale.set(w,w,k); tr.position.z=R+.045+.100*(k-1); m.scale.set(w,w,k); };
+const NK=(h,t,a,s={})=>{ const n=t>a; P(h,t,{...s,mouth:n?'open':(s.mouth||'smile'),level:n?lv('K',t):(s.level||0)}); };
+const TINH={mood:'calm',eye:.62};
+const giayTho=(()=>{ let T_=null; return ()=>{ if(!T_)T_=[0,1,2].map(j=>{ const c=document.createElement('canvas'); c.width=300; c.height=400; const x=c.getContext('2d'); x.fillStyle='#fff8e4'; x.fillRect(0,0,300,400); x.strokeStyle='#bcd3ea'; x.lineWidth=2; for(let y=70;y<390;y+=44){ x.beginPath(); x.moveTo(0,y); x.lineTo(300,y); x.stroke(); } x.fillStyle='#2b3f8c'; x.font='800 40px Ttl'; x.textAlign='center'; [['VỊT ƠI','là vịt','đẻ dùm','một cái…'],['THƠ','ao thu','vịt lội','tui sầu'],['HAI','quả trứng','mà thôi','cũng không']][j].forEach((s,i)=>x.fillText(s,150,62+i*88)); const t=new THREE.CanvasTexture(c); t.colorSpace=THREE.SRGBColorSpace; return t; }); return T_; }; })();
+const TOTHO=(sc,i,s=.36)=>{ const g=new THREE.Group(),e=new THREE.PlaneGeometry(s,s*1.33,10,10),p=e.attributes.position; for(let k=0;k<p.count;k++)p.setZ(k,.05*Math.sin(p.getX(k)/s*3)); e.computeVertexNormals(); const m=new THREE.Mesh(e,new THREE.MeshStandardMaterial({map:giayTho()[i%3],side:THREE.DoubleSide,roughness:.85})); m.castShadow=true; g.add(m); sc.add(g); return g; };
+/** ổ rơm */
+const OROM_=(sc,x,z,R=.55)=>{ const g=new THREE.Group(),r=rng(6),K_=['#f0cf62','#e0b648','#f7dc86','#cf9f38']; for(let i=0;i<150;i++){ const a=r()*TAU,l=.30+.25*r(),q=new THREE.Mesh(new THREE.CylinderGeometry(.010,.012,l,7),std(K_[i%4],{roughness:.8})); const R_=R*(.78+.34*r()); q.position.set(Math.cos(a)*R_,.04+.24*r(),Math.sin(a)*R_); q.rotation.set(PI/2+.5*(r()-.5),0,-a+.5*(r()-.5),'YXZ'); q.rotation.y=-a+.35*(r()-.5); q.castShadow=q.receiveShadow=true; g.add(q); } const v=outlined(new THREE.TorusGeometry(R*.90,.13,16,60).rotateX(PI/2),std('#d9ac42',{roughness:.9}),.012); v.position.y=.12; g.add(v); g.position.set(x,0,z); sc.add(g); return g; };
+const GHECAO=(sc,x,z,y=.9,w=.62)=>{ const g=new THREE.Group(); N2.van(w,.08,w*.8,'#b9793c',0,y-.04,0,g); for(const a of[-1,1])for(const b of[-1,1]){ const q=N2.van(.07,y-.06,.07,'#8a5626',a*(w/2-.07),(y-.08)/2,b*(w*.4-.06),g); } N2.van(w-.1,.05,.05,'#7a4a20',0,y*.42,w*.4-.06,g); g.position.set(x,0,z); sc.add(g); return g; };

@@ -11,6 +11,6 @@ Dự án: `dmanhm16-hub/zico`. Mã nguồn phim nằm ở nhánh `claude/admirin
 - Đồ mới để trong file mới (`scenes/<phim>.js`, `src/<phim>.js`). Hạn chế sửa `src/main.js`, `src/nhan-vat.js`, `src/ve4.js`, `nen.py`, `giong_vai.py` vì cả hai phiên cùng dùng.
 - Hai phiên dùng chung số dư Speko: xem số dư trước khi thu.
 
-**Không có trên GitHub:** file giọng đã thu và phim đã render (`studio/out/`). Mẫu giọng gốc và ghi chú cách dùng giọng ở Google Drive, thư mục "Xóm Lá - Giọng gốc". Giọng kể chuyện: lấy từ `voice_clones_list` của Speko, KHÔNG thay giọng khác.
+**Không có trên GitHub:** phim đã render (`studio/out/`). Giọng đã thu nằm ở `studio/kho-tieng/`. Mẫu giọng gốc và ghi chú cách dùng giọng ở Google Drive, thư mục "Xóm Lá - Giọng gốc". Giọng kể chuyện: lấy từ `voice_clones_list` của Speko, KHÔNG thay giọng khác.
 
 **Công cụ** (`studio/cong-cu/`): `canh.sh` xem thử cảnh, `xem.sh` xem thử theo giây, `lan.py` tìm chỗ nhạc lấn lời, `do-giong.py` và `cum-tu.py` đo giọng, `nhe.sh` nén bản nhẹ cho Drive, `mau-loi.py` và `mau-nhac.py` làm mẫu.

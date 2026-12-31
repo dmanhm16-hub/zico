@@ -1,0 +1,4 @@
+cd /home/user/zico/studio; X=/home/user/zico/studio/cong-cu/lam-viec/cu/xem4k.sh
+($X kenh 0.5 out/avt-1.jpg 1 1080 1080 & $X kenh 1.5 out/avt-2.jpg 1 1080 1080 & { $X kenh 2.5 out/kenh-nen.jpg 1 2560 1440; node bia.mjs out/kenh-nen.jpg out/kenh.png kenh; } & wait) 2>&1
+M="format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='if(lte(hypot(X-W/2,Y-H/2),W/2),255,0)'"
+ffmpeg -v error -y -i out/kenh.png -i out/avt-1.jpg -i out/avt-2.jpg -f lavfi -i color=0x181818:s=1900x1500 -filter_complex "[0]split=2[k][m];[k]scale=1240:-1[k];[m]crop=1546:423:507:508,scale=1000:-1[m];[1]scale=500:500,$M,split=2[a][a1];[a1]scale=72:72[a1];[2]scale=500:500,$M,split=2[b][b1];[b1]scale=72:72[b1];[3][k]overlay=10:10[x];[x][m]overlay=10:760[x];[x][a]overlay=1320:20[x];[x][b]overlay=1320:560[x];[x][a1]overlay=1320:1100[x];[x][b1]overlay=1420:1100" -frames:v 1 -q:v 2 out/b.jpg

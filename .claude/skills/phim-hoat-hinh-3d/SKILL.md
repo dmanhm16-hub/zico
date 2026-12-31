@@ -54,7 +54,7 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 4. Ghi mốc vào `scenes/<phim>.cat.json`, chạy `python3 giong.py <phim>` → `out/audio.wav` + `scenes/<phim>.giong.json` (tự nới cảnh thiếu chỗ), rồi render lại vì phụ đề nằm trong hình.
 - Dòng phụ đề đọc dưới ~0,35 giây thì gộp với dòng bên cạnh.
 - So độ giống giọng bằng mô hình nhận dạng người nói sau khi lọc nhạc; so cao độ trên file còn nhạc cho kết quả sai.
-- File giọng không đưa lên git (repo công khai).
+- File giọng lưu ở `studio/kho-tieng/` (chủ kênh yêu cầu đưa lên git ngày 31/12/2026): thu xong tập mới thì nén FLAC thêm vào đó. Kho này công khai.
 
 ## Nhạc nền, nước, gió
 - `python3 nen.py <phim>` tổng hợp cả ba từ `scenes/<phim>.nen.json` (hợp âm, nốt đàn tranh/sáo, trống theo số cảnh; mức nước và gió từng cảnh) → `out/am-thanh.wav`. Không dùng mẫu thu sẵn nên không vướng bản quyền. Cảnh `12.05` = cảnh 12, giây 0,5.

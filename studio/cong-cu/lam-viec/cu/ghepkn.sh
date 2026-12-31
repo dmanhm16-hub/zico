@@ -1,0 +1,1 @@
+cd /home/user/zico/studio; S=/home/user/zico/studio/cong-cu/lam-viec/cu; { sed "s#'./meo-dai-duoi\.#'./khen-nhau.#g; 1s#.*#// Demo \"Khen nhau\" của kênh Xóm Lá: thử giọng kể nhấn nhá tinh nghịch. Truyện hư cấu.#" $S/md-dau.js; cat $S/kn-[0-9].js; sed 's/net2(41)/net2(18)/' $S/md-duoi.js; } > $S/kn-tam.js && mv $S/kn-tam.js scenes/khen-nhau.js

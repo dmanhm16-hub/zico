@@ -41,5 +41,15 @@ Xem số dư trước khi thu. Nếu đổi cả tài khoản Speko thì tạo l
    - Làm tập mới: chép bộ này, đổi số tập, tên phim và chữ viết tắt `ck`. Đường dẫn trong lệnh giả định dự án nằm ở `/home/user/zico`.
 5. Dựng khoảng 85–140 khung mỗi phút (30–50 phút một tập). Không chạy hai lượt dựng cùng lúc.
 
+## Tiếng đã lưu trong `studio/kho-tieng/`
+- `giong/`: 312 file lời thu của mọi tập (FLAC, không mất chất lượng). Khôi phục để dùng lại: `cd studio && python3 kho-tieng/khoi-phuc.py` (ra `out/giong/`), rồi mới chạy `giong_vai.py`, `nen.py`.
+- `giong-goc/`: `giong-goc-mau.wav` là mẫu để tạo lại giọng kể trên Speko; `giong-goc-hien-tai-150Hz.flac` là tiếng chuẩn đang dùng, để nghe đối chiếu.
+- `nhac/`: `nhac-guitar-quay-ban-3-DANG-DUNG` là nhạc nền hiện tại (tập 26 trở đi; `nhac_dan3.py` tự viết lại cho khớp từng phim), và nhạc chủ đề điện tử.
+- `tieng-tung-tap/`: tiếng hoàn chỉnh từng tập, tách nguyên từ phim đã giao. Chỉ sửa hình thì ghép thẳng: `ffmpeg -i hinh.mp4 -i tap-XX.m4a -map 0:v -map 1:a -c copy phim.mp4`.
+
+`studio/anh-bia/`: ảnh bìa các tập và ảnh kênh. `studio/cong-cu/lam-viec/cu/`: lệnh và mảnh cảnh của các tập trước 26, giữ để tra cứu.
+
 ## KHÔNG có trên GitHub
-Phim đã dựng và file giọng đã thu (`studio/out/`). Bản nhẹ các tập và mẫu giọng gốc ở Google Drive. Muốn sửa hình một tập cũ thì dựng lại được từ mã, nhưng phần tiếng phải tách từ phim đã gửi hoặc thu lại.
+Phim đã dựng (`studio/out/`): bản chính nằm ở máy chủ kênh, bản nhẹ cả 30 tập ở Google Drive.
+
+Kho `zico` là kho chung và CÔNG KHAI, mỗi dự án một nhánh; không đụng vào nhánh của dự án khác. Tải nhanh: `git clone --single-branch --depth 1 -b claude/admiring-brown-im98ha <địa chỉ kho>`.
