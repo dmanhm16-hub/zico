@@ -2,12 +2,12 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–30 (tập 30 "Cái tộ đừng ai mở nắp", ngày 31/12/2026). **Việc kế tiếp: tập 31**, chủ kênh chưa chọn chủ đề.
+- **Đã xong:** tập 1–31 (tập 31 "Hạt gạo bị bỏ rơi", cơm tấm, ngày 31/12/2026). **Việc kế tiếp: tập 32**, chủ kênh chưa chọn chủ đề.
 
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
-2. `docs/kich-ban-ca-kho-to.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-30.md`: mẫu bài đăng.
-3. `studio/scenes/ca-kho-to.js`, `studio/src/ca-kho.js`: mẫu dựng cảnh mới nhất.
+2. `docs/kich-ban-hat-gao-be.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-31.md`: mẫu bài đăng.
+3. `studio/scenes/hat-gao-be.js`, `studio/src/com-tam.js`: mẫu dựng cảnh mới nhất.
 
 ## Cách chủ kênh muốn làm việc
 - Trả lời bằng tiếng Việt. Viết kịch bản cho xem, chờ chữ "duyệt" rồi mới thu giọng và dựng.
@@ -34,15 +34,15 @@ Xem số dư trước khi thu. Nếu đổi cả tài khoản Speko thì tạo l
 1. Cài: `cd studio && npm i`; `pip install numpy scipy soundfile opencv-python-headless praat-parselmouth`; `apt-get install -y fluidsynth musescore-general-soundfont` (tiếng guitar thu thật).
 2. Lời: `scenes/<phim>.loi.json`, rồi `python3 giong_vai.py <phim>` ra mốc thời gian và `out/audio.wav`.
 3. Tiếng: `scenes/<phim>.nen.json`, rồi `python3 nen.py <phim>` ra `out/am-thanh.wav`; chép ra tên riêng vì lần sau bị ghi đè.
-4. Hình: bộ lệnh tập 26–30 ở `studio/cong-cu/lam-viec/`. Tập 30 gồm các mảnh `ck-*.js`:
-   - `ghep30.sh` ghép mảnh thành `scenes/ca-kho-to.js`; `sua.py` thay chữ an toàn trong mảnh; `thieu30.py` tìm hàm chưa khai báo.
-   - `t30.sh "11,41" ".2,.5,.9" out/a.jpg cột rộng cao` xem thử cảnh.
-   - `lam30.sh` dựng cả phim; `va30.sh "16,25"` chỉ dựng lại vài cảnh rồi ghép, soát và nén; `xem30.py 1,2,3 out/x.jpg` tấm soi lớn.
-   - Làm tập mới: chép bộ này, đổi số tập, tên phim và chữ viết tắt `ck`. Đường dẫn trong lệnh giả định dự án nằm ở `/home/user/zico`.
+4. Hình: bộ lệnh tập 26–31 ở `studio/cong-cu/lam-viec/`. Tập 31 gồm các mảnh `hg-*.js`:
+   - `ghep31.sh` ghép mảnh thành `scenes/hat-gao-be.js`; `sua.py` thay chữ an toàn trong mảnh; `thieu31.py` tìm hàm chưa khai báo.
+   - `t31.sh "11,38" ".2,.5,.9" out/a.jpg cột rộng cao` xem thử cảnh.
+   - `lam31.sh` dựng cả phim; `va31.sh "16,25"` chỉ dựng lại vài cảnh rồi ghép, soát và nén; `xem31.py 1,2,3 out/x.jpg` tấm soi lớn.
+   - Làm tập mới: chép bộ này, đổi số tập, tên phim và chữ viết tắt `hg`. Đường dẫn trong lệnh giả định dự án nằm ở `/home/user/zico`.
 5. Dựng khoảng 85–140 khung mỗi phút (30–50 phút một tập). Không chạy hai lượt dựng cùng lúc.
 
 ## Tiếng đã lưu trong `studio/kho-tieng/`
-- `giong/`: 312 file lời thu của mọi tập (FLAC, không mất chất lượng). Khôi phục để dùng lại: `cd studio && python3 kho-tieng/khoi-phuc.py` (ra `out/giong/`), rồi mới chạy `giong_vai.py`, `nen.py`.
+- `giong/`: 319 file lời thu của mọi tập (FLAC, không mất chất lượng). Khôi phục để dùng lại: `cd studio && python3 kho-tieng/khoi-phuc.py` (ra `out/giong/`), rồi mới chạy `giong_vai.py`, `nen.py`.
 - `giong-goc/`: `giong-goc-mau.wav` là mẫu để tạo lại giọng kể trên Speko; `giong-goc-hien-tai-150Hz.flac` là tiếng chuẩn đang dùng, để nghe đối chiếu.
 - `nhac/`: `nhac-guitar-quay-ban-3-DANG-DUNG` là nhạc nền hiện tại (tập 26 trở đi; `nhac_dan3.py` tự viết lại cho khớp từng phim), và nhạc chủ đề điện tử.
 - `tieng-tung-tap/`: tiếng hoàn chỉnh từng tập, tách nguyên từ phim đã giao. Chỉ sửa hình thì ghép thẳng: `ffmpeg -i hinh.mp4 -i tap-XX.m4a -map 0:v -map 1:a -c copy phim.mp4`.
@@ -50,6 +50,6 @@ Xem số dư trước khi thu. Nếu đổi cả tài khoản Speko thì tạo l
 `studio/anh-bia/`: ảnh bìa các tập và ảnh kênh. `studio/cong-cu/lam-viec/cu/`: lệnh và mảnh cảnh của các tập trước 26, giữ để tra cứu.
 
 ## KHÔNG có trên GitHub
-Phim đã dựng (`studio/out/`): bản chính nằm ở máy chủ kênh, bản nhẹ cả 30 tập ở Google Drive.
+Phim đã dựng (`studio/out/`): bản chính nằm ở máy chủ kênh, bản nhẹ cả 31 tập ở Google Drive.
 
 Kho `zico` là kho chung và CÔNG KHAI, mỗi dự án một nhánh; không đụng vào nhánh của dự án khác. Tải nhanh: `git clone --single-branch --depth 1 -b xom-la <địa chỉ kho>`.
