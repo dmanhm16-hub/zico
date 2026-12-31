@@ -1,0 +1,45 @@
+# Bàn giao dự án Xóm Lá (đọc file này trước khi làm tiếp)
+
+- **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
+- **Nhánh có mã nguồn:** `claude/admiring-brown-im98ha`. Nhánh `main` chỉ có README. Nhánh mới phải tách từ nhánh này.
+- **Đã xong:** tập 1–30 (tập 30 "Cái tộ đừng ai mở nắp", ngày 31/12/2026). **Việc kế tiếp: tập 31**, chủ kênh chưa chọn chủ đề.
+
+## Đọc theo thứ tự
+1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
+2. `docs/kich-ban-ca-kho-to.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-30.md`: mẫu bài đăng.
+3. `studio/scenes/ca-kho-to.js`, `studio/src/ca-kho.js`: mẫu dựng cảnh mới nhất.
+
+## Cách chủ kênh muốn làm việc
+- Trả lời bằng tiếng Việt. Viết kịch bản cho xem, chờ chữ "duyệt" rồi mới thu giọng và dựng.
+- "Đạo diễn khó tính": 3 giây đầu bí ẩn, cuốn hút; nhịp nhanh, khoảng 3 giây một cảnh; mỗi cảnh một ý máy quay riêng; đồ hoạ bằng hoặc hơn tập 1; không sửa lại các tập cũ.
+- Phóng to TẤT CẢ các cảnh (ít nhất 6 khung mỗi cảnh, rộng từ 324 px), sửa kỹ rồi mới gửi.
+- Giữ giọng kể gốc: 150 Hz, lên xuống 6 nửa cung, nhấn nhá tinh nghịch, không gồng, không khàn. Vịt kêu "Quạc!". Dùng "Ớ", không dùng "Á".
+- Nhạc: bản 3 guitar đồng quê (`"dango":{"v":3}`), vui, không ru ngủ.
+- Lỗi hay bị chê: đồ vật lơ lửng, tay chân thẳng đơ, chân cắm xuống đất, nhân vật dính nhau, chữ hay đồ vật che mặt, mặt bị cắt mép, dây lơ lửng, lộ lõi dưới lông.
+- Gửi mỗi tập: bản chính 1080x1920, bài đăng TikTok, và bản nhẹ dưới 7 MB lên thư mục phim trên Google Drive.
+- Kịch bản để dành: `mot-sang-khon`, `ai-nuoi-ai`, `cai-lu`, `de-danh-con-cho-chon-loi-hua`, `de-danh-oc-sen-bo-ngang` (trong `docs/kich-ban-*.md`).
+
+## Giọng (Speko, `cartesia:sonic-3.6`)
+| Vai | Giọng |
+|---|---|
+| Người kể | giọng nhân bản "Giọng kể chuyện", lấy mã bằng `voice_clones_list`; thu xong chạy `nhan-nha.py thu.wav ke-hoach.json ra.wav 150 6 220` |
+| Tèo | `8e8f222d-c817-4cc5-822b-8bf76ca7e98d` |
+| Ông Sáu, anh Hai | `0e58d60a-2f1a-4252-81bd-3db6af45fb41` |
+| Bà Tư, Mận | `935a9060-373c-49e4-b078-f4ea6326987a` |
+| Bi, Na | `b8cd71e3-bc14-4538-a530-d6314731c036` |
+
+Xem số dư trước khi thu. Nếu đổi cả tài khoản Speko thì tạo lại giọng kể từ `giong-goc.wav` trong thư mục Drive "Xóm Lá - Giọng gốc" (chủ kênh đã có sự đồng ý của chủ giọng).
+
+## Dựng một tập
+1. Cài: `cd studio && npm i`; `pip install numpy scipy soundfile opencv-python-headless praat-parselmouth`; `apt-get install -y fluidsynth musescore-general-soundfont` (tiếng guitar thu thật).
+2. Lời: `scenes/<phim>.loi.json`, rồi `python3 giong_vai.py <phim>` ra mốc thời gian và `out/audio.wav`.
+3. Tiếng: `scenes/<phim>.nen.json`, rồi `python3 nen.py <phim>` ra `out/am-thanh.wav`; chép ra tên riêng vì lần sau bị ghi đè.
+4. Hình: bộ lệnh tập 26–30 ở `studio/cong-cu/lam-viec/`. Tập 30 gồm các mảnh `ck-*.js`:
+   - `ghep30.sh` ghép mảnh thành `scenes/ca-kho-to.js`; `sua.py` thay chữ an toàn trong mảnh; `thieu30.py` tìm hàm chưa khai báo.
+   - `t30.sh "11,41" ".2,.5,.9" out/a.jpg cột rộng cao` xem thử cảnh.
+   - `lam30.sh` dựng cả phim; `va30.sh "16,25"` chỉ dựng lại vài cảnh rồi ghép, soát và nén; `xem30.py 1,2,3 out/x.jpg` tấm soi lớn.
+   - Làm tập mới: chép bộ này, đổi số tập, tên phim và chữ viết tắt `ck`. Đường dẫn trong lệnh giả định dự án nằm ở `/home/user/zico`.
+5. Dựng khoảng 85–140 khung mỗi phút (30–50 phút một tập). Không chạy hai lượt dựng cùng lúc.
+
+## KHÔNG có trên GitHub
+Phim đã dựng và file giọng đã thu (`studio/out/`). Bản nhẹ các tập và mẫu giọng gốc ở Google Drive. Muốn sửa hình một tập cũ thì dựng lại được từ mã, nhưng phần tiếng phải tách từ phim đã gửi hoặc thu lại.

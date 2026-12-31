@@ -1,5 +1,7 @@
 # Làm song song bằng một phiên Claude khác
 
+Bắt đầu từ `docs/ban-giao.md`, file đó mới và đầy đủ hơn.
+
 Dự án: `dmanhm16-hub/zico`. Mã nguồn phim nằm ở nhánh `claude/admiring-brown-im98ha`; nhánh `main` chỉ có README.
 
 **Trước khi làm:** đọc `.claude/skills/phim-hoat-hinh-3d/SKILL.md` (toàn bộ yêu cầu của chủ kênh), rồi `docs/kich-ban-cho-noi.md` làm mẫu. Chạy `cd studio && npm i`.

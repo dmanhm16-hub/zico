@@ -1,0 +1,1 @@
+cd /home/user/zico/studio; S=/home/user/zico/studio/cong-cu/lam-viec; { sed "s#'./meo-dai-duoi\.#'./dom-dom-an-chu.#g; 1s#.*#// Tập 27 \"Con đom đóm ăn chữ\" của kênh Xóm Lá. Truyện hư cấu.#; s#^import { phao } from.*#&\nimport * as DM from '../src/dom-dom.js';#" $S/md-dau.js; cat $S/dd-[0-9].js; cat $S/md-duoi.js; } > $S/dd-tam.js && mv $S/dd-tam.js scenes/dom-dom-an-chu.js
