@@ -1,7 +1,7 @@
 # Bàn giao dự án Xóm Lá (đọc file này trước khi làm tiếp)
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
-- **Nhánh có mã nguồn:** `claude/admiring-brown-im98ha`. Nhánh `main` chỉ có README. Nhánh mới phải tách từ nhánh này.
+- **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
 - **Đã xong:** tập 1–30 (tập 30 "Cái tộ đừng ai mở nắp", ngày 31/12/2026). **Việc kế tiếp: tập 31**, chủ kênh chưa chọn chủ đề.
 
 ## Đọc theo thứ tự
@@ -52,4 +52,4 @@ Xem số dư trước khi thu. Nếu đổi cả tài khoản Speko thì tạo l
 ## KHÔNG có trên GitHub
 Phim đã dựng (`studio/out/`): bản chính nằm ở máy chủ kênh, bản nhẹ cả 30 tập ở Google Drive.
 
-Kho `zico` là kho chung và CÔNG KHAI, mỗi dự án một nhánh; không đụng vào nhánh của dự án khác. Tải nhanh: `git clone --single-branch --depth 1 -b claude/admiring-brown-im98ha <địa chỉ kho>`.
+Kho `zico` là kho chung và CÔNG KHAI, mỗi dự án một nhánh; không đụng vào nhánh của dự án khác. Tải nhanh: `git clone --single-branch --depth 1 -b xom-la <địa chỉ kho>`.
