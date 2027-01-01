@@ -5,3 +5,6 @@ scenes/thu-v5.*
 scenes/ss-cu.*
 scenes/ss-moi.*
 scenes/gt-v5.*
+
+# cảnh nháp do bk-t.sh tự sinh để xem thử
+scenes/bk-thu.*
