@@ -2,14 +2,14 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–31 (tập 31 "Hạt gạo bị bỏ rơi", cơm tấm; soát, sửa hình, dựng lại và đưa bản nhẹ lên Drive ngày 1/1/2027). **Việc kế tiếp: tập 32 "Cái bình không cạn"** (chủ kênh xin chủ đề nhân văn): kịch bản nháp ở `docs/kich-ban-binh-khong-can.md`, CHỜ chủ kênh duyệt rồi mới thu giọng; ba giọng mới (Tí Mập, chị Lành, anh Tám) phải gửi nghe thử trước. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành cho Tết, chưa duyệt.
+- **Đã xong:** tập 1–32 (tập 32 "Cái bình không cạn", chủ đề tình người; tập đầu dựng bằng máy v5, xong ngày 1/1/2027). Ba giọng mới Tí Mập, chị Lành, anh Tám đang dùng **kiểu 1**, chủ kênh chưa chốt: nếu chọn kiểu 2 thì sửa `loi32.py`, chạy lại tiếng và hình các cảnh 23, 24, 25. **Việc kế tiếp: tập 33 "Nồi bánh gõ cửa"** (`docs/kich-ban-noi-banh.md`), để dành cho Tết (đăng trước giao thừa 5/2/2027), CHỜ chủ kênh duyệt kịch bản.
 
-- **Máy dựng v5 (1/1/2027, nhánh `xom-la-nang-cap-v5`):** chủ kênh yêu cầu nâng cấp lớn về đồ hoạ, cử động và thêm nhân vật. Cách dùng ở mục "MÁY DỰNG v5" trong SKILL.md. Phim thử trước/sau đã gửi, CHỜ chủ kênh nhận xét. Tập 32 dựng bằng máy này; tập 1–31 không đổi.
+- **Máy dựng v5 (1/1/2027):** nâng cấp lớn về đồ hoạ, cử động, thêm 8 nhân vật. Cách dùng ở mục "MÁY DỰNG v5" và "BÀI HỌC TẬP 32" trong SKILL.md. Dùng từ tập 32; tập 1–31 không đổi.
 
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
-2. `docs/kich-ban-hat-gao-be.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-31.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 32 tập: `docs/xom-la-tieu-de-mo-ta-32-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
-3. `studio/scenes/hat-gao-be.js`, `studio/src/com-tam.js`: mẫu dựng cảnh mới nhất.
+2. `docs/kich-ban-binh-khong-can.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-32.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 32 tập: `docs/xom-la-tieu-de-mo-ta-32-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
+3. `studio/cong-cu/lam-viec/bk-*.js`, `studio/src/binh-tra.js`: mẫu dựng cảnh mới nhất (máy v5).
 
 ## Cách chủ kênh muốn làm việc
 - Trả lời bằng tiếng Việt. Viết kịch bản cho xem, chờ chữ "duyệt" rồi mới thu giọng và dựng.

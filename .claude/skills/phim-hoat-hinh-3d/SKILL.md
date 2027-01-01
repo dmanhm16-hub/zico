@@ -321,3 +321,12 @@ Chủ kênh yêu cầu "nâng cấp lớn", nhân vật cũ giữ nguyên nét n
 - **Cảnh:** `const k5=C5.canh5(sc,{luc:'ngay'|'chieu'|'dem'})`, mỗi khung gọi `k5(t)`. Khung dọc hẹp: ở độ sâu z chỉ thấy |x| < 0,18 x khoảng cách tới máy.
 - **Lỗi đã gặp:** bụi phấn hoa trôi trước áo, trước mặt trông như vết bẩn → `{phan:0}` cho cảnh cận; đi ngang thì sân phải rộng (`{duong:9}`), nếu không chân lẫn trong cỏ; đông người thì hàng sau đứng trên ván, và chỉ cho người ở rìa vẫy tay, nếu không tay che mặt nhau; râu phải mọc từ trong da ra, gốc cắt phẳng trông như dán.
 - **Phim thử:** `bash cong-cu/lam-viec/v5-lam.sh` (dựng cảnh bằng máy cũ và máy mới rồi xếp chồng, sau đó giới thiệu nhân vật).
+
+## BÀI HỌC TẬP 32 "Cái bình không cạn" (1/1/2027, tập đầu dựng bằng máy v5)
+- **Mẫu làm việc:** cảnh viết rời trong `cong-cu/lam-viec/bk-0…9.js`, `bk-ghep.sh` ghép thành `scenes/binh-khong-can.js` (sửa ở mảnh `bk-*.js`, KHÔNG sửa file ghép). Xem thử: `bk-t.sh <cảnh> <tỉ lệ> ra.jpg <cột> [w h]`. Tiếng: `nen32.py` rồi `nen.py`. Xuất cả phim: `lam32.sh` (khoảng 50 phút). Vá cảnh: `va32.sh 24,25,…`.
+- **Người nói mà miệng khép:** phải truyền `level:lv('T',t)` hoặc dùng `N(...)`. Viết `mouth:lv(...)` là sai (ra số, miệng đứng im). Trước khi xuất phim, quét từng lời xem cảnh đó có `N(…,'vai'` hay `level:lv('vai'` chưa, rồi soi 8 khung liền nhau ngay lúc đang nói.
+- **Một mắt bạc màu:** đèn điểm đặt gần mặt loá vào tròng mắt phẳng. Gọi `MATKHO(sc)` sau khi đặt đủ nhân vật.
+- **Mặt có vệt trắng:** ánh nước, khói, hơi vẽ đè lên mặt thì độ đậm dưới 0,1 và nhoè rộng.
+- **Đường đất ban đêm:** màu gốc phải tối (`#6e5846`), màu nhạt sẽ cháy thành sông sữa. Quầng đèn là tấm phẳng, to quá thì cắm xuống đất thành vạch ngang: quầng nhỏ (khoảng 2), phần sáng đất dùng đĩa riêng.
+- **Uống nước:** miệng gáo, miệng ly phải che môi; chữ tiếng động không đè mặt; nắp, ấm không che miệng người đang nói.
+- **Trộn tiếng:** `lui` 4,2 và đoạn nhạc dưới lời quan trọng để mức 0,65–0,9. Đo bằng `cong-cu/lan.py` (mỗi lời nên hơn nền từ 6 dB).
