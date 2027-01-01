@@ -388,3 +388,12 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Tay cầm đồ qua cửa sổ:** tay quá tầm thì `P()` lặng lẽ duỗi hết cỡ rồi dừng, món đồ thành lơ lửng. Phải dời vai lại gần và để bàn tay nằm TRONG khung hình. Đồ chuyền tay: lúc nào cũng có ít nhất một bàn tay chạm.
 - **Chữ tiếng động** đặt xong phải xem ở giây chữ to nhất: không được đè mắt người hay mắt con vật.
 - **Xem đúng giây cần xem:** `diem35.sh "20:0.1,29:1.5" ra.jpg cột rộng cao`.
+
+## BÀI HỌC TẬP 36 (tiệm đồ chơi, chợ đêm)
+- **Mẫu dựng:** `cong-cu/lam-viec/dc-0.js` + `dc-[a-h].js` + `dc-duoi.js`, ghép bằng `dc-ghep.sh`. Nháp `dc-t.sh "3,4" "0.1,0.5" ra.jpg cột rộng cao`; đúng giây: `diem36.sh`. Xuất `hinh36.sh`, vá `va36.sh 2,4`, tiếng `nen36.py` + `nen.py`, ghép `lam36.sh`, soi `xem36.py`.
+- **Ba phép soát trước khi xuất, chạy chung được:** `soat-xuyen.mjs` (dính nhau), `soat-chan.mjs` (chân với đất), `soat-can.mjs` (MỚI: vật chắn sát ống kính; tập này bắt được một người khách đi ngang che đen cả hình nửa giây ở cảnh 45 mà ảnh thưa không thấy).
+- **Soi khung hình ở ảnh nhỏ 270x480, bảy mốc mỗi cảnh, đủ 45 cảnh TRƯỚC khi xuất.** Xuất bản đầy mất hơn một tiếng; sửa mặt bị cắt mép, chữ che mắt ở bước nháp chỉ mất vài phút. `phong36.py` phóng to mọi chỗ `soat-xuyen` báo.
+- **Máy quay đi trên đường cong** (`sin(k*PI)`) hay làm mặt trôi khỏi khung ở giữa cảnh: luôn xem mốc 0.5.
+- **Người đi chợ** (`khach:n` trong `TIEM`, `CHO`) đi ngang trước ống kính: cảnh trong tiệm mà máy quay đứng ngoài thì để `khach:0`.
+- **Ghế, bàn cho người ngồi** phải theo chân ngắn của nhân vật: bàn ghế quán chè hạ `.20` chân mới chạm đất.
+- **Thùng mở nắp** nên xoay cho nắp bật sang bên, nếu không nắp che mặt người mở.
