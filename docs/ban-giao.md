@@ -2,7 +2,7 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–31 (tập 31 "Hạt gạo bị bỏ rơi", cơm tấm; soát, sửa hình, dựng lại và đưa bản nhẹ lên Drive ngày 1/1/2027). **Việc kế tiếp: tập 32 "Nồi bánh gõ cửa"** (bánh tét, chờ người về Tết): kịch bản nháp ở `docs/kich-ban-noi-banh.md`, CHỜ chủ kênh duyệt rồi mới thu giọng.
+- **Đã xong:** tập 1–31 (tập 31 "Hạt gạo bị bỏ rơi", cơm tấm; soát, sửa hình, dựng lại và đưa bản nhẹ lên Drive ngày 1/1/2027). **Việc kế tiếp: tập 32 "Cái bình không cạn"** (chủ kênh xin chủ đề nhân văn): kịch bản nháp ở `docs/kich-ban-binh-khong-can.md`, CHỜ chủ kênh duyệt rồi mới thu giọng; ba giọng mới (Tí Mập, chị Lành, anh Tám) phải gửi nghe thử trước. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành cho Tết, chưa duyệt.
 
 - **Máy dựng v5 (1/1/2027, nhánh `xom-la-nang-cap-v5`):** chủ kênh yêu cầu nâng cấp lớn về đồ hoạ, cử động và thêm nhân vật. Cách dùng ở mục "MÁY DỰNG v5" trong SKILL.md. Phim thử trước/sau đã gửi, CHỜ chủ kênh nhận xét. Tập 32 dựng bằng máy này; tập 1–31 không đổi.
 

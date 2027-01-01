@@ -1,6 +1,6 @@
-# Tập 32: Nồi bánh gõ cửa
+# Để dành cho Tết: Nồi bánh gõ cửa
 
-> **Trạng thái: bản nháp, chờ chủ kênh duyệt.** Chưa thu giọng, chưa dựng hình.
+> **Trạng thái: bản nháp, CHƯA duyệt.** Ngày 1/1/2027 chủ kênh muốn tập 32 làm chủ đề nhân văn, nên tập 32 đổi sang `kich-ban-binh-khong-can.md`; bản này đề xuất làm tập 33, đăng trước giao thừa.
 
 **Một câu:** Anh Hai hẹn "ba mươi con dìa", mà năm nay tháng Chạp không có ngày ba mươi. Cả xóm nấu nồi bánh tét, thề thức trắng đêm chờ anh, rồi ngủ gục hết. Ba giờ sáng, chỉ còn mình Tèo, và có ai đó gõ cửa… từ trong nồi.
 
