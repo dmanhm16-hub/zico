@@ -1,6 +1,6 @@
 # Tập 33: Con chó chôn lời hứa
 
-> **Trạng thái: bản 2, CHỜ DUYỆT (1/1/2027).** Chưa thu giọng. Dựng bằng máy v5.
+> **Trạng thái: bản 2, ĐÃ DUYỆT ngày 1/1/2027.** Đang thu giọng và dựng. Dựng bằng máy v5.
 
 ## Bản 2 nâng gì so với bản nháp
 1. **Ba lần đặt xương.** Con Vện đưa khúc xương nhỏ cho Tèo ba lần: lên dép (Tèo đá ra), lên gối (Tèo thảy qua cửa sổ), xuống chân (Tèo mới chịu nghe). Nhờ vậy giây đầu phim có lời giải: thứ đặt lên gối chính là lời hứa của Tèo.
