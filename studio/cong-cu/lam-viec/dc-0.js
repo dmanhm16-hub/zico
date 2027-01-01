@@ -29,14 +29,14 @@ const TOP=TD.TOP, HEM=TD.HEM, QX0=TD.KQ.x0, QX1=TD.KQ.x1, QZ=TD.KQ.z;
 const NEN36={top:'#070b2a',mid:'#1b2458',low:'#4a4a80',cloud:'#3a4068',fog:'#2a2750',fogD:.013};
 const LUC36={
   tiem:{...NEN36,key:'#ffdfae',keyI:1.75,hemi:'#d8c8dc',ground:'#6a5048',hemiI:1.05,nang:[-2.4,6.0,4.6]},      // trong tiệm, đèn bàn vàng
-  cho:{...NEN36,key:'#ffd8a8',keyI:1.55,hemi:'#b8b0e0',ground:'#5c4658',hemiI:1.10,nang:[-3.4,7.0,-2.6]},       // giữa hẻm chợ sáng trưng
+  cho:{...NEN36,key:'#ffdcb0',keyI:2.1,hemi:'#c8c0ea',ground:'#7a5c64',hemiI:1.25,nang:[4.6,5.6,2.4]},       // giữa hẻm chợ sáng trưng
   van:{...NEN36,top:'#050924',mid:'#121c4c',low:'#2c3a74',fog:'#161f48',key:'#9fb8ff',keyI:1.25,hemi:'#7f95d8',ground:'#2c3354',hemiI:.95,nang:[-4.0,7.0,3.6]},  // chợ vãn xanh lam
   xua:{top:'#3f8fe0',mid:'#9fd0f0',low:'#ffe7b4',cloud:'#fff4dc',fog:'#ffe0a8',fogD:.020,key:'#ffd486',keyI:3.4,hemi:'#ffeccb',ground:'#a07a4a',hemiI:1.35,nang:[-4.2,6.0,5.0]},  // hai mươi bốn năm trước, nắng vàng
   nha:{...NEN36,key:'#ffc98a',keyI:1.1,hemi:'#8f96d0',ground:'#4a3c50',hemiI:.75,nang:[2.0,5.0,3.0]},
 };
 const SANG36=(sc,l='tiem',b=7)=>L.nang(sc,LUC36[l],{bong:b});
 /** TIỆM + chợ trước cửa. o: {l, tiem:{…}, cho:{…}|0, den: cường độ đèn bàn} → {T: userData tiệm, C: chợ, up(t,c)} */
-const TIEM=(sc,o={})=>{ SANG36(sc,o.l||'tiem',o.b||6); const R={}; R.g=TD.tiem(o.tiem||{}); R.T=R.g.userData; sc.add(R.g); if(o.cho!==0)R.C=TD.choDem(sc,{x:[-7,7],khach:4,nhaB:0,...(o.cho||{})}); if(R.T.den){ const p=V(.28,.70,0).add(R.T.den.position); R.ld=am(sc,p.x+.30,p.y+.10,p.z+.15,o.den??3.4,4.2,'#ffc27a'); } R.lt=am(sc,.2,2.95,-1.15,o.tr??2.6,4.6,'#ffd6a0'); R.up=(t,c,p={})=>{ R.T.the?.(t,p.the??1); R.C?.up(t,c,{di:p.di??1}); }; return R; };
+const TIEM=(sc,o={})=>{ SANG36(sc,o.l||'tiem',o.b||6); const R={}; R.g=TD.tiem(o.tiem||{}); R.T=R.g.userData; sc.add(R.g); if(o.cho!==0)R.C=TD.choDem(sc,{x:[-7,7],khach:4,nhaB:0,...(o.cho||{})}); if(R.T.den){ const p=V(.28,.70,0).add(R.T.den.position); R.ld=am(sc,p.x+.05,p.y-.02,p.z+.62,(o.den??3.4)*.62,4.2,'#ffc27a'); R.ld.decay=1.1; } /* khách đứng ngoài hẻm cũng có đèn rọi mặt */ R.lk=am(sc,o.lk?.[0]??.2,2.1,o.lk?.[1]??.15,o.lk?.[2]??1.6,3.6,'#ffd2a0'); R.lk.decay=1; R.lt=am(sc,.2,2.95,-1.15,o.tr??2.6,4.6,'#ffd6a0'); R.up=(t,c,p={})=>{ R.T.the?.(t,p.the??1); R.C?.up(t,c,{di:p.di??1}); }; return R; };
 /** HẺM CHỢ nhìn dọc trục x */
 const CHO=(sc,o={})=>{ SANG36(sc,o.l||'cho',o.b||8); const C=TD.choDem(sc,{x:[-9,12],khach:6,bo:[0,0],...o}); const A=[[-2,3.0],[3,3.0],[8,3.0]].slice(0,o.nl??3).map(([x,y])=>am(sc,x,y,HEM,o.I??3.4,6.5,'#ffbd72')); return {C,A,up:(t,c,p)=>C.up(t,c,p)}; };
 const DAT=(h,x,z,ry,y)=>{ h.position.x=x; h.position.z=z; if(ry!==undefined)h.rotation.y=ry; if(y!==undefined)h.position.y=y; return h; };
@@ -58,4 +58,6 @@ const TOIGOC=(x,o,k,y0=0,y1=.5)=>{ if(k<=0)return; const g=x.createLinearGradien
 /** khuỷu chỉ xuống và ra ngoài khi tay với đồ trên bàn */
 const KHUYU=[V(-.9,-.8,-.35),V(.9,-.8,-.35)];
 /** điện thoại trong tay phải của anh Hai (h): màn hình hướng về mặt */
-const DIENTHOAI=(sc,h,i=1)=>{ const g=XG.dienThoai(.17,.32); g.userData.ten='điệnthoại'; sc.add(g); const l=am(sc,0,1,0,.7,1.3,'#a8d8ff'); return (nghieng=-.62,ry=0)=>{ h.updateWorldMatrix(true,true); const p=tayCua(h,i),r=h.rotation.y; g.position.copy(p).add(V(Math.sin(r)*.050,.13,Math.cos(r)*.050)); g.rotation.order='YXZ'; g.rotation.set(nghieng,r+PI+ry,0); l.position.copy(g.position).add(V(-Math.sin(r)*.10,.12,-Math.cos(r)*.10)); return g; }; };
+const DIENTHOAI=(sc,h,i=1)=>{ const g=XG.dienThoai(.17,.32); g.userData.ten='điệnthoại'; sc.add(g); const l=am(sc,0,1,0,.025,1.3,'#a8d8ff'); return (nghieng=-.62,ry=0)=>{ h.updateWorldMatrix(true,true); const p=tayCua(h,i),r=h.rotation.y; g.position.copy(p).add(V(Math.sin(r)*.050,.13,Math.cos(r)*.050)); g.rotation.order='YXZ'; g.rotation.set(nghieng,r+PI+ry,0); l.position.copy(g.position).add(V(-Math.sin(r)*.10,.12,-Math.cos(r)*.10)); return g; }; };
+/** ghế đẩu gỗ cao c */
+const GHEDAU=(sc,x,z,c=.5)=>{ const g=new THREE.Group(),m=std('#a8693c'),m2=std('#8a5230'); g.userData.ten='ghếđẩu'; const a=outlined(new THREE.CylinderGeometry(.19,.185,.045,30),m,.006); a.position.y=c-.0225; g.add(a); for(let i=0;i<4;i++){ const q=PI/4+i*PI/2,l=outlined(new THREE.CylinderGeometry(.018,.020,c-.045,10),m2,.005); l.position.set(Math.sin(q)*.145,(c-.045)/2,Math.cos(q)*.145); l.rotation.set(Math.cos(q)*.07,0,-Math.sin(q)*.07); g.add(l); } g.position.set(x,0,z); sc.add(g); return g; };
