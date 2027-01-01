@@ -330,3 +330,13 @@ Chủ kênh yêu cầu "nâng cấp lớn", nhân vật cũ giữ nguyên nét n
 - **Đường đất ban đêm:** màu gốc phải tối (`#6e5846`), màu nhạt sẽ cháy thành sông sữa. Quầng đèn là tấm phẳng, to quá thì cắm xuống đất thành vạch ngang: quầng nhỏ (khoảng 2), phần sáng đất dùng đĩa riêng.
 - **Uống nước:** miệng gáo, miệng ly phải che môi; chữ tiếng động không đè mặt; nắp, ấm không che miệng người đang nói.
 - **Trộn tiếng:** `lui` 4,2 và đoạn nhạc dưới lời quan trọng để mức 0,65–0,9. Đo bằng `cong-cu/lan.py` (mỗi lời nên hơn nền từ 6 dB).
+
+## BÀI HỌC TẬP 33 "Con chó chôn lời hứa" (1/1/2027, 45 cảnh, máy v5)
+- **Mẫu làm việc:** mảnh `cv-0…9.js`, `cv-ga.js` (cảnh 38–45), `cv-duoi.js`, ghép bằng `cv-ghep.sh`. Xem thử `cv-t.sh <cảnh> <tỉ lệ> ra.jpg <cột> [w h]`; đặt `GHEP=0` để khỏi ghép lại. Tiếng `nen33.py`, xuất `lam33.sh`, vá `va33.sh 24,25`, tấm soi `xem33.py 1,2,3 ra.jpg`.
+- **Con chó** `src/cho-ven.js`: `ven()` dáng đi, ngồi, nằm, bắt tay, bơi, vẫy đuôi, tai và mắt riêng; `xuong`, `dongXuong` (đống xương), `noHoa` (xương nở bông), `vatHoa` (vạt hoa), `duoiXuong` (đuôi đốt xương). Dùng lại được cho tập khác.
+- **Chân trần:** `nguoi(sc,{...TEO,shoe:'#5a2b22',v5:{...TEO.v5,chanTran:1}},…)`. Chỉ đổi màu dép bằng màu da thì quai dép vẫn còn.
+- **Bụi, giọt, tia** (`C.bui`, `PHUN`, `vang`): quên gọi cập nhật mỗi khung thì các hạt nằm chồng ở gốc toạ độ thành cục trắng khổng lồ.
+- **`tayThan` đè `hands`** cùng bên tay: muốn tay với tới vật thì truyền `tt([..],null)`.
+- **Chạy giữa đồng:** nhân vật đứng gần gốc toạ độ, cỏ, dừa, hoa trôi ngược lại theo tấm; nhanh hơn dời máy quay và cỏ gần không bị hụt.
+- **Lời thoại đè mặt người đang nằm ngủ:** chỉnh `pd` của cảnh để dòng chữ nằm ở khoảng trống (cửa sổ), đừng để mặc định.
+- **Tiếng gõ ngắn** đưa vào `K['lop']` phải đệm im 0,13 giây hai đầu, vì `nen.py` vuốt 0,12 giây mỗi đầu, không đệm thì mất phát gõ. Hàm `ghi`, `lop` trong `nen33.py` lo sẵn (mõ gỗ nhiều cao độ, tiếng nước ụp, chó sủa). File phải ở 44100 Hz.

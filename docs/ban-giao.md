@@ -4,14 +4,14 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–32 (tập 32 "Cái bình không cạn", chủ đề tình người; tập đầu dựng bằng máy v5, xong ngày 1/1/2027). Ba giọng mới Tí Mập, chị Lành, anh Tám dùng **kiểu 1**, chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 33 "Con chó chôn lời hứa"** (`docs/kich-ban-con-cho-chon-loi-hua.md`, chủ kênh chọn 1/1/2027; bản 2 đã gửi, CHỜ duyệt rồi mới thu giọng). "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
+- **Đã xong:** tập 1–33 (tập 32 "Cái bình không cạn", tập 33 "Con chó chôn lời hứa", đều dựng bằng máy v5). Giọng Tí Mập, chị Lành, anh Tám chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 34, ĐỔI BỐI CẢNH** (xem dòng đầu): đề xuất vài nơi cho chủ kênh chọn, viết kịch bản, chờ "duyệt" rồi mới thu giọng. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
 
 - **Máy dựng v5 (1/1/2027):** nâng cấp lớn về đồ hoạ, cử động, thêm 8 nhân vật. Cách dùng ở mục "MÁY DỰNG v5" và "BÀI HỌC TẬP 32" trong SKILL.md. Dùng từ tập 32; tập 1–31 không đổi.
 
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
-2. `docs/kich-ban-binh-khong-can.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-32.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 32 tập: `docs/xom-la-tieu-de-mo-ta-32-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
-3. `studio/cong-cu/lam-viec/bk-*.js`, `studio/src/binh-tra.js`: mẫu dựng cảnh mới nhất (máy v5).
+2. `docs/kich-ban-con-cho-chon-loi-hua.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-33.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 33 tập: `docs/xom-la-tieu-de-mo-ta-33-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
+3. `studio/cong-cu/lam-viec/cv-*.js`, `studio/src/cho-ven.js` (chó, xương, bông), `bk-*.js`, `studio/src/binh-tra.js`: mẫu dựng cảnh mới nhất (máy v5).
 
 ## Cách chủ kênh muốn làm việc
 - Trả lời bằng tiếng Việt. Viết kịch bản cho xem, chờ chữ "duyệt" rồi mới thu giọng và dựng.
@@ -29,6 +29,9 @@
 | Người kể | giọng nhân bản "Giọng kể chuyện", lấy mã bằng `voice_clones_list`; thu xong chạy `nhan-nha.py thu.wav ke-hoach.json ra.wav 150 6 220` |
 | Tèo | `8e8f222d-c817-4cc5-822b-8bf76ca7e98d` |
 | Ông Sáu, anh Hai | `0e58d60a-2f1a-4252-81bd-3db6af45fb41` |
+| Chị Lành | `8e8f222d-c817-4cc5-822b-8bf76ca7e98d` (kiểu 1) |
+| Anh Tám | `0e58d60a-2f1a-4252-81bd-3db6af45fb41` (kiểu 1) |
+| Tí Mập | `b8cd71e3-bc14-4538-a530-d6314731c036` (kiểu 1) |
 | Bà Tư, Mận | `935a9060-373c-49e4-b078-f4ea6326987a` |
 | Bi, Na | `b8cd71e3-bc14-4538-a530-d6314731c036` |
 
@@ -46,7 +49,7 @@ Xem số dư trước khi thu. Nếu đổi cả tài khoản Speko thì tạo l
 5. Dựng khoảng 85–140 khung mỗi phút (30–50 phút một tập). Không chạy hai lượt dựng cùng lúc.
 
 ## Tiếng đã lưu trong `studio/kho-tieng/`
-- `giong/`: 319 file lời thu của mọi tập (FLAC, không mất chất lượng). Khôi phục để dùng lại: `cd studio && python3 kho-tieng/khoi-phuc.py` (ra `out/giong/`), rồi mới chạy `giong_vai.py`, `nen.py`.
+- `giong/`: 328 file lời thu của mọi tập (FLAC, không mất chất lượng). Khôi phục để dùng lại: `cd studio && python3 kho-tieng/khoi-phuc.py` (ra `out/giong/`), rồi mới chạy `giong_vai.py`, `nen.py`.
 - `giong-goc/`: `giong-goc-mau.wav` là mẫu để tạo lại giọng kể trên Speko; `giong-goc-hien-tai-150Hz.flac` là tiếng chuẩn đang dùng, để nghe đối chiếu.
 - `nhac/`: `nhac-guitar-quay-ban-3-DANG-DUNG` là nhạc nền hiện tại (tập 26 trở đi; `nhac_dan3.py` tự viết lại cho khớp từng phim), và nhạc chủ đề điện tử.
 - `tieng-tung-tap/`: tiếng hoàn chỉnh từng tập, tách nguyên từ phim đã giao. Chỉ sửa hình thì ghép thẳng: `ffmpeg -i hinh.mp4 -i tap-XX.m4a -map 0:v -map 1:a -c copy phim.mp4`.
