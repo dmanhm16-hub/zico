@@ -2,7 +2,7 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–32 (tập 32 "Cái bình không cạn", chủ đề tình người; tập đầu dựng bằng máy v5, xong ngày 1/1/2027). Ba giọng mới Tí Mập, chị Lành, anh Tám đang dùng **kiểu 1**, chủ kênh chưa chốt: nếu chọn kiểu 2 thì sửa `loi32.py`, chạy lại tiếng và hình các cảnh 23, 24, 25. **Việc kế tiếp: tập 33 "Nồi bánh gõ cửa"** (`docs/kich-ban-noi-banh.md`), để dành cho Tết (đăng trước giao thừa 5/2/2027), CHỜ chủ kênh duyệt kịch bản.
+- **Đã xong:** tập 1–32 (tập 32 "Cái bình không cạn", chủ đề tình người; tập đầu dựng bằng máy v5, xong ngày 1/1/2027). Ba giọng mới Tí Mập, chị Lành, anh Tám dùng **kiểu 1**, chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 33 "Nồi bánh gõ cửa"** (`docs/kich-ban-noi-banh.md`), để dành cho Tết (đăng trước giao thừa 5/2/2027), kịch bản bản 2 đã gửi, CHỜ chủ kênh duyệt rồi mới thu giọng.
 
 - **Máy dựng v5 (1/1/2027):** nâng cấp lớn về đồ hoạ, cử động, thêm 8 nhân vật. Cách dùng ở mục "MÁY DỰNG v5" và "BÀI HỌC TẬP 32" trong SKILL.md. Dùng từ tập 32; tập 1–31 không đổi.
 
