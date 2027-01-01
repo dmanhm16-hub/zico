@@ -397,3 +397,8 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Người đi chợ** (`khach:n` trong `TIEM`, `CHO`) đi ngang trước ống kính: cảnh trong tiệm mà máy quay đứng ngoài thì để `khach:0`.
 - **Ghế, bàn cho người ngồi** phải theo chân ngắn của nhân vật: bàn ghế quán chè hạ `.20` chân mới chạm đất.
 - **Thùng mở nắp** nên xoay cho nắp bật sang bên, nếu không nắp che mặt người mở.
+- **Tay với hụt: `soat-tay.mjs` (MỚI).** Tay ngắn hơn đích thì máy lặng lẽ dừng giữa chừng, món đồ thành lơ lửng; tập này cây tuốc nơ vít cảnh 33 treo giữa trời mà ba phép soát kia không báo. Thêm `vua:1` vào `P()` để tay vừa đủ dài. Dòng "đồ cầm rời tay" phải bằng 0; dòng "với hụt đích" thì phóng to bằng `phong-tay.py`, chỉ sửa chỗ nhìn ra được.
+- **Người đi nối đuôi, cúi sát nhau:** nhìn chéo thì tóc người trước đè lên mặt người sau dù không dính thật. Giãn cách 1,2 m trở lên và cho tay dài ra (`vua:1`).
+- **Vật ngậm ngang mỏ vịt** (búa, tuốc): đầu to phải chìa ra phía không có mặt ai, chúc xuống; để bên này thì che mắt vịt.
+- **Đồ trên kệ nằm ngay sau mũi, mắt nhân vật** (con lật đật đỏ thành "mũi hề"): dời máy quay vài phân.
+- **Dây đèn chợ** treo cao 2,9–3,35 m: máy quay cất lên quá 2,7 m là dây cắt ngang mặt.
