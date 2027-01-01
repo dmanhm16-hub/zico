@@ -309,3 +309,15 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Vòng lặp đầu cuối phải đúng cả VẬT lẫn LỜI: lời nói "trong cái cối" thì hạt phải rớt vô cối. Đáy tối: hình tròn tô chuyển màu, `fog:false`, `colorSpace=SRGBColorSpace`, nếu thiếu sẽ ra màu xanh dương.
 - `TM.phoSG` có vỉa hè ở x ≈ `rong`: quán dàn ngang rộng thì tăng `rong` lên 5.4, nếu không lòi mảng xám ở góc đường.
 - Trước khi dựng cả phim, soi riêng mép khung: đầu nhân vật CHÍNH không được chạm mép trái, mép phải (tập 31 phải dựng lại 7 cảnh vì sót lỗi này). Lùi máy quay khoảng 10% hoặc dời điểm nhìn. Dời xong xem lại mép bên kia, dễ lòi người đứng ngoài vô khung.
+
+## MÁY DỰNG v5 (1/1/2027): nhân vật đẹp hơn, cử động như người thật, cảnh dày chi tiết. DÙNG TỪ TẬP 32
+Chủ kênh yêu cầu "nâng cấp lớn", nhân vật cũ giữ nguyên nét nhận ra. Chỉ bật cho tập mới; tập cũ không gọi `sang5()` nên không đổi (đã so 5 phim cũ trước/sau: lệch 0 điểm ảnh). Sửa `nhan-vat.js`, `ve4.js`, `main.js`, `character.js` thì phải so lại như vậy.
+- **Bật:** `import { sang5 } from '../src/ve5.js'; sang5();` thay cho `sang4();`, và `film={v3:1,v4:1,v5:1,…}`. Thiếu `v5:1` thì lò xo đứng im (không có khung mồi). Mẫu: `cong-cu/lam-viec/v5-ghep.sh`, `v5-duoi.js`.
+- **File:** `src/ve5.js` (lò xo `loxo`, quán tính `quan`, ánh sáng trời hắt `moiTruong`), `src/nv5.js` (thân, tay chân, bàn tay năm ngón, bàn chân, tóc từng lọn, mặt, `pose5`), `src/kho-nhan-vat.js` (8 nhân vật mới, kính, ria, râu dê, khăn đóng, khăn rằn quấn đầu), `src/canh5.js` (lu, chậu hoa, cây chuối, rào tre, dây phơi, mây, bóng lá, tia nắng).
+- **Cử động:** gọi `P(h,t,{…})` như cũ, máy tự lo: lấy đà và dư âm, dồn trọng tâm khi đứng, gót chạm trước rồi lăn bàn chân, hông và vai xoay ngược nhau, áo và tóc trễ theo người, mắt liếc trước đầu quay sau, chớp mắt không đều, tay vung theo lời khi `level`>0. Vận tốc đi phải bằng `walk*cỡ` (hoặc `run*cỡ`), lệch là trượt chân.
+- **Nét mặt thêm:** `nghi`, `ranh`, `met`, `me`, `ngu` (cộng calm happy joy worry sad angry squint shock). Nhìn máy khi chạy ngang: `look:[-.9,0]`.
+- **Riêng từng nhân vật** (`v5:{…}` trong khai báo): `co` ('so' sơ mi, 'ba' bà ba, 'thun', 'dai' áo dài), `tay`, `quan` (độ dài 0–1), `tui`, `soc`, `yem`, `tapde`, `bung`, `eo`, `bong` (bông tai), `dau` (cỡ đầu), `giay`.
+- **Nhân vật mới:** `moi5('coTho'|'chuBa'|'baChin'|'tiMap'|'chiLanh'|'beBong'|'thayDo'|'anhTam')`, cỡ chuẩn `KHO5[ten].s*.84`. Chưa có giọng: chọn giọng và cho chủ kênh nghe trước khi dùng trong tập.
+- **Cảnh:** `const k5=C5.canh5(sc,{luc:'ngay'|'chieu'|'dem'})`, mỗi khung gọi `k5(t)`. Khung dọc hẹp: ở độ sâu z chỉ thấy |x| < 0,18 x khoảng cách tới máy.
+- **Lỗi đã gặp:** bụi phấn hoa trôi trước áo, trước mặt trông như vết bẩn → `{phan:0}` cho cảnh cận; đi ngang thì sân phải rộng (`{duong:9}`), nếu không chân lẫn trong cỏ; đông người thì hàng sau đứng trên ván, và chỉ cho người ở rìa vẫy tay, nếu không tay che mặt nhau; râu phải mọc từ trong da ra, gốc cắt phẳng trông như dán.
+- **Phim thử:** `bash cong-cu/lam-viec/v5-lam.sh` (dựng cảnh bằng máy cũ và máy mới rồi xếp chồng, sau đó giới thiệu nhân vật).

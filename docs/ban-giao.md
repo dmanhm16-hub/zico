@@ -4,6 +4,8 @@
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
 - **Đã xong:** tập 1–31 (tập 31 "Hạt gạo bị bỏ rơi", cơm tấm; soát, sửa hình, dựng lại và đưa bản nhẹ lên Drive ngày 1/1/2027). **Việc kế tiếp: tập 32 "Nồi bánh gõ cửa"** (bánh tét, chờ người về Tết): kịch bản nháp ở `docs/kich-ban-noi-banh.md`, CHỜ chủ kênh duyệt rồi mới thu giọng.
 
+- **Máy dựng v5 (1/1/2027, nhánh `xom-la-nang-cap-v5`):** chủ kênh yêu cầu nâng cấp lớn về đồ hoạ, cử động và thêm nhân vật. Cách dùng ở mục "MÁY DỰNG v5" trong SKILL.md. Phim thử trước/sau đã gửi, CHỜ chủ kênh nhận xét. Tập 32 dựng bằng máy này; tập 1–31 không đổi.
+
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
 2. `docs/kich-ban-hat-gao-be.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-31.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 31 tập: `docs/xom-la-tieu-de-mo-ta-31-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
