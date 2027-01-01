@@ -169,5 +169,5 @@
 | 35 | 1:57 | Con vịt ngồi trước cái máng trống trơn, khăn ăn vẫn cột cổ, liếc thẳng vô ống kính. | Đứng yên, chờ cái liếc | Gió lùa. Cốc… | **Con vịt:** "QUẠC!" |
 | 36 | 1:59 | Trên sàng, mấy hạt nguyên thấy hạt bể được cưng, leo lên vành sàng, bịt mũi nhảy xuống đòi bể theo. | Trên vành sàng ngó xuống như ván nhảy hồ bơi | Tõm. Tõm. Tõm | **Bà Tư:** "Ủa? Tụi bây giành BỂ hả?" |
 | 37 | 2:02 | Tèo nằm gối đầu lên chân bà Tư, khe răng đã nhú một chút trắng. Mẻ nằm trên bụng nó, lên xuống theo hơi thở. | Lùi rất chậm, chiều xuống | Dế. Một cây đàn | **Bà Tư:** "(nhẹ) Bể một góc… vẫn là hạt GẠO." |
-| 38 | 2:06 | Gió thổi. Mẻ lăn khỏi bụng Tèo, nảy tưng tưng qua thềm, rớt tỏm vô khe cái cối đá. | Đuổi theo hạt gạo sát đất | Tưng. Tưng. Tỏm | **Tèo:** "Ớ! Mẻ ĐÂU rồi?" |
+| 38 | 2:06 | Gió thổi. Mẻ lăn khỏi bụng Tèo, nảy tưng tưng qua thềm, nảy trên miệng cối đá, lăn vô lòng cối, ngước lên rồi chìm vô đáy tối. | Đuổi theo hạt gạo sát đất, vòng lên trên miệng cối rồi chúi vô đáy đen, nối liền cảnh 39 | Tưng. Tưng. Keng. Tỏm | **Tèo:** "Ớ! Mẻ ĐÂU rồi?" |
 | 39 | 2:09 | Tối đen. Hai con mắt tròn mở ra, chớp chớp. | Nối liền khung hình cảnh 1 | Xào… xào… | **Người kể:** "(thầm) Trong cái cối này… có đứa bị BỎ RƠI." |

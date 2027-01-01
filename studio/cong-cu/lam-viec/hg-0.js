@@ -1,3 +1,5 @@
+/** giữ nhãn nổ nằm trọn trong khung 720 */
+const kepX31=(s,X,co)=>{ const w=co*(.36*s.length+.62)*1.10+22; return w>=360?360:Math.min(720-w,Math.max(w,X)); };
 // ===== TẬP 31: HẠT GẠO BỊ BỎ RƠI =====
 const KHA={hair:'side',hairColor:'#4a3226',shirt:'#8a4a78',pants:'#3a3040',skin:'#eab48e'};
 /** ông khách ria vểnh */

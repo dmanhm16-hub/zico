@@ -299,3 +299,12 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - `studio/nhac_dan.py` (mô hình dây rung, giai điệu tự viết): `nen.json` → `"dango":{"bpm":145,"doan":[[từ,tới,ô nhịp bắt đầu,"ngat|het|lo"]],"le":[[mốc,"E4 C#4",giây,mức]],"vuot":[[mốc,"G3 … G5",giây/nốt,mức]]}`, `muc.nhac` ≈ -23, `lui` 2. Mẫu dùng: `scenes/khen-nhau.nen.json`. Bản lặp liền: `python3 nhac_dan.py ra.wav 32`.
 - **Dùng bản 2** `studio/nhac_dan2.py` (`"dango":{"v":2,…}`): tiếng guitar thu thật từ kho MuseScore_General (MIT), 32 ô nhịp A – A' – B – cao trào, từ ô 8 có đàn thứ hai, trầm và lắc đệm khẽ (`"dem":0` để tắt). Máy mới phải cài: `apt-get install -y fluidsynth musescore-general-soundfont && pip install mido`. `muc.nhac` ≈ -22.6. Màu tiếng khớp video mẫu trong 3 dB ở mọi dải.
 - **Chủ kênh chê bản 2 "vẫn còn ru ngủ"**: guitar gảy một mình dù 145 nhịp/phút vẫn hiền. Bản 3 `studio/nhac_dan3.py` (`"dango":{"v":3,"bpm":160,…}`, `muc.nhac` -21.5, `lui` 2.8): guitar chính nảy ngắn + quạt chặt phách yếu + trầm nhún + banjo rải móc kép + giậm chân, vỗ tay, lắc + huýt sáo, vào đủ ban ngay ô đầu. Ngưỡng tự kiểm: ≥ 6 tiếng/giây, độ sáng ≥ 1200 Hz (`do-nhac.py`), sáu nhạc cụ lệch nhau không quá 4 dB.
+
+## Bài học tập 31 (soát lại trước khi giao, 1/1/2027)
+- Nhãn nổ `sfx` bị cắt mép: từ tập 31 `ghep31.sh` chèn `kepX31` (ở `hg-0.js`) tự đẩy nhãn vào trong khung 720. Tập mới chép theo. Vẫn phải tự xem nhãn có đè mặt hay đè bảng hiệu không.
+- Máy quất nhanh mà cảnh có `bam:1` thì nhân vật hiện 2–3 bóng chồng: thêm `lat:16` (hoặc 20) vào cảnh, `main.js` tự tăng số lát theo độ nhanh của máy, khung đứng yên không tốn thêm.
+- Nhún trên nắp, trên ghế: đừng dùng `|sin|` (gần như lúc nào cũng ở trên không). Chia nhịp: 40% chân chạm và khuỵu gối, 60% bay. Gốc chân đặt đúng mặt nắp, không đặt ở đỉnh núm.
+- Hạt gạo `ME` cao khoảng .98 x cỡ, gốc ở giữa: đứng trên nắm tay thì đặt `tay.y + .49*cỡ + .04`, cao hơn là lơ lửng.
+- Người bước ra khỏi cửa xe: chỉ cho hiện SAU khi cửa mở hết, tay khép trước ngực rồi mới dang, nếu không tay và mặt lòi qua cánh cửa.
+- Vòng lặp đầu cuối phải đúng cả VẬT lẫn LỜI: lời nói "trong cái cối" thì hạt phải rớt vô cối. Đáy tối: hình tròn tô chuyển màu, `fog:false`, `colorSpace=SRGBColorSpace`, nếu thiếu sẽ ra màu xanh dương.
+- `TM.phoSG` có vỉa hè ở x ≈ `rong`: quán dàn ngang rộng thì tăng `rong` lên 5.4, nếu không lòi mảng xám ở góc đường.
