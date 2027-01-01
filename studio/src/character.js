@@ -1,11 +1,12 @@
 // Nhân vật "đầu tròn": khối 3D trơn + viền vỏ lật ngược (inverted hull) + mặt 2D dán trước đầu.
 import * as THREE from 'three';
 import { V4, vien4 } from './ve4.js';
+import { V5 } from './ve5.js';
 const INK='#160a0c';
 export const std=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.78,...o});
 export const flat=(c,e=.0)=>new THREE.MeshStandardMaterial({color:c,roughness:.9,emissive:c,emissiveIntensity:e,side:THREE.DoubleSide});
 export const ink=()=>new THREE.MeshBasicMaterial({color:INK,side:THREE.DoubleSide});
-export function hullMat(w,c){ if(V4.on)w*=.82; const m=new THREE.MeshBasicMaterial({color:c||INK,side:THREE.BackSide}); m.onBeforeCompile=s=>{ s.vertexShader=s.vertexShader.replace('#include <begin_vertex>',`vec3 transformed=position+normalize(normal)*${w.toFixed(4)};`); }; m.customProgramCacheKey=()=>'hull'+w; return m; }
+export function hullMat(w,c){ if(V4.on)w*=.82; if(V5.on)w*=.80; const m=new THREE.MeshBasicMaterial({color:c||INK,side:THREE.BackSide}); m.onBeforeCompile=s=>{ s.vertexShader=s.vertexShader.replace('#include <begin_vertex>',`vec3 transformed=position+normalize(normal)*${w.toFixed(4)};`); }; m.customProgramCacheKey=()=>'hull'+w; return m; }
 export function outlined(geo,mat,w=.018){ const g=new THREE.Group(),a=new THREE.Mesh(geo,mat); a.castShadow=true; g.add(a,new THREE.Mesh(geo,hullMat(w,V4.on&&mat.color&&!mat.map&&!mat.vertexColors?vien4(mat.color):undefined))); return g; }
 export const ellipse=(rx,ry,s=40)=>{ const g=new THREE.CircleGeometry(1,s); g.scale(rx,ry,1); return g; };
 export const shape=(pts)=>{ const s=new THREE.Shape(); pts(s); return new THREE.ShapeGeometry(s,20); };

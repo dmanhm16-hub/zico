@@ -9,7 +9,7 @@ import GIONG from './di-tre.giong.json';
 const U=.84, NHO='sepia(.34) saturate(.8) contrast(1.03)';
 const SANG={top:'#3f8fdc',mid:'#8fcdf2',low:'#cfeaf5',cloud:'#ffffff',fog:'#d3e8dc',fogD:.014,key:'#ffe9bd',keyI:3.0,hemi:'#d4e8ff',ground:'#c4a67c',hemiI:2.0,stars:0};
 const SUONG={...SANG,top:'#a8bfd2',mid:'#d8d6c8',low:'#efe0c0',cloud:'#f7ead0',fog:'#e4dcc6',fogD:.042,key:'#ffd9a0',keyI:2.1,hemi:'#dfe4e6',hemiI:1.75};
-const TEO={shirt:'#ef7f2d',pants:'#3a5a86',hair:'spiky'}, NA={shirt:'#f2a3bf',pants:'#6a54a0',hair:'long',blush:true}, TI={shirt:'#efb42f',pants:'#34507c',blush:true}, GIAO={shirt:'#eeeade',pants:'#39465e',hair:'side'};
+const TEO={shirt:'#ef7f2d',pants:'#3a5a86',hair:'spiky',v5:{tay:.58,quan:.66}}, NA={shirt:'#f2a3bf',pants:'#6a54a0',hair:'long',blush:true,v5:{co:'thun',tay:.46,quan:.80,bong:'#ffd23f'}}, TI={shirt:'#efb42f',pants:'#34507c',blush:true}, GIAO={shirt:'#eeeade',pants:'#39465e',hair:'side'};
 const BAN_=[MAN,TI,{shirt:'#58a4d6',pants:'#3b3452',hair:'side'},{shirt:'#7fb257',pants:'#4a3a2c',braid:true},{shirt:'#b58ad6',pants:'#2f3a5e',hair:'long'},{shirt:'#e8e0c8',pants:'#5a3c2c',hair:'spiky'}];
 // ---- TRE: thân có mắt, lá, bụi, bó
 const tham=(L,r=.05)=>{ const p=[[0,0]]; for(let y=0;y<L;y+=.36){ p.push([r*1.18,y+.001],[r*1.18,y+.018],[r*.94,y+.04],[r*.92,Math.min(L,y+.34)]); } p.push([r*.9,L],[0,L+.001]); return new THREE.LatheGeometry(p.map(q=>new THREE.Vector2(...q)),14); };

@@ -11,7 +11,7 @@ export const bong4=()=>{ const C=THREE.ShaderChunk; if(C._v4)return; C._v4=1; co
 /** vá chất liệu chuẩn. troi = màu trời hắt lên mép vật */
 export const sang4=({troi='#bfe0ff',vien=.34}={})=>{ V4.on=1; bong4(); const c=new THREE.Color(troi);
   for(const k of['standard','physical']){ const L=THREE.ShaderLib[k]; if(L._v4)continue; L._v4=1;
-    L.vertexShader=L.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vO4;').replace('#include <begin_vertex>','#include <begin_vertex>\nvO4=position;');
+    L.vertexShader=L.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vO4;\n#ifdef GOC5\nattribute vec3 goc5;\n#endif').replace('#include <begin_vertex>','#include <begin_vertex>\n#ifdef GOC5\nvO4=goc5;\n#else\nvO4=position;\n#endif');
     L.fragmentShader=L.fragmentShader.replace('#include <common>',`#include <common>\nvarying vec3 vO4;\n${NOI4}`)
     .replace('#include <color_fragment>',`#include <color_fragment>
 #ifdef VAI4

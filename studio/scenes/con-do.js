@@ -7,7 +7,7 @@ import { std, outlined } from '../src/character.js';
 import GIONG from './con-do.giong.json'; // thời lượng cảnh + mốc phụ đề theo giọng đọc (giong.py tạo ra)
 const N={...MOODS.night,fogD:.045,top:'#081646',mid:'#0d3263',cloud:'#2d5d90',fog:'#17466e',hemi:'#6f92d0',hemiI:2.6,ground:'#3a2a30',keyI:2.6}, D=MOODS.dawn, ease=k=>k<0?0:k>1?1:k*k*(3-2*k), mix=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k);
 const cam=(c,p,l)=>{ c.position.set(...p); c.lookAt(...l); }, V=(x,y,z)=>new THREE.Vector3(x,y,z);
-const MAN={shirt:'#d23c48',pants:'#2f3a5e',hair:'pigtail',blush:true}, SAU={shirt:'#77573c',pants:'#3a2a30',beard:true,old:true,hat:'non',skin:'#dc9c70',quai:'#c79a70'}, ME={shirt:'#8a6fc0',hair:'long',pants:'#2a2438'};
+const MAN={shirt:'#d23c48',pants:'#2f3a5e',hair:'pigtail',blush:true,v5:{co:'ba',tay:.74}}, SAU={shirt:'#77573c',pants:'#3a2a30',beard:true,old:true,hat:'non',skin:'#dc9c70',quai:'#c79a70',v5:{co:'ba',tay:.72,loe:.008}}, ME={shirt:'#8a6fc0',hair:'long',pants:'#2a2438'};
 export const SAU_TRE={...SAU,old:false,hat:null,hairColor:'#2a2024',beardColor:'#332829',beardDark:'#120c0e'}; // ông Sáu năm xưa: tóc râu còn đen
 const THAY={shirt:'#cdbf9c',pants:'#4a4038',beard:true,old:true};
 const FOLK=[{hat:'non',shirt:'#2f7480',pants:'#231a28',quai:'#b58496'},{shirt:'#b2984e',pants:'#33242a'},{hat:'non',shirt:'#b83560',pants:'#2a1c38',quai:'#8f9cba'},{braid:true,shirt:'#d08a3c',pants:'#2a2238'},{hair:'side',shirt:'#4166ac',pants:'#20243c'},{hat:'taibeo',shirt:'#87a548',pants:'#4a5a30'},{scarf:true,old:true,shirt:'#9a5a8a',pants:'#241a2c'}];

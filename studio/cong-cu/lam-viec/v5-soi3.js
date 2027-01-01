@@ -1,0 +1,4 @@
+A_.push({fov:30,build(sc,c){ NEN(sc); return G5_(sc,c,[[batu(sc,-.5,0,.1),{mood:'happy',level:.6}],[ong(sc,.5,0,-.1),t=>({mood:'shock',level:.9,mouth:'open',seed:3})]],[0,1.7,3.6],[0,1.62,0]); }});
+const DI_=(v,o={},ry=1.2)=>({fov:30,dur:2,build(sc,c){ NEN(sc); const h=teo(sc,0,0,ry),b=batu(sc,0,-1.2,ry); const k=.722*.86; return t=>{ const s=v*k*t-1.2*0; for(const [q,z] of[[h,0],[b,-1.3]]){ q.position.set(Math.sin(ry)*s+(z?1.0:-.3),0,Math.cos(ry)*s+z); P(q,t,{[v>1.5?'run':'walk']:v,mood:'happy',seed:z?2:1,...o}); } datMay(c,t,[Math.sin(ry)*s+.2,1.2,Math.cos(ry)*s+6],[Math.sin(ry)*s+.2,.95,Math.cos(ry)*s-.6],{fov:28,tay:0,mo:0}); }; }});
+A_.push(DI_(1.1),DI_(2.6));
+A_.push({fov:30,dur:4,build(sc,c){ NEN(sc); return G5_(sc,c,[[anhHai(sc,-.55,0,.25),{mood:'happy',level:.01}],[teo(sc,.55,0,-.2),t=>({mood:'happy',level:t>.6&&t<3?.35+.35*Math.abs(Math.sin(t*9)):0,mouth:'smile',seed:3})]],[0,1.3,5.4],[0,1.15,0]); }});

@@ -10,7 +10,7 @@ import GIONG from './chen-com.giong.json';
 const U=.84, NHO='sepia(.40) saturate(.85) contrast(1.02)', KE='sepia(.16) saturate(.95) brightness(1.03)';
 const CHIEU={top:'#54508f',mid:'#e8875a',low:'#ffc470',cloud:'#ffb48a',fog:'#eda06a',fogD:.018,key:'#ffb765',keyI:3.0,hemi:'#ffd6bd',ground:'#8a5a48',hemiI:1.75,stars:0};
 // ---- NHÂN VẬT
-const BATU={scarf:true,old:true,scarfColor:'#f2e6cb',shirt:'#23958c',pants:'#2b2230'}, BATU_TRE={hair:'braid',braid:true,shirt:'#23958c',pants:'#2b2230'}, CON={shirt:'#3f6fb0',pants:'#2a2a38',hair:'side',build:{w:1.18,h:1}}, BI={shirt:'#c9ad84',pants:'#5b4636',skin:'#dd9b70',shoe:'#dd9b70'}, BABI={shirt:'#93a35a',pants:'#33303c',hat:'non',quai:'#c79a70'};
+const BATU={scarf:true,old:true,scarfColor:'#f2e6cb',shirt:'#23958c',pants:'#2b2230',v5:{co:'ba',loe:.006}}, BATU_TRE={hair:'braid',braid:true,shirt:'#23958c',pants:'#2b2230'}, CON={shirt:'#3f6fb0',pants:'#2a2a38',hair:'side',build:{w:1.18,h:1}}, BI={shirt:'#c9ad84',pants:'#5b4636',skin:'#dd9b70',shoe:'#dd9b70',v5:{co:'thun',tay:.44,quan:.56}}, BABI={shirt:'#93a35a',pants:'#33303c',hat:'non',quai:'#c79a70'};
 const NHAM=t=>({blinkAt:t}); // mắt luôn nhắm: bà Tư mù
 const chung=(o)=>{ const m=new THREE.MeshStandardMaterial({color:o,roughness:.9,side:THREE.DoubleSide}); return m; };
 /** khăn rằn quấn cổ: hai mẹ con cùng một chiếc */
