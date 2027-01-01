@@ -2,7 +2,7 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–32 (tập 32 "Cái bình không cạn", chủ đề tình người; tập đầu dựng bằng máy v5, xong ngày 1/1/2027). Ba giọng mới Tí Mập, chị Lành, anh Tám dùng **kiểu 1**, chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 33, chủ kênh muốn kịch bản KHÁC "Nồi bánh gõ cửa"** (bản 2 nằm ở `docs/kich-ban-noi-banh.md`, để dành); đã đề xuất 5 chủ đề, chờ chọn.
+- **Đã xong:** tập 1–32 (tập 32 "Cái bình không cạn", chủ đề tình người; tập đầu dựng bằng máy v5, xong ngày 1/1/2027). Ba giọng mới Tí Mập, chị Lành, anh Tám dùng **kiểu 1**, chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 33 "Con chó chôn lời hứa"** (`docs/kich-ban-con-cho-chon-loi-hua.md`, chủ kênh chọn 1/1/2027; bản 2 đã gửi, CHỜ duyệt rồi mới thu giọng). "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
 
 - **Máy dựng v5 (1/1/2027):** nâng cấp lớn về đồ hoạ, cử động, thêm 8 nhân vật. Cách dùng ở mục "MÁY DỰNG v5" và "BÀI HỌC TẬP 32" trong SKILL.md. Dùng từ tập 32; tập 1–31 không đổi.
 
@@ -19,7 +19,7 @@
 - Nhạc: bản 3 guitar đồng quê (`"dango":{"v":3}`), vui, không ru ngủ.
 - Lỗi hay bị chê: đồ vật lơ lửng, tay chân thẳng đơ, chân cắm xuống đất, nhân vật dính nhau, chữ hay đồ vật che mặt, mặt bị cắt mép, dây lơ lửng, lộ lõi dưới lông.
 - Gửi mỗi tập: bản chính 1080x1920, bài đăng TikTok, và bản nhẹ dưới 7 MB lên thư mục phim trên Google Drive.
-- Kịch bản để dành: `mot-sang-khon`, `ai-nuoi-ai`, `cai-lu`, `de-danh-con-cho-chon-loi-hua`, `de-danh-oc-sen-bo-ngang` (trong `docs/kich-ban-*.md`).
+- Kịch bản để dành: `mot-sang-khon`, `ai-nuoi-ai`, `cai-lu`, `de-danh-oc-sen-bo-ngang` (trong `docs/kich-ban-*.md`).
 
 ## Giọng (Speko, `cartesia:sonic-3.6`)
 | Vai | Giọng |
