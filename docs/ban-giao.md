@@ -8,7 +8,7 @@
 
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
-2. `docs/kich-ban-hat-gao-be.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-31.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 31 tập: `docs/xom-la-tieu-de-mo-ta-31-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
+2. `docs/kich-ban-hat-gao-be.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-31.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 32 tập: `docs/xom-la-tieu-de-mo-ta-32-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
 3. `studio/scenes/hat-gao-be.js`, `studio/src/com-tam.js`: mẫu dựng cảnh mới nhất.
 
 ## Cách chủ kênh muốn làm việc

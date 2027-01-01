@@ -1,6 +1,6 @@
 # Tập 32: Cái bình không cạn
 
-> **Trạng thái: bản nháp, chờ chủ kênh duyệt.** Chưa thu giọng, chưa dựng hình.
+> **Trạng thái: chủ kênh đã duyệt ngày 1/1/2027.** Đã thu giọng, dựng bằng máy v5; phim dài 2 phút 27 giây (cột Giây bên dưới là dự kiến lúc viết, mốc thật nằm ở `studio/scenes/binh-khong-can.giong.json`).
 > Thay cho "Nồi bánh gõ cửa" (`kich-ban-noi-banh.md`), để dành cho tập Tết.
 
 **Một câu:** Bà Tư đặt một bình trà trước cổng cho người đi đường. Cả xóm uống hoài mà bình không bao giờ cạn. Tèo với Tí Mập thức đêm rình con ma châm nước, và bắt được… nguyên cái xóm.
@@ -69,7 +69,7 @@ Ba giọng mới sẽ gửi chủ kênh nghe thử trước khi thu cả tập.
 
 Tôi có tìm tục để lu nước trước nhà cho khách qua đường ở miền Tây nhưng chưa thấy nguồn nào nói rõ, nên phim **không** nói đó là tục lệ.
 
-Nguồn (đọc qua phần tóm tắt tìm kiếm, sẽ mở lại trước khi thu giọng):
+Nguồn (đã mở đọc bài gốc ngày 1/1/2027):
 - https://vnexpress.net/tra-da-mien-phi-ngay-he-o-sai-gon-2198758.html
 - https://daidoanket.vn/sai-gon-mien-phi-10023848.html
 - https://vietnamnet.vn/sai-gon-nhung-chuyen-nho-ma-lay-dong-long-nguoi-198006.html
