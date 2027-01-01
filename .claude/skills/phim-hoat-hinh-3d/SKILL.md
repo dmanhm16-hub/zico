@@ -370,3 +370,7 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Gọi `P()` hai lần trong một khung** làm hỏng lò xo cử động: vị trí miệng, tay cần biết trước thì tính một lần lúc dựng.
 - **Bảng đèn chạy chữ:** chữ chạy thì khung nào cũng như bị cắt; để đứng yên.
 - **Tiếng:** bụng réo dựng có khoang vang 300–1300 Hz (`bung` trong `nen35.py`), chỉ trầm thôi thì loa điện thoại không nghe ra.
+- **`soat-xuyen` không thấy mấy thứ này, phải tự soi khung thật phóng to:** đồ mặc trên người (tạp dề lún vô áo khi chạy: dùng `bam:1`), hạt rời lòi qua thành vật đựng (hạt cơm lòi qua chén: thu nhỏ đụn, nhấc lên), và hai mặt phẳng trùng nhau thành sọc đen nhấp nháy (khung cửa, mặt đứng bậc xe: cho lệch ít nhất 1 cm).
+- **Tay cầm đồ qua cửa sổ:** tay quá tầm thì `P()` lặng lẽ duỗi hết cỡ rồi dừng, món đồ thành lơ lửng. Phải dời vai lại gần và để bàn tay nằm TRONG khung hình. Đồ chuyền tay: lúc nào cũng có ít nhất một bàn tay chạm.
+- **Chữ tiếng động** đặt xong phải xem ở giây chữ to nhất: không được đè mắt người hay mắt con vật.
+- **Xem đúng giây cần xem:** `diem35.sh "20:0.1,29:1.5" ra.jpg cột rộng cao`.
