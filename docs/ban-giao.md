@@ -6,7 +6,7 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–34 (tập 32 "Cái bình không cạn", 33 "Con chó chôn lời hứa", 34 "Tầng mười ba" dựng bằng máy v5). Giọng Tí Mập, chị Lành, anh Tám, bà Mười, chú Bảy chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 35**, tiếp tục đổi bối cảnh: đề xuất vài chủ đề, viết kịch bản, chờ "duyệt" rồi mới thu giọng. Tập 33 còn nhiều chỗ dính nhau; đã đề nghị sửa, chủ kênh chưa trả lời, không tự sửa. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
+- **Đã xong:** tập 1–34 (tập 32 "Cái bình không cạn", 33 "Con chó chôn lời hứa", 34 "Tầng mười ba" dựng bằng máy v5). Giọng Tí Mập, chị Lành, anh Tám, bà Mười, chú Bảy chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 35 "Chuyến xe buýt cuối"** (chủ kênh đã chọn chủ đề), kịch bản nháp ở `docs/kich-ban-chuyen-xe-cuoi.md`, chờ "duyệt" rồi mới thu giọng. Tập 33 còn nhiều chỗ dính nhau; đã đề nghị sửa, chủ kênh chưa trả lời, không tự sửa. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
 
 - **Máy dựng v5 (1/1/2027):** nâng cấp lớn về đồ hoạ, cử động, thêm 8 nhân vật. Cách dùng ở mục "MÁY DỰNG v5" và "BÀI HỌC TẬP 32" trong SKILL.md. Dùng từ tập 32; tập 1–31 không đổi.
 
