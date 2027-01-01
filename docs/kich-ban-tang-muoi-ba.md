@@ -1,6 +1,6 @@
 # Tập 34: Tầng mười ba
 
-> **Trạng thái: bản 1, CHỜ DUYỆT.** Chưa thu giọng, chưa dựng. Tập đầu tiên đổi bối cảnh lên thành phố.
+> **Trạng thái: ĐÃ DUYỆT ngày 1/1/2027.** Đang dựng. Tập đầu tiên đổi bối cảnh lên thành phố.
 
 **Một câu:** Toà nhà 30 tầng của anh Hai không có tầng mười ba. Nửa đêm con vịt mổ nhầm hai cái nút, thang máy dừng đúng ở đó, và cửa mở ra là… Xóm Lá. Ai dựng cái xóm này giữa trời thành phố? Và ai là người đêm nào cũng gõ vách nhà anh Hai?
 
