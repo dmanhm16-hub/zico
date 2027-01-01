@@ -4,7 +4,7 @@
 
 **Một câu:** Anh Hai hẹn "ba mươi con dìa", mà năm nay tháng Chạp không có ngày ba mươi. Cả xóm nấu nồi bánh tét, thề thức trắng đêm chờ anh, rồi ngủ gục hết. Ba giờ sáng, chỉ còn mình Tèo, và có ai đó gõ cửa… từ trong nồi.
 
-**Độ dài dự kiến:** 40 cảnh, khoảng 2 phút 20 giây. Nhịp nhanh, giọng kể gốc 150 Hz, nhạc guitar bản 3.
+**Độ dài dự kiến:** 40 cảnh, khoảng 2 phút 15 giây. Nhịp nhanh, giọng kể gốc 150 Hz, nhạc guitar bản 3.
 
 **Nên đăng:** nửa cuối tháng 1, trước giao thừa Đinh Mùi (tối 5/2/2027). Mùng 1 là 6/2/2027.
 
@@ -28,8 +28,8 @@ Phim không giải thích tên bánh tét, vì các nguồn không thống nhấ
 | 2. Nhân | Cảnh 11 | Đậu xanh ngâm, hấp chín, tán nhuyễn. Thịt ba chỉ ướp gia vị |
 | 3. Gói, cột | Cảnh 11, 12 | Lá chuối, nếp, đậu, thịt, cuộn lại. Cột đều tay: lỏng thì bung, chặt quá thì bể nếp |
 | 4. Nấu | Cảnh 15 | Nước ngập bánh, lửa đều, khoảng 8 tới 12 tiếng tuỳ bánh lớn nhỏ |
-| 5. Châm nước | Cảnh 26, 28 | Châm nước SÔI, không châm nước lạnh |
-| 6. Vớt | Cảnh 34 | Xả nước cho bớt nóng, để ráo |
+| 5. Châm nước | Cảnh 27, 29 | Châm nước SÔI, không châm nước lạnh |
+| 6. Vớt | Cảnh 35 | Xả nước cho bớt nóng, để ráo |
 
 Các nguồn không khớp nhau về số giờ nấu, nên phim chỉ nói "tới sáng mới chín". Trong phim, người lớn bưng và rót nước sôi, con nít chỉ chuyền củi.
 
