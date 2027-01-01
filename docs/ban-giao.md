@@ -1,5 +1,7 @@
 # Bàn giao dự án Xóm Lá (đọc file này trước khi làm tiếp)
 
+> **Chủ kênh dặn ngày 1/1/2027:** từ tập 34 đổi bối cảnh, lên thành thị hoặc đi nơi khác, không quanh quẩn trong xóm nữa. Xong tập 33 thì đề xuất vài nơi cho chủ kênh chọn.
+
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
 - **Đã xong:** tập 1–32 (tập 32 "Cái bình không cạn", chủ đề tình người; tập đầu dựng bằng máy v5, xong ngày 1/1/2027). Ba giọng mới Tí Mập, chị Lành, anh Tám dùng **kiểu 1**, chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 33 "Con chó chôn lời hứa"** (`docs/kich-ban-con-cho-chon-loi-hua.md`, chủ kênh chọn 1/1/2027; bản 2 đã gửi, CHỜ duyệt rồi mới thu giọng). "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
