@@ -1,0 +1,9 @@
+// Dò tay với không tới: đích của bàn tay (hands) xa bàn tay thật, và đồ đang "cầm" (CAMCAN) rời khỏi tay. Gọi qua soat-tay.mjs
+import * as THREE from 'three'; import { film } from 'film'; const V=(...a)=>new THREE.Vector3(...a);
+window.soat=(W,H,S,buoc)=>{ const O=[]; film.shots.forEach((sh,i)=>{ if(S&&!S.includes(i+1))return; const sc=new THREE.Scene(),c=new THREE.PerspectiveCamera(sh.fov||38,W/H,.12,200); globalThis.__cam=new Map(); globalThis.__hut=new Map(); const up=sh.build(sc,c),m=sh.at?.map(q=>q[0])??[],K={};
+  const hien=o=>{ for(let p=o;p;p=p.parent)if(!p.visible)return false; return true; }, trong=p=>{ const q=p.clone().project(c); return q.z<1&&Math.abs(q.x)<1.02&&Math.abs(q.y)<1.02; };
+  const ghi=(k,t,d,w,z)=>{ const q=K[k]??={a:t,b:t,d:0,t:0,n:[]}; q.b=t; const m=p=>{ const e=p.clone().project(c); return [+(e.x*.5+.5).toFixed(3),+(.5-e.y*.5).toFixed(3)]; }; if(d>q.d){ q.d=d; q.t=t; q.p=[m(w),m(z)]; } };
+  for(let t=.03;t<sh.dur;t+=buoc){ globalThis.__hut.clear(); up(t,t/sh.dur,m); sc.updateMatrixWorld(true); c.updateMatrixWorld(true);
+    for(const [Hd,[dich,ai,j]] of globalThis.__hut)if(Hd.parent&&hien(Hd.parent)){ const w=Hd.getWorldPosition(V()),d=w.distanceTo(dich); let r=Hd; while(r.parent)r=r.parent; if(d>.06&&r===sc&&(trong(w)||trong(dich)))ghi(`tay ${j?'phải':'trái'} ${ai()} với hụt đích`,t,d,w,dich); }
+    for(const [g,[h,k,dm]] of globalThis.__cam){ if(!hien(g)||!hien(h)||!g.parent)continue; const p=g.localToWorld(V(0,dm,0)); if(!trong(p))continue; const d=p.distanceTo(h.userData.an.tay[2+k].getWorldPosition(V())); if(d>.07)ghi(`đồ cầm của ${h.userData.ten||h.userData.ai||'?'} rời tay`,t,d,p,h.userData.an.tay[2+k].getWorldPosition(V())); } }
+  for(const k in K){ const q=K[k]; if(q.b-q.a>=.29)O.push([i+1,k,q.d,q.t,q.a,q.b,q.p]); } }); return O; };

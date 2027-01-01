@@ -1,0 +1,9 @@
+// node soat-tay.mjs <phim> [cảnh,cảnh] : tay với hụt, đồ cầm rời tay. Chỉ vá mã lúc đo, không sửa máy chung.
+import { createRequire } from 'module'; import fs from 'fs'; const R_=createRequire(import.meta.url),{ chromium }=R_('playwright'),es=R_('esbuild');
+const P=process.argv[2],D=`dist/tay-${P}-${process.pid}.js`; const va=(s,a,b)=>{ if(!s.includes(a))throw new Error('không thấy chỗ vá: '+a); return s.replace(a,b); };
+await es.build({entryPoints:['src/soat-tay.js'],bundle:true,format:'iife',outfile:D,alias:{film:`./scenes/${P}.js`},loader:{'.woff2':'dataurl'},logLevel:'error',plugins:[{name:'va',setup(b){
+  b.onLoad({filter:/src\/nv5\.js$/},a=>({contents:va(fs.readFileSync(a.path,'utf8'),'Hh.position.copy(Q);','Hh.position.copy(Q); if(nam&&!tt)globalThis.__hut?.set(Hh,[nam.clone(),()=>root.userData.ten||root.userData.ai||"?",i]);')}));
+  b.onLoad({filter:new RegExp(`scenes/${P}\\.js$`)},a=>{ let s=fs.readFileSync(a.path,'utf8'); if(s.includes('const CAMCAN=(h,i,g,huong=V(0,1,0),diem_=.04,lech=V())=>{'))s=s.replace('const CAMCAN=(h,i,g,huong=V(0,1,0),diem_=.04,lech=V())=>{','const CAMCAN=(h,i,g,huong=V(0,1,0),diem_=.04,lech=V())=>{ globalThis.__cam?.set(g,[h,i,diem_]);'); return {contents:s}; }); }}]});
+const n=JSON.parse(fs.readFileSync(`scenes/${P}.giong.json`)).length,S=process.argv[3]?process.argv[3].split(',').map(Number):Array.from({length:n},(_,i)=>i+1),J=3; const b=await chromium.launch();
+const R=(await Promise.all(Array.from({length:J},async(_,j)=>{ const p=await b.newPage(); p.on('pageerror',x=>console.error(x.message)); await p.setContent('<html></html>'); await p.addScriptTag({path:D}); return p.evaluate(s=>soat(720,1280,s,.15),S.filter((_,i)=>i%J===j)); }))).flat(); await b.close(); fs.unlinkSync(D);
+R.sort((a,b)=>a[0]-b[0]).forEach(([s,k,d,t,a,z,p])=>console.log(`cảnh ${s} | ${k} | ${d.toFixed(3)} m lúc ${t.toFixed(2)}s (${a.toFixed(1)}–${z.toFixed(1)}) | ở ${p.flat()}`)); console.log(R.length,'chỗ tay với hụt');
