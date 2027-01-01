@@ -1,6 +1,6 @@
 # Tập 35: Chuyến xe buýt cuối
 
-> **Trạng thái: ĐÃ DUYỆT ngày 1/1/2027.** Đang thu giọng và dựng.
+> **Trạng thái: ĐÃ DUYỆT và ĐÃ DỰNG ngày 1/1/2027.** Giọng chú Năm kiểu 2, chị Út kiểu 1.
 
 **Một câu:** Đêm nào trên chuyến xe buýt cuối, hễ cửa đóng lại là ghế cuối có thêm một hộp cơm nóng hổi, không ai thấy ai đem lên. Trên hộp ghi: "Cho người về sau cùng". Tèo đi tìm người đó, mà cả xe xuống hết rồi vẫn chưa thấy ai.
 

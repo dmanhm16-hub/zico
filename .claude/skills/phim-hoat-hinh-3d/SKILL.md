@@ -360,3 +360,13 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Cảnh thép lạnh** cần một đèn ấm trước mặt, không thì mặt tái.
 - **Dây đèn** gần máy thành vạch đen ngang hình: cảnh cận trời, trăng thì bỏ dây (`bo:['den']`).
 - **Tiếng:** gõ vách là tiếng rỗng trầm (`VACH*`), nghe bên kia vách thì lọc trầm (`XA*`); ho dựng bằng hơi; tiếng gõ trùng lời phải hạ còn một phần ba.
+
+## BÀI HỌC TẬP 35 (xe buýt, mưa đêm)
+- **Mẫu dựng:** `cong-cu/lam-viec/xb-0.js` + `xb-[a-g].js` + `xb-duoi.js`, ghép bằng `xb-ghep.sh`. Xem nháp nhanh, không đụng file ghép: `xb-nhanh.sh "4,34" "0.1,0.5" ra.jpg cột rộng cao`. Dựng `hinh35.sh`, tiếng `nen35.py` + `nen.py`, ghép `lam35.sh`, soi `xem35.py`.
+- **Dán nhân bản (`InstancedMesh`) chưa xếp chỗ thì dồn hết về gốc**, thành quầng chói lạ. `CC.thanhPho` trả về hàm cập nhật: PHẢI gọi trong `up` và gọi một lần lúc dựng.
+- **Ngồi ghế xe:** mông cao hơn nệm .022, đùi cách mép trước; người nhỏ (bé chín tuổi) phải ngồi nhích ra trước .27 cho gối gập ngoài mép ghế. Kiểm bằng cả `soat-xuyen` lẫn `soat-chan` (`LUN` là lún thật, `HO` dưới .1 khi chân đung đưa là bình thường).
+- **Vật trong xe gần đầu:** quai treo, cột vịn, lưng ghế trước ống kính: cảnh cận thì ẩn bớt cái nằm trên đường đầu đi qua. Nón bảo hiểm đeo sau lưng thì cắm vô lưng ghế, khi ngồi phải cất.
+- **Bậc cửa, mặt đường, vỉa hè cao khác nhau:** hằng số `GD` là mặt đường, `HE` là vỉa hè; đứng chờ xe thì dùng `HE`.
+- **Gọi `P()` hai lần trong một khung** làm hỏng lò xo cử động: vị trí miệng, tay cần biết trước thì tính một lần lúc dựng.
+- **Bảng đèn chạy chữ:** chữ chạy thì khung nào cũng như bị cắt; để đứng yên.
+- **Tiếng:** bụng réo dựng có khoang vang 300–1300 Hz (`bung` trong `nen35.py`), chỉ trầm thôi thì loa điện thoại không nghe ra.
