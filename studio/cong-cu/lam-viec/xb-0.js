@@ -34,4 +34,23 @@ const NANG=(sc,l='trong',b=7)=>{ const d=L.nang(sc,LUC35[l],{bong:b}); return d;
 // ---- XE
 /** đặt xe. Trả U (userData): U.g nhóm */
 const XE=(sc,o={})=>{ const g=XB.xeBuyt(o); g.userData.ten='xe'; sc.add(g); return g.userData; };
-/** phố đêm trôi hai bên: nhà, đèn, cây. PHO(sc).up(s): đã chạy s mét */
+/** TRẠM CÂY BÀNG trọn bộ: phố, mưa, trạm, cây, quán, xe. o: {mua, uot, seed, quan, tram, cay, l, xe:{}, cayH, k}. trả {U,F,mu,up(t,{xe,s,mua})} */
+const TRAM=(sc,o={})=>{ NANG(sc,o.l||'mua',o.b||10); const R={}; if(o.xe!==null){ R.U=XE(sc,o.xe||{}); R.g=R.U.g; } R.F=XB.pho(sc,{seed:2,k:.62,...(o.pho||{})}); if(o.tram!==0){ R.nc=XB.nhaCho({cu:o.cu}); R.nc.position.set(...(o.ncP||[-3.45,HE,.55])); R.nc.userData.ten='trạm'; sc.add(R.nc); } if(o.cay!==0){ R.cb=HN.cayBang(o.cayH||4.4,3); R.cb.position.set(-3.75,HE,-5.3); R.cb.traverse(e=>{ if(e.material?.color&&!e.userData.toi){ e.material=e.material.clone(); e.material.color.multiplyScalar(.72); e.userData.toi=1; } }); sc.add(R.cb); } if(o.quan!==0){ R.q=XB.quanUt(TM); R.q.position.set(...(o.qP||[-5.0,HE,-3.5])); R.q.rotation.y=o.qR??PI/2-.15; R.q.userData.ten='quán'; sc.add(R.q); R.lq=am(sc,-4.3,1.5,-3.3,o.lq??3.2,4.5,'#ffb060'); } R.mu=o.mua===0?null:XB.muaDem(sc,o.muaO||{}); R.up=(t,p={})=>{ R.U?.up(t,p.u); R.F.up(p.s||0); if(R.mu)R.mu(t,p.mua??1,{xe:R.g?{x:R.g.position.x,z:R.g.position.z,ry:R.g.rotation.y,y:0}:undefined,tam:p.tam,pha:p.pha}); }; return R; };
+/** TRONG XE đang chạy hoặc đứng: xe đứng yên, phố trôi. */
+const TRONGXE=(sc,o={})=>{ NANG(sc,'trong',8); const R={}; R.U=XE(sc,o.xe||{}); R.g=R.U.g; R.F=XB.pho(sc,{seed:o.seed||3,uot:0,cay:0,...(o.pho||{})}); R.mu=o.mua===0?null:XB.muaDem(sc,{n:900}); R.up=(t,p={})=>{ R.U.up(t,p.u); R.F.up(p.s||0); R.mu&&R.mu(t,p.mua??1,{xe:{}}); }; return R; };
+/** hộp cơm + khói. HOP(sc,x,y,z,ry,o) → {g,khoi(t,k)} khói bám theo hộp */
+const HOP=(sc,x=0,y=0,z=0,ry=0,o={})=>{ const g=XB.hopCom(o); g.position.set(x,y,z); g.rotation.y=ry; g.scale.setScalar(o.s||1); sc.add(g); const k=TM.khoiBay(sc,[[x,y+.26,z]],{n:8,co:.26,cao:o.cao||.85,op:o.op||.30,gio:.10,seed:o.seed||2}); return {g,khoi:(t,q=1)=>k(t,q,[g.position.x,g.position.y+.26*(o.s||1),g.position.z])}; };
+/** chỗ ngồi: hàng i (0 sau..2 trước), bên s (-1 cửa, 1 tài), ngồi chính giữa băng đôi */
+const NGX=(h,i,s,ry=0,dx=0)=>NGOI(h,s*(KT.cot-.06+dx),KT.hang[i]+.02,ry);
+/** tài xế ngồi lái: hai tay trên vô lăng */
+const LAI=(h)=>{ NGOI(h,KT.lai[0],KT.lai[1]+.02,0); return h; };
+const VL=(ry=0)=>{ const [x,y,z]=KT.volang,c=Math.cos(.62),s_=Math.sin(.62); return [-1,1].map(s=>{ const a=s*1.15+ry,X=Math.sin(a)*.265,Y=Math.cos(a)*.265; return V(x-X*-1*1,y+Y*c,z+Y*s_*1).add(V(0,.02,-.045)); }); };
+/** phút gật gù theo xe */
+const GATXE=(t,i=0)=>.012*Math.sin(t*5.1+i*1.7)+.008*Math.sin(t*8.3+i);
+/** mảnh giấy trên hộp: điểm (x ngang, v dọc mảnh giấy) và pháp tuyến, hộp không xoay */
+const GIAYP=(g,x,v)=>{ const p=V(x,.196+.557*v+.006,.118-.83*v); return { p:p.applyAxisAngle(V(0,1,0),g.rotation.y).add(g.position), n:V(0,.83,.557).applyAxisAngle(V(0,1,0),g.rotation.y) }; };
+/** tay bưng hộp cơm trước bụng: dùng với BUNGH */
+const TAYHOP=(h,y=.92,z=.50)=>TAYBUNG35(h,.245,y,z);
+const TAYBUNG35=(h,r,y,z)=>{ const s=h.userData.k0,w=(r+.060*s)/s; return tt([-w,y,z],[w,y,z]); };
+const BUNGH=(h,g,d=.09,tr=.0)=>{ h.updateWorldMatrix(true,true); const a=tayCua(h,0),b=tayCua(h,1),r=h.rotation.y; g.position.copy(a).add(b).multiplyScalar(.5).add(V(Math.sin(r)*tr,-d,Math.cos(r)*tr)); g.rotation.set(0,r,0); };
+const TAYTHO=(h,i)=>{ const giu=new Set(); h.updateWorldMatrix(true,true); h.userData.an.tay[i].traverse(q=>giu.add(q)); (h.userData.an.tay[i+2])?.traverse(q=>giu.add(q)); h.traverse(q=>{ if(q.isMesh&&!giu.has(q))q.visible=false; }); return h; };
