@@ -1,6 +1,6 @@
-# Tập 33: Nồi bánh gõ cửa
+# Để dành: Nồi bánh gõ cửa
 
-> **Trạng thái: bản 2, CHỜ DUYỆT (1/1/2027).** Chưa thu giọng.
+> **Trạng thái: để dành, KHÔNG làm tập 33.** Ngày 1/1/2027 chủ kênh xem bản 2 và muốn kịch bản khác. Chưa thu giọng.
 
 ## Bản 2 sửa gì so với bản nháp
 1. **Xéo không bị ăn.** Hai con mắt của nó nằm trên lớp LÁ. Lột bánh ra, anh Hai ăn bánh, còn Xéo ngồi cạnh dĩa coi, cười toe.
