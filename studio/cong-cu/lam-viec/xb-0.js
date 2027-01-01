@@ -41,9 +41,9 @@ const TRONGXE=(sc,o={})=>{ NANG(sc,'trong',8); const R={}; R.U=XE(sc,o.xe||{}); 
 /** hộp cơm + khói. HOP(sc,x,y,z,ry,o) → {g,khoi(t,k)} khói bám theo hộp */
 const HOP=(sc,x=0,y=0,z=0,ry=0,o={})=>{ const g=XB.hopCom(o); g.position.set(x,y,z); g.rotation.y=ry; g.scale.setScalar(o.s||1); sc.add(g); const k=TM.khoiBay(sc,[[x,y+.26,z]],{n:8,co:.26,cao:o.cao||.85,op:o.op||.30,gio:.10,seed:o.seed||2}); return {g,khoi:(t,q=1)=>k(t,q,[g.position.x,g.position.y+.26*(o.s||1),g.position.z])}; };
 /** chỗ ngồi: hàng i (0 sau..2 trước), bên s (-1 cửa, 1 tài), ngồi chính giữa băng đôi */
-const NGX=(h,i,s,ry=0,dx=0)=>NGOI(h,s*(KT.cot-.06+dx),KT.hang[i]+.02,ry);
+const NGX=(h,i,s,ry=0,dx=0)=>{ if(h.userData.non){ h.userData.non.visible=false; dx-=.02; } return NGOI(h,s*(KT.cot-.06+dx),KT.hang[i]+.115,ry,KT.ghe+.022); };
 /** tài xế ngồi lái: hai tay trên vô lăng */
-const LAI=(h)=>{ NGOI(h,KT.lai[0],KT.lai[1]+.02,0); return h; };
+const LAI=(h)=>{ NGOI(h,KT.lai[0],KT.lai[1]+.06,0,KT.ghe+.03); return h; };
 const VL=(ry=0)=>{ const [x,y,z]=KT.volang,c=Math.cos(.62),s_=Math.sin(.62); return [-1,1].map(s=>{ const a=s*1.15+ry,X=Math.sin(a)*.265,Y=Math.cos(a)*.265; return V(x-X*-1*1,y+Y*c,z+Y*s_*1).add(V(0,.02,-.045)); }); };
 /** phút gật gù theo xe */
 const GATXE=(t,i=0)=>.012*Math.sin(t*5.1+i*1.7)+.008*Math.sin(t*8.3+i);
