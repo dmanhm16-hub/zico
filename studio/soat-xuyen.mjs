@@ -1,0 +1,9 @@
+// node soat-xuyen.mjs <phim> [cảnh,cảnh] [--buoc 5] [--px 22] : đo bề mặt thật, mọi người/con vật/đồ vật cắm vào nhau.
+// Chỗ chạm cố ý phải ghi vào scenes/<phim>.cham.json: [{"c":11,"k":"tèo.tay × dép","px":40,"vi":"lý do"}]. Còn chỗ nào không có lý do thì THOÁT LỖI, không được dựng.
+import { createRequire } from 'module'; import { execFileSync } from 'child_process'; import fs from 'fs'; const { chromium }=createRequire(import.meta.url)('playwright');
+const a=process.argv.slice(2),P=a[0],op=(k,d)=>{ const i=a.indexOf('--'+k); return i<0?d:+a[i+1]; },chi=(a[1]&&!a[1].startsWith('--')?a[1]:'').split(',').filter(Boolean).map(Number),D=`dist/xuyen-${P}-${process.pid}.js`;
+execFileSync('npx',['esbuild','src/soat-xuyen.js','--bundle',`--alias:film=./scenes/${P}.js`,'--format=iife',`--outfile=${D}`,'--loader:.woff2=dataurl','--log-level=error'],{stdio:'inherit'});
+const n=JSON.parse(fs.readFileSync(`scenes/${P}.giong.json`)).length,I=chi.length?chi:[...Array(n)].map((_,i)=>i+1),b=await chromium.launch(),R=[];
+await Promise.all([...Array(4)].map(async()=>{ const p=await b.newPage(); p.on('pageerror',x=>console.error(x.message)); await p.setContent('<html></html>'); await p.addScriptTag({path:D}); while(I.length){ const i=I.shift(); try{ R.push(...await p.evaluate(([i,s,x])=>soat(1080,1920,s,x,[i]),[i,op('buoc',5),op('px',22)])); }catch(e){ console.error('canh',i,e.message.slice(0,200)); process.exitCode=1; } } })); await b.close(); fs.unlinkSync(D);
+const F=`scenes/${P}.cham.json`,C=fs.existsSync(F)?JSON.parse(fs.readFileSync(F)):[]; R.sort((x,y)=>x.c-y.c||y.px-x.px); let loi=0; for(const r of R){ const q=C.find(z=>z.c===r.c&&r.k.includes(z.k)&&r.px<=z.px); if(!q)loi++; console.log(`${q?'cố ý':'LỖI '} ${String(r.c).padStart(2)} | ${r.k} | sâu ${r.px}px (${r.d}) lúc ${r.t}s, từ ${r.tu} tới ${r.den} | ở ${r.x}${q?' | '+q.vi:''}`); }
+console.log(`\n${loi} chỗ chưa có lý do / ${R.length}`); if(loi)process.exitCode=1;

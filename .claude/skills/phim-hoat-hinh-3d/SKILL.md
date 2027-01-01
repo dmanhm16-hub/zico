@@ -340,3 +340,11 @@ Chủ kênh yêu cầu "nâng cấp lớn", nhân vật cũ giữ nguyên nét n
 - **Chạy giữa đồng:** nhân vật đứng gần gốc toạ độ, cỏ, dừa, hoa trôi ngược lại theo tấm; nhanh hơn dời máy quay và cỏ gần không bị hụt.
 - **Lời thoại đè mặt người đang nằm ngủ:** chỉnh `pd` của cảnh để dòng chữ nằm ở khoảng trống (cửa sổ), đừng để mặc định.
 - **Tiếng gõ ngắn** đưa vào `K['lop']` phải đệm im 0,13 giây hai đầu, vì `nen.py` vuốt 0,12 giây mỗi đầu, không đệm thì mất phát gõ. Hàm `ghi`, `lop` trong `nen33.py` lo sẵn (mõ gỗ nhiều cao độ, tiếng nước ụp, chó sủa). File phải ở 44100 Hz.
+
+## CHỐNG DÍNH: máy soát bề mặt thật (từ tập 34, BẮT BUỘC)
+Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau lại xuất hiện rồi". Nguyên nhân: `soat-dinh.mjs` chỉ biết NGƯỜI (chó, vịt bị coi là đồ vật), đo bằng hình bầu dục, 8 thời điểm mỗi cảnh; lại còn bỏ qua các chỗ nó đã báo vì cho là "cố ý".
+- **Lệnh:** `node soat-xuyen.mjs <phim> [cảnh,cảnh] [--buoc 5] [--px 22]`, khoảng 40 giây cho 45 cảnh. Đo bề mặt thật (`three-mesh-bvh`) giữa người, con vật, đồ vật, 6 lần mỗi giây; báo độ lún theo điểm ảnh, giây và chỗ trên khung hình.
+- **Chỗ chạm cố ý** phải ghi vào `scenes/<phim>.cham.json` kèm lý do và mức lún tối đa. Còn chỗ nào không có lý do thì lệnh thoát lỗi. Bộ lệnh dựng (`lam34.sh`, `va34.sh`) phải gọi lệnh này TRƯỚC khi dựng và dừng nếu lỗi.
+- **Cấm** ghi lý do cho chỗ chưa phóng to xem bằng mắt. Má kề má, ôm đầu, vật áp tai đều phải dừng ở bề mặt, không được lún.
+- Máy này bỏ qua tấm phẳng, đồ trong suốt, đồ nhân bản (cỏ, hạt), vật với vật, và đồ đội, đồ mặc của chính nhân vật. Các chỗ đó vẫn phải soi mắt. Chân với đất thì dùng `soat-chan.mjs`.
+- Chạy thử trên tập 33: báo 123 chỗ trong 38 cảnh, máy cũ chỉ báo 43 chỗ trong 17 cảnh. Phóng to 12 chỗ thì phần lớn là lún thật (36 mặt chó vào má, 10 và 33 xương vào đầu, 43 đầu chó sau má, 39 và 41 đuôi vào người); một phần là chạm cố ý (nằm trên chiếu, tay cầm đồ).

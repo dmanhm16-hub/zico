@@ -1,6 +1,8 @@
 # Bàn giao dự án Xóm Lá (đọc file này trước khi làm tiếp)
 
 > **Chủ kênh dặn ngày 1/1/2027:** từ tập 34 đổi bối cảnh, lên thành thị hoặc đi nơi khác, không quanh quẩn trong xóm nữa. Xong tập 33 thì đề xuất vài nơi cho chủ kênh chọn.
+>
+> **Tập 34 "Tầng mười ba" (chung cư 30 tầng, chủ kênh chọn 1/1/2027):** kịch bản bản 1 ở `docs/kich-ban-tang-muoi-ba.md`, CHỜ DUYỆT. Chủ kênh dặn làm thật kỹ, KHÔNG để nhân vật và phụ kiện dính vào nhau như tập 33: đọc mục "CHỐNG DÍNH" cuối SKILL.md, chạy `soat-xuyen.mjs` sạch rồi mới dựng.
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
