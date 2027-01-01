@@ -294,6 +294,20 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - `python3 studio/nhac_chu_de.py dai|ngan [khong-giai-dieu] ra.wav`: tự sáng tác, tổng hợp từng nốt; 128 nhịp/phút, La thứ, 75 giây hoặc 30 giây, lặp liền (dùng WAV, vì MP3 chèn khoảng lặng ở đầu cuối). Bản không giai điệu để đặt dưới lời kể.
 - Soát bằng `cong-cu/do-nhac.py` và `cong-cu/soat-vong.py` (chỗ nối vòng lặp). Tiếng trầm phải nhỏ: bản đầu trầm lấn hết giai điệu.
 
+## NHẠC THEO CẢNH (luật mới nhất, đè mọi luật nhạc bên dưới và "nhạc nền phải vui")
+Chủ kênh chê tập 35 bản đầu: "không thể nhìn cảnh buồn mà nhạc vui mãi được". Từ nay trước khi viết nhạc phải **ghi cảm xúc từng cảnh ra bảng**, rồi mới chia đoạn:
+| Cảnh | Nhạc |
+|---|---|
+| Vui, hài, rượt đuổi | ban guitar bản 3, kiểu `day`, `duoi` |
+| Tò mò, rình, bí mật | bản 3, kiểu `ren` |
+| Mệt, cô đơn, chờ đợi, tiếc | `canh`: giọng thứ, 65–90 nhịp/phút, guitar dây ni lông rải + hồ cầm, KHÔNG trống, KHÔNG vỗ tay |
+| Gấp gáp mà buồn | `canh` lớp `n` (dây nhấn) + vĩ cầm |
+| Cú lật cảm động | im hẳn trước, rồi dàn dây dâng lên (`len:[.2,1.15]`), đàn hạc mở vào giọng trưởng |
+| Ấm, đoàn tụ | `canh` giọng trưởng, chậm, dương cầm + dàn dây |
+| Câu hỏi, câu chốt, khoảnh khắc nín thở | KHÔNG nhạc |
+- Máy: `studio/nhac_canh.py` (`"dango":{"v":4,"doan":[…bản 3…],"canh":[…]}`), cách viết ở đầu file, mẫu ở `cong-cu/lam-viec/nen35.py`. Một nét giai điệu (Si Rê Sol La) đi suốt phim, đổi màu theo cảnh.
+- Nốt dài rơi vào phách mạnh phải nằm trong hợp âm. Nhạc đổi đúng chỗ cắt cảnh. Cảnh xúc động liền nhau thì viết MỘT bản chạy suốt, đừng bắt đầu lại mỗi cảnh.
+
 ## Nhạc guitar thùng (kiểu video mẫu chủ kênh gửi, 30/12)
 - Mẫu đo được: MỘT cây guitar gảy ngón, Sol trưởng, ~145 nhịp/phút, không trống; liên tục dưới lời, nhỏ hơn giọng ~10 dB, **ngừng hẳn ở câu chốt**, chỉ búng 1–2 nốt lẻ rồi chơi tiếp.
 - `studio/nhac_dan.py` (mô hình dây rung, giai điệu tự viết): `nen.json` → `"dango":{"bpm":145,"doan":[[từ,tới,ô nhịp bắt đầu,"ngat|het|lo"]],"le":[[mốc,"E4 C#4",giây,mức]],"vuot":[[mốc,"G3 … G5",giây/nốt,mức]]}`, `muc.nhac` ≈ -23, `lui` 2. Mẫu dùng: `scenes/khen-nhau.nen.json`. Bản lặp liền: `python3 nhac_dan.py ra.wav 32`.

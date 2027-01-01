@@ -65,7 +65,7 @@ if K.get('vui'):                                        # ban nhạc vui, một 
     import nhac_vui; _v=wavfile.read('out/audio.wav')[1].astype('f8')/32768; _v=np.pad(_v,(0,max(0,N-len(_v))))[:N]; _d=np.clip(sosfiltfilt(butter(1,3.2,fs=SR,output='sos'),(np.abs(_v)>.02).astype(float))*1.5,0,1)
     _n=nhac_vui.lam(SR,N,at,T,K,_d); M=M*.5*bool(K.get('tranh') or K.get('sao') or K.get('pad'))+_n
 if K.get('dango'):                                      # một cây guitar thùng gảy ngón (nhac_dan.py), ngừng đúng câu chốt
-    nd=__import__({2:'nhac_dan2',3:'nhac_dan3'}.get(K['dango'].get('v'),'nhac_dan')); M=M*.5*bool(K.get('tranh') or K.get('sao') or K.get('pad'))+nd.cho_phim(SR,N,at,T,K)
+    nd=__import__({2:'nhac_dan2',3:'nhac_dan3',4:'nhac_canh'}.get(K['dango'].get('v'),'nhac_dan')); M=M*.5*bool(K.get('tranh') or K.get('sao') or K.get('pad'))+nd.cho_phim(SR,N,at,T,K)
 # ---- nước: sóng vỗ + giọt + cú té nước
 A=np.stack([F(F(R.normal(size=N),'band',[260,1500]),'low',1900) for _ in 'LR']); sw=np.zeros((2,N)); q=.0
 while q<T[-1]:

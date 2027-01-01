@@ -57,7 +57,7 @@ Xem số dư trước khi thu. Nếu đổi cả tài khoản Speko thì tạo l
 ## Tiếng đã lưu trong `studio/kho-tieng/`
 - `giong/`: 365 file lời thu của mọi tập (FLAC, không mất chất lượng). Khôi phục để dùng lại: `cd studio && python3 kho-tieng/khoi-phuc.py` (ra `out/giong/`), rồi mới chạy `giong_vai.py`, `nen.py`.
 - `giong-goc/`: `giong-goc-mau.wav` là mẫu để tạo lại giọng kể trên Speko; `giong-goc-hien-tai-150Hz.flac` là tiếng chuẩn đang dùng, để nghe đối chiếu.
-- `nhac/`: `nhac-guitar-quay-ban-3-DANG-DUNG` là nhạc nền hiện tại (tập 26 trở đi; `nhac_dan3.py` tự viết lại cho khớp từng phim), và nhạc chủ đề điện tử.
+- `nhac/`: `nhac-guitar-quay-ban-3-DANG-DUNG` là nhạc nền hiện tại (tập 26 trở đi; `nhac_dan3.py` tự viết lại cho khớp từng phim). **Từ tập 35 nhạc phải theo cảm xúc từng cảnh** bằng `studio/nhac_canh.py` (bản 4): ban guitar này chỉ còn dùng cho cảnh vui, xem mục NHẠC THEO CẢNH trong SKILL.md, và nhạc chủ đề điện tử.
 - `tieng-tung-tap/`: tiếng hoàn chỉnh từng tập, tách nguyên từ phim đã giao. Chỉ sửa hình thì ghép thẳng: `ffmpeg -i hinh.mp4 -i tap-XX.m4a -map 0:v -map 1:a -c copy phim.mp4`.
 
 `studio/anh-bia/`: ảnh bìa các tập và ảnh kênh. `studio/cong-cu/lam-viec/cu/`: lệnh và mảnh cảnh của các tập trước 26, giữ để tra cứu.
