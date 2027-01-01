@@ -1,0 +1,37 @@
+// ==== TẬP 35: CHUYẾN XE BUÝT CUỐI ====
+import * as CC from '../src/chung-cu.js';
+import * as XG from '../src/xom-gia.js';
+import * as XB from '../src/xe-buyt.js';
+for(const k in Z)delete Z[k];
+const KT=XB.KT, GD=KT.gd, HE=KT.gd+.14;   // mặt đường, mặt vỉa hè (mặt sàn xe là 0)
+const a0=(n,j=0)=>GIONG[n-1].loi[j]?.a??0, a1=(n,j=0)=>GIONG[n-1].loi[j]?.het??0, D35=n=>GIONG[n-1].dur;
+const nho=(a,b,t)=>ez((t-a)/(b-a)), Tc=a=>Math.round(a*30)/30-.0166, lop=(t,L_)=>L_.reduce((n,a)=>t>=Tc(a)?n+1:n,0);
+const ten=(h,s)=>{ h.userData.ten=s; return h; };
+/** đặt người ở cao độ y (0 sàn xe, GD mặt đường, HE vỉa hè): dời cả bóng chân */
+const cao=(sc,h,y)=>{ h.userData.y0=y; h.position.y=y; const b=h.userData.bongC; if(b){ b.userData.yb??=b.position.y; b.position.y=b.userData.yb+y; b.userData.y0=y; } return h; };
+const chanB=(sc,h,r)=>{ const b=L.bongChan(r); b.userData.tick=()=>{ const y0=h.userData.y0||0; b.position.x=h.position.x; b.position.z=h.position.z+.02; const y=Math.max(0,h.position.y-y0); b.visible=y<1.2&&h.visible&&(h.parent?.visible??true)&&Math.abs(h.rotation.x)<.8&&Math.abs(h.rotation.z)<.8&&!h.userData.koBong; b.material.opacity=Math.max(0,1-y*1.1); }; sc.add(b); h.userData.bongC=b; return h; };
+const dat35=(sc,o,s,x,z,ry)=>chanB(sc,K0(put(sc,o,x,0,z,s,ry)),.36*s/.86);
+const m5=(sc,t_,x=0,z=0,ry=0,nhan_)=>{ const h=moi5(t_); h.scale.setScalar(KHO5[t_].s*.84); h.position.set(x,0,z); h.rotation.y=ry; sc.add(h); return ten(K0(chanB(sc,h,.38*KHO5[t_].s)),nhan_||t_); };
+const HAI34={shirt:'#3f6fb0',pants:'#2a2a38',hair:'side',v5:{dau:.96}}, H34=(sc,x=0,z=0,ry=0)=>ten(dat35(sc,HAI34,.95,x,z,ry),'anhHai');
+const T34=(sc,x=0,z=0,ry=0)=>ten(dat35(sc,TEO,.86,x,z,ry),'tèo'), B34=(sc,x=0,z=0,ry=0)=>ten(dat35(sc,BATU,.95,x,z,ry),'bàTư');
+const V34=(sc,x=0,z=0,ry=0,k=.92)=>{ const v=ten(vt(sc,x,z,k,ry),'vịt'); const b=L.bongChan(.30*k); b.userData.yb=b.position.y; b.userData.tick=()=>{ const y0=v.userData.y0||0; b.position.set(v.position.x,b.userData.yb+y0,v.position.z); b.visible=v.visible&&v.position.y-y0<.3&&!v.userData.koBong; }; sc.add(b); return v; };
+const cn=(sc,x,z,ry)=>m5(sc,'chuNam',x,z,ry,'chúNăm'), cnT=(sc,x,z,ry)=>m5(sc,'chuNamTre',x,z,ry,'chúNămTrẻ'), ut=(sc,x,z,ry)=>m5(sc,'chiUt',x,z,ry,'chịÚt'), be=(sc,x,z,ry)=>m5(sc,'beUt',x,z,ry,'béÚt'), vy=(sc,x,z,ry)=>m5(sc,'coVy',x,z,ry,'côVy'), kh=(sc,x,z,ry)=>m5(sc,'anhKhoa',x,z,ry,'anhKhoa'), cmai=(sc,x,z,ry)=>m5(sc,'coMai',x,z,ry,'côMai');
+/** ngồi: mông ở mặt ghế cao c (kể từ cao độ y0) */
+const NGOI=(h,x,z,ry,c=KT.ghe,y0=0)=>{ ngoiGhe(h,x,z,ry,c+.02); h.position.y+=y0; h.userData.y0=y0; h.userData.koBong=1; return h; };
+/** tay chạm đúng bề mặt */
+const CHAM=(h,P,d,kieu='chi',he=.006)=>{ const s=h.userData.k0||h.scale.x,D=V(...d).normalize(),l=(kieu==='chi'?.098:kieu==='nam'?.074:.060)*s+he; return {h:V(...P).addScaledVector(D,-l),n:D.clone().applyAxisAngle(V(0,1,0),-h.rotation.y)}; };
+const NHIN=(h,P,k=1)=>{ const a=Math.atan2(P[0]-h.position.x,P[2]-h.position.z)-h.rotation.y,q=Math.atan2(Math.sin(a),Math.cos(a)),y=P[1]-h.position.y-1.69*(h.userData.k0||.86)/.86,dx=Math.hypot(P[0]-h.position.x,P[2]-h.position.z); return [Math.max(-1,Math.min(1,q*1.1))*k,Math.max(-1,Math.min(1,y/Math.max(.4,dx)*1.3))*k]; };
+const phu=(x,o,mau,k=1,op='multiply')=>{ if(k<=0)return; x.save(); x.globalCompositeOperation=op; x.globalAlpha=k; x.fillStyle=mau; x.fillRect(0,0,o.W,o.H); x.restore(); };
+// ---- ÁNH SÁNG
+const NEN35={top:'#060a22',mid:'#15214c',low:'#3c4a80',cloud:'#3a4068',fog:'#1b2448',fogD:.016};
+const LUC35={
+  trong:{...NEN35,key:'#ffe2b4',keyI:1.5,hemi:'#c8cdea',ground:'#5a5468',hemiI:1.15,nang:[1.0,6.5,2.2]},      // trong xe, đèn vàng
+  mua:{...NEN35,key:'#a9c0ff',keyI:1.15,hemi:'#7f95d8',ground:'#2c3354',hemiI:1.15,nang:[-4.0,7.0,3.6]},       // ngoài đường đêm mưa
+  xua:{...NEN35,top:'#040818',mid:'#101c44',low:'#22336a',fog:'#121c40',fogD:.026,key:'#8fb0ff',keyI:.95,hemi:'#6f88d0',ground:'#20284a',hemiI:1.0,nang:[-3.6,7.0,3.2]},  // mười hai năm trước
+  ben:{...NEN35,fogD:.010,key:'#b4c6ff',keyI:1.25,hemi:'#8796d0',ground:'#3a3c58',hemiI:1.15,nang:[-5.0,8.5,4.2]},  // bến xe khuya
+};
+const NANG=(sc,l='trong',b=7)=>{ const d=L.nang(sc,LUC35[l],{bong:b}); return d; };
+// ---- XE
+/** đặt xe. Trả U (userData): U.g nhóm */
+const XE=(sc,o={})=>{ const g=XB.xeBuyt(o); g.userData.ten='xe'; sc.add(g); return g.userData; };
+/** phố đêm trôi hai bên: nhà, đèn, cây. PHO(sc).up(s): đã chạy s mét */
