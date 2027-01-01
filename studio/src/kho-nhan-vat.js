@@ -43,7 +43,7 @@ export const KHO5={
   // ---- tập 35: chuyến xe buýt cuối
   chuNam:{ten:'Chú Năm tài xế',s:1.06,o:LON('#d39a6c',{hair:'side',old:true,hairColor:'#8d8a90',shirt:'#a8d3f0',pants:'#2f3a54',build:{w:1.18,h:1},shoe:'#3a2c28',v5:{co:'so',tay:.52,bung:.24,day:1.15,ban:1.12,tui:1,giay:1,dau:.95}}),them:h=>khanCo(h)},
   chuNamTre:{ten:'Chú Năm hồi trẻ',s:1.06,o:LON('#d39a6c',{hair:'side',hairColor:'#231c20',shirt:'#a8d3f0',pants:'#2f3a54',build:{w:1.06,h:1},shoe:'#3a2c28',v5:{co:'so',tay:.52,bung:.08,day:1.08,ban:1.08,tui:1,giay:1,dau:.95}}),them:h=>khanCo(h)},
-  chiUt:{ten:'Chị Út cơm tấm',s:.95,o:LON('#eeb88e',{hair:'bun',hairColor:'#33201e',shirt:'#f7c33a',pants:'#3a4668',ribbon:'#ff6a4a',blush:true,shoe:'#c65a40',v5:{co:'ba',tay:.66,tapde:'#8a5636',bong:'#ff6a4a',eo:.08,cuc:'#fff6dc'}}),them:h=>hoaAo(h,{mau:['#ffffff','#ff7a5a','#ffffff']})},
+  chiUt:{ten:'Chị Út cơm tấm',s:.95,o:LON('#eeb88e',{hair:'bun',hairColor:'#33201e',shirt:'#f7c33a',pants:'#3a4668',ribbon:'#ff6a4a',blush:true,shoe:'#c65a40',v5:{co:'ba',tay:.66,tapde:'#8a5636',bam:1,bong:'#ff6a4a',eo:.08,cuc:'#fff6dc'}}),them:h=>hoaAo(h,{mau:['#ffffff','#ff7a5a','#ffffff']})},
   beUt:{ten:'Bé Út hồi nhỏ',s:.62,o:LON('#eeb88e',{hair:'pigtail',hairColor:'#33201e',shirt:'#f7c33a',pants:'#3a4668',ribbon:'#ff6a4a',blush:true,shoe:'#eeb88e',v5:{co:'ba',tay:.66,quan:.80,dau:1.08,cuc:'#fff6dc'}}),them:h=>hoaAo(h,{mau:['#ffffff','#ff7a5a','#ffffff']})},
   coMai:{ten:'Cô công nhân',s:.97,o:LON('#e0a87e',{hair:'bun',hairColor:'#2a2226',shirt:'#8d99ac',pants:'#3b4152',ribbon:'#5f7fb0',shoe:'#4a4450',v5:{co:'so',tay:.88,tui:1,giay:1,bong:'#e9eef4'}})},
 };
