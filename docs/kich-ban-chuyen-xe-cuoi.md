@@ -4,7 +4,7 @@
 
 **Một câu:** Đêm nào trên chuyến xe buýt cuối, hễ cửa đóng lại là ghế cuối có thêm một hộp cơm nóng hổi, không ai thấy ai đem lên. Trên hộp ghi: "Cho người về sau cùng". Tèo đi tìm người đó, mà cả xe xuống hết rồi vẫn chưa thấy ai.
 
-**Độ dài dự kiến:** 45 cảnh, khoảng 2 phút 50 giây; mốc giây chỉnh lại sau khi thu. Giọng kể gốc 150 Hz, nhạc guitar bản 3.
+**Độ dài dự kiến:** 45 cảnh, khoảng 3 phút; mốc giây chỉnh lại sau khi thu. Giọng kể gốc 150 Hz, nhạc guitar bản 3.
 
 ## Hai cú lật
 1. **Người về sau cùng là chú tài xế.** Ai cũng đếm khách, không ai đếm người cầm lái. Chính chú cũng không tính mình: "Chú CHẠY xe mà."
