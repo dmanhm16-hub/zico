@@ -308,3 +308,4 @@ Cảnh mới dùng `nhanVat()` và tủ đồ `TU_DO` trong `studio/src/nhan-vat
 - Người bước ra khỏi cửa xe: chỉ cho hiện SAU khi cửa mở hết, tay khép trước ngực rồi mới dang, nếu không tay và mặt lòi qua cánh cửa.
 - Vòng lặp đầu cuối phải đúng cả VẬT lẫn LỜI: lời nói "trong cái cối" thì hạt phải rớt vô cối. Đáy tối: hình tròn tô chuyển màu, `fog:false`, `colorSpace=SRGBColorSpace`, nếu thiếu sẽ ra màu xanh dương.
 - `TM.phoSG` có vỉa hè ở x ≈ `rong`: quán dàn ngang rộng thì tăng `rong` lên 5.4, nếu không lòi mảng xám ở góc đường.
+- Trước khi dựng cả phim, soi riêng mép khung: đầu nhân vật CHÍNH không được chạm mép trái, mép phải (tập 31 phải dựng lại 7 cảnh vì sót lỗi này). Lùi máy quay khoảng 10% hoặc dời điểm nhìn. Dời xong xem lại mép bên kia, dễ lòi người đứng ngoài vô khung.

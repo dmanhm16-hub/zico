@@ -2,7 +2,7 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–31 (tập 31 "Hạt gạo bị bỏ rơi", cơm tấm, ngày 31/12/2026). **Việc kế tiếp: tập 32**, chủ kênh chưa chọn chủ đề.
+- **Đã xong:** tập 1–31 (tập 31 "Hạt gạo bị bỏ rơi", cơm tấm; soát, sửa hình, dựng lại và đưa bản nhẹ lên Drive ngày 1/1/2027). **Việc kế tiếp: tập 32**, chủ kênh chưa chọn chủ đề.
 
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
@@ -50,6 +50,6 @@ Xem số dư trước khi thu. Nếu đổi cả tài khoản Speko thì tạo l
 `studio/anh-bia/`: ảnh bìa các tập và ảnh kênh. `studio/cong-cu/lam-viec/cu/`: lệnh và mảnh cảnh của các tập trước 26, giữ để tra cứu.
 
 ## KHÔNG có trên GitHub
-Phim đã dựng (`studio/out/`): bản chính nằm ở máy chủ kênh, bản nhẹ cả 31 tập ở Google Drive.
+Phim đã dựng (`studio/out/`, không lưu trong kho): bản chính gửi thẳng chủ kênh, bản nhẹ ở thư mục phim trên Google Drive. Trước khi ghi "đã lên Drive", mở thư mục kiểm tra lại: lần bàn giao 31/12 ghi đủ 31 tập nhưng trên Drive chưa có tập 31.
 
 Kho `zico` là kho chung và CÔNG KHAI, mỗi dự án một nhánh; không đụng vào nhánh của dự án khác. Tải nhanh: `git clone --single-branch --depth 1 -b xom-la <địa chỉ kho>`.
