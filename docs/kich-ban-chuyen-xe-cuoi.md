@@ -1,6 +1,6 @@
 # Tập 35: Chuyến xe buýt cuối
 
-> **Trạng thái: bản nháp 1, CHỜ DUYỆT (1/1/2027).** Chưa thu giọng.
+> **Trạng thái: ĐÃ DUYỆT ngày 1/1/2027.** Đang thu giọng và dựng.
 
 **Một câu:** Đêm nào trên chuyến xe buýt cuối, hễ cửa đóng lại là ghế cuối có thêm một hộp cơm nóng hổi, không ai thấy ai đem lên. Trên hộp ghi: "Cho người về sau cùng". Tèo đi tìm người đó, mà cả xe xuống hết rồi vẫn chưa thấy ai.
 
