@@ -1,19 +1,19 @@
 # Bàn giao dự án Xóm Lá (đọc file này trước khi làm tiếp)
 
-> **Chủ kênh dặn ngày 1/1/2027:** từ tập 34 đổi bối cảnh, lên thành thị hoặc đi nơi khác, không quanh quẩn trong xóm nữa. Xong tập 33 thì đề xuất vài nơi cho chủ kênh chọn.
+> **Chủ kênh dặn ngày 1/1/2027:** từ tập 34 đổi bối cảnh, lên thành thị hoặc đi nơi khác, không quanh quẩn trong xóm nữa. Mỗi tập mới: đề xuất vài chủ đề, vài nơi cho chủ kênh chọn.
 >
-> **Tập 34 "Tầng mười ba" (chung cư 30 tầng, chủ kênh chọn 1/1/2027):** kịch bản bản 1 ở `docs/kich-ban-tang-muoi-ba.md`, ĐÃ DUYỆT, đang dựng. Chủ kênh dặn làm thật kỹ, KHÔNG để nhân vật và phụ kiện dính vào nhau như tập 33: đọc mục "CHỐNG DÍNH" cuối SKILL.md, chạy `soat-xuyen.mjs` sạch rồi mới dựng.
+> **KHÔNG để nhân vật và phụ kiện dính vào nhau** (chủ kênh nhắc lại nhiều lần): đọc mục "CHỐNG DÍNH" cuối SKILL.md, `soat-xuyen.mjs` sạch rồi mới dựng, rồi soi mắt cả 45 cảnh.
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–33 (tập 32 "Cái bình không cạn", tập 33 "Con chó chôn lời hứa", đều dựng bằng máy v5). Giọng Tí Mập, chị Lành, anh Tám chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 34, ĐỔI BỐI CẢNH** (xem dòng đầu): đề xuất vài nơi cho chủ kênh chọn, viết kịch bản, chờ "duyệt" rồi mới thu giọng. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
+- **Đã xong:** tập 1–34 (tập 32 "Cái bình không cạn", 33 "Con chó chôn lời hứa", 34 "Tầng mười ba" dựng bằng máy v5). Giọng Tí Mập, chị Lành, anh Tám, bà Mười, chú Bảy chủ kênh ĐÃ CHỐT 1/1/2027. **Việc kế tiếp: tập 35**, tiếp tục đổi bối cảnh: đề xuất vài chủ đề, viết kịch bản, chờ "duyệt" rồi mới thu giọng. Tập 33 còn nhiều chỗ dính nhau; đã đề nghị sửa, chủ kênh chưa trả lời, không tự sửa. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
 
 - **Máy dựng v5 (1/1/2027):** nâng cấp lớn về đồ hoạ, cử động, thêm 8 nhân vật. Cách dùng ở mục "MÁY DỰNG v5" và "BÀI HỌC TẬP 32" trong SKILL.md. Dùng từ tập 32; tập 1–31 không đổi.
 
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
-2. `docs/kich-ban-con-cho-chon-loi-hua.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-33.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 33 tập: `docs/xom-la-tieu-de-mo-ta-33-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
-3. `studio/cong-cu/lam-viec/cv-*.js`, `studio/src/cho-ven.js` (chó, xương, bông), `bk-*.js`, `studio/src/binh-tra.js`: mẫu dựng cảnh mới nhất (máy v5).
+2. `docs/kich-ban-tang-muoi-ba.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-34.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 34 tập: `docs/xom-la-tieu-de-mo-ta-34-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
+3. `studio/cong-cu/lam-viec/cx-*.js`, `studio/src/chung-cu.js` (thang máy, hành lang, phòng, thành phố đêm), `studio/src/xom-gia.js` (xóm giả, dừa chai, khăn len), `cv-*.js`, `studio/src/cho-ven.js` (chó, xương, bông), `bk-*.js`, `studio/src/binh-tra.js`: mẫu dựng cảnh mới nhất (máy v5).
 
 ## Cách chủ kênh muốn làm việc
 - Trả lời bằng tiếng Việt. Viết kịch bản cho xem, chờ chữ "duyệt" rồi mới thu giọng và dựng.
@@ -33,6 +33,8 @@
 | Ông Sáu, anh Hai | `0e58d60a-2f1a-4252-81bd-3db6af45fb41` |
 | Chị Lành | `8e8f222d-c817-4cc5-822b-8bf76ca7e98d` (kiểu 1) |
 | Anh Tám | `0e58d60a-2f1a-4252-81bd-3db6af45fb41` (kiểu 1) |
+| Bà Mười | `935a9060-373c-49e4-b078-f4ea6326987a` (kiểu 1, `BM` trong `giong_vai.py`) |
+| Chú Bảy bảo vệ | `0e58d60a-2f1a-4252-81bd-3db6af45fb41` (kiểu 1, `CB` trong `giong_vai.py`) |
 | Tí Mập | `b8cd71e3-bc14-4538-a530-d6314731c036` (kiểu 1) |
 | Bà Tư, Mận | `935a9060-373c-49e4-b078-f4ea6326987a` |
 | Bi, Na | `b8cd71e3-bc14-4538-a530-d6314731c036` |

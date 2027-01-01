@@ -348,3 +348,15 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Cấm** ghi lý do cho chỗ chưa phóng to xem bằng mắt. Má kề má, ôm đầu, vật áp tai đều phải dừng ở bề mặt, không được lún.
 - Máy này bỏ qua tấm phẳng, đồ trong suốt, đồ nhân bản (cỏ, hạt), vật với vật, và đồ đội, đồ mặc của chính nhân vật. Các chỗ đó vẫn phải soi mắt. Chân với đất thì dùng `soat-chan.mjs`.
 - Chạy thử trên tập 33: báo 123 chỗ trong 38 cảnh, máy cũ chỉ báo 43 chỗ trong 17 cảnh. Phóng to 12 chỗ thì phần lớn là lún thật (36 mặt chó vào má, 10 và 33 xương vào đầu, 43 đầu chó sau má, 39 và 41 đuôi vào người); một phần là chạm cố ý (nằm trên chiếu, tay cầm đồ).
+
+## BÀI HỌC TẬP 34 (chung cư, thang máy)
+- **Mẫu dựng:** `cong-cu/lam-viec/cx-0.js` + `cx-[a-h].js` + `cx-duoi.js`, ghép bằng `cx-ghep.sh`. Xem nháp: `cx-xem.sh "4,5" "0.1,0.5"`, `cx-t.sh` (phóng to). Dựng: `hinh34.sh` (tự soát dính, còn lỗi là dừng), `nen34.py` + `nen.py`, `lam34.sh` (ghép). Hình với tiếng làm song song được.
+- **Quầng sáng dán sát mặt phẳng** (bảng số, đèn) phải là tấm phẳng song song với mặt đó, không dùng `Sprite`: Sprite luôn quay về máy, nhìn xiên thì nửa chìm vô tường, thành vệt đen chéo.
+- **Ngồi:** mặt ghế cao hơn .25 thì nhìn như đứng. Dùng ghế thấp .245 và máy chéo 3/4.
+- **Chữ tiếng động** đặt ngoài mặt MỌI người trong khung, kể cả lúc chữ đang nảy to nhất. Hay quên ở cảnh cắt giữa chừng.
+- **Người thứ ba ló nửa mặt ở mép khung:** hoặc vô hẳn, hoặc ẩn đi.
+- **Người chạy vòng** (cảnh 33): soát cả `soat-chan.mjs`, vì chân dẫm lên đá, viền ao mà `soat-xuyen` không báo.
+- **Vật rơi** (tờ lịch): cho dạt ra xa mặt người.
+- **Cảnh thép lạnh** cần một đèn ấm trước mặt, không thì mặt tái.
+- **Dây đèn** gần máy thành vạch đen ngang hình: cảnh cận trời, trăng thì bỏ dây (`bo:['den']`).
+- **Tiếng:** gõ vách là tiếng rỗng trầm (`VACH*`), nghe bên kia vách thì lọc trầm (`XA*`); ho dựng bằng hơi; tiếng gõ trùng lời phải hạ còn một phần ba.
