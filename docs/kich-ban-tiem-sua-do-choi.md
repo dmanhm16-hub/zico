@@ -1,6 +1,6 @@
 # Tập 36: Tiệm sửa đồ chơi
 
-> **Trạng thái: ĐÃ DUYỆT ngày 1/1/2027.** Giọng đã thu; ông Vít và cô Nhi có hai kiểu, chờ chủ kênh chọn. Đang dựng hình.
+> **Trạng thái: ĐÃ DUYỆT ngày 1/1/2027.** Giọng đã thu; ông Vít và cô Nhi có hai kiểu, chờ chủ kênh chọn. Phim đã dựng xong 2/1/2027.
 
 **Một câu:** Trong hẻm chợ đêm có ông thợ món đồ chơi nào cũng sửa xong trong một phút, trừ món của một cô khách: đêm nào ông cũng hẹn "để mai". Tèo ngứa tay sửa giùm, xong liền. Và hai người lớn buồn thiu.
 
