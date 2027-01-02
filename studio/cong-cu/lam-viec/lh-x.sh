@@ -1,0 +1,3 @@
+# lh-x.sh cột a="1,2|.1,.5" b="3|.2" : nhiều nhóm "cảnh|tỉ lệ" song song, 420x746 → out/a.jpg …
+cd "$(dirname "$0")/../.."; C=$1; shift; bash cong-cu/lam-viec/lh-ghep.sh >/dev/null
+for g in "$@"; do v=${g#*=}; (GHEP=0 bash cong-cu/lam-viec/lh-t.sh ${v%%|*} ${v#*|} out/${g%%=*}.jpg $C ${W:-420} ${H:-746} 2>&1 | grep -v "^node\|triggerUn\|\^$" | head -12) & done; wait
