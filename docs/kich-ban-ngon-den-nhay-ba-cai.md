@@ -1,6 +1,6 @@
 # Tập 38: Ngọn đèn nháy ba cái
 
-> **Trạng thái: CHỜ CHỦ KÊNH DUYỆT (2/1/2027).** Duyệt xong mới thu giọng.
+> **Trạng thái: ĐÃ DUYỆT (2/1/2027).** Đang thu giọng; ông Thức, ông Sáng, thằng Chớp chờ chủ kênh chọn kiểu.
 
 **Một câu:** Đêm nào ngọn hải đăng trên đảo cũng nháy thừa ba cái, rồi ngoài biển đen thui có cái gì đó nháy lại ba cái. Tèo tưởng ông gác đèn nuôi ma biển. Hoá ra ông có một người bạn ba mươi năm, đêm nào cũng chào, mà chưa bao giờ gặp mặt.
 
@@ -132,7 +132,7 @@ Giữ nguyên luật tập 34 tới 37: `soat-xuyen`, `soat-chan`, `soat-can`, `
 | Cảnh | Hình và diễn xuất | Máy quay | Nhạc | Lời | Chạm |
 |---|---|---|---|---|---|
 | 21 | Ông đưa ống nhòm. Qua hai vòng tròn: đốm sáng lớn dần, rõ dần, thành một ngọn tháp trắng nhỏ trên hòn đảo khác. | Nhìn qua ống nhòm, nét từ nhoè sang rõ | Im. Chỉ có sóng | **Người kể:** "Hổng phải ma… là một ngọn đèn KHÁC." | tay cầm ống nhòm |
-| 22 | Hai ông cháu ngồi ngoài ban công, con vịt ở giữa. | Ngang, sau lưng là biển sao | Dịu, guitar rải | **Ông Thức:** "Bạn ông đó." / **Tèo:** "Bạn ông tên GÌ?" / **Ông Thức:** "Hổng biết." | ngồi trên sàn |
+| 22 | Hai ông cháu ngồi ngoài ban công, con vịt ở giữa. | Ngang, sau lưng là biển sao | Dịu, guitar rải | **Ông Thức:** "Bạn ông đó." / **Tèo:** "Bạn của ông… tên GÌ?" / **Ông Thức:** "Hổng biết." | ngồi trên sàn |
 | 23 | Ba mươi năm trước. Bão. Ngọn tháp tắt ngóm. Ông Thức còn trẻ, râu đen, tay cầm đèn pin sửa máy, một mình. Ngoài kính, trong màn mưa: chớp, chớp, chớp. | Lao xuyên màn mưa vô ô kính | Bão, hồ cầm | **Người kể:** "Ba mươi năm trước… đèn ông TẮT. Bên kia nháy ba cái." | tay cầm đồ nghề |
 | 24 | Ông trẻ ngẩng lên, khựng lại. Đèn bật sáng. Ông bấm lại ba cái, tay run. | Mặt ông, hắt ba lần sáng | Ba xuống, rồi ba lên, lần đầu | **Ông Thức:** "Giống như hỏi… còn đó HÔNG?" | ngón tay trên nút |
 | 25 | Một khung hình chia hai: bên này, bên kia. Bão, trăng, sương, hoa giấy nở rồi rụng. Râu ông từ đen sang xám, sang bạc. Ba cái nháy không đổi. | Đứng yên, thời gian chạy | Dàn dây mỏng, đều như nhịp thở | **Người kể:** "Từ bữa đó… hổng đêm nào THIẾU." | không |
