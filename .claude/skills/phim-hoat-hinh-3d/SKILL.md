@@ -412,4 +412,10 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Nét phấn khớp người thật:** dò mép bằng tia rồi chiếu lên khung (`VIEN37`, `NETKHOP` trong `qd-f.js`), không vẽ tay.
 - **Một nét nhạc cho cả phim:** bảy nốt sol si rê mi rê si la (`NOT` trong `nen37.py`): bà ngân, ông huýt sáo qua loa, rồi dàn dây. Cảnh 21, 34, 36, 40 không có nhạc.
 - **`K['nuoc']` để toàn số 0 thì `nen.py` ra NaN,** cả phim im: luôn để một cảnh `.02`.
+- **Canh khung sau khi dựng:** `CANH37` trong `qd-0.js` là bảng cảnh → `[dời sang phải, lên, cộng góc nhìn]`, `DM37` thay `datMay`. Mặt bị cắt mép thì sửa một dòng ở bảng, khỏi đụng vào cảnh. Tập mới chép cách này ngay từ đầu (`qd-duoi.js` đặt `CUR37`).
+- **Soi từng cảnh 8 hình, hình đầu cảnh cũng phải xem:** cảnh 16 đen bốn khung đầu vì ống kính nằm TRONG cái loa, cảnh 36 trắng bệch vì nằm sau vách. `soat-can` có báo, phải phóng to mà xem, đừng bỏ qua.
+- **Hai mặt đất trùng nhau thì nháy** (đường đêm đổi màu từng khung): hạ một mặt xuống 1–2 cm.
+- **Nước mắt:** dùng `LE37` (dò tia theo má), bản `LE` cũ nhìn nghiêng thấy giọt lơ lửng.
+- **Hai người nhìn nhau qua bàn:** máy đứng ngang hẳn bên hông, mỗi người xoay đầu về phía máy khoảng .4, mới thấy đủ hai khuôn mặt.
+- **"Biển người" phải kín khung:** đi dọc nhiều làn, thêm hai làn đi ngang phía sau, chừa lối cho người đang nói.
 
