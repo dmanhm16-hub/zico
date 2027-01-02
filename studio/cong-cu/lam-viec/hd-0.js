@@ -57,7 +57,7 @@ let toi_; const anhToi=()=>{ if(toi_)return toi_; const c=document.createElement
 
 // ---- CHỈNH KHUNG: CANH38[cảnh]=(t)=>[dời máy sang phải (m), lên (m), cộng thêm góc nhìn (độ)]
 globalThis.CUR38=0; const len_=(a,b,t)=>nho(a,b,t);
-const CANH38={};
+const CANH38={4:t=>{ const k=nho(1.1,2.3,t); return [-.42*k,0,4*k]; }};
 const DM38=(c,t,p,l,o={})=>{ const q=CANH38[CUR38]?.(t); if(!q)return datMay(c,t,p,l,o); const d=V(l[0]-p[0],0,l[2]-p[2]).normalize(),x=-d.z*q[0],z=d.x*q[0]; return datMay(c,t,[p[0]+x,p[1]+q[1],p[2]+z],[l[0]+x,l[1]+q[1],l[2]+z],{...o,fov:(o.fov||c.fov)+q[2]}); };
 const DA_Z=(h,x,y)=>{ const r=new THREE.Raycaster(),hd=h.userData.head,o=hd.localToWorld(V(x,y,1.2)),d=hd.localToWorld(V(x,y,0)).sub(o).normalize(); r.set(o,d); const q=r.intersectObject(hd,true).filter(k=>k.object.visible&&k.object.material?.side!==THREE.BackSide&&!k.object.material?.transparent)[0]; return q?hd.worldToLocal(q.point.clone()).z:.46; };
 /** nước mắt: LE bản cũ nổi cách má vài phân, nhìn nghiêng thấy lơ lửng; bản này dò tia cho ôm đúng mặt má */
