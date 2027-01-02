@@ -1,7 +1,7 @@
 import json,sys
 A=json.load(open('out/giong/KD37.moc.json'))
 # giọng ông Đợi, bà Sen: python3 loi37.py [od] [bs]   (1 hoặc 2)
-OK,BK=[(sys.argv[i] if len(sys.argv)>i else '1') for i in(1,2)]
+OK,BK=[(sys.argv[i] if len(sys.argv)>i else '2') for i in(1,2)]   # chủ kênh chốt 2/1/2027: cả hai kiểu 2
 def K(i,s,g='k',ng=0): r=A[i-1]; return ['K',s,'KD37',r[1],r[2],g,ng]
 def T(v,s,f,a,b,g='k',ng=0,*o): return [v,s,f,a,b,g,ng,*o]
 # 0 Ủa 1 vịt con đâu 2 Trắng 3 Mập 4 Hay quạu 5 Ông này tìm dở ẹc 6 Để con 7 Cao 8 Tóc đen 9 Huýt sáo 10 Huýt sáo… 11 chớ ai kêu thổi còi 12 Anh Hai 13 Ổng đi theo bà kìa 14 Ông là chồng bà hả
