@@ -73,5 +73,8 @@ C=[
  (5.80,2.20,[TF('Ủa…',10,'nhe'),TF('cái thứ TƯ là của ai?!',11,'n',.30)]),                                # 45
 ]
 assert len(C)==45
+GIU={19,20,21,22,23,24,25,26,27,28,29,30,32,33,35,36,37,40,41,42,43,44}   # cảnh cần thở
+def co(l): return [[*r[:6],(round(r[6]*.72,2) if not isinstance(r[6],str) else r[6]),*r[7:]] for r in l]
+C=[(round(a*(.80 if not l else .70),2),round(b*.56,2),co(l)) if i+1 in GIU else (round(a*.70,2) if a>1 else a,round(b*.58,2),co(l)) for i,(a,b,l) in enumerate(C)]
 L=[dict(truoc=a,sau=b,loi=l,**({'dur':a} if not l else {})) for a,b,l in C]
 json.dump(L,open('scenes/ngon-den-nhay-ba-cai.loi.json','w'),ensure_ascii=False)
