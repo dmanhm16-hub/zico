@@ -427,4 +427,8 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Ghế:** ghế băng cao .29 thì chân người lớn vừa chạm sàn; .37 là hở cả tấc.
 - **Chạm tay cận cảnh:** ngón "chi" là một mẩu ngắn, `CHAM` phải để khoảng âm (-.012) ngón mới chạm thật; luôn phóng to đúng giây gõ.
 - **Máy bám theo nhân vật** làm nhoè mặt: dùng `koLia:t=>6` ở cảnh đó.
+- **Đầu hở khỏi cổ:** `DUNGTOC` (tóc dựng) từng co giãn luôn cả sọ vì viền đen của sọ bị nhận nhầm là tóc. Nay bỏ qua khối có da. Sau mỗi lần co giãn hay đặt đầu bằng tay (`GUC`), phóng to khúc cổ mà xem; bốn phép soát không báo lỗi này.
+- **Đèn nháy trả lời phải thấy trọn:** chỗ có hai người đứng xem, tính góc hở giữa hai cái đầu rồi mới đặt ngọn đèn vào đó (cảnh 45).
+- **Nước mắt người có râu:** `LE38(sc,h,-.195)` cho giọt dừng trên má, mặc định -.30 chảy đè lên râu.
+- **Phụ đề đè chữ trên đạo cụ** (sổ, bảng): mở góc nhìn bằng `CANH38` cho dòng chữ cuối nằm trên phụ đề, rồi soát dính lại vì khung rộng lộ thêm tay.
 
