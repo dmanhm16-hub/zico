@@ -1,4 +1,5 @@
 // ==== TẬP 37: QUẦY ĐỒ THẤT LẠC ====
+import { nhanAo } from '../src/kho-nhan-vat.js'; import { hinhCuoi } from '../src/hinh-cuoi.js';
 import * as CC from '../src/chung-cu.js';
 import * as XG from '../src/xom-gia.js';
 import * as XB from '../src/xe-buyt.js';
@@ -29,7 +30,7 @@ const TOP=NG_.TOP;
 const NEN37={top:'#3f8fe0',mid:'#9fd0f4',low:'#ffeecb',cloud:'#ffffff',fog:'#f4e2c0',fogD:.010};
 const LUC37={
   sang:{...NEN37,key:'#ffe2a6',keyI:3.3,hemi:'#dfeaff',ground:'#b08a5c',hemiI:1.25,nang:[-4.2,7.4,5.4]},      // nắng sớm xiên qua vòm kính
-  trua:{...NEN37,key:'#fff2d2',keyI:3.9,hemi:'#e8f2ff',ground:'#b8986c',hemiI:1.40,nang:[2.4,8.6,4.6]},       // trưa nắng gắt
+  trua:{...NEN37,key:'#fff2d2',keyI:2.6,hemi:'#e8f2ff',ground:'#b8986c',hemiI:1.12,nang:[2.4,8.6,4.6]},       // trưa nắng gắt
   chieu:{...NEN37,top:'#4a7fd0',mid:'#ffc07c',low:'#ffd99c',fog:'#ffd09a',fogD:.013,key:'#ffc476',keyI:3.3,hemi:'#ffdcc0',ground:'#a0704a',hemiI:1.18,nang:[-5.6,5.4,4.8]},
   toi:{...NEN37,top:'#3a5a9a',mid:'#8a98c0',low:'#d8b8a0',fog:'#a89ab0',fogD:.016,key:'#ffd8b0',keyI:2.0,hemi:'#b8c0e4',ground:'#7a6470',hemiI:1.10,nang:[-3.0,8.0,3.6]},   // biển người, trời sầm lại
   dem:{top:'#070b2a',mid:'#1b2458',low:'#3a4480',cloud:'#3a4068',fog:'#232a56',fogD:.014,key:'#a8b8ff',keyI:1.15,hemi:'#8f9ce0',ground:'#4a3c50',hemiI:.95,nang:[-3.4,7.0,4.0]},
@@ -76,3 +77,7 @@ const QUAT=(t,T,w=.16)=>{ const u=t-T; return u<0?0:Math.exp(-u/w*2.2); };
 const TAYQ=[V(-.9,-.8,-.35),V(.9,-.8,-.35)];
 /** đặt hai tay xoè trên mặt quầy: x1,x2 thế giới, z */
 const TREN=(x1,x2,z,z2)=>[V(x1,TOP+.055,z),V(x2,TOP+.055,z2??z)];
+const KHOILY=(sc,x,z,y=TOP+.24)=>TD.khoiLy(sc,x,y,z);
+
+/** đốm tối mờ viền (nền cho nét phấn) */
+let toi_; const anhToi=()=>{ if(toi_)return toi_; const c=document.createElement('canvas'); c.width=c.height=256; const x=c.getContext('2d'),g=x.createRadialGradient(128,128,20,128,128,126); g.addColorStop(0,'rgba(24,16,40,.92)'); g.addColorStop(.6,'rgba(24,16,40,.72)'); g.addColorStop(1,'rgba(24,16,40,0)'); x.fillStyle=g; x.fillRect(0,0,256,256); toi_=new THREE.CanvasTexture(c); return toi_; };
