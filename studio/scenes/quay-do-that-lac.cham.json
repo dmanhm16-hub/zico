@@ -1,0 +1,122 @@
+[
+{
+"c": 1,
+"k": "bàSen.tay",
+"px": 40,
+"vi": "bấm chuông: ngón tay đè nút"
+},
+{
+"c": 8,
+"k": "bàSen.tay",
+"px": 34,
+"vi": "tay nắm quai túi cói"
+},
+{
+"c": 13,
+"k": "bàSen.tay",
+"px": 34,
+"vi": "tay nắm quai túi cói"
+},
+{
+"c": 31,
+"k": "bàSen.tay",
+"px": 34,
+"vi": "tay nắm quai túi cói"
+},
+{
+"c": 12,
+"k": "tèo.tay",
+"px": 70,
+"vi": "tay cầm ống nhòm bằng lõi giấy"
+},
+{
+"c": 21,
+"k": "bàSen.chan",
+"px": 34,
+"vi": "chân gác lên bục kê, mép ống quần sát chân bàn"
+},
+{
+"c": 23,
+"k": "ôngĐợi.dau",
+"px": 330,
+"vi": "đầu ở dưới vòm dù, vòm là mặt hở, phóng to thấy không chạm"
+},
+{
+"c": 23,
+"k": "ôngĐợi.tay",
+"px": 45,
+"vi": "tay cầm cán dù"
+},
+{
+"c": 24,
+"k": "ôngĐợi.tay",
+"px": 34,
+"vi": "tay đặt trên mặt quầy"
+},
+{
+"c": 25,
+"k": "tèo.chan",
+"px": 70,
+"vi": "đùi ngồi lún mặt ghế 2 cm"
+},
+{
+"c": 27,
+"k": "tèo.chan",
+"px": 34,
+"vi": "đùi ngồi lún mặt ghế 2 cm"
+},
+{
+"c": 27,
+"k": "ôngĐợi.chan",
+"px": 34,
+"vi": "đùi ngồi lún mặt ghế 2 cm"
+},
+{
+"c": 28,
+"k": "tèo.chan",
+"px": 34,
+"vi": "đùi ngồi lún mặt ghế 2 cm"
+},
+{
+"c": 32,
+"k": "bàSen.tay × Nhom#ffd0e4",
+"px": 60,
+"vi": "tay cầm khăn"
+},
+{
+"c": 32,
+"k": "ôngĐợiXi.dau × Nhom#ffd0e4",
+"px": 40,
+"vi": "khăn áp vào tóc để lau"
+},
+{
+"c": 38,
+"k": "bàSen.tay",
+"px": 36,
+"vi": "tay đặt trên mặt quầy"
+},
+{
+"c": 44,
+"k": "bàSen.tay",
+"px": 36,
+"vi": "tay đặt trên mặt quầy"
+},
+{
+"c": 41,
+"k": "ôngĐợiXi.tay × bàSen.tay",
+"px": 50,
+"vi": "bà đặt tay lên tay ông"
+},
+{
+"c": 41,
+"k": "bàSen.tay",
+"px": 40,
+"vi": "cẳng tay tì mép quầy"
+},
+{
+"c": 45,
+"k": "bàSen.tay × Circle",
+"px": 36,
+"vi": "tay cầm nửa ổ bánh mì"
+}
+]
