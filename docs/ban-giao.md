@@ -6,13 +6,13 @@
 
 - **Dự án:** kho GitHub `dmanhm16-hub/zico`, kênh TikTok **Xóm Lá**, phim hoạt hình 3D dọc.
 - **Nhánh riêng của dự án:** `xom-la` (đủ mã nguồn, giọng, nhạc, kịch bản). Nhánh `main` chỉ có README. Nhánh làm việc mới phải tách từ `xom-la`; xong mỗi tập thì đưa trở lại `xom-la`. Nhánh cũ `claude/admiring-brown-im98ha` giống hệt lúc bàn giao.
-- **Đã xong:** tập 1–37 (từ tập 32 dựng bằng máy v5; tập 34 "Tầng mười ba", 35 "Chuyến xe buýt cuối"). Giọng Tí Mập, chị Lành, anh Tám, bà Mười, chú Bảy, chú Năm (kiểu 2), chị Út (kiểu 1) chủ kênh ĐÃ CHỐT 1/1/2027. **Tập 36 "Tiệm sửa đồ chơi" ĐÃ GIAO 2/1/2027**, giọng chốt: ông Vít kiểu 1, cô Nhi kiểu 2. **Tập 37 "Quầy đồ thất lạc" ĐÃ GIAO 2/1/2027** (`docs/kich-ban-quay-do-that-lac.md`), giọng chốt: ông Đợi kiểu 2, bà Sen kiểu 2 (`loi37.py 2 2` rồi `ghim37.py cũ.giong.json` để giữ nguyên mốc giây). Mẫu khối ở `studio/src/nha-ga.js`, cảnh ở `studio/cong-cu/lam-viec/qd-*.js`. **Tập 38 "Ngọn đèn nháy ba cái"** (`docs/kich-ban-ngon-den-nhay-ba-cai.md`): kịch bản đã viết, CHỜ DUYỆT mới thu giọng. Ý còn để dành: thùng xốp biết lạnh trên tàu đêm; lớp học một học trò ở vùng cao. Tập 33 còn nhiều chỗ dính nhau; đã đề nghị sửa, chủ kênh chưa trả lời, không tự sửa. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
+- **Đã xong:** tập 1–37 (từ tập 32 dựng bằng máy v5; tập 34 "Tầng mười ba", 35 "Chuyến xe buýt cuối"). Giọng Tí Mập, chị Lành, anh Tám, bà Mười, chú Bảy, chú Năm (kiểu 2), chị Út (kiểu 1) chủ kênh ĐÃ CHỐT 1/1/2027. **Tập 36 "Tiệm sửa đồ chơi" ĐÃ GIAO 2/1/2027**, giọng chốt: ông Vít kiểu 1, cô Nhi kiểu 2. **Tập 37 "Quầy đồ thất lạc" ĐÃ GIAO 2/1/2027** (`docs/kich-ban-quay-do-that-lac.md`), giọng chốt: ông Đợi kiểu 2, bà Sen kiểu 2 (`loi37.py 2 2` rồi `ghim37.py cũ.giong.json` để giữ nguyên mốc giây). Mẫu khối ở `studio/src/nha-ga.js`, cảnh ở `studio/cong-cu/lam-viec/qd-*.js`. **Tập 38 "Ngọn đèn nháy ba cái"** (`docs/kich-ban-ngon-den-nhay-ba-cai.md`): kịch bản ĐÃ DUYỆT 2/1/2027, dựng đủ 45 cảnh, bốn phép soát sạch; khối ở `studio/src/hai-dang.js`, `kho-nhan-vat.js`, cảnh ở `studio/cong-cu/lam-viec/hd-*.js`. Giọng đang dùng kiểu 1 cho ông Thức, ông Sáng, thằng Chớp, CHỜ chủ kênh chọn kiểu (đổi: `loi38.py <ut> <sg> <ch>` rồi `ghim38.py`, xuất lại các cảnh có ba người đó nói). Ý còn để dành: thùng xốp biết lạnh trên tàu đêm; lớp học một học trò ở vùng cao. Tập 33 còn nhiều chỗ dính nhau; đã đề nghị sửa, chủ kênh chưa trả lời, không tự sửa. "Nồi bánh gõ cửa" (`docs/kich-ban-noi-banh.md`) để dành.
 
 - **Máy dựng v5 (1/1/2027):** nâng cấp lớn về đồ hoạ, cử động, thêm 8 nhân vật. Cách dùng ở mục "MÁY DỰNG v5" và "BÀI HỌC TẬP 32" trong SKILL.md. Dùng từ tập 32; tập 1–31 không đổi.
 
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
-2. `docs/kich-ban-tiem-sua-do-choi.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-36.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 37 tập: `docs/xom-la-tieu-de-mo-ta-37-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
+2. `docs/kich-ban-tiem-sua-do-choi.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-36.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 38 tập: `docs/xom-la-tieu-de-mo-ta-38-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
 3. `studio/cong-cu/lam-viec/dc-*.js`, `studio/src/do-choi.js`, `studio/src/tiem-do-choi.js` (tập 36: đồ chơi dây cót, tiệm, chợ đêm), `xb-*.js`, `studio/src/xe-buyt.js` (xe buýt, trạm, quán cơm tấm, bến xe, mèo Bến), `cx-*.js`, `studio/src/chung-cu.js` (thang máy, hành lang, phòng, thành phố đêm), `studio/src/xom-gia.js` (xóm giả, dừa chai, khăn len), `cv-*.js`, `studio/src/cho-ven.js` (chó, xương, bông), `bk-*.js`, `studio/src/binh-tra.js`: mẫu dựng cảnh mới nhất (máy v5).
 
 ## Cách chủ kênh muốn làm việc
@@ -39,6 +39,7 @@
 | Chị Út cơm tấm | `935a9060-373c-49e4-b078-f4ea6326987a` (kiểu 1, `CU` trong `giong_vai.py`) |
 | Ông Vít, cô Nhi (tập 36) | `OV`, `NH` trong `giong_vai.py` và `loi36.py` (ông Vít kiểu 1, cô Nhi kiểu 2, ĐÃ CHỐT; `loi36.py 1 2`) |
 | Ông Đợi, bà Sen (tập 37) | `OD2`, `BS2` trong `giong_vai.py` và `loi37.py` (kiểu 2 cả hai, ĐÃ CHỐT) |
+| Ông Thức, ông Sáng, thằng Chớp (tập 38) | `UT`/`UT2`, `SG`/`SG2`, `CH`/`CH2` trong `giong_vai.py` và `loi38.py` (đang dùng kiểu 1, CHỜ CHỌN) |
 | Tí Mập | `b8cd71e3-bc14-4538-a530-d6314731c036` (kiểu 1) |
 | Bà Tư, Mận | `935a9060-373c-49e4-b078-f4ea6326987a` |
 | Bi, Na | `b8cd71e3-bc14-4538-a530-d6314731c036` |

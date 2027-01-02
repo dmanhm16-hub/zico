@@ -419,3 +419,12 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Hai người nhìn nhau qua bàn:** máy đứng ngang hẳn bên hông, mỗi người xoay đầu về phía máy khoảng .4, mới thấy đủ hai khuôn mặt.
 - **"Biển người" phải kín khung:** đi dọc nhiều làn, thêm hai làn đi ngang phía sau, chừa lối cho người đang nói.
 
+## BÀI HỌC TẬP 38 (hải đăng, biển đêm, cầu thang xoắn)
+- **Kể bằng tín hiệu:** ba nốt lên (mi sol si) là bên này, ba nốt xuống (rê si sol) là bên kia. Mỗi cái nháy đèn là MỘT nốt thuỷ tinh đúng khung hình (`nen38.py`, hàm `nhay`), nhạc cả phim mọc ra từ sáu nốt đó. Nhạc nền kẹp phím lên 2 nên tiếng riêng phải cộng 2 nửa cung mới hoà.
+- **Hai đầu to đứng gần nhau là dính:** đầu rộng chừng .66, hai tâm đầu cách dưới .80 là tóc, râu cắm nhau. Xếp người xong mới đặt máy; đông người xếp vòng thì nới bán kính, đừng ép góc. Máy soát giờ in luôn hai khối nào chạm và chạm ở đâu (`↔ … tại x,y,z`).
+- **Khung hình:** chạy tấm soi 7 khung mỗi cảnh ngay sau khi tách người, vì tách ra thì mặt hay bị mép khung cắt đôi. Cách chữa theo thứ tự: nới góc, dời máy, ẩn người ngoài ống kính ở lớp cắt đó.
+- **Quầng sáng (quang, loeK) là tấm phẳng trong suốt:** người ngồi trước đèn sẽ bị tấm đó chém ngang mặt thành mảng màu lạ. Cận mặt gần đèn thì tắt quầng.
+- **Ghế:** ghế băng cao .29 thì chân người lớn vừa chạm sàn; .37 là hở cả tấc.
+- **Chạm tay cận cảnh:** ngón "chi" là một mẩu ngắn, `CHAM` phải để khoảng âm (-.012) ngón mới chạm thật; luôn phóng to đúng giây gõ.
+- **Máy bám theo nhân vật** làm nhoè mặt: dùng `koLia:t=>6` ở cảnh đó.
+
