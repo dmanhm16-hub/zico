@@ -55,7 +55,7 @@ C=[
  (3.90,.80,[OD('Bà Sen…',15,'k'),OD('bà Sen ĐÂU rồi?!',16,'n',.30)]),                                     # 33
  (4.10,1.90,[BS('Ông ơi…',11,'nhe')]),                                                                     # 34
  (1.90,2.40,[TF('Ông KÊU bà đi!',10,'n')]),                                                                # 35
- (8.00,1.80,[K(24,'Cả nhà ga…','nhe'),K(25,'đứng LẠI.','nhe',.50)]),                                     # 36
+ (8.10,1.80,[K(24,'Cả nhà ga…','nhe'),K(25,'đứng LẠI.','nhe',.50)]),                                     # 36
  (7.40,0,[]),                                                                                              # 37
  (3.60,1.50,[BS('Tui… tới NHẬN đồ.',12,'nhe')]),                                                          # 38
  (2.10,1.70,[OD('Bà…',17,'nhe'),OD('TẢ coi.',18,'nhe',.70)]),                                             # 39
@@ -69,6 +69,6 @@ C=[
 assert len(C)==45
 GIU={9,17,21,22,23,24,25,26,27,32,34,35,36,37,38,39,40,41,42,43}   # cảnh cần thở
 def co(l): return [[*r[:6],(round(r[6]*.72,2) if not isinstance(r[6],str) else r[6]),*r[7:]] for r in l]
-C=[(round(a*.82,2),round(b*.70,2),co(l)) if i+1 in GIU else (round(a*.76,2) if a>1 else a,round(b*.66,2),co(l)) for i,(a,b,l) in enumerate(C)]
+C=[(round(a*.76,2),round(b*.62,2),co(l)) if i+1 in GIU else (round(a*.76,2) if a>1 else a,round(b*.66,2),co(l)) for i,(a,b,l) in enumerate(C)]
 L=[dict(truoc=a,sau=b,loi=l,**({'dur':a} if not l else {})) for a,b,l in C]
 json.dump(L,open('scenes/quay-do-that-lac.loi.json','w'),ensure_ascii=False)
