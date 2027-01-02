@@ -12,7 +12,7 @@
 
 ## Đọc theo thứ tự
 1. `.claude/skills/phim-hoat-hinh-3d/SKILL.md`: toàn bộ yêu cầu của chủ kênh và các lỗi đã gặp.
-2. `docs/kich-ban-tiem-sua-do-choi.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-36.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 36 tập: `docs/xom-la-tieu-de-mo-ta-36-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
+2. `docs/kich-ban-tiem-sua-do-choi.md`: mẫu kịch bản mới nhất. `docs/dang-tiktok-tap-36.md`: mẫu bài đăng. Bản gộp tiêu đề, mô tả 37 tập: `docs/xom-la-tieu-de-mo-ta-37-tap.txt`, và một Google Doc cùng nội dung trong thư mục phim trên Drive (thêm tập mới vào cả hai).
 3. `studio/cong-cu/lam-viec/dc-*.js`, `studio/src/do-choi.js`, `studio/src/tiem-do-choi.js` (tập 36: đồ chơi dây cót, tiệm, chợ đêm), `xb-*.js`, `studio/src/xe-buyt.js` (xe buýt, trạm, quán cơm tấm, bến xe, mèo Bến), `cx-*.js`, `studio/src/chung-cu.js` (thang máy, hành lang, phòng, thành phố đêm), `studio/src/xom-gia.js` (xóm giả, dừa chai, khăn len), `cv-*.js`, `studio/src/cho-ven.js` (chó, xương, bông), `bk-*.js`, `studio/src/binh-tra.js`: mẫu dựng cảnh mới nhất (máy v5).
 
 ## Cách chủ kênh muốn làm việc

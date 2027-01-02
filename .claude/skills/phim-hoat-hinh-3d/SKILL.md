@@ -402,3 +402,14 @@ Chủ kênh chê tập 33: "lỗi các nhân vật, phụ kiện dính vào nhau
 - **Vật ngậm ngang mỏ vịt** (búa, tuốc): đầu to phải chìa ra phía không có mặt ai, chúc xuống; để bên này thì che mắt vịt.
 - **Đồ trên kệ nằm ngay sau mũi, mắt nhân vật** (con lật đật đỏ thành "mũi hề"): dời máy quay vài phân.
 - **Dây đèn chợ** treo cao 2,9–3,35 m: máy quay cất lên quá 2,7 m là dây cắt ngang mặt.
+
+## BÀI HỌC TẬP 37 (nhà ga, quầy thất lạc, biển người)
+- **Mẫu dựng:** `cong-cu/lam-viec/qd-0.js` + `qd-[acdefg].js`, ghép `qd-ghep.sh`. Nháp nhiều nhóm một lượt: `qd-g4.sh "0.1,0.5,0.9" 3 38,39 40`; đúng chỗ, ảnh to: `to37.sh 4 a1=29:.2,32:.5 a2=45:.8` (tỉ lệ trong cảnh); dán bảng `dan.py`; phóng to chỗ `soat-xuyen` báo: `phong37.py "4@3.87@.47,.69;…" ra.jpg`. Xuất `hinh37.sh`, vá `va37.sh 2,4`, tiếng `tieng37.sh [ghep]`, ghép `lam37.sh`, soi `xem37.py`.
+- **Nhà ga** (`src/nha-ga.js`): `nhaGa`, `quay` (bật tắt `chuong_`, `so`, `bien`, `tru_`), `damDong` (lưới nhân bản, hàng trăm người vẫn nhẹ), `bayBoCau`, `soSach`, `tau`, `phongPhat`, `nhaHem`, `dayCua`. Đám đông là lưới nhân bản nên `soat-xuyen` KHÔNG thấy: khoảng cách phải bảo đảm bằng ô đứng (≥ 1,05 m) và nhìn ảnh.
+- **Với tay lên đầu người khác** (chải tóc, lau trán): người nhỏ phải đứng trên ghế hay bục, hai đầu cách nhau từ 1,3 m, người kia cúi xuống. Đừng kéo hai người lại gần cho tay tới, hai cái mặt sẽ chạm nhau.
+- **Máy quay qua vai:** người ở phía ống kính phải ẩn (`.visible=false`), không thì cả khung là tóc.
+- **Người ngồi quay mặt về −z:** tay và đồ cầm phải đặt ở z NHỎ hơn thân. Lỡ để z lớn hơn thì ly trà nằm sau lưng mà bốn phép soát không báo.
+- **Nét phấn khớp người thật:** dò mép bằng tia rồi chiếu lên khung (`VIEN37`, `NETKHOP` trong `qd-f.js`), không vẽ tay.
+- **Một nét nhạc cho cả phim:** bảy nốt sol si rê mi rê si la (`NOT` trong `nen37.py`): bà ngân, ông huýt sáo qua loa, rồi dàn dây. Cảnh 21, 34, 36, 40 không có nhạc.
+- **`K['nuoc']` để toàn số 0 thì `nen.py` ra NaN,** cả phim im: luôn để một cảnh `.02`.
+
