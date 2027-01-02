@@ -1,6 +1,6 @@
 # Tập 39: Lớp học một học trò
 
-> **Trạng thái: CHỜ DUYỆT (viết 2/1/2027).** Chủ kênh đã chọn chủ đề này. Chưa thu giọng, chưa dựng.
+> **Trạng thái: ĐÃ DUYỆT (2/1/2027).** Đang thu giọng; cô Mây, thằng Sín chờ chủ kênh chọn kiểu.
 
 **Một câu:** Trên đỉnh núi có một lớp học chỉ còn đúng một đứa, mà sáng nào cô giáo cũng điểm danh đủ hai mươi tên, và tên nào cũng có tiếng "Dạ có!". Tèo tưởng thằng nhỏ bị ma nhập. Hoá ra nó đang giữ chỗ cho mười chín đứa bạn đã đi xa.
 
