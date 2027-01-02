@@ -1,6 +1,6 @@
 # Tập 37: Quầy đồ thất lạc
 
-> **Trạng thái: ĐÃ DUYỆT ngày 2/1/2027.** Đang thu giọng.
+> **Trạng thái: ĐÃ DUYỆT ngày 2/1/2027.** Đã dựng xong và giao.
 
 **Một câu:** Ngày nào bà Sen cũng ra quầy đồ thất lạc ở nhà ga, hỏi có ai lượm được chồng bà không. Ông giữ quầy lần nào cũng lật sổ tìm thật kỹ. Tèo tức quá, đi khắp nhà ga tìm chồng giùm bà, mà không biết người bà tìm đang ngồi ngay sau cái quầy.
 
