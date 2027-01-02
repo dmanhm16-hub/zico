@@ -1,7 +1,7 @@
 import json,sys
 A=json.load(open('out/giong/KD36.moc.json'))
 # giọng ông Vít, cô Nhi: python3 loi36.py [ov] [nh]   (1 hoặc 2)
-OK,NK=[(sys.argv[i] if len(sys.argv)>i else '1') for i in(1,2)]
+OK,NK=[(sys.argv[i] if len(sys.argv)>i else "12"[i-1]) for i in(1,2)]
 def seg(i): q=[r for r in A if r[0]==i] if not isinstance(A[0][0],str) else [A[i-1]]; return q[0]
 def K(i,s,g='k',ng=0): r=A[i-1]; return ['K',s,'KD36',r[1],r[2],g,ng]
 def T(v,s,f,a,b,g='k',ng=0,*o): return [v,s,f,a,b,g,ng,*o]
@@ -76,4 +76,7 @@ GIU={17,23,34,35,37,42}   # cảnh cần thở
 def co(l): return [[*r[:6],(round(r[6]*.84,2) if not isinstance(r[6],str) else r[6]),*(r[7:] if len(r)>7 else ([1.07] if r[0][:2] in('OV','OT') else [1.04] if r[0][:2]=='NH' else []))] for r in l]
 C=[(a,round(b*.86,2),co(l)) if i+1 in GIU else (round(a*.84,2) if a>1 else a,round(b*.64,2),co(l)) for i,(a,b,l) in enumerate(C)]
 L=[dict(truoc=a,sau=b,loi=l,**({'dur':a} if not l else {})) for a,b,l in C]
+if NK=='2':   # giữ nguyên độ dài cảnh như kiểu 1: chỉ phải xuất lại 5 cảnh cô Nhi nói
+    for c,d in {8:5.0333,16:5.8667,37:4.7667,38:5.1333,43:6.4667}.items(): L[c-1]['dur']=d
+    L[15]['truoc']=round(L[15]['truoc']-.15,2); L[15]['loi'][1][6]=.20; L[15]['loi'][2][6]=.16; L[36]['truoc']+=.15; L[37]['truoc']+=.25
 json.dump(L,open('scenes/tiem-sua-do-choi.loi.json','w'),ensure_ascii=False)
